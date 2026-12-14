@@ -1,0 +1,82 @@
+{
+  "used_before": 3,
+  "previous": [
+    "DBG-0f8d638392444f3a",
+    "DBG-18c793233cf54c7b",
+    "DBG-32d9866926ab4bf5",
+    "DBG-3be4a6d3e54b491c",
+    "DBG-5baef9782a464eb3",
+    "DBG-600cfe0e3dd9482b",
+    "DBG-62a8281696b54ba0",
+    "DBG-6b8f5675e8244bf8",
+    "DBG-82ba6c8e2eb14c33",
+    "DBG-859ec58a724549b1",
+    "DBG-9790748a33094a69",
+    "DBG-9b9b0c9f04f14a14",
+    "DBG-9c73a501d19a48ff",
+    "DBG-ce239ed8b18444bd",
+    "DBG-d5668a65478d4dbe",
+    "DBG-e2bdff75b11d4383",
+    "DBG-fbb9bf98d3404f2e"
+  ],
+  "debug_id": "DBG-59a0aea735eb408d",
+  "used_after": 4,
+  "limit": 10,
+  "export": "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261214-155254",
+  "summary": {
+    "pairs": 1,
+    "team": 0,
+    "baseline": 4,
+    "margins": [
+      -4
+    ],
+    "excluded_from_training": [],
+    "mean": -4.0,
+    "error": null,
+    "won_both": 0,
+    "split": 0,
+    "lost_both": 1
+  },
+  "games": [
+    {
+      "game": 21,
+      "game_id": "GAME-156f5f71d14f41d6",
+      "debug_id": "DBG-59a0aea735eb408d",
+      "status": "FINISHED",
+      "end_reason": "ALL_BUT_ONE_FINISHED",
+      "own_seats": [
+        "S",
+        "N"
+      ],
+      "points": 0,
+      "against": 1,
+      "head": "W",
+      "head_step": 52,
+      "head_ours": false,
+      "max_ms": 338,
+      "timeouts": 0,
+      "violations": {},
+      "fallbacks": 0
+    },
+    {
+      "game": 22,
+      "game_id": "GAME-901d364445954130",
+      "debug_id": "DBG-59a0aea735eb408d",
+      "status": "FINISHED",
+      "end_reason": "ONE_TEAM_FINISHED",
+      "own_seats": [
+        "W",
+        "E"
+      ],
+      "points": 0,
+      "against": 3,
+      "head": "N",
+      "head_step": 63,
+      "head_ours": false,
+      "max_ms": 258,
+      "timeouts": 0,
+      "violations": {},
+      "fallbacks": 0
+    }
+  ]
+}

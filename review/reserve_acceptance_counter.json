@@ -1,0 +1,1572 @@
+{
+  "roots": [
+    {
+      "action": "play",
+      "cards": [
+        "C7",
+        "C7",
+        "H7",
+        "D6",
+        "H6"
+      ]
+    },
+    {
+      "action": "pass"
+    },
+    {
+      "action": "play",
+      "cards": [
+        "H5",
+        "H6",
+        "H7",
+        "H2",
+        "H9"
+      ],
+      "wildcard": {
+        "H2": "H8"
+      }
+    }
+  ],
+  "results": [
+    {
+      "profile": "danlm-no-mc",
+      "root": 0,
+      "first": "S",
+      "head": false,
+      "regained": false,
+      "plays": [
+        [
+          38,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "H7",
+              "D6",
+              "H6"
+            ]
+          }
+        ],
+        [
+          39,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "S10",
+              "S10"
+            ]
+          }
+        ],
+        [
+          43,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "D5",
+              "S5",
+              "C6",
+              "D6",
+              "S7",
+              "S7"
+            ]
+          }
+        ],
+        [
+          46,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "H9",
+              "S9",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "C9"
+            }
+          }
+        ],
+        [
+          47,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "DQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ]
+          }
+        ],
+        [
+          51,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "C4",
+              "H4"
+            ]
+          }
+        ],
+        [
+          55,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "D9"
+            ]
+          }
+        ],
+        [
+          56,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CQ"
+            ]
+          }
+        ],
+        [
+          57,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          61,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "danlm-no-mc",
+      "root": 1,
+      "first": "S",
+      "head": false,
+      "regained": false,
+      "plays": [
+        [
+          39,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "S10",
+              "S10"
+            ]
+          }
+        ],
+        [
+          43,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "D5",
+              "S5",
+              "C6",
+              "D6",
+              "S7",
+              "S7"
+            ]
+          }
+        ],
+        [
+          47,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA",
+              "C4",
+              "H4"
+            ]
+          }
+        ],
+        [
+          50,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "H9",
+              "S9",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "C9"
+            }
+          }
+        ],
+        [
+          53,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          57,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "danlm-no-mc",
+      "root": 2,
+      "first": "S",
+      "head": false,
+      "regained": true,
+      "plays": [
+        [
+          38,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H6",
+              "H7",
+              "H2",
+              "H9"
+            ],
+            "wildcard": {
+              "H2": "H8"
+            }
+          }
+        ],
+        [
+          42,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "S9"
+            ]
+          }
+        ],
+        [
+          43,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S10",
+              "S10"
+            ]
+          }
+        ],
+        [
+          44,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "DK",
+              "SK"
+            ]
+          }
+        ],
+        [
+          45,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          49,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "balanced",
+      "root": 0,
+      "first": "S",
+      "head": false,
+      "regained": false,
+      "plays": [
+        [
+          38,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "H7",
+              "D6",
+              "H6"
+            ]
+          }
+        ],
+        [
+          39,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "C4",
+              "H4"
+            ]
+          }
+        ],
+        [
+          41,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          45,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "balanced",
+      "root": 1,
+      "first": "E",
+      "head": true,
+      "regained": false,
+      "plays": [
+        [
+          41,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          42,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H6",
+              "H7",
+              "H2",
+              "H9"
+            ],
+            "wildcard": {
+              "H2": "H8"
+            }
+          }
+        ],
+        [
+          46,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "S9"
+            ]
+          }
+        ],
+        [
+          47,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "DQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ]
+          }
+        ],
+        [
+          51,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "C4",
+              "H4",
+              "D5",
+              "S5",
+              "C6",
+              "D6"
+            ]
+          }
+        ],
+        [
+          55,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "CA",
+              "DA",
+              "SA"
+            ]
+          }
+        ],
+        [
+          59,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "S7",
+              "S7"
+            ]
+          }
+        ],
+        [
+          63,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          67,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "D9"
+            ]
+          }
+        ],
+        [
+          68,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          }
+        ],
+        [
+          71,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          }
+        ],
+        [
+          74,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          78,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D6"
+            ]
+          }
+        ],
+        [
+          79,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          82,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          86,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C5"
+            ]
+          }
+        ],
+        [
+          88,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          }
+        ],
+        [
+          90,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          }
+        ],
+        [
+          94,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "HK"
+            ]
+          }
+        ],
+        [
+          98,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "balanced",
+      "root": 2,
+      "first": "S",
+      "head": false,
+      "regained": true,
+      "plays": [
+        [
+          38,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H6",
+              "H7",
+              "H2",
+              "H9"
+            ],
+            "wildcard": {
+              "H2": "H8"
+            }
+          }
+        ],
+        [
+          42,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "S9"
+            ]
+          }
+        ],
+        [
+          43,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "DQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ]
+          }
+        ],
+        [
+          45,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          49,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "greedy",
+      "root": 0,
+      "first": "E",
+      "head": true,
+      "regained": false,
+      "plays": [
+        [
+          38,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "H7",
+              "D6",
+              "H6"
+            ]
+          }
+        ],
+        [
+          39,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "C4",
+              "H4"
+            ]
+          }
+        ],
+        [
+          42,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "HK",
+              "H2",
+              "C5",
+              "H5"
+            ],
+            "wildcard": {
+              "H2": "CK"
+            }
+          }
+        ],
+        [
+          43,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA",
+              "D5",
+              "S5"
+            ]
+          }
+        ],
+        [
+          47,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "DQ",
+              "DQ",
+              "HQ",
+              "CK",
+              "DK",
+              "HK"
+            ]
+          }
+        ],
+        [
+          51,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "C6",
+              "D6"
+            ]
+          }
+        ],
+        [
+          52,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "DK",
+              "SK"
+            ]
+          }
+        ],
+        [
+          53,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3"
+            ]
+          }
+        ],
+        [
+          57,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          }
+        ],
+        [
+          58,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          59,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          63,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S7",
+              "S7"
+            ]
+          }
+        ],
+        [
+          64,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CA",
+              "HA"
+            ]
+          }
+        ],
+        [
+          68,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CQ"
+            ]
+          }
+        ],
+        [
+          70,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          }
+        ],
+        [
+          71,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          74,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          78,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "H9",
+              "S9"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "greedy",
+      "root": 1,
+      "first": "N",
+      "head": false,
+      "regained": false,
+      "plays": [
+        [
+          41,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3",
+              "S3"
+            ]
+          }
+        ],
+        [
+          42,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H6",
+              "H7",
+              "H2",
+              "H9"
+            ],
+            "wildcard": {
+              "H2": "H8"
+            }
+          }
+        ],
+        [
+          46,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "S9"
+            ]
+          }
+        ],
+        [
+          47,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S10",
+              "S10"
+            ]
+          }
+        ],
+        [
+          48,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "DK",
+              "SK"
+            ]
+          }
+        ],
+        [
+          51,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA"
+            ]
+          }
+        ],
+        [
+          55,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "C4",
+              "H4",
+              "D5",
+              "S5",
+              "C6",
+              "D6"
+            ]
+          }
+        ],
+        [
+          59,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "DQ",
+              "DQ",
+              "HQ"
+            ]
+          }
+        ],
+        [
+          63,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "S7",
+              "S7"
+            ]
+          }
+        ],
+        [
+          67,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "D9"
+            ]
+          }
+        ],
+        [
+          68,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          }
+        ],
+        [
+          71,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          }
+        ],
+        [
+          74,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          75,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          79,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          }
+        ],
+        [
+          80,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          }
+        ],
+        [
+          83,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          86,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          90,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7"
+            ]
+          }
+        ],
+        [
+          94,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "HK"
+            ]
+          }
+        ],
+        [
+          98,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          }
+        ],
+        [
+          102,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D6"
+            ]
+          }
+        ],
+        [
+          103,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "SA"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    },
+    {
+      "profile": "greedy",
+      "root": 2,
+      "first": "W",
+      "head": true,
+      "regained": true,
+      "plays": [
+        [
+          38,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H6",
+              "H7",
+              "H2",
+              "H9"
+            ],
+            "wildcard": {
+              "H2": "H8"
+            }
+          }
+        ],
+        [
+          42,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "S9"
+            ]
+          }
+        ],
+        [
+          43,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S10",
+              "S10"
+            ]
+          }
+        ],
+        [
+          44,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "DK",
+              "SK"
+            ]
+          }
+        ],
+        [
+          45,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "C3",
+              "D3",
+              "H3",
+              "H3"
+            ]
+          }
+        ],
+        [
+          49,
+          "S",
+          {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          }
+        ],
+        [
+          50,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "D6"
+            ]
+          }
+        ],
+        [
+          51,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          }
+        ],
+        [
+          52,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          }
+        ],
+        [
+          55,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          }
+        ],
+        [
+          58,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          59,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          63,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "C4",
+              "H4",
+              "D5",
+              "S5",
+              "C6",
+              "D6"
+            ]
+          }
+        ],
+        [
+          67,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "DQ",
+              "DQ",
+              "HQ"
+            ]
+          }
+        ],
+        [
+          71,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "CA",
+              "DA",
+              "SA"
+            ]
+          }
+        ],
+        [
+          75,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          }
+        ],
+        [
+          76,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          }
+        ],
+        [
+          78,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          }
+        ],
+        [
+          79,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          }
+        ],
+        [
+          82,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        ],
+        [
+          86,
+          "E",
+          {
+            "action": "play",
+            "cards": [
+              "C5"
+            ]
+          }
+        ],
+        [
+          87,
+          "N",
+          {
+            "action": "play",
+            "cards": [
+              "D9"
+            ]
+          }
+        ],
+        [
+          88,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "CQ"
+            ]
+          }
+        ],
+        [
+          92,
+          "W",
+          {
+            "action": "play",
+            "cards": [
+              "SJ"
+            ]
+          }
+        ]
+      ],
+      "limits": []
+    }
+  ],
+  "conditional_response": {
+    "action": "play",
+    "cards": [
+      "H5",
+      "H6",
+      "H7",
+      "H2",
+      "H9"
+    ],
+    "wildcard": {
+      "H2": "H8"
+    }
+  },
+  "risk": {
+    "owner": "S",
+    "partner_left": 6,
+    "partner_counter_upper_uniform": 0.0002588
+  },
+  "hashes": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "3ad6ea2a61bd6909d85fdb5810254e471ee59b056691073ea971e91c04eadaa1",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "b27c1e9cbfe379b1b345c6ec348316832a3358e6d7296de7ba6660394976889c",
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "a2716b77eb6877cac355ad15c7c3adbf983cecda4a92fd85fee6cc088d0fbdb6",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "ce4d78de13fc6205078a3e1b0f01a791c3a2a00bfa6931b8c128eda7188565ce",
+    "handoff.py": "b7d7445a18d966941651120b710e795f0b81dabb20592d8db5e279e4feb37e72",
+    "hand_plan.py": "b5383687041702008ae603738621b4afb885c2ac679b3e78ceab5f76e42218d4",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "mc_rollout.py": "2c9f9e5872e2119a97868b8356c089c3cfe87353d1287f379a938bb5d1099d0d",
+    "mc_search.py": "9ae8aaf566be992f895dcff81219385a10974bb1f53a9013516ba0db2509381e",
+    "mc_team.py": "feabbb2c9c6180c849116aac059a94a9ed7e01a330a02abcc3cd4327e6295679",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_guard.py": "81f0ffa617592a38deb717d0fc5577140b201e696daa0f8fde23ef470e6b840a",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "reserve_plan.py": "fbe520fb8a1309f953a241818dcea42bbc2779083c967b73113ea5b91bfb3e81",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "cab6552ae620131ce72761d63baa2912ce2cce873da3bcbb4a5bc4f762f6ba36",
+    "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "review/versions_duel.py": "80e3a03dc0482963eaf85ea16e5153bd272bec0af38dec0f417b67541d6441b0",
+    "review/p0_compare.py": "d37a4d62ccddd64d81d661f58dfb63070e955992631ba740d434d59ad9a9806d",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/phase2_compare.py": "19dca1eaddcc66afd42bbfc08f0870e96e4e31909bbbeddb14eb111bbbe1bec5",
+    "review/phase2_counter.py": "336783e126e655554900364fb828a7a805ca06ef2d344d2c583d5c35e15b0c8b",
+    "review/debug19_20_branches.py": "0892871d21003b0dfb67cf74b8737a909380444679b7076636f3c5f6e6831fc0",
+    "review/debug17_18_replay.py": "931b6c385d198c5ba763cc90f3c597e47f5bd8a53ffcf7e9eb7e22da13c57610",
+    "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261214-135156/matches.json": "756fbc83aaaa9240d0c679fbe59b382231cb1768f42bf5cbe38c216f2280d7df"
+  },
+  "note": "One deal, three proxy policies, forced East action at 38. Stop at first place. Not independent matches. Conditional response assumes South's particular lead."
+}

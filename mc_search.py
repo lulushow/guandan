@@ -1,6 +1,6 @@
 """Bounded DanLM root search. Only visible cards and confirmed plays enter the sampler."""
 from collections import Counter
-from math import ceil, isfinite, sqrt
+from math import ceil, comb, isfinite, sqrt
 from time import monotonic, perf_counter
 
 from chain_risk import make_risk
@@ -14,6 +14,7 @@ from rules import PARTNER, SEATS, contains, generate, mask, strength, table_targ
 # All local limits are subordinate to the HTTP agent's original deadline.
 RESERVE_SECONDS = .055
 MAX_SECONDS = .225
+ADAPTIVE_MAX_SECONDS = .420
 MIN_SECONDS = .045
 RATES = ("head", "sweep", "swept", "points", "against", "bomb_cut", "plain_cut", "enemy_exit", "control")
 
@@ -207,7 +208,28 @@ def _short_tail(hand, bomb, deadline):
     return whole in groups or any(whole - part in groups for part in groups)
 
 
-def _compare(rows, counts, *, mode, one, post, high, threat, samples, retake=False):
+def _paired_tail(wins, losses):
+    """One-sided sign score for discordant deals, not a calibrated win rate."""
+    n = wins + losses
+    return sum(comb(n, i) for i in range(losses + 1)) / (1 << n)
+
+
+def _strong_finish(first, row, outcome, placement, samples, unique):
+    # Do not count different random continuations of one known deal as
+    # independent evidence. Fully visible two-seat endings use the solver.
+    key = ("points_better", "points_worse") if placement else ("head_gained", "head_lost")
+    wins, losses = (outcome[k] for k in key)
+    tail = _paired_tail(wins, losses)
+    row["paired_tail"] = round(tail, 6)
+    net = row["points"] - first["points"] + first["against"] - row["against"]
+    return (samples >= 8 and unique >= ceil(.625 * samples) and tail <= .05
+            and wins - losses >= ceil(.125 * samples) and net >= .125
+            and row["points"] >= first["points"] and row["swept"] <= first["swept"]
+            and row["enemy_exit"] <= first["enemy_exit"] and first["q"] - row["q"] <= .85)
+
+
+def _compare(rows, counts, *, mode, one, post, high, threat, samples, retake=False,
+             enhanced=False, unique_deals=0):
     """Require paired support for giving up the incumbent network decision."""
     first = rows[0]
     placement = mode == "placement"
@@ -245,10 +267,31 @@ def _compare(rows, counts, *, mode, one, post, high, threat, samples, retake=Fal
         lead_votes = gained - lost
         head_support = lead_votes >= max(2, ceil(1.35 * sqrt(gained + lost)))
         score_support = better - worse >= max(2, ceil(1.35 * sqrt(better + worse)))
+        strong = False
+        guard = row.get("guard")
+        if enhanced:
+            strong = _strong_finish(first, row, outcome, placement, samples, unique_deals)
+            row["strong_finish"] = strong
+            # A distant finish estimate cannot justify discounting Q for a
+            # bomb which loses both immediate control and a second lead.
+            if (strong and row["kind"] in ("BOMB", "STRAIGHT_FLUSH", "FOUR_JOKERS")
+                    and row["control"] < first["control"]
+                    and row["continuation"] < first["continuation"]):
+                strong = row["strong_finish"] = False
+            if strong:
+                # In a convincing paired finish, reduce the soft Q penalty.
+                # Preserve cover, partner, bomb and emergency constraints.
+                row["value"] = round(value - .12 * max(0., first["q"] - row["q"]), 6)
+                delta = row["value"] - first["value"]
+                if (guard == "weak_retake" and not one and not threat
+                        and row["kind"] not in ("BOMB", "FOUR_JOKERS", "STRAIGHT_FLUSH", "PASS")
+                        and row["control"] >= first["control"]
+                        and row["continuation"] >= first["continuation"]):
+                    guard = None
         immediate = threat and row["next_exit"] > first["next_exit"] + 1e-9
         feeds_single = one and row["kind"] == "SINGLE" and row["main"] < high
-        if row.get("guard"):
-            reason = row["guard"]
+        if guard:
+            reason = guard
         elif feeds_single or immediate:
             reason = "last_card"
         elif row.get("single_exit",0.) > first.get("single_exit",0.):
@@ -257,6 +300,9 @@ def _compare(rows, counts, *, mode, one, post, high, threat, samples, retake=Fal
             reason = "slow_bomb"
         elif lead_votes < 0 or (not placement and row["points"] + 1e-6 < first["points"]):
             reason = "head_or_points"
+        elif enhanced and (row["points"] - row["against"] + 1e-5 <
+                           first["points"] - first["against"]):
+            reason = "net_loss"
         elif row["enemy_exit"] > first["enemy_exit"] + .05:
             reason = "exit_risk"
         elif retake and row["control"] < first["control"] and row["early_win"] <= first["early_win"]:
@@ -270,7 +316,7 @@ def _compare(rows, counts, *, mode, one, post, high, threat, samples, retake=Fal
         elif not (head_support or (score_support and (placement or lead_votes >= 0)) or
                   (retake and _chain_support(first, row, outcome, samples))):
             reason = "weak_votes"
-        elif delta < (.095 if placement else .08):
+        elif delta < (.04 if strong else .095 if placement else .08):
             reason = "q_cost"
         else:
             reason = "supported"
@@ -353,7 +399,7 @@ def _tempo_guard(mode, req, counts, owner, base, row, original, move, reserves):
     return None
 
 
-def _confirm(result, placement, post, *, retake=False, preserve_tempo=False):
+def _confirm(result, placement, post, *, retake=False, preserve_tempo=False, strong=False):
     """Test the winner against a different response policy, without reranking on it."""
     base, new = result["outcomes"]
     net = new["points"] - base["points"] + base["against"] - new["against"]
@@ -367,6 +413,8 @@ def _confirm(result, placement, post, *, retake=False, preserve_tempo=False):
     if preserve_tempo and (new["control"] < base["control"]
                            or new["continuation"] < base["continuation"]):
         return False
+    if strong and new.get("single_exit", 0) > base.get("single_exit", 0):
+        return False
     if retake:
         if new["control"] < base["control"]:
             return False
@@ -375,11 +423,69 @@ def _confirm(result, placement, post, *, retake=False, preserve_tempo=False):
                 and new["enemy_exit"] <= base["enemy_exit"] and new["bomb_cut"] <= base["bomb_cut"]
                 and new["swept"] <= base["swept"]):
             return True
+    if (strong and n >= 8 and result.get("unique_deals", 0) >= ceil(.5 * n)
+            and new["swept"] <= base["swept"] and new["enemy_exit"] <= base["enemy_exit"]
+            and new["bomb_cut"] <= base["bomb_cut"] and new["control"] >= base["control"]
+            and new.get("continuation", 0) >= base.get("continuation", 0)):
+        # A tactical stress policy can tie on points. Only accept that tie
+        # if the second sample also preserves control and the safety metrics.
+        return True
     return net >= ceil(n * .1) or (not placement and new["head"] > base["head"])
 
 
+def _verify_choices(rows, main, check, indices, mode, post, retake):
+    """Compare each proposed switch to the incumbent and to the prior search.
+
+    Both finalists share the same stress deals. Keep two-outcome confirmation
+    traces for existing consumers, with a separate direct comparison if needed.
+    """
+    old, *alternatives = check["outcomes"]
+    confirmations = {}
+    for i, outcome in zip(indices, alternatives):
+        candidate = rows[i]
+        pair = dict(check, outcomes=[old, outcome])
+        preserve = mode == "return_lead" or (mode == "relay" and
+                    candidate["partner_first"] <= rows[0]["partner_first"])
+        keep = _confirm(pair, mode == "placement", post, retake=retake,
+                        preserve_tempo=preserve, strong=candidate.get("strong_finish", False))
+        # Relax a weak ordinary retake only if both policies independently
+        # improve first-place chances, not just the score conditional on a win.
+        if mode in ("cover", "save_joker") or (mode != "placement" and
+                                               candidate.get("guard") == "weak_retake"):
+            keep = keep and outcome["head"] > old["head"]
+        confirmations[i] = dict(pair, action=candidate["action"], supported=keep)
+        if not keep:
+            candidate["reason"] = "sensitive"
+
+    pick = indices[0]
+    if len(indices) == 2:
+        baseline = indices[1]
+        def margin(new, prior):
+            return dict(head=new["head"] - prior["head"], points=new["points"] - prior["points"],
+                        net=new["points"] - prior["points"] + prior["against"] - new["against"])
+
+        primary = margin(main[pick], main[baseline])
+        stress = margin(*alternatives)
+        # A Q discount can reorder two candidates that both beat DanLM.
+        # Preserve the earlier winner if the new one cannot outperform it.
+        better = (min(*primary.values(), *stress.values()) >= 0
+                  and (primary["head"] > 0 or primary["net"] > 0))
+        selected = pick
+        if confirmations[baseline]["supported"] and (not confirmations[pick]["supported"] or not better):
+            if confirmations[pick]["supported"]:
+                rows[pick]["reason"] = "prior_search"
+            selected = baseline
+        confirmations[selected]["comparison"] = dict(
+            proposed=rows[pick]["action"], prior=rows[baseline]["action"],
+            prior_supported=confirmations[baseline]["supported"],
+            proposed_supported=confirmations[pick]["supported"], primary=primary, stress=stress)
+        pick = selected
+    info = confirmations[pick]
+    return (pick if info["supported"] else 0), info
+
+
 def monte_carlo_move(req, events, scored, best, deadline, choices, profile, trace=None,
-                     *, threat=None, allow_pass=True, team_model=None, support=False):
+                     *, threat=None, allow_pass=True, team_model=None, support=False, enhanced=False):
     """Return an improved response or None to keep the completed decision.
 
     Never commit partial samples, including when a timeout occurs while
@@ -396,6 +502,7 @@ def monte_carlo_move(req, events, scored, best, deadline, choices, profile, trac
     counts, pool = position
     target, owner = table_target(req["current_trick"])
     advanced = team_model is not None
+    enhanced = enhanced and advanced
     context = (_team_mode(req,events,counts,target,owner,best,scored) if advanced
                else _mode(req,events,counts,owner))
     # Immediate rival-response forecasts should not decide partner handoffs.
@@ -416,12 +523,19 @@ def monte_carlo_move(req, events, scored, best, deadline, choices, profile, trac
                 after_retake=retake, samples=0, candidates=[], changed=False, original=best, selected=best)
     if trace is not None:
         trace["monte_carlo"] = info
-    stop = min(deadline - RESERVE_SECONDS, start + MAX_SECONDS)
+    total = sum(counts.values())
+    cap = MAX_SECONDS
+    if enhanced:
+        cap = .280 if total <= 24 else .360 if total <= 42 else ADAPTIVE_MAX_SECONDS
+    stop = min(deadline - RESERVE_SECONDS, start + cap)
+    adaptive = None
+    if enhanced:
+        adaptive = dict(cap_ms=round(max(0., stop - start)*1000, 2), batches=[], reduced=False)
+        info["adaptive"] = adaptive
     try:
         remaining = stop - monotonic()
         if remaining < MIN_SECONDS:
             return None
-        total = sum(counts.values())
         limit = 5 if one or post or total <= 26 or mode == "relay" else (4 if total <= 36 else 3)
         compact = support and total > 60 and not one and mode in ("post_bomb","return_lead")
         if compact:
@@ -440,13 +554,22 @@ def monte_carlo_move(req, events, scored, best, deadline, choices, profile, trac
         if compact:
             samples = 8
         if remaining < .13:
-            samples = min(samples,12)
+            samples = min(samples, 8 if enhanced else 12)
         info.update(requested=samples, width=len(options))
         risk = make_risk(choices,req,counts,pool,events,profile,perf_counter() + (stop - monotonic()))
         info["evidence"] = risk.belief.summary()
         if support:
             team_model = SupportOpponent(team_model,req)
-        result = simulate(req,risk,[m for m,_ in options],stop,samples,team_model=team_model)
+        sample_start = perf_counter()
+        extra = {"adaptive": adaptive} if enhanced else {}
+        result = simulate(req,risk,[m for m,_ in options],stop,samples,team_model=team_model,**extra)
+        elapsed = perf_counter() - sample_start
+        if enhanced and adaptive["reduced"]:
+            done = result["samples"]
+            if (done < 8 or done >= samples or not adaptive["batches"]
+                    or adaptive["batches"][-1] != done or samples not in (2 * done, 4 * done)):
+                raise TimeoutError
+            samples = done
         if (monotonic() >= stop or result["samples"] != samples
                 or len(result["outcomes"]) != len(options)):
             raise TimeoutError
@@ -484,7 +607,8 @@ def monte_carlo_move(req, events, scored, best, deadline, choices, profile, trac
                 row["short_tail"] = _short_tail(req["hand"],move,stop)
             rows.append(row)
         index = _compare(rows,result["outcomes"],mode=mode,one=one,post=post,high=highest,
-                         threat=threat,samples=samples,retake=retake)
+                         threat=threat,samples=samples,retake=retake,
+                         enhanced=enhanced,unique_deals=result["unique_deals"])
         # The early lead policy is a coarse approximation over a long game.
         # Only contest it on a credible immediate threat or in a short race.
         if (index and post and not one and total > 42 and rows[0]["bomb_cut"] < .20
@@ -492,24 +616,27 @@ def monte_carlo_move(req, events, scored, best, deadline, choices, profile, trac
             rows[index]["reason"] = "long_horizon"
             index = 0
         if index:
+            finalists = [index]
+            if enhanced and any(row.get("strong_finish") for row in rows):
+                prior = _compare([dict(row) for row in rows], result["outcomes"], mode=mode,
+                                 one=one, post=post, high=highest, threat=threat, samples=samples,
+                                 retake=retake)
+                if prior and prior != index and rows[prior]["reason"] == "supported":
+                    finalists.append(prior)
+            verify_moves = [options[i][0] for i in [0, *finalists]]
             verify_n = min(16, samples)
+            if enhanced:
+                cost = max(.0001, elapsed * len(verify_moves) / (samples * len(options)))
+                verify_n = min(verify_n, max(8, int((stop - monotonic()) / (1.2 * cost))))
+                adaptive["verify_requested"] = verify_n
+                adaptive["verify_width"] = len(verify_moves)
             if stop - monotonic() < MIN_SECONDS:
                 raise TimeoutError
-            confirm = simulate(req,risk,[options[0][0],options[index][0]],stop,verify_n,
-                               stress=True,team_model=team_model)
-            if confirm["samples"] != verify_n or len(confirm["outcomes"]) != 2:
+            confirm = simulate(req,risk,verify_moves,stop,verify_n,stress=True,team_model=team_model)
+            if confirm["samples"] != verify_n or len(confirm["outcomes"]) != len(verify_moves):
                 raise TimeoutError
-            preserve = (mode == "return_lead" or (mode == "relay" and
-                        rows[index]["partner_first"] <= rows[0]["partner_first"]))
-            keep = _confirm(confirm, mode == "placement", post, retake=retake,
-                            preserve_tempo=preserve)
-            if mode in ("cover","save_joker"):
-                old,new = confirm["outcomes"]
-                keep = keep and new["head"] > old["head"]
-            info["confirmation"] = dict(action=rows[index]["action"], supported=keep, **confirm)
-            if not keep:
-                rows[index]["reason"] = "sensitive"
-                index = 0
+            index, info["confirmation"] = _verify_choices(
+                rows, result["outcomes"], confirm, finalists, mode, post, retake)
         if monotonic() >= stop:
             raise TimeoutError
         info.update(status="complete", changed=index != 0, samples=samples,

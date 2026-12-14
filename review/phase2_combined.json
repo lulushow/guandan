@@ -1,0 +1,6567 @@
+{
+  "initial": {
+    "overall": {
+      "deals": 64,
+      "games": 128,
+      "by_version": {
+        "A": {
+          "head": 62,
+          "points": 136,
+          "doubles": 31
+        },
+        "B": {
+          "head": 66,
+          "points": 140,
+          "doubles": 31
+        }
+      },
+      "head": {
+        "gained": 3,
+        "lost": 1,
+        "tie": 60,
+        "delta": 4,
+        "mean_B_minus_A": 0.03125,
+        "paired_se": 0.03125,
+        "sign_test_p": 0.625
+      },
+      "points": {
+        "gained": 5,
+        "lost": 3,
+        "tie": 56,
+        "delta": 4,
+        "mean_B_minus_A": 0.03125,
+        "paired_se": 0.058793887693864316,
+        "sign_test_p": 0.7265625
+      },
+      "doubles": {
+        "gained": 1,
+        "lost": 1,
+        "tie": 62,
+        "delta": 0,
+        "mean_B_minus_A": 0.0,
+        "paired_se": 0.01113588507968435,
+        "sign_test_p": 1.0
+      }
+    },
+    "by_reason": {
+      "model -> reserve_guard": {
+        "deals": 9,
+        "games": 18,
+        "by_version": {
+          "A": {
+            "head": 6,
+            "points": 14,
+            "doubles": 4
+          },
+          "B": {
+            "head": 12,
+            "points": 24,
+            "doubles": 4
+          }
+        },
+        "head": {
+          "gained": 3,
+          "lost": 0,
+          "tie": 6,
+          "delta": 6,
+          "mean_B_minus_A": 0.3333333333333333,
+          "paired_se": 0.16666666666666666,
+          "sign_test_p": 0.25
+        },
+        "points": {
+          "gained": 4,
+          "lost": 0,
+          "tie": 5,
+          "delta": 10,
+          "mean_B_minus_A": 0.5555555555555556,
+          "paired_se": 0.2421610524189263,
+          "sign_test_p": 0.125
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 9,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "unchanged": {
+        "deals": 49,
+        "games": 98,
+        "by_version": {
+          "A": {
+            "head": 49,
+            "points": 107,
+            "doubles": 25
+          },
+          "B": {
+            "head": 49,
+            "points": 107,
+            "doubles": 25
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> monte_carlo": {
+        "deals": 3,
+        "games": 6,
+        "by_version": {
+          "A": {
+            "head": 3,
+            "points": 5
+          },
+          "B": {
+            "head": 3,
+            "points": 5,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 3,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.2886751345948129,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 0,
+          "tie": 2,
+          "delta": 1,
+          "mean_B_minus_A": 0.16666666666666666,
+          "paired_se": 0.16666666666666666,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> support": {
+        "deals": 3,
+        "games": 6,
+        "by_version": {
+          "A": {
+            "head": 4,
+            "points": 10,
+            "doubles": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 2,
+          "delta": -2,
+          "mean_B_minus_A": -0.3333333333333333,
+          "paired_se": 0.3333333333333333,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 2,
+          "tie": 1,
+          "delta": -6,
+          "mean_B_minus_A": -1.0,
+          "paired_se": 0.7637626158259734,
+          "sign_test_p": 0.5
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 2,
+          "delta": -1,
+          "mean_B_minus_A": -0.16666666666666666,
+          "paired_se": 0.16666666666666666,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "by_stage": {
+      "head_race": {
+        "deals": 12,
+        "games": 24,
+        "by_version": {
+          "A": {
+            "head": 10,
+            "points": 24,
+            "doubles": 6
+          },
+          "B": {
+            "head": 14,
+            "points": 28,
+            "doubles": 5
+          }
+        },
+        "head": {
+          "gained": 3,
+          "lost": 1,
+          "tie": 8,
+          "delta": 4,
+          "mean_B_minus_A": 0.16666666666666666,
+          "paired_se": 0.16666666666666666,
+          "sign_test_p": 0.625
+        },
+        "points": {
+          "gained": 4,
+          "lost": 2,
+          "tie": 6,
+          "delta": 4,
+          "mean_B_minus_A": 0.16666666666666666,
+          "paired_se": 0.31582823614660355,
+          "sign_test_p": 0.6875
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 11,
+          "delta": -1,
+          "mean_B_minus_A": -0.041666666666666664,
+          "paired_se": 0.041666666666666664,
+          "sign_test_p": 1.0
+        }
+      },
+      "unchanged": {
+        "deals": 49,
+        "games": 98,
+        "by_version": {
+          "A": {
+            "head": 49,
+            "points": 107,
+            "doubles": 25
+          },
+          "B": {
+            "head": 49,
+            "points": 107,
+            "doubles": 25
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "partner_first": {
+        "deals": 1,
+        "games": 2,
+        "by_version": {
+          "A": {
+            "head": 1,
+            "points": 1
+          },
+          "B": {
+            "head": 1,
+            "points": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        }
+      },
+      "opponent_first": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 4
+          },
+          "B": {
+            "head": 2,
+            "points": 4,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 0,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.5,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 0,
+          "tie": 1,
+          "delta": 1,
+          "mean_B_minus_A": 0.25,
+          "paired_se": 0.25,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "by_origin": {
+      "reserve_guard": {
+        "deals": 9,
+        "games": 18,
+        "by_version": {
+          "A": {
+            "head": 6,
+            "points": 14,
+            "doubles": 4
+          },
+          "B": {
+            "head": 12,
+            "points": 24,
+            "doubles": 4
+          }
+        },
+        "head": {
+          "gained": 3,
+          "lost": 0,
+          "tie": 6,
+          "delta": 6,
+          "mean_B_minus_A": 0.3333333333333333,
+          "paired_se": 0.16666666666666666,
+          "sign_test_p": 0.25
+        },
+        "points": {
+          "gained": 4,
+          "lost": 0,
+          "tie": 5,
+          "delta": 10,
+          "mean_B_minus_A": 0.5555555555555556,
+          "paired_se": 0.2421610524189263,
+          "sign_test_p": 0.125
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 9,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "unchanged": {
+        "deals": 49,
+        "games": 98,
+        "by_version": {
+          "A": {
+            "head": 49,
+            "points": 107,
+            "doubles": 25
+          },
+          "B": {
+            "head": 49,
+            "points": 107,
+            "doubles": 25
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 49,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "new_strong_mc": {
+        "deals": 6,
+        "games": 12,
+        "by_version": {
+          "A": {
+            "head": 7,
+            "points": 15,
+            "doubles": 2
+          },
+          "B": {
+            "head": 5,
+            "points": 9,
+            "doubles": 2
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 5,
+          "delta": -2,
+          "mean_B_minus_A": -0.16666666666666666,
+          "paired_se": 0.16666666666666669,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 3,
+          "tie": 2,
+          "delta": -6,
+          "mean_B_minus_A": -0.5,
+          "paired_se": 0.4281744192888377,
+          "sign_test_p": 0.625
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.12909944487358058,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "mc_all": {
+      "deals": 6,
+      "games": 12,
+      "by_version": {
+        "A": {
+          "head": 7,
+          "points": 15,
+          "doubles": 2
+        },
+        "B": {
+          "head": 5,
+          "points": 9,
+          "doubles": 2
+        }
+      },
+      "head": {
+        "gained": 0,
+        "lost": 1,
+        "tie": 5,
+        "delta": -2,
+        "mean_B_minus_A": -0.16666666666666666,
+        "paired_se": 0.16666666666666669,
+        "sign_test_p": 1.0
+      },
+      "points": {
+        "gained": 1,
+        "lost": 3,
+        "tie": 2,
+        "delta": -6,
+        "mean_B_minus_A": -0.5,
+        "paired_se": 0.4281744192888377,
+        "sign_test_p": 0.625
+      },
+      "doubles": {
+        "gained": 1,
+        "lost": 1,
+        "tie": 4,
+        "delta": 0,
+        "mean_B_minus_A": 0.0,
+        "paired_se": 0.12909944487358058,
+        "sign_test_p": 1.0
+      }
+    },
+    "mc_losses": [
+      {
+        "seed": 9512046,
+        "step": 78,
+        "seat": "W",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512048,
+        "step": 67,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "C10",
+            "DJ",
+            "CQ",
+            "CK"
+          ]
+        },
+        "delta": {
+          "head": -2,
+          "points": -5,
+          "doubles": -1
+        },
+        "signed_games": [
+          -2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512050,
+        "step": 50,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8",
+            "H8",
+            "H8",
+            "S8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "seed": 9512000,
+        "step": 9,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "H7",
+            "S7",
+            "C4",
+            "H4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "H7",
+            "S7",
+            "C4",
+            "H4"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512008,
+        "step": 84,
+        "seat": "W",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SQ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512013,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "D4",
+            "C5",
+            "S6",
+            "C7"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "D4",
+            "C5",
+            "S6",
+            "S7"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 3,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 9512018,
+        "step": 5,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H2",
+            "D7",
+            "C8",
+            "S9",
+            "H10"
+          ],
+          "wildcard": {
+            "H2": "C6"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "C8",
+            "S9",
+            "C10",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "CJ"
+          }
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512019,
+        "step": 6,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          2,
+          -1
+        ]
+      },
+      {
+        "seed": 9512023,
+        "step": 19,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 3,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 9512024,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512026,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H5",
+            "S5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H5"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          1
+        ]
+      },
+      {
+        "seed": 9512038,
+        "step": 74,
+        "seat": "S",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "S6",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C6"
+          }
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          3,
+          -2
+        ]
+      },
+      {
+        "seed": 9512042,
+        "step": 13,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "D7",
+            "H7",
+            "D6",
+            "H6"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "D7",
+            "H7",
+            "D3",
+            "S3"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512046,
+        "step": 78,
+        "seat": "W",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512048,
+        "step": 67,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "C10",
+            "DJ",
+            "CQ",
+            "CK"
+          ]
+        },
+        "delta": {
+          "head": -2,
+          "points": -5,
+          "doubles": -1
+        },
+        "signed_games": [
+          -2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512050,
+        "step": 50,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8",
+            "H8",
+            "H8",
+            "S8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512052,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "H6",
+            "S6",
+            "C5",
+            "H5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "D3",
+            "D3",
+            "C5",
+            "H5"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 3,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 9512061,
+        "step": 71,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "HA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DQ",
+            "HQ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      }
+    ]
+  },
+  "supplement": {
+    "overall": {
+      "deals": 192,
+      "games": 384,
+      "by_version": {
+        "A": {
+          "head": 191,
+          "points": 423,
+          "doubles": 98
+        },
+        "B": {
+          "head": 193,
+          "points": 431,
+          "doubles": 97
+        }
+      },
+      "head": {
+        "gained": 2,
+        "lost": 1,
+        "tie": 189,
+        "delta": 2,
+        "mean_B_minus_A": 0.005208333333333333,
+        "paired_se": 0.00903682786856759,
+        "sign_test_p": 1.0
+      },
+      "points": {
+        "gained": 11,
+        "lost": 9,
+        "tie": 172,
+        "delta": 8,
+        "mean_B_minus_A": 0.020833333333333332,
+        "paired_se": 0.021792909836436124,
+        "sign_test_p": 0.8238029479980469
+      },
+      "doubles": {
+        "gained": 6,
+        "lost": 8,
+        "tie": 178,
+        "delta": -1,
+        "mean_B_minus_A": -0.0026041666666666665,
+        "paired_se": 0.010763676307739622,
+        "sign_test_p": 0.79052734375
+      }
+    },
+    "by_reason": {
+      "unchanged": {
+        "deals": 151,
+        "games": 302,
+        "by_version": {
+          "A": {
+            "head": 151,
+            "points": 333,
+            "doubles": 76
+          },
+          "B": {
+            "head": 151,
+            "points": 333,
+            "doubles": 76
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> support": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 3
+          },
+          "B": {
+            "head": 2,
+            "points": 5,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 0,
+          "tie": 1,
+          "delta": 2,
+          "mean_B_minus_A": 0.5,
+          "paired_se": 0.5,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 0,
+          "tie": 1,
+          "delta": 1,
+          "mean_B_minus_A": 0.25,
+          "paired_se": 0.25,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> secure_third": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 0,
+          "tie": 0,
+          "delta": 2,
+          "mean_B_minus_A": 0.5,
+          "paired_se": 0.0,
+          "sign_test_p": 0.5
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> reserve_guard": {
+        "deals": 27,
+        "games": 54,
+        "by_version": {
+          "A": {
+            "head": 26,
+            "points": 63,
+            "doubles": 17
+          },
+          "B": {
+            "head": 28,
+            "points": 70,
+            "doubles": 17
+          }
+        },
+        "head": {
+          "gained": 2,
+          "lost": 1,
+          "tie": 24,
+          "delta": 2,
+          "mean_B_minus_A": 0.037037037037037035,
+          "paired_se": 0.06496726068940957,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 7,
+          "lost": 6,
+          "tie": 14,
+          "delta": 7,
+          "mean_B_minus_A": 0.12962962962962962,
+          "paired_se": 0.14018860055980945,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 4,
+          "lost": 5,
+          "tie": 18,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.06537204504606134,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> monte_carlo": {
+        "deals": 5,
+        "games": 10,
+        "by_version": {
+          "A": {
+            "head": 5,
+            "points": 12,
+            "doubles": 3
+          },
+          "B": {
+            "head": 5,
+            "points": 11,
+            "doubles": 2
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 5,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 2,
+          "tie": 2,
+          "delta": -1,
+          "mean_B_minus_A": -0.1,
+          "paired_se": 0.18708286933869706,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 2,
+          "tie": 2,
+          "delta": -1,
+          "mean_B_minus_A": -0.1,
+          "paired_se": 0.18708286933869706,
+          "sign_test_p": 1.0
+        }
+      },
+      "support -> support": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 6,
+            "doubles": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 1,
+          "delta": -2,
+          "mean_B_minus_A": -0.5,
+          "paired_se": 0.5,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 1,
+          "delta": -1,
+          "mean_B_minus_A": -0.25,
+          "paired_se": 0.25,
+          "sign_test_p": 1.0
+        }
+      },
+      "monte_carlo -> monte_carlo": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 3
+          },
+          "B": {
+            "head": 2,
+            "points": 3
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "two_turn_finish -> model": {
+        "deals": 1,
+        "games": 2,
+        "by_version": {
+          "A": {
+            "head": 1,
+            "points": 1
+          },
+          "B": {
+            "head": 1,
+            "points": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "by_stage": {
+      "unchanged": {
+        "deals": 151,
+        "games": 302,
+        "by_version": {
+          "A": {
+            "head": 151,
+            "points": 333,
+            "doubles": 76
+          },
+          "B": {
+            "head": 151,
+            "points": 333,
+            "doubles": 76
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "head_race": {
+        "deals": 31,
+        "games": 62,
+        "by_version": {
+          "A": {
+            "head": 30,
+            "points": 72,
+            "doubles": 19
+          },
+          "B": {
+            "head": 32,
+            "points": 79,
+            "doubles": 19
+          }
+        },
+        "head": {
+          "gained": 2,
+          "lost": 1,
+          "tie": 28,
+          "delta": 2,
+          "mean_B_minus_A": 0.03225806451612903,
+          "paired_se": 0.05649000230780085,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 8,
+          "lost": 7,
+          "tie": 16,
+          "delta": 7,
+          "mean_B_minus_A": 0.11290322580645161,
+          "paired_se": 0.13056880816764702,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 5,
+          "lost": 6,
+          "tie": 20,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.061346889572455536,
+          "sign_test_p": 1.0
+        }
+      },
+      "opponent_first": {
+        "deals": 4,
+        "games": 8,
+        "by_version": {
+          "A": {
+            "head": 4,
+            "points": 6,
+            "doubles": 1
+          },
+          "B": {
+            "head": 4,
+            "points": 7
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 1,
+          "tie": 1,
+          "delta": 1,
+          "mean_B_minus_A": 0.125,
+          "paired_se": 0.23935677693908453,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 3,
+          "delta": -1,
+          "mean_B_minus_A": -0.125,
+          "paired_se": 0.125,
+          "sign_test_p": 1.0
+        }
+      },
+      "partner_first": {
+        "deals": 6,
+        "games": 12,
+        "by_version": {
+          "A": {
+            "head": 6,
+            "points": 12,
+            "doubles": 2
+          },
+          "B": {
+            "head": 6,
+            "points": 12,
+            "doubles": 2
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 6,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.12909944487358058,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.12909944487358058,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "by_origin": {
+      "unchanged": {
+        "deals": 151,
+        "games": 302,
+        "by_version": {
+          "A": {
+            "head": 151,
+            "points": 333,
+            "doubles": 76
+          },
+          "B": {
+            "head": 151,
+            "points": 333,
+            "doubles": 76
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 151,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "new_strong_mc": {
+        "deals": 7,
+        "games": 14,
+        "by_version": {
+          "A": {
+            "head": 7,
+            "points": 15,
+            "doubles": 3
+          },
+          "B": {
+            "head": 7,
+            "points": 16,
+            "doubles": 3
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 7,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 2,
+          "tie": 3,
+          "delta": 1,
+          "mean_B_minus_A": 0.07142857142857142,
+          "paired_se": 0.20203050891044214,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 2,
+          "lost": 2,
+          "tie": 3,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.1543033499620919,
+          "sign_test_p": 1.0
+        }
+      },
+      "secure_third": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 0,
+          "tie": 0,
+          "delta": 2,
+          "mean_B_minus_A": 0.5,
+          "paired_se": 0.0,
+          "sign_test_p": 0.5
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "reserve_guard": {
+        "deals": 27,
+        "games": 54,
+        "by_version": {
+          "A": {
+            "head": 26,
+            "points": 63,
+            "doubles": 17
+          },
+          "B": {
+            "head": 28,
+            "points": 70,
+            "doubles": 17
+          }
+        },
+        "head": {
+          "gained": 2,
+          "lost": 1,
+          "tie": 24,
+          "delta": 2,
+          "mean_B_minus_A": 0.037037037037037035,
+          "paired_se": 0.06496726068940957,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 7,
+          "lost": 6,
+          "tie": 14,
+          "delta": 7,
+          "mean_B_minus_A": 0.12962962962962962,
+          "paired_se": 0.14018860055980945,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 4,
+          "lost": 5,
+          "tie": 18,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.06537204504606134,
+          "sign_test_p": 1.0
+        }
+      },
+      "both_mc": {
+        "deals": 4,
+        "games": 8,
+        "by_version": {
+          "A": {
+            "head": 4,
+            "points": 9,
+            "doubles": 2
+          },
+          "B": {
+            "head": 4,
+            "points": 7,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 3,
+          "delta": -2,
+          "mean_B_minus_A": -0.25,
+          "paired_se": 0.25,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 3,
+          "delta": -1,
+          "mean_B_minus_A": -0.125,
+          "paired_se": 0.125,
+          "sign_test_p": 1.0
+        }
+      },
+      "other": {
+        "deals": 1,
+        "games": 2,
+        "by_version": {
+          "A": {
+            "head": 1,
+            "points": 1
+          },
+          "B": {
+            "head": 1,
+            "points": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "mc_all": {
+      "deals": 11,
+      "games": 22,
+      "by_version": {
+        "A": {
+          "head": 11,
+          "points": 24,
+          "doubles": 5
+        },
+        "B": {
+          "head": 11,
+          "points": 23,
+          "doubles": 4
+        }
+      },
+      "head": {
+        "gained": 0,
+        "lost": 0,
+        "tie": 11,
+        "delta": 0,
+        "mean_B_minus_A": 0.0,
+        "paired_se": 0.0,
+        "sign_test_p": 1.0
+      },
+      "points": {
+        "gained": 2,
+        "lost": 3,
+        "tie": 6,
+        "delta": -1,
+        "mean_B_minus_A": -0.045454545454545456,
+        "paired_se": 0.1574591643244434,
+        "sign_test_p": 1.0
+      },
+      "doubles": {
+        "gained": 2,
+        "lost": 3,
+        "tie": 6,
+        "delta": -1,
+        "mean_B_minus_A": -0.045454545454545456,
+        "paired_se": 0.10562681853292956,
+        "sign_test_p": 1.0
+      }
+    },
+    "mc_losses": [
+      {
+        "seed": 9512105,
+        "step": 61,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512151,
+        "step": 68,
+        "seat": "E",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "H5",
+            "S5",
+            "CK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512196,
+        "step": 70,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "support -> support",
+        "origin": "both_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -2,
+          "doubles": -1
+        },
+        "signed_games": [
+          1,
+          -3
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "seed": 9512072,
+        "step": 36,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "C3",
+            "S3",
+            "H6",
+            "S6"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H6",
+            "S6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          2
+        ]
+      },
+      {
+        "seed": 9512079,
+        "step": 96,
+        "seat": "N",
+        "phase": "opponent_first",
+        "reason": "model -> secure_third",
+        "origin": "secure_third",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "D5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "HJ",
+            "HJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          2
+        ]
+      },
+      {
+        "seed": 9512084,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "SQ",
+            "H2",
+            "D3",
+            "S3"
+          ],
+          "wildcard": {
+            "H2": "CQ"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "DQ",
+            "SQ",
+            "D3",
+            "S3"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          2
+        ]
+      },
+      {
+        "seed": 9512087,
+        "step": 63,
+        "seat": "E",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "H6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512092,
+        "step": 14,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "DJ",
+            "CQ",
+            "DK"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "CJ",
+            "CQ",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 2,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 9512097,
+        "step": 70,
+        "seat": "W",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          -2,
+          3
+        ]
+      },
+      {
+        "seed": 9512102,
+        "step": 30,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 2,
+          "doubles": 1
+        },
+        "signed_games": [
+          3,
+          -1
+        ]
+      },
+      {
+        "seed": 9512103,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "S8",
+            "D9",
+            "S10",
+            "DJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "D8",
+            "D9",
+            "S10",
+            "DJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          -2,
+          3
+        ]
+      },
+      {
+        "seed": 9512105,
+        "step": 61,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512107,
+        "step": 15,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S6",
+            "D7",
+            "C8",
+            "S9",
+            "D10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "C8",
+            "H9",
+            "D10",
+            "CJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512111,
+        "step": 24,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "H5",
+            "C6",
+            "H7",
+            "S8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "H5",
+            "C6",
+            "H7",
+            "D8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512113,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "C3",
+            "D3"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DK",
+            "HK",
+            "SK",
+            "C3",
+            "D3"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512115,
+        "step": 8,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "H8",
+            "S9",
+            "H10",
+            "HJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "S8",
+            "S9",
+            "D10",
+            "CJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512117,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "S8",
+            "S9",
+            "H10",
+            "DJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "S8",
+            "S9",
+            "S10",
+            "DJ"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 6,
+          "doubles": 2
+        },
+        "signed_games": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 9512120,
+        "step": 8,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "D5",
+            "H6",
+            "C7",
+            "D8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "D5",
+            "H6",
+            "C7",
+            "C8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512125,
+        "step": 72,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "support -> support",
+        "origin": "both_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "S8",
+            "S8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "S8",
+            "S8",
+            "D9",
+            "S9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512128,
+        "step": 9,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "CJ",
+            "H2",
+            "HK"
+          ],
+          "wildcard": {
+            "H2": "CQ"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "CJ",
+            "HQ",
+            "HK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512129,
+        "step": 79,
+        "seat": "W",
+        "phase": "partner_first",
+        "reason": "monte_carlo -> monte_carlo",
+        "origin": "both_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "S10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "DK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          1
+        ]
+      },
+      {
+        "seed": 9512133,
+        "step": 88,
+        "seat": "S",
+        "phase": "opponent_first",
+        "reason": "two_turn_finish -> model",
+        "origin": "other",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SQ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          1
+        ]
+      },
+      {
+        "seed": 9512135,
+        "step": 11,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "HJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          2
+        ]
+      },
+      {
+        "seed": 9512139,
+        "step": 9,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "DJ",
+            "HQ",
+            "HK",
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "DJ",
+            "HQ",
+            "HK",
+            "SA"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          2
+        ]
+      },
+      {
+        "seed": 9512140,
+        "step": 49,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DA"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512149,
+        "step": 5,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512151,
+        "step": 68,
+        "seat": "E",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "H5",
+            "S5",
+            "CK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512153,
+        "step": 71,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512154,
+        "step": 68,
+        "seat": "S",
+        "phase": "opponent_first",
+        "reason": "model -> secure_third",
+        "origin": "secure_third",
+        "old": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "HK",
+            "H10",
+            "S10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "SA"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          2,
+          -1
+        ]
+      },
+      {
+        "seed": 9512158,
+        "step": 58,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "monte_carlo -> monte_carlo",
+        "origin": "both_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "S6"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "SK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          2
+        ]
+      },
+      {
+        "seed": 9512160,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H7",
+            "H8",
+            "H9",
+            "D10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H7",
+            "H8",
+            "H9",
+            "S10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512171,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H6",
+            "S6",
+            "C9",
+            "H9"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H6",
+            "S6",
+            "H5",
+            "S5"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512173,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "D3",
+            "D3",
+            "C9",
+            "D9"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "D3",
+            "D3",
+            "D6",
+            "D6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512175,
+        "step": 8,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H6",
+            "H7",
+            "C8",
+            "D9"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H6",
+            "C7",
+            "C8",
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512176,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          -3,
+          2
+        ]
+      },
+      {
+        "seed": 9512184,
+        "step": 17,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "D4",
+            "S4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "H6",
+            "S6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          -2,
+          3
+        ]
+      },
+      {
+        "seed": 9512192,
+        "step": 6,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D2"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512193,
+        "step": 11,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "HK"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": -2,
+          "points": -2,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512196,
+        "step": 70,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "support -> support",
+        "origin": "both_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -2,
+          "doubles": -1
+        },
+        "signed_games": [
+          1,
+          -3
+        ]
+      },
+      {
+        "seed": 9512209,
+        "step": 20,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA",
+            "D2",
+            "H3",
+            "H4",
+            "S5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "D2",
+            "H3",
+            "H4",
+            "S5"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 2,
+          "doubles": 1
+        },
+        "signed_games": [
+          3,
+          -1
+        ]
+      },
+      {
+        "seed": 9512216,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "D6",
+            "S7",
+            "H2",
+            "D9"
+          ],
+          "wildcard": {
+            "H2": "C8"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "D6",
+            "S7",
+            "S8",
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512217,
+        "step": 12,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "H7"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512233,
+        "step": 15,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S7",
+            "H8",
+            "H9",
+            "C10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S7",
+            "H8",
+            "H9",
+            "H10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512250,
+        "step": 14,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H6",
+            "S7",
+            "C8",
+            "H9",
+            "D10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H6",
+            "C7",
+            "C8",
+            "H9",
+            "D10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      }
+    ]
+  },
+  "combined": {
+    "overall": {
+      "deals": 256,
+      "games": 512,
+      "by_version": {
+        "A": {
+          "head": 253,
+          "points": 559,
+          "doubles": 129
+        },
+        "B": {
+          "head": 259,
+          "points": 571,
+          "doubles": 128
+        }
+      },
+      "head": {
+        "gained": 5,
+        "lost": 2,
+        "tie": 249,
+        "delta": 6,
+        "mean_B_minus_A": 0.01171875,
+        "paired_se": 0.010329174539165228,
+        "sign_test_p": 0.453125
+      },
+      "points": {
+        "gained": 16,
+        "lost": 12,
+        "tie": 228,
+        "delta": 12,
+        "mean_B_minus_A": 0.0234375,
+        "paired_se": 0.021917631777192265,
+        "sign_test_p": 0.5715881884098053
+      },
+      "doubles": {
+        "gained": 7,
+        "lost": 9,
+        "tie": 240,
+        "delta": -1,
+        "mean_B_minus_A": -0.001953125,
+        "paired_se": 0.008529274341644591,
+        "sign_test_p": 0.803619384765625
+      }
+    },
+    "by_reason": {
+      "model -> reserve_guard": {
+        "deals": 36,
+        "games": 72,
+        "by_version": {
+          "A": {
+            "head": 32,
+            "points": 77,
+            "doubles": 21
+          },
+          "B": {
+            "head": 40,
+            "points": 94,
+            "doubles": 21
+          }
+        },
+        "head": {
+          "gained": 5,
+          "lost": 1,
+          "tie": 30,
+          "delta": 8,
+          "mean_B_minus_A": 0.1111111111111111,
+          "paired_se": 0.06640158940746631,
+          "sign_test_p": 0.21875
+        },
+        "points": {
+          "gained": 11,
+          "lost": 6,
+          "tie": 19,
+          "delta": 17,
+          "mean_B_minus_A": 0.2361111111111111,
+          "paired_se": 0.12358101113817195,
+          "sign_test_p": 0.332305908203125
+        },
+        "doubles": {
+          "gained": 4,
+          "lost": 5,
+          "tie": 27,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.048795003647426664,
+          "sign_test_p": 1.0
+        }
+      },
+      "unchanged": {
+        "deals": 200,
+        "games": 400,
+        "by_version": {
+          "A": {
+            "head": 200,
+            "points": 440,
+            "doubles": 101
+          },
+          "B": {
+            "head": 200,
+            "points": 440,
+            "doubles": 101
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> monte_carlo": {
+        "deals": 8,
+        "games": 16,
+        "by_version": {
+          "A": {
+            "head": 8,
+            "points": 17,
+            "doubles": 3
+          },
+          "B": {
+            "head": 8,
+            "points": 16,
+            "doubles": 3
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 8,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 3,
+          "tie": 3,
+          "delta": -1,
+          "mean_B_minus_A": -0.0625,
+          "paired_se": 0.14752421108802058,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 2,
+          "lost": 2,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.1336306209562122,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> support": {
+        "deals": 5,
+        "games": 10,
+        "by_version": {
+          "A": {
+            "head": 6,
+            "points": 13,
+            "doubles": 2
+          },
+          "B": {
+            "head": 4,
+            "points": 9,
+            "doubles": 2
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 4,
+          "delta": -2,
+          "mean_B_minus_A": -0.2,
+          "paired_se": 0.19999999999999998,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 2,
+          "tie": 2,
+          "delta": -4,
+          "mean_B_minus_A": -0.4,
+          "paired_se": 0.5787918451395112,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 3,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.15811388300841897,
+          "sign_test_p": 1.0
+        }
+      },
+      "model -> secure_third": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 0,
+          "tie": 0,
+          "delta": 2,
+          "mean_B_minus_A": 0.5,
+          "paired_se": 0.0,
+          "sign_test_p": 0.5
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "support -> support": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 6,
+            "doubles": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 1,
+          "delta": -2,
+          "mean_B_minus_A": -0.5,
+          "paired_se": 0.5,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 1,
+          "delta": -1,
+          "mean_B_minus_A": -0.25,
+          "paired_se": 0.25,
+          "sign_test_p": 1.0
+        }
+      },
+      "monte_carlo -> monte_carlo": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 3
+          },
+          "B": {
+            "head": 2,
+            "points": 3
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "two_turn_finish -> model": {
+        "deals": 1,
+        "games": 2,
+        "by_version": {
+          "A": {
+            "head": 1,
+            "points": 1
+          },
+          "B": {
+            "head": 1,
+            "points": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "by_stage": {
+      "head_race": {
+        "deals": 43,
+        "games": 86,
+        "by_version": {
+          "A": {
+            "head": 40,
+            "points": 96,
+            "doubles": 25
+          },
+          "B": {
+            "head": 46,
+            "points": 107,
+            "doubles": 24
+          }
+        },
+        "head": {
+          "gained": 5,
+          "lost": 2,
+          "tie": 36,
+          "delta": 6,
+          "mean_B_minus_A": 0.06976744186046512,
+          "paired_se": 0.061319460464704885,
+          "sign_test_p": 0.453125
+        },
+        "points": {
+          "gained": 12,
+          "lost": 9,
+          "tie": 22,
+          "delta": 11,
+          "mean_B_minus_A": 0.12790697674418605,
+          "paired_se": 0.12682010791597692,
+          "sign_test_p": 0.6636238098144531
+        },
+        "doubles": {
+          "gained": 5,
+          "lost": 7,
+          "tie": 31,
+          "delta": -1,
+          "mean_B_minus_A": -0.011627906976744186,
+          "paired_se": 0.04553232606384004,
+          "sign_test_p": 0.7744140625
+        }
+      },
+      "unchanged": {
+        "deals": 200,
+        "games": 400,
+        "by_version": {
+          "A": {
+            "head": 200,
+            "points": 440,
+            "doubles": 101
+          },
+          "B": {
+            "head": 200,
+            "points": 440,
+            "doubles": 101
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "partner_first": {
+        "deals": 7,
+        "games": 14,
+        "by_version": {
+          "A": {
+            "head": 7,
+            "points": 13,
+            "doubles": 2
+          },
+          "B": {
+            "head": 7,
+            "points": 13,
+            "doubles": 2
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 7,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 5,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.10910894511799618,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 5,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.10910894511799618,
+          "sign_test_p": 1.0
+        }
+      },
+      "opponent_first": {
+        "deals": 6,
+        "games": 12,
+        "by_version": {
+          "A": {
+            "head": 6,
+            "points": 10,
+            "doubles": 1
+          },
+          "B": {
+            "head": 6,
+            "points": 11,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 6,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 3,
+          "lost": 2,
+          "tie": 1,
+          "delta": 1,
+          "mean_B_minus_A": 0.08333333333333333,
+          "paired_se": 0.2006932429798716,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 1,
+          "lost": 1,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.12909944487358058,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "by_origin": {
+      "reserve_guard": {
+        "deals": 36,
+        "games": 72,
+        "by_version": {
+          "A": {
+            "head": 32,
+            "points": 77,
+            "doubles": 21
+          },
+          "B": {
+            "head": 40,
+            "points": 94,
+            "doubles": 21
+          }
+        },
+        "head": {
+          "gained": 5,
+          "lost": 1,
+          "tie": 30,
+          "delta": 8,
+          "mean_B_minus_A": 0.1111111111111111,
+          "paired_se": 0.06640158940746631,
+          "sign_test_p": 0.21875
+        },
+        "points": {
+          "gained": 11,
+          "lost": 6,
+          "tie": 19,
+          "delta": 17,
+          "mean_B_minus_A": 0.2361111111111111,
+          "paired_se": 0.12358101113817195,
+          "sign_test_p": 0.332305908203125
+        },
+        "doubles": {
+          "gained": 4,
+          "lost": 5,
+          "tie": 27,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.048795003647426664,
+          "sign_test_p": 1.0
+        }
+      },
+      "unchanged": {
+        "deals": 200,
+        "games": 400,
+        "by_version": {
+          "A": {
+            "head": 200,
+            "points": 440,
+            "doubles": 101
+          },
+          "B": {
+            "head": 200,
+            "points": 440,
+            "doubles": 101
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 200,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "new_strong_mc": {
+        "deals": 13,
+        "games": 26,
+        "by_version": {
+          "A": {
+            "head": 14,
+            "points": 30,
+            "doubles": 5
+          },
+          "B": {
+            "head": 12,
+            "points": 25,
+            "doubles": 5
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 12,
+          "delta": -2,
+          "mean_B_minus_A": -0.07692307692307693,
+          "paired_se": 0.07692307692307693,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 3,
+          "lost": 5,
+          "tie": 5,
+          "delta": -5,
+          "mean_B_minus_A": -0.19230769230769232,
+          "paired_se": 0.23023442302651248,
+          "sign_test_p": 0.7265625
+        },
+        "doubles": {
+          "gained": 3,
+          "lost": 3,
+          "tie": 7,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.09805806756909202,
+          "sign_test_p": 1.0
+        }
+      },
+      "secure_third": {
+        "deals": 2,
+        "games": 4,
+        "by_version": {
+          "A": {
+            "head": 2,
+            "points": 2
+          },
+          "B": {
+            "head": 2,
+            "points": 4
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 2,
+          "lost": 0,
+          "tie": 0,
+          "delta": 2,
+          "mean_B_minus_A": 0.5,
+          "paired_se": 0.0,
+          "sign_test_p": 0.5
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 2,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        }
+      },
+      "both_mc": {
+        "deals": 4,
+        "games": 8,
+        "by_version": {
+          "A": {
+            "head": 4,
+            "points": 9,
+            "doubles": 2
+          },
+          "B": {
+            "head": 4,
+            "points": 7,
+            "doubles": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 4,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": 0.0,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 3,
+          "delta": -2,
+          "mean_B_minus_A": -0.25,
+          "paired_se": 0.25,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 3,
+          "delta": -1,
+          "mean_B_minus_A": -0.125,
+          "paired_se": 0.125,
+          "sign_test_p": 1.0
+        }
+      },
+      "other": {
+        "deals": 1,
+        "games": 2,
+        "by_version": {
+          "A": {
+            "head": 1,
+            "points": 1
+          },
+          "B": {
+            "head": 1,
+            "points": 1
+          }
+        },
+        "head": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "points": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 0,
+          "lost": 0,
+          "tie": 1,
+          "delta": 0,
+          "mean_B_minus_A": 0.0,
+          "paired_se": null,
+          "sign_test_p": 1.0
+        }
+      }
+    },
+    "mc_all": {
+      "deals": 17,
+      "games": 34,
+      "by_version": {
+        "A": {
+          "head": 18,
+          "points": 39,
+          "doubles": 7
+        },
+        "B": {
+          "head": 16,
+          "points": 32,
+          "doubles": 6
+        }
+      },
+      "head": {
+        "gained": 0,
+        "lost": 1,
+        "tie": 16,
+        "delta": -2,
+        "mean_B_minus_A": -0.058823529411764705,
+        "paired_se": 0.058823529411764705,
+        "sign_test_p": 1.0
+      },
+      "points": {
+        "gained": 3,
+        "lost": 6,
+        "tie": 8,
+        "delta": -7,
+        "mean_B_minus_A": -0.20588235294117646,
+        "paired_se": 0.18219870137299804,
+        "sign_test_p": 0.5078125
+      },
+      "doubles": {
+        "gained": 3,
+        "lost": 4,
+        "tie": 10,
+        "delta": -1,
+        "mean_B_minus_A": -0.029411764705882353,
+        "paired_se": 0.07987338596470747,
+        "sign_test_p": 1.0
+      }
+    },
+    "mc_losses": [
+      {
+        "seed": 9512046,
+        "step": 78,
+        "seat": "W",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512048,
+        "step": 67,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "C10",
+            "DJ",
+            "CQ",
+            "CK"
+          ]
+        },
+        "delta": {
+          "head": -2,
+          "points": -5,
+          "doubles": -1
+        },
+        "signed_games": [
+          -2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512050,
+        "step": 50,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8",
+            "H8",
+            "H8",
+            "S8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512105,
+        "step": 61,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512151,
+        "step": 68,
+        "seat": "E",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "H5",
+            "S5",
+            "CK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512196,
+        "step": 70,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "support -> support",
+        "origin": "both_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -2,
+          "doubles": -1
+        },
+        "signed_games": [
+          1,
+          -3
+        ]
+      }
+    ],
+    "differences": [
+      {
+        "seed": 9512000,
+        "step": 9,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "H7",
+            "S7",
+            "C4",
+            "H4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "H7",
+            "S7",
+            "C4",
+            "H4"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512008,
+        "step": 84,
+        "seat": "W",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SQ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512013,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "D4",
+            "C5",
+            "S6",
+            "C7"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "D4",
+            "C5",
+            "S6",
+            "S7"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 3,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 9512018,
+        "step": 5,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H2",
+            "D7",
+            "C8",
+            "S9",
+            "H10"
+          ],
+          "wildcard": {
+            "H2": "C6"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "C8",
+            "S9",
+            "C10",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "CJ"
+          }
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512019,
+        "step": 6,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          2,
+          -1
+        ]
+      },
+      {
+        "seed": 9512023,
+        "step": 19,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 3,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 9512024,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512026,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H5",
+            "S5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H5"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          1
+        ]
+      },
+      {
+        "seed": 9512038,
+        "step": 74,
+        "seat": "S",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "S6",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C6"
+          }
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          3,
+          -2
+        ]
+      },
+      {
+        "seed": 9512042,
+        "step": 13,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "D7",
+            "H7",
+            "D6",
+            "H6"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "D7",
+            "H7",
+            "D3",
+            "S3"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512046,
+        "step": 78,
+        "seat": "W",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512048,
+        "step": 67,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "C10",
+            "DJ",
+            "CQ",
+            "CK"
+          ]
+        },
+        "delta": {
+          "head": -2,
+          "points": -5,
+          "doubles": -1
+        },
+        "signed_games": [
+          -2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512050,
+        "step": 50,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8",
+            "H8",
+            "H8",
+            "S8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          1
+        ]
+      },
+      {
+        "seed": 9512052,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "H6",
+            "S6",
+            "C5",
+            "H5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "D3",
+            "D3",
+            "C5",
+            "H5"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 3,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 9512061,
+        "step": 71,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "HA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DQ",
+            "HQ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512072,
+        "step": 36,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "C3",
+            "S3",
+            "H6",
+            "S6"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H6",
+            "S6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          2
+        ]
+      },
+      {
+        "seed": 9512079,
+        "step": 96,
+        "seat": "N",
+        "phase": "opponent_first",
+        "reason": "model -> secure_third",
+        "origin": "secure_third",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "D5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "HJ",
+            "HJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          2
+        ]
+      },
+      {
+        "seed": 9512084,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "SQ",
+            "H2",
+            "D3",
+            "S3"
+          ],
+          "wildcard": {
+            "H2": "CQ"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "DQ",
+            "SQ",
+            "D3",
+            "S3"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          2
+        ]
+      },
+      {
+        "seed": 9512087,
+        "step": 63,
+        "seat": "E",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "H6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512092,
+        "step": 14,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "DJ",
+            "CQ",
+            "DK"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "CJ",
+            "CQ",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 2,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 9512097,
+        "step": 70,
+        "seat": "W",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          -2,
+          3
+        ]
+      },
+      {
+        "seed": 9512102,
+        "step": 30,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> support",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 2,
+          "doubles": 1
+        },
+        "signed_games": [
+          3,
+          -1
+        ]
+      },
+      {
+        "seed": 9512103,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "S8",
+            "D9",
+            "S10",
+            "DJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "D8",
+            "D9",
+            "S10",
+            "DJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          -2,
+          3
+        ]
+      },
+      {
+        "seed": 9512105,
+        "step": 61,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "new": {
+          "action": "pass"
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512107,
+        "step": 15,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "S6",
+            "D7",
+            "C8",
+            "S9",
+            "D10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "C8",
+            "H9",
+            "D10",
+            "CJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512111,
+        "step": 24,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "H5",
+            "C6",
+            "H7",
+            "S8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "H5",
+            "C6",
+            "H7",
+            "D8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512113,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "C3",
+            "D3"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DK",
+            "HK",
+            "SK",
+            "C3",
+            "D3"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512115,
+        "step": 8,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "H8",
+            "S9",
+            "H10",
+            "HJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "S8",
+            "S9",
+            "D10",
+            "CJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512117,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "S8",
+            "S9",
+            "H10",
+            "DJ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "S8",
+            "S9",
+            "S10",
+            "DJ"
+          ]
+        },
+        "delta": {
+          "head": 2,
+          "points": 6,
+          "doubles": 2
+        },
+        "signed_games": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 9512120,
+        "step": 8,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "D5",
+            "H6",
+            "C7",
+            "D8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "D5",
+            "H6",
+            "C7",
+            "C8"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512125,
+        "step": 72,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "support -> support",
+        "origin": "both_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "S8",
+            "S8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "S8",
+            "S8",
+            "D9",
+            "S9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512128,
+        "step": 9,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "CJ",
+            "H2",
+            "HK"
+          ],
+          "wildcard": {
+            "H2": "CQ"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "D10",
+            "CJ",
+            "HQ",
+            "HK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512129,
+        "step": 79,
+        "seat": "W",
+        "phase": "partner_first",
+        "reason": "monte_carlo -> monte_carlo",
+        "origin": "both_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "S10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "DK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          1
+        ]
+      },
+      {
+        "seed": 9512133,
+        "step": 88,
+        "seat": "S",
+        "phase": "opponent_first",
+        "reason": "two_turn_finish -> model",
+        "origin": "other",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SQ"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          1
+        ]
+      },
+      {
+        "seed": 9512135,
+        "step": 11,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "HJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          2
+        ]
+      },
+      {
+        "seed": 9512139,
+        "step": 9,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "DJ",
+            "HQ",
+            "HK",
+            "SA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "DJ",
+            "HQ",
+            "HK",
+            "SA"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          2
+        ]
+      },
+      {
+        "seed": 9512140,
+        "step": 49,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DA"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512149,
+        "step": 5,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512151,
+        "step": 68,
+        "seat": "E",
+        "phase": "opponent_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "H5",
+            "S5",
+            "CK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512153,
+        "step": 71,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "model -> monte_carlo",
+        "origin": "new_strong_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512154,
+        "step": 68,
+        "seat": "S",
+        "phase": "opponent_first",
+        "reason": "model -> secure_third",
+        "origin": "secure_third",
+        "old": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "HK",
+            "H10",
+            "S10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "SA"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 0
+        },
+        "signed_games": [
+          2,
+          -1
+        ]
+      },
+      {
+        "seed": 9512158,
+        "step": 58,
+        "seat": "S",
+        "phase": "partner_first",
+        "reason": "monte_carlo -> monte_carlo",
+        "origin": "both_mc",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "S6"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "SK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -2,
+          2
+        ]
+      },
+      {
+        "seed": 9512160,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H7",
+            "H8",
+            "H9",
+            "D10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H7",
+            "H8",
+            "H9",
+            "S10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512171,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H6",
+            "S6",
+            "C9",
+            "H9"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H6",
+            "S6",
+            "H5",
+            "S5"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512173,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "D3",
+            "D3",
+            "C9",
+            "D9"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "D3",
+            "D3",
+            "D6",
+            "D6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      },
+      {
+        "seed": 9512175,
+        "step": 8,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H6",
+            "H7",
+            "C8",
+            "D9"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H6",
+            "C7",
+            "C8",
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512176,
+        "step": 2,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          -3,
+          2
+        ]
+      },
+      {
+        "seed": 9512184,
+        "step": 17,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "D4",
+            "S4"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "H6",
+            "S6"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 1,
+          "doubles": 1
+        },
+        "signed_games": [
+          -2,
+          3
+        ]
+      },
+      {
+        "seed": 9512192,
+        "step": 6,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "D2"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "S2"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512193,
+        "step": 11,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "HK"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": -2,
+          "points": -2,
+          "doubles": 0
+        },
+        "signed_games": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "seed": 9512196,
+        "step": 70,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "support -> support",
+        "origin": "both_mc",
+        "old": {
+          "action": "pass"
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -2,
+          "doubles": -1
+        },
+        "signed_games": [
+          1,
+          -3
+        ]
+      },
+      {
+        "seed": 9512209,
+        "step": 20,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "SA",
+            "D2",
+            "H3",
+            "H4",
+            "S5"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "D2",
+            "H3",
+            "H4",
+            "S5"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 2,
+          "doubles": 1
+        },
+        "signed_games": [
+          3,
+          -1
+        ]
+      },
+      {
+        "seed": 9512216,
+        "step": 1,
+        "seat": "S",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "D6",
+            "S7",
+            "H2",
+            "D9"
+          ],
+          "wildcard": {
+            "H2": "C8"
+          }
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "D6",
+            "S7",
+            "S8",
+            "D9"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512217,
+        "step": 12,
+        "seat": "W",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "H7"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "DK",
+            "SK"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          3,
+          -3
+        ]
+      },
+      {
+        "seed": 9512233,
+        "step": 15,
+        "seat": "N",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S7",
+            "H8",
+            "H9",
+            "C10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S7",
+            "H8",
+            "H9",
+            "H10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": 0,
+          "doubles": 0
+        },
+        "signed_games": [
+          -3,
+          3
+        ]
+      },
+      {
+        "seed": 9512250,
+        "step": 14,
+        "seat": "E",
+        "phase": "head_race",
+        "reason": "model -> reserve_guard",
+        "origin": "reserve_guard",
+        "old": {
+          "action": "play",
+          "cards": [
+            "H6",
+            "S7",
+            "C8",
+            "H9",
+            "D10"
+          ]
+        },
+        "new": {
+          "action": "play",
+          "cards": [
+            "H6",
+            "C7",
+            "C8",
+            "H9",
+            "D10"
+          ]
+        },
+        "delta": {
+          "head": 0,
+          "points": -1,
+          "doubles": -1
+        },
+        "signed_games": [
+          2,
+          -3
+        ]
+      }
+    ]
+  },
+  "by_version": {
+    "A": {
+      "calls": {
+        "decisions": 21200,
+        "over2s": 0,
+        "fallbacks": 0,
+        "truncated": 0,
+        "tail_turns": 586,
+        "internal_limits": 0,
+        "guard": 0,
+        "guarded": 0,
+        "guard_changed": 0,
+        "secure_checked": 1,
+        "secure_third": 1,
+        "mc_changed": 200,
+        "mc_applied": 199,
+        "adaptive": 0,
+        "reduced": 0,
+        "confirmation": 361,
+        "confirmed": 200,
+        "strong_finish": 0,
+        "strong_applied": 0,
+        "net_loss": 0,
+        "over_budget": 0,
+        "five_card_models": 842,
+        "mc_complete": 4886,
+        "completed_samples": 108920,
+        "requested_for_complete": 108920,
+        "mc_one_choice": 72
+      },
+      "peak_ms": 219.89,
+      "mean_ms": 17.069609566037734,
+      "illegal": 0,
+      "by_phase": {
+        "head_race": {
+          "mc_changed": 91,
+          "mc_applied": 90,
+          "confirmation": 188,
+          "confirmed": 91,
+          "five_card_models": 704,
+          "decisions": 16833,
+          "mc_complete": 3339,
+          "completed_samples": 63504,
+          "requested_for_complete": 63504,
+          "mc_one_choice": 63
+        },
+        "partner_first": {
+          "secure_checked": 1,
+          "secure_third": 1,
+          "mc_changed": 43,
+          "mc_applied": 43,
+          "confirmation": 76,
+          "confirmed": 43,
+          "five_card_models": 77,
+          "mc_complete": 649,
+          "completed_samples": 19016,
+          "requested_for_complete": 19016,
+          "decisions": 1600,
+          "mc_one_choice": 4
+        },
+        "opponent_first": {
+          "mc_changed": 66,
+          "mc_applied": 66,
+          "confirmation": 97,
+          "confirmed": 66,
+          "five_card_models": 61,
+          "mc_complete": 898,
+          "completed_samples": 26400,
+          "requested_for_complete": 26400,
+          "decisions": 2767,
+          "mc_one_choice": 5
+        }
+      }
+    },
+    "B": {
+      "calls": {
+        "decisions": 21162,
+        "over2s": 0,
+        "fallbacks": 0,
+        "truncated": 0,
+        "tail_turns": 582,
+        "internal_limits": 0,
+        "guard": 380,
+        "guarded": 38,
+        "guard_changed": 38,
+        "secure_checked": 328,
+        "secure_third": 4,
+        "mc_changed": 230,
+        "mc_applied": 228,
+        "adaptive": 4970,
+        "reduced": 0,
+        "confirmation": 398,
+        "confirmed": 230,
+        "strong_finish": 202,
+        "strong_applied": 98,
+        "net_loss": 1037,
+        "over_budget": 0,
+        "five_card_models": 829,
+        "mc_complete": 4898,
+        "completed_samples": 108868,
+        "requested_for_complete": 108868,
+        "mc_one_choice": 72,
+        "endgame_unchanged": 324,
+        "endgame_override": 4
+      },
+      "peak_ms": 215.099,
+      "mean_ms": 17.117142822039504,
+      "illegal": 0,
+      "by_phase": {
+        "head_race": {
+          "guard": 380,
+          "guarded": 38,
+          "guard_changed": 38,
+          "mc_changed": 101,
+          "mc_applied": 100,
+          "adaptive": 3416,
+          "confirmation": 204,
+          "confirmed": 101,
+          "strong_finish": 105,
+          "strong_applied": 40,
+          "net_loss": 78,
+          "five_card_models": 685,
+          "decisions": 16836,
+          "mc_complete": 3354,
+          "completed_samples": 63516,
+          "requested_for_complete": 63516,
+          "mc_one_choice": 62
+        },
+        "partner_first": {
+          "secure_checked": 150,
+          "secure_third": 2,
+          "mc_changed": 57,
+          "mc_applied": 56,
+          "adaptive": 682,
+          "confirmation": 89,
+          "confirmed": 57,
+          "strong_finish": 49,
+          "strong_applied": 30,
+          "net_loss": 413,
+          "five_card_models": 84,
+          "mc_complete": 677,
+          "completed_samples": 19792,
+          "requested_for_complete": 19792,
+          "decisions": 1669,
+          "endgame_unchanged": 148,
+          "mc_one_choice": 5,
+          "endgame_override": 2
+        },
+        "opponent_first": {
+          "secure_checked": 178,
+          "mc_changed": 72,
+          "mc_applied": 72,
+          "adaptive": 872,
+          "confirmation": 105,
+          "confirmed": 72,
+          "strong_finish": 48,
+          "strong_applied": 28,
+          "net_loss": 546,
+          "five_card_models": 60,
+          "mc_complete": 867,
+          "completed_samples": 25560,
+          "requested_for_complete": 25560,
+          "decisions": 2657,
+          "endgame_unchanged": 176,
+          "mc_one_choice": 5,
+          "secure_third": 2,
+          "endgame_override": 2
+        }
+      }
+    }
+  },
+  "batch_sha256": {
+    "phase2_compare.json": "3be2e15d147633b3947f4a645e60d1b0344a5260a2735934065e5883c02b6abc",
+    "phase2_compare_supplement.json": "c5be65b84d1e27866ed827ef4df066d964140f320fe73a72a6aaf87535036278"
+  },
+  "definitions": [
+    "Same R1 code and model hashes for all 256 paired deals. A has optimize_phase2 off, B on. Both have tail enabled.",
+    "Paired delta is the sum B minus A over both games. Positive points in a leg mean B obtained first place.",
+    "First differing move is descriptive. Later actions, and any timing limits, may affect the final result.",
+    "new_strong_mc indicates that B alone adopted a strong MC candidate. old_mc_removed means only A adopted an MC candidate.",
+    "Subgroups are exploratory. Sign tests on paired changes exclude ties."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "release": ".release-reserve-9e8792329bf2",
+  "changed": {
+    "analyze_game.py": "replace",
+    "danlm_policy.py": "replace",
+    "endgame.py": "replace",
+    "hand_plan.py": "replace",
+    "mc_rollout.py": "replace",
+    "mc_search.py": "replace",
+    "reserve_guard.py": "new",
+    "reserve_plan.py": "new",
+    "server.py": "replace"
+  },
+  "debug_id": "DBG-59a0aea735eb408d",
+  "used_before": 3,
+  "used_after": 4,
+  "limit": 10,
+  "export": "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261214-155254",
+  "log": "review/ecs-20261214-debug21-22.log",
+  "games": [
+    {
+      "game": 21,
+      "game_id": "GAME-156f5f71d14f41d6",
+      "debug_id": "DBG-59a0aea735eb408d",
+      "status": "FINISHED",
+      "end_reason": "ALL_BUT_ONE_FINISHED",
+      "own_seats": [
+        "S",
+        "N"
+      ],
+      "points": 0,
+      "against": 1,
+      "head": "W",
+      "head_step": 52,
+      "head_ours": false,
+      "max_ms": 338,
+      "timeouts": 0,
+      "violations": {},
+      "fallbacks": 0,
+      "actions": 45,
+      "matched": 45,
+      "callbacks": 45,
+      "ecs_peak_ms": 275.99,
+      "ecs_fallback": [],
+      "truncated": [],
+      "mc": {
+        "complete": 9,
+        "one_choice": 1
+      },
+      "limits": [],
+      "overrides": [],
+      "guard": [
+        {
+          "seq": 19,
+          "reason": "no_safe_alternative",
+          "applied": false,
+          "veto": {}
+        }
+      ],
+      "order": [
+        "W",
+        "S",
+        "N",
+        "E"
+      ]
+    },
+    {
+      "game": 22,
+      "game_id": "GAME-901d364445954130",
+      "debug_id": "DBG-59a0aea735eb408d",
+      "status": "FINISHED",
+      "end_reason": "ONE_TEAM_FINISHED",
+      "own_seats": [
+        "W",
+        "E"
+      ],
+      "points": 0,
+      "against": 3,
+      "head": "N",
+      "head_step": 63,
+      "head_ours": false,
+      "max_ms": 258,
+      "timeouts": 0,
+      "violations": {},
+      "fallbacks": 0,
+      "actions": 41,
+      "matched": 41,
+      "callbacks": 41,
+      "ecs_peak_ms": 174.73,
+      "ecs_fallback": [],
+      "truncated": [],
+      "mc": {
+        "complete": 15,
+        "one_choice": 2
+      },
+      "limits": [],
+      "overrides": [
+        [
+          54,
+          "immediate_head_threat"
+        ],
+        [
+          58,
+          "immediate_head_threat"
+        ],
+        [
+          62,
+          "immediate_head_threat"
+        ]
+      ],
+      "guard": [],
+      "order": [
+        "N",
+        "S",
+        "E",
+        "W"
+      ]
+    }
+  ]
+}

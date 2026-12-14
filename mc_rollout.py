@@ -244,8 +244,29 @@ def _play(seat, menus, sizes, finished, target, owner, choice, model, draws, cut
     raise RuntimeError("Turn bound exhausted")
 
 
+def _sample_order(samples, seed):
+    """Nested systematic samples, each covering the entire posterior CDF."""
+    stride = 1
+    while samples % (2 * stride) == 0 and samples // (2 * stride) >= 8:
+        stride *= 2
+    # Randomize the starting residue independently of the systematic offset.
+    # Always taking the first half would bias the search towards weaker bombs.
+    phase = Random(seed ^ (1 << 151)).randrange(stride)
+    yield range(phase, samples, stride)
+    while stride > 1:
+        yield range((phase + stride // 2) % stride, samples, stride)
+        stride //= 2
+
+
+def _extend_batch(elapsed, completed, remaining, width):
+    # Doubling reuses the same hand menus. Budget for the extra deals plus
+    # a fresh comparison of the top two actions under the stress policy.
+    verify = max(.045, elapsed * 2 / width * min(16, completed) / completed)
+    return remaining >= 1.15 * elapsed + verify
+
+
 def simulate(req, model, choices, deadline, samples, *, stress=False, team_model=None,
-             delivery=None, recovery_leads=None):
+             delivery=None, recovery_leads=None, adaptive=None):
     """Compare legal roots on identical deals and random sequences, or raise TimeoutError.
 
     All metrics are counts or summed team points. Paired improvements use
@@ -306,8 +327,20 @@ def simulate(req, model, choices, deadline, samples, *, stress=False, team_model
     # Confirm with the original posterior as well as a different response
     # policy, so one overconfident reserve estimate cannot authorize a switch.
     calibrate = bool(not stress and team_model and team_model.calibrate_bombs and req["stage"] == "DEBUG")
-    for a, b in _deals(model, samples, rng, cutoff, reshuffle=stress, calibrated=calibrate,
-                       delivery=None if stress and not paired else delivery):
+    source = _deals(model, samples, rng, cutoff, reshuffle=stress, calibrated=calibrate,
+                    delivery=None if stress and not paired else delivery)
+    draw_count = 4 * (1 + sum(sizes.values()))
+    if adaptive is not None:
+        # Bind randomness to the original deal index before changing order.
+        # A fully evaluated search is identical to the single-batch run.
+        indexed = [(a, b, tuple(rng.random() for _ in range(draw_count))) for a, b in source]
+        batches = list(_sample_order(samples, seed))
+        deals = (indexed[i] for batch in batches for i in batch)
+        boundary = len(batches[0])
+        adaptive.update(batches=[], reduced=False)
+    else:
+        deals = ((a, b, tuple(rng.random() for _ in range(draw_count))) for a, b in source)
+    for completed, (a, b, draws) in enumerate(deals, 1):
         if perf_counter() >= cutoff or monotonic() >= deadline:
             raise TimeoutError
         if a & b or (a | b) & ~stock or (a.bit_count(), b.bit_count()) != model.sizes:
@@ -321,7 +354,6 @@ def simulate(req, model, choices, deadline, samples, *, stress=False, team_model
                     raise TimeoutError
             menus[s] = cache[bits]
         unique.add(tuple(menus[s].hand for s in model.enemies))
-        draws = tuple(rng.random() for _ in range(4 * (1 + sum(sizes.values()))))
         for i, move in enumerate(choices):
             args = (seat, menus, sizes, finished, target, owner, move, policy, draws, cutoff)
             if team_model is None:
@@ -365,6 +397,17 @@ def simulate(req, model, choices, deadline, samples, *, stress=False, team_model
             result["head_lost"] += score < 0 < base
             result["points_better"] += score > base
             result["points_worse"] += score < base
+        if adaptive is not None and completed == boundary:
+            now = perf_counter()
+            if now >= cutoff or monotonic() >= deadline:
+                raise TimeoutError
+            adaptive["batches"].append(completed)
+            if completed < samples and not _extend_batch(
+                    now - start, completed, cutoff - now, len(choices)):
+                adaptive["reduced"] = True
+                samples = completed
+                break
+            boundary *= 2
     if perf_counter() >= cutoff or monotonic() >= deadline:
         raise TimeoutError
     return dict(samples=samples, unique_deals=len(unique), outcomes=outcomes)

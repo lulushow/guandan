@@ -1,0 +1,384 @@
+{
+  "protocol": "Reconstructed locally from full public history through the previous step for each seat. Private cards of other players are never given to this actor. Model estimates are not platform logs.",
+  "rows": [
+    {
+      "game": 19,
+      "seat": "N",
+      "step": 51,
+      "visible": {
+        "round": 0,
+        "stage": "DEBUG",
+        "game_no": 19,
+        "seq": 51,
+        "seat": "N",
+        "hand": [
+          "RJ",
+          "DQ",
+          "HJ",
+          "CJ",
+          "H7",
+          "S6",
+          "D6",
+          "D3"
+        ],
+        "level": "2",
+        "current_trick": [
+          {
+            "seat": "W",
+            "action": "pass",
+            "cards": null,
+            "card_type": null
+          },
+          {
+            "action": "play",
+            "cards": [
+              "DK"
+            ],
+            "seat": "S",
+            "card_type": "SINGLE"
+          },
+          {
+            "action": "play",
+            "cards": [
+              "HA"
+            ],
+            "seat": "E",
+            "card_type": "SINGLE"
+          }
+        ],
+        "finished": []
+      },
+      "move": {
+        "action": "pass"
+      },
+      "search": {
+        "mode": "return_lead",
+        "post_bomb": false,
+        "single_enemy": false,
+        "status": "complete",
+        "team": true,
+        "after_retake": false,
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "pass"
+            },
+            "q": -0.919147,
+            "kind": "PASS",
+            "main": null,
+            "next_exit": 0.0,
+            "head": 0.3125,
+            "sweep": 0.125,
+            "swept": 0.375,
+            "points": 0.625,
+            "against": 1.5625,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.3125,
+            "plain_retake": 0.3125,
+            "continuation": 0.125,
+            "plain_chain": 0.125,
+            "partner_control": 0.3125,
+            "partner_first": 0.0625,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 0.285625,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            },
+            "q": -1.18902,
+            "kind": "SINGLE",
+            "main": 17,
+            "next_exit": 0.0,
+            "head": 0.3125,
+            "sweep": 0.0625,
+            "swept": 0.375,
+            "points": 0.5,
+            "against": 1.5,
+            "bomb_cut": 0.5,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.5,
+            "plain_retake": 0.5,
+            "continuation": 0.3125,
+            "plain_chain": 0.3125,
+            "partner_control": 0.0,
+            "partner_first": 0.125,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 4,
+            "control_lost": 1,
+            "guard": "weak_retake",
+            "head_gained": 3,
+            "head_lost": 3,
+            "points_better": 4,
+            "points_worse": 6,
+            "value": 0.208273,
+            "reason": "weak_retake"
+          }
+        ],
+        "changed": false,
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "requested": 16,
+        "width": 2,
+        "evidence": {
+          "evidence": 9,
+          "ordinary_passes": 3,
+          "bomb_passes": 2,
+          "group_plays": 4
+        },
+        "unique_deals": 16,
+        "elapsed_ms": 39.99,
+        "applied": false
+      },
+      "support": {
+        "mode": "return_lead",
+        "reason": "weak_retake",
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "changed": false,
+        "applied": false,
+        "elapsed_ms": 39.99,
+        "partner_left": 13
+      }
+    },
+    {
+      "game": 20,
+      "seat": "E",
+      "step": 50,
+      "visible": {
+        "round": 0,
+        "stage": "DEBUG",
+        "game_no": 20,
+        "seq": 50,
+        "seat": "E",
+        "hand": [
+          "RJ",
+          "HA",
+          "SQ",
+          "SQ",
+          "DQ",
+          "CQ",
+          "SJ",
+          "HJ",
+          "S9",
+          "H9",
+          "C9",
+          "D7"
+        ],
+        "level": "2",
+        "current_trick": [
+          {
+            "action": "play",
+            "cards": [
+              "D6",
+              "S6"
+            ],
+            "seat": "N",
+            "card_type": "PAIR"
+          },
+          {
+            "action": "play",
+            "cards": [
+              "D9",
+              "H9"
+            ],
+            "seat": "W",
+            "card_type": "PAIR"
+          },
+          {
+            "action": "play",
+            "cards": [
+              "H10",
+              "D10"
+            ],
+            "seat": "S",
+            "card_type": "PAIR"
+          }
+        ],
+        "finished": []
+      },
+      "move": {
+        "action": "pass"
+      },
+      "search": {
+        "mode": "return_lead",
+        "post_bomb": false,
+        "single_enemy": false,
+        "status": "complete",
+        "team": true,
+        "after_retake": false,
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "pass"
+            },
+            "q": -1.183491,
+            "kind": "PASS",
+            "main": null,
+            "next_exit": null,
+            "head": 1.0,
+            "sweep": 0.75,
+            "swept": 0.0,
+            "points": 2.75,
+            "against": 0.0,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.75,
+            "plain_retake": 0.75,
+            "continuation": 0.5,
+            "plain_chain": 0.5,
+            "partner_control": 0.75,
+            "partner_first": 0.25,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 1.83875,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            },
+            "q": -1.351086,
+            "kind": "PAIR",
+            "main": 11,
+            "next_exit": null,
+            "head": 0.9375,
+            "sweep": 0.8125,
+            "swept": 0.0,
+            "points": 2.625,
+            "against": 0.0625,
+            "bomb_cut": 0.1875,
+            "plain_cut": 0.5625,
+            "enemy_exit": 0.0,
+            "control": 0.8125,
+            "plain_retake": 0.625,
+            "continuation": 0.5625,
+            "plain_chain": 0.4375,
+            "partner_control": 0.5625,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 1,
+            "control_lost": 0,
+            "guard": "weak_retake",
+            "head_gained": 0,
+            "head_lost": 1,
+            "points_better": 2,
+            "points_worse": 2,
+            "value": 1.656742,
+            "reason": "weak_retake"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "CQ",
+                "DQ",
+                "SQ",
+                "SQ"
+              ]
+            },
+            "q": -1.417041,
+            "kind": "BOMB",
+            "main": 12,
+            "next_exit": null,
+            "head": 0.875,
+            "sweep": 0.5625,
+            "swept": 0.0625,
+            "points": 2.25,
+            "against": 0.25,
+            "bomb_cut": 0.1875,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.8125,
+            "plain_retake": 0.0,
+            "continuation": 0.375,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0625,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 2,
+            "control_lost": 1,
+            "guard": "keep_reserve",
+            "head_gained": 0,
+            "head_lost": 2,
+            "points_better": 0,
+            "points_worse": 5,
+            "short_tail": false,
+            "value": 1.332896,
+            "reason": "keep_reserve"
+          }
+        ],
+        "changed": false,
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "requested": 16,
+        "width": 3,
+        "evidence": {
+          "evidence": 6,
+          "ordinary_passes": 0,
+          "bomb_passes": 2,
+          "group_plays": 4
+        },
+        "unique_deals": 14,
+        "elapsed_ms": 67.1,
+        "applied": false
+      },
+      "support": {
+        "mode": "return_lead",
+        "reason": "weak_retake",
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "changed": false,
+        "applied": false,
+        "elapsed_ms": 67.1,
+        "partner_left": 19
+      }
+    }
+  ]
+}

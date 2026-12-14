@@ -1,0 +1,437 @@
+{
+  "rows": [
+    {
+      "seed": 9512046,
+      "step": 78,
+      "seat": "W",
+      "phase": "opponent_first",
+      "old": {
+        "action": "play",
+        "cards": [
+          "SA"
+        ]
+      },
+      "new": {
+        "action": "pass"
+      },
+      "old_branch": {
+        "signed": -2,
+        "first": "S",
+        "limits": []
+      },
+      "new_branch": {
+        "signed": -2,
+        "first": "S",
+        "limits": []
+      },
+      "delta_point_margin": 0,
+      "delta_heads": 0,
+      "mc": 32,
+      "reason": "monte_carlo",
+      "candidates": [
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "SA"
+            ]
+          },
+          "head": 0.0,
+          "q": -1.650156,
+          "points": 0.0,
+          "against": 1.5,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.90625,
+          "continuation": 0.90625,
+          "reason": "incumbent"
+        },
+        {
+          "action": {
+            "action": "pass"
+          },
+          "head": 0.0,
+          "q": -2.009648,
+          "strong_finish": true,
+          "points": 0.0,
+          "against": 1.28125,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.875,
+          "continuation": 0.8125,
+          "reason": "supported"
+        }
+      ],
+      "control_matches": false,
+      "new_matches": true
+    },
+    {
+      "seed": 9512048,
+      "step": 67,
+      "seat": "N",
+      "phase": "head_race",
+      "old": {
+        "action": "play",
+        "cards": [
+          "D4"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "D9",
+          "C10",
+          "DJ",
+          "CQ",
+          "CK"
+        ]
+      },
+      "old_branch": {
+        "signed": 2,
+        "first": "S",
+        "limits": []
+      },
+      "new_branch": {
+        "signed": -1,
+        "first": "E",
+        "limits": []
+      },
+      "delta_point_margin": -3,
+      "delta_heads": -1,
+      "mc": 24,
+      "reason": "support",
+      "candidates": [
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D4"
+            ]
+          },
+          "head": 0.583333,
+          "q": -0.430431,
+          "points": 1.25,
+          "against": 0.916667,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.583333,
+          "continuation": 0.25,
+          "reason": "incumbent"
+        },
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D9",
+              "C10",
+              "DJ",
+              "CQ",
+              "CK"
+            ]
+          },
+          "head": 0.791667,
+          "q": -0.523988,
+          "strong_finish": true,
+          "points": 1.75,
+          "against": 0.333333,
+          "head_gained": 5,
+          "head_lost": 0,
+          "control": 0.625,
+          "continuation": 0.25,
+          "reason": "supported"
+        }
+      ],
+      "control_matches": true,
+      "new_matches": false
+    },
+    {
+      "seed": 9512050,
+      "step": 50,
+      "seat": "E",
+      "phase": "head_race",
+      "old": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "D8",
+          "H8",
+          "H8",
+          "S8"
+        ]
+      },
+      "old_branch": {
+        "signed": -1,
+        "first": "N",
+        "limits": []
+      },
+      "new_branch": {
+        "signed": -2,
+        "first": "N",
+        "limits": []
+      },
+      "delta_point_margin": -1,
+      "delta_heads": 0,
+      "mc": 24,
+      "reason": "support",
+      "candidates": [
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "head": 0.666667,
+          "q": 1.420507,
+          "points": 1.416667,
+          "against": 0.583333,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 1.0,
+          "continuation": 0.541667,
+          "reason": "incumbent"
+        },
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "D8",
+              "H8",
+              "H8",
+              "S8"
+            ]
+          },
+          "head": 0.916667,
+          "q": 0.620921,
+          "strong_finish": true,
+          "points": 1.625,
+          "against": 0.125,
+          "head_gained": 6,
+          "head_lost": 0,
+          "control": 0.666667,
+          "continuation": 0.083333,
+          "reason": "supported"
+        }
+      ],
+      "control_matches": true,
+      "new_matches": true
+    },
+    {
+      "seed": 9512105,
+      "step": 61,
+      "seat": "S",
+      "phase": "partner_first",
+      "old": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      },
+      "new": {
+        "action": "pass"
+      },
+      "old_branch": {
+        "signed": 3,
+        "first": "N",
+        "limits": []
+      },
+      "new_branch": {
+        "signed": 1,
+        "first": "N",
+        "limits": []
+      },
+      "delta_point_margin": -2,
+      "delta_heads": 0,
+      "mc": 32,
+      "reason": "monte_carlo",
+      "candidates": [
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "head": 1.0,
+          "q": 1.662997,
+          "points": 1.9375,
+          "against": 0.0,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.0625,
+          "continuation": 0.0625,
+          "reason": "incumbent"
+        },
+        {
+          "action": {
+            "action": "pass"
+          },
+          "head": 1.0,
+          "q": 1.504599,
+          "strong_finish": true,
+          "points": 2.21875,
+          "against": 0.0,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.0,
+          "continuation": 0.0,
+          "reason": "supported"
+        }
+      ],
+      "control_matches": true,
+      "new_matches": false
+    },
+    {
+      "seed": 9512151,
+      "step": 68,
+      "seat": "E",
+      "phase": "opponent_first",
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "D5",
+          "H5",
+          "S5",
+          "CK",
+          "SK"
+        ]
+      },
+      "old_branch": {
+        "signed": -2,
+        "first": "N",
+        "limits": []
+      },
+      "new_branch": {
+        "signed": -3,
+        "first": "N",
+        "limits": []
+      },
+      "delta_point_margin": -1,
+      "delta_heads": 0,
+      "mc": 24,
+      "reason": "monte_carlo",
+      "candidates": [
+        {
+          "action": {
+            "action": "pass"
+          },
+          "head": 0.0,
+          "q": -2.494546,
+          "points": 0.0,
+          "against": 1.666667,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.25,
+          "continuation": 0.25,
+          "reason": "incumbent"
+        },
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D5",
+              "H5",
+              "S5",
+              "CK",
+              "SK"
+            ]
+          },
+          "head": 0.0,
+          "q": -2.807929,
+          "strong_finish": true,
+          "points": 0.0,
+          "against": 1.208333,
+          "head_gained": 0,
+          "head_lost": 0,
+          "control": 0.75,
+          "continuation": 0.416667,
+          "reason": "supported"
+        }
+      ],
+      "control_matches": true,
+      "new_matches": true
+    },
+    {
+      "seed": 9512196,
+      "step": 70,
+      "seat": "E",
+      "phase": "head_race",
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "old_branch": {
+        "signed": 3,
+        "first": "E",
+        "limits": []
+      },
+      "new_branch": {
+        "signed": 1,
+        "first": "E",
+        "limits": []
+      },
+      "delta_point_margin": -2,
+      "delta_heads": 0,
+      "mc": 32,
+      "reason": "support",
+      "candidates": [
+        {
+          "action": {
+            "action": "pass"
+          },
+          "head": 1.0,
+          "q": -0.113136,
+          "strong_finish": false,
+          "points": 3.0,
+          "against": 0.0,
+          "head_gained": 13,
+          "head_lost": 0,
+          "control": 1.0,
+          "continuation": 1.0,
+          "reason": "supported"
+        },
+        {
+          "action": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "head": 0.96875,
+          "q": 0.07306,
+          "strong_finish": true,
+          "points": 2.59375,
+          "against": 0.0625,
+          "head_gained": 12,
+          "head_lost": 0,
+          "control": 0.96875,
+          "continuation": 0.96875,
+          "reason": "supported"
+        }
+      ],
+      "control_matches": true,
+      "new_matches": true
+    }
+  ],
+  "source_sha256": "82a0068e87b45bc32a72e00abdc605bee1f59c9ee092291ff202172896daafcd",
+  "definitions": [
+    "Post-hoc local diagnostic on deals with lower paired points or fewer heads after an MC divergence.",
+    "Recreate the matching prefix and verify both choices at the same seat. Change only the first different action, with every other turn using A defaults (tail enabled).",
+    "One fixed deal per comparison. Signed margin from the acting seat's team's viewpoint, positive if its side got first place. Not independent evidence of a general effect."
+  ]
+}

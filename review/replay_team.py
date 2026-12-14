@@ -91,7 +91,7 @@ def decide(agent, request, prefix):
         log = call["monte_carlo"] = mc.search_log(info, request["hand"], target)
         log["team"] = info["team"]
         log["after_retake"] = info["after_retake"]
-        if log["status"] == "complete" and (log["samples"] != log["requested"]
+        if log["status"] == "complete" and (not mc.complete_batch(log)
                                              or len(log["candidates"]) != log["width"]):
             raise ValueError("Incomplete MC batch")
         if log["team"]:

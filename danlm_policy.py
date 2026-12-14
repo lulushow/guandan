@@ -20,9 +20,10 @@ from handoff import review_handoff
 from head_threat import next_opponent, reduce_head_threat
 from headrace import proven_first_play, second_place_play
 from initiative import continue_lead
-from mc_search import MAX_SECONDS, monte_carlo_move
+from mc_search import ADAPTIVE_MAX_SECONDS, MAX_SECONDS, monte_carlo_move
 from opponent_model import OpponentModel
 from pressure import compare_ordinary
+from reserve_guard import cover_last_bomb, protect_reserve
 from reserve_model import ReserveModel
 from rollout_opponent import RolloutOpponent
 import tail_belief
@@ -70,7 +71,7 @@ def history_tokens(seat, events):
     return tokenizer.decision_tokens()[-MAX_SEQ:]
 
 
-def must_block_last_card(req, events):
+def must_block_last_card(req, events, *, protect_bomb=False, deadline=float("inf"), trace=None):
     """Block an opponent's last lead when partner has already passed or cannot reply."""
     if req.get("finished") or len(events) != req["seq"] - 1:
         return False
@@ -96,7 +97,9 @@ def must_block_last_card(req, events):
         # last card, even if we could beat that single on a later turn.
         return (len(events) >= 3 and events[-3].response["action"] == "play"
                 and all(e.response["action"] == "pass" for e in events[-2:]))
-    return move.n > 1 and remaining[partner] == 1
+    if move.n > 1 and remaining[partner] == 1:
+        return True
+    return protect_bomb and cover_last_bomb(req, events, move, deadline, trace)
 
 
 def fault_site(exc):
@@ -115,7 +118,8 @@ class DanLMPolicy:
                  optimize_bombs=True, two_stage=True, optimize_plan=True, optimize_control=True,
                  optimize_chain=True, optimize_pressure=True, optimize_mc=True, optimize_team=True,
                  optimize_support=True, optimize_continuation=True, optimize_delivery=True,
-                 optimize_handoff=True, optimize_recovery=True, optimize_tail=True):
+                 optimize_handoff=True, optimize_recovery=True, optimize_tail=True, optimize_phase2=True,
+                 optimize_reserve_plan=True):
         if not Path(checkpoint).is_file():
             raise FileNotFoundError(f"DanLM V1 checkpoint missing: {checkpoint}")
         # Each seat has its own CPU process. Avoid oversubscribing small matrix operations.
@@ -138,6 +142,8 @@ class DanLMPolicy:
         self.optimize_handoff = optimize_handoff
         self.optimize_recovery = optimize_recovery
         self.optimize_tail = optimize_tail
+        self.optimize_phase2 = optimize_phase2
+        self.optimize_reserve_plan = optimize_reserve_plan
         self.rollout_opponent = RolloutOpponent()
         self.reserve_model = ReserveModel()
         self.counter_choices = CounterChoices()
@@ -213,6 +219,9 @@ class DanLMPolicy:
                          req["stage"] != "CHECK" and not any(m.tier > 1 for m in legal))
         compare = threat is not None or consider_bombs or consider_plan or control
         scored = []
+        deny_pass = can_pass and must_block_last_card(
+            req, events, protect_bomb=self.optimize_phase2 and head_race and generated_all
+            and req["stage"] != "CHECK", deadline=deadline, trace=trace)
         # Compare pass exactly once. Reuse the history embedding across candidate batches.
         for start in range(0, len(legal), 64):
             moves = legal[start:start + 64]
@@ -228,7 +237,7 @@ class DanLMPolicy:
                         scored.append((None, values[0]))
                     scored.extend(zip(moves, values[int(include_pass):]))
             index = int(q.argmax())
-            if include_pass and index == 0 and must_block_last_card(req, events):
+            if include_pass and index == 0 and deny_pass:
                 # The opponents can otherwise pass back the lead for an immediate
                 # finish. Rank all scored non-pass alternatives by their original Q.
                 blocked_pass_q = float(q[0])
@@ -257,6 +266,9 @@ class DanLMPolicy:
         def done(response):
             if plain:
                 return response
+            if trace is not None and "reserve_guard" in trace:
+                detail = trace["reserve_guard"]
+                detail["applied"] = detail["changed"] and detail["selected"] == response
             if trace is not None and "handoff" in trace:
                 detail = trace["handoff"]
                 detail["applied"] = detail["changed"] and detail["selected"] == response
@@ -275,7 +287,7 @@ class DanLMPolicy:
 
         original_best = best
         if threat is not None and monotonic() < deadline:
-            allow_pass = can_pass and not must_block_last_card(req, events)
+            allow_pass = can_pass and not deny_pass
             safer = reduce_head_threat(threat, scored, best, allow_pass)
             if safer is not None:
                 response, before, after = safer
@@ -284,7 +296,7 @@ class DanLMPolicy:
                                          "risk_before": before, "risk_after": after}
                 best = response
         complete = len(scored) == len(legal) + int(can_pass)
-        allow = generated_all and complete and monotonic() < deadline and not must_block_last_card(req, events)
+        allow = generated_all and complete and monotonic() < deadline and not deny_pass
         if consider_bombs and allow:
             adjustment = bomb_timing(req, events, self.opponents, scored, best, deadline, trace,
                                      choices=self.counter_choices if self.two_stage else None,
@@ -328,11 +340,12 @@ class DanLMPolicy:
         # Never restore a pass excluded by the last-card guard.
         if (self.optimize_mc and self.optimize_pressure and profile is not None and complete
                 and team is None and (head_race or (finished and self.optimize_points))):
-            search_stop = monotonic() + MAX_SECONDS
+            adaptive = self.optimize_phase2 and self.optimize_team
+            search_stop = monotonic() + (ADAPTIVE_MAX_SECONDS if adaptive else MAX_SECONDS)
             choice = monte_carlo_move(req, events, scored, best, deadline, self.counter_choices,
                                       profile, trace, threat=threat, allow_pass=can_pass and allow,
                                       team_model=self.rollout_opponent if self.optimize_team else None,
-                                      support=self.optimize_support)
+                                      support=self.optimize_support, enhanced=adaptive)
             if choice is not None:
                 if trace is not None:
                     trace["override"] = dict(reason="support" if "support" in trace else "monte_carlo",
@@ -360,6 +373,17 @@ class DanLMPolicy:
                                                  model_response=original_best,
                                                  previous_response=best)
                     best = choice
+        # Inspect the final ordinary choice, including any search substitution.
+        # Emergency blocks, partner moves and proven finishes take precedence.
+        if (self.optimize_phase2 and head_race and allow and profile is not None
+                and threat is None and team is None and blocked_pass_q is None):
+            saved = protect_reserve(req, events, scored, best, deadline, trace,
+                                    plan=self.optimize_reserve_plan, committed=best != original_best)
+            if saved is not None:
+                if trace is not None:
+                    trace["override"] = dict(reason="reserve_guard", model_response=original_best,
+                                             previous_response=best)
+                best = saved
         if head_race:
             first = proven_first_play(req, events, legal, best, deadline)
             if first is not None:
@@ -375,8 +399,9 @@ class DanLMPolicy:
                     trace["override"] = {"reason": reason, "model_response": best}
                 return done(response)
         if not plain and self.history.complete and len(finished) == 2:
+            exact = self.optimize_phase2 and self.optimize_points and req["stage"] != "CHECK"
             endgame_play = proven_endgame_play(req, events, legal, best, deadline,
-                                              search=partner_first, trace=trace)
+                                              search=partner_first or exact, trace=trace, enhanced=exact)
             if endgame_play is not None:
                 if trace is not None and ("override" not in trace or trace["override"]["reason"] == "monte_carlo"):
                     trace["override"] = {"reason": "two_turn_finish", "model_response": best}

@@ -127,7 +127,9 @@ class Handler(BaseHTTPRequestHandler):
     def trace_event(self, event, req, **details):
         record = {key: req.get(key) for key in ('round', 'stage', 'game_no', 'seq', 'seat')}
         record.update(event=event, instance=self.server.instance, profile=self.server.agent.profile,
-                      budget_s=self.server.agent.budget, tail_belief=self.server.tail_belief, **details)
+                      budget_s=self.server.agent.budget, tail_belief=self.server.tail_belief,
+                      phase2=getattr(self.server, "phase2", False),
+                      reserve_plan=getattr(self.server, "reserve_plan", False), **details)
         for header, field in (('X-Game-Id', 'game_id'), ('X-Trace-Id', 'trace_id')):
             if self.headers.get(header):
                 record[field] = self.headers[header]
@@ -191,6 +193,10 @@ def main():
                    help='log per-seat observations, candidate scores and referee callbacks')
     p.add_argument('--tail-belief', choices=('on','off'), default='on',
                    help='enable the DanLM opponent tail model where applicable (default: on)')
+    p.add_argument('--phase2', choices=('on','off'), default='on',
+                   help='enable exact endings, reserve protection and adaptive paired search (default: on)')
+    p.add_argument('--reserve-plan', choices=('on','off'), default='on',
+                   help='check high cards and follow-up plays before saving a bomb (requires phase2)')
     a=p.parse_args()
     if not .05<=a.budget<=1.15:p.error('budget must be .05..1.15 seconds')
     logging.basicConfig(level=getattr(logging,a.log_level.upper()),format='%(asctime)s %(levelname)s %(message)s')
@@ -198,16 +204,22 @@ def main():
         logging.getLogger('guandan.trace').setLevel(logging.INFO)
     agent=Agent(a.budget,a.profile)
     tail_belief = a.profile == 'danlm' and agent.model is not None and a.tail_belief == 'on'
+    phase2 = a.profile == 'danlm' and agent.model is not None and a.phase2 == 'on'
+    reserve_plan = phase2 and a.reserve_plan == 'on'
     if agent.model is not None:
         agent.model.opponents.carry_debug = True
         if a.profile == 'danlm':
             agent.model.optimize_tail = tail_belief
+            agent.model.optimize_phase2 = phase2
+            agent.model.optimize_reserve_plan = reserve_plan
     server=ThreadingHTTPServer((a.host,a.port),Handler);server.daemon_threads=True;server.agent=agent;server.lock=threading.Lock();server.instance=a.instance
     server.worker = ActWorker()
     server.trace_decisions = a.trace_decisions
     server.tail_belief = tail_belief
-    logging.info('instance=%s profile=%s trace=%s tail_belief=%s listening on %s:%d',
-                 a.instance,a.profile,a.trace_decisions,tail_belief,a.host,a.port)
+    server.phase2 = phase2
+    server.reserve_plan = reserve_plan
+    logging.info('instance=%s profile=%s trace=%s tail_belief=%s phase2=%s reserve_plan=%s listening on %s:%d',
+                 a.instance,a.profile,a.trace_decisions,tail_belief,phase2,reserve_plan,a.host,a.port)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:

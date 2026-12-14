@@ -25,6 +25,7 @@ TEAM_REASONS = {"yield_partner": "让搭档继续首出", "receive_wind": "处�
 PRESSURE_REASONS = {"pressure": "普通牌连续压制", "draw_bomb": "保留更大炸弹尝试诱炸",
                     "reclaim_bomb": "对手用炸后反压夺权"}
 OVERRIDES = HEAD_REASONS | BOMB_REASONS | PLACE_REASONS | TEAM_REASONS | PRESSURE_REASONS | {
+    "reserve_guard": "避免普通牌拆散同花顺或高炸",
     "monte_carlo": "蒙特卡洛终局搜索", "support": "结合搭档余牌和对手拆牌代价的搜索",
     "continuation": "普通反压后续控或送搭档末张", "delivery":"搭档末张送牌与受阻后反压",
     "handoff": "结合搭档末张分布评估送牌和反压"}
@@ -205,6 +206,8 @@ def mc_details(data):
     statuses = {"complete":"完整推演", "budget":"预算不足", "timeout":"达到局部时限",
                 "one_choice":"无额外安全候选"}
     reasons = {"incumbent":"原选", "supported":"通过比较", "head_or_points":"头客或积分下降",
+               "net_loss":"预期净分下降",
+               "prior_search":"未超过原搜索优选动作",
                "weak_votes":"成对证据不足", "q_cost":"未抵消 Q 差与改选成本",
                "exposed_cover":"掩护后控权或反炸风险未通过检查",
                "no_head_gain":"掩护未提高本队头客率或损失积分",
@@ -225,6 +228,12 @@ def mc_details(data):
     note = "，采用改选" if data.get("applied") else "，未采用改选"
     lines = [f"蒙特卡洛搜索，{mode}，{statuses.get(status,status)}，" +
              label(str(data.get("samples"))) + " 组，耗时 " + q_text(data.get("elapsed_ms")) + " ms" + note]
+    budget = data.get("adaptive")
+    if isinstance(budget, dict):
+        batches = budget.get("batches")
+        counts = [str(n) for n in batches if type(n) is int] if isinstance(batches, list) else []
+        lines.append("搜索上限 " + q_text(budget.get("cap_ms")) + " ms，完成批次的累计样本 " +
+                     (" → ".join(counts) or "无") + ("，提前收批" if budget.get("reduced") else ""))
     rows = data.get("candidates")
     if status == "complete" and isinstance(rows, list):
         for row in rows[:5]:
@@ -238,6 +247,8 @@ def mc_details(data):
                          "，本队预期积分 " + q_text(row.get("points")) + "，对方预期积分 " +
                          q_text(row.get("against")) + "，直接遭炸 " + q_text(row.get("bomb_cut")) +
                          "，本队控权或先走 " + q_text(row.get("control")))
+            if row.get("strong_finish"):
+                lines.append("  终局配对优势达到门槛，降低 Q 差惩罚，仍需复核")
             if "continuation" in row:
                 lines.append("  普通牌反压成功 " + q_text(row.get("plain_retake")) +
                              "，反压后续控 " + q_text(row.get("plain_chain")) +
@@ -252,6 +263,15 @@ def mc_details(data):
                                   label(str(row.get("control_lost"))))
     verify = data.get("confirmation")
     if isinstance(verify,dict):
+        contest = verify.get("comparison")
+        if isinstance(contest, dict):
+            lines.append("新旧搜索动作同批复核，" + move_text(contest.get("proposed")) +
+                         " 对比 " + move_text(contest.get("prior")))
+            for key, title in (("primary", "主推演"), ("stress", "复核")):
+                gap = contest.get(key)
+                if isinstance(gap, dict):
+                    lines.append("  " + title + "头客次数差 " + label(str(gap.get("head"))) +
+                                 "，累计净分差 " + label(str(gap.get("net"))))
         results = verify.get("outcomes")
         if isinstance(results,list) and len(results)==2 and all(isinstance(x,dict) for x in results):
             a,b = results
@@ -409,6 +429,49 @@ def detail_text(record, decision):
         lines.extend(pressure_details(decision["pressure"]))
     if isinstance(decision.get("monte_carlo"), dict):
         lines.extend(mc_details(decision["monte_carlo"]))
+    last = decision.get("last_bomb")
+    if isinstance(last, dict):
+        lines.append("上家出炸后剩一张，优先反炸，均匀分牌下搭档反炸能力上界 " +
+                     q_text(last.get("partner_counter_upper_uniform")))
+    reserve = decision.get("reserve_guard")
+    if isinstance(reserve, dict):
+        why = {"keep_shape":"换同型牌保炸", "keep_counter":"过牌保留反炸手段",
+               "short_hand":"场上有短手", "budget":"达到时限", "possible_exit":"上家可能直接走完",
+               "high_cost":"过早消耗高牌或抬高主牌", "break_chain":"保留连续牌型或短收尾路线",
+               "yield_lead":"搭档余牌多于上家，避免让出牌权",
+               "slow_exit":"保炸增加手数或散单", "lost_cover":"保留同型反压",
+               "prior_choice":"保留先前的战术改选"}
+        lines.append("高炸保护，" + why.get(label(reserve.get("reason")), "缺少安全替代") +
+                     ("，已采用" if reserve.get("applied") else "，未采用") +
+                     "，原选 " + move_text(reserve.get("original")) + "，Q " +
+                     q_text(reserve.get("original_q")) + "，过牌 Q " + q_text(reserve.get("pass_q")))
+        plan = reserve.get("plan")
+        if isinstance(plan, dict):
+            veto = plan.get("veto")
+            veto = veto if isinstance(veto, dict) else {}
+            if veto:
+                lines.append("  放弃 " + move_text(veto.get("action")) + "，" +
+                             why.get(label(veto.get("reason")), "未通过比较"))
+            for name, route in (("原选余牌", plan.get("base")), ("放弃的保炸方案", veto.get("route")),
+                                ("保留整炸时", plan.get("selected")),
+                                ("保留高牌且允许拆炸时" if plan.get("saves_control") else
+                                 "同强度跟牌后允许拆炸时", plan.get("flexible"))):
+                if isinstance(route, dict):
+                    lines.append("  " + name + "，最少 " + label(str(route.get("turns"))) +
+                                 " 手，散单 " + label(str(route.get("singles"))) +
+                                 " 张，连续牌型覆盖 " + label(str(route.get("run_cards"))) +
+                                 " 张，独立反压手段" + ("可用" if route.get("cover") else "不足"))
+        direct = reserve.get("direct")
+        if isinstance(direct, dict):
+            lines.append("  直接出炸 " + move_text(direct.get("action")) + "，Q " +
+                         q_text(direct.get("q")) + "，余 " + label(str(direct.get("left"))) + " 张")
+    exact = decision.get("endgame")
+    if isinstance(exact, dict):
+        status = {"override":"改选保第三", "unchanged":"保留原选", "timeout":"达到时限",
+                  "unverified":"流水未通过校验"}
+        lines.append("两人残局，" + status.get(label(exact.get("status")), "未完成") +
+                     "，访问状态 " + label(str(exact.get("nodes", 0))) +
+                     "，耗时 " + q_text(exact.get("ms")) + " ms")
     if isinstance(decision.get("continuation"),dict):
         lines.extend(continuation_details(decision["continuation"]))
     if isinstance(decision.get("delivery"),dict):

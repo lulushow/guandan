@@ -25,8 +25,8 @@ def has_bomb(hand):
     return any(len(window - cards) <= wild for window in _FLUSHES)
 
 
-def _patterns():
-    """All ordinary physical rank multisets, grouped by number of wilds consumed."""
+def ordinary_templates():
+    """Legal ordinary groups before H2 substitution, ignoring suit."""
     templates = [(r,) * n for r in RANKS for n in (1, 2)]
     for r in RANKS[:13]:
         templates.append((r,) * 3)
@@ -34,8 +34,13 @@ def _patterns():
     for length, copies in ((5, 1), (3, 2), (2, 3)):
         for start in range(len(WINDOW) + 1 - length):
             templates.append(WINDOW[start:start + length] * copies)
+    return templates
+
+
+def _patterns():
+    """All ordinary physical rank multisets, grouped by number of wilds consumed."""
     groups = [set() for _ in range(3)]
-    for template in templates:
+    for template in ordinary_templates():
         total = sum(_UNITS[r] for r in template)
         replaceable = [r for r in template if r not in ("BJ", "RJ")]
         for wild, group in enumerate(groups):

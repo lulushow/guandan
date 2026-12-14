@@ -22,7 +22,7 @@ from agent import Agent
 from review.debug1_branches import ReplayState
 from review.evaluate_head import deal
 from review.replay_export import recorded_action, signature
-from review.replay_mc import EXPORT, load_games, timings
+from review.replay_mc import EXPORT, complete_batch, load_games, timings
 from rules import SEATS, table_target, validate
 
 
@@ -138,7 +138,7 @@ class Instance:
         decision = act["decision"]
         mc = decision.get("monte_carlo", {})
         if mc.get("status") == "complete":
-            if (mc["samples"] != mc["requested"] or mc["width"] != len(mc["candidates"])
+            if (not complete_batch(mc) or mc["width"] != len(mc["candidates"])
                     or any(validate(req["hand"], c["action"], target) for c in mc["candidates"])):
                 raise RuntimeError(f"Incomplete search or illegal candidate at {tag}")
         if mc.get("applied") and mc["selected"] != action:

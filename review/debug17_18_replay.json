@@ -1,0 +1,284 @@
+{
+  "matches_sha256": "756fbc83aaaa9240d0c679fbe59b382231cb1768f42bf5cbe38c216f2280d7df",
+  "debug_id": "DBG-0f8d638392444f3a",
+  "games": [
+    {
+      "game": 17,
+      "game_id": "GAME-27a287401af24961",
+      "side": "SN",
+      "points": {
+        "myPoints": 1,
+        "opponentPoints": 0,
+        "myBestRank": 1,
+        "opponentBestRank": 2
+      },
+      "first": "N",
+      "first_step": 55,
+      "calls": 44,
+      "peak_ms": 658,
+      "fallbacks": 0
+    },
+    {
+      "game": 18,
+      "game_id": "GAME-eee5876e542f4838",
+      "side": "WE",
+      "points": {
+        "myPoints": 0,
+        "opponentPoints": 3,
+        "myBestRank": 3,
+        "opponentBestRank": 1
+      },
+      "first": "S",
+      "first_step": 45,
+      "calls": 43,
+      "peak_ms": 383,
+      "fallbacks": 0
+    }
+  ],
+  "first_difference": {
+    "seq": 4,
+    "west": [
+      {
+        "action": "play",
+        "cards": [
+          "H9",
+          "H10",
+          "DJ",
+          "CQ",
+          "DK"
+        ]
+      },
+      {
+        "action": "play",
+        "cards": [
+          "C8",
+          "S9",
+          "H10",
+          "DJ",
+          "CQ"
+        ]
+      }
+    ]
+  },
+  "game17": {
+    "seq": 83,
+    "finished": [
+      "N",
+      "E"
+    ],
+    "own": [
+      "HA",
+      "DA",
+      "D4",
+      "C4",
+      "S3",
+      "H3",
+      "H3",
+      "D3",
+      "C3"
+    ],
+    "public_events": 82,
+    "inferred_west": [
+      "H2",
+      "HA",
+      "CA",
+      "SK",
+      "S8",
+      "C8",
+      "S4",
+      "H4",
+      "D4",
+      "D3",
+      "C3"
+    ],
+    "actual": {
+      "action": "play",
+      "cards": [
+        "C3",
+        "D3",
+        "H3",
+        "H3",
+        "S3"
+      ]
+    },
+    "actual_remaining": [
+      "HA",
+      "DA",
+      "D4",
+      "C4"
+    ],
+    "winning_followup_leads": [],
+    "pass_gives_lead_to": "W",
+    "west_leads": 70,
+    "south_can_answer": 70,
+    "guaranteed_points_under_optimal_play": {
+      "bomb": 1,
+      "pass_and_defend": 2
+    }
+  },
+  "game18": {
+    "seq": 38,
+    "public_counts": {
+      "S": 6,
+      "E": 16,
+      "N": 27,
+      "W": 6
+    },
+    "actual": {
+      "action": "play",
+      "cards": [
+        "C7",
+        "C7",
+        "H7",
+        "D6",
+        "H6"
+      ]
+    },
+    "legal_nonpass": 67,
+    "types": {
+      "STRAIGHT_FLUSH": 1,
+      "BOMB": 2,
+      "TRIPLET_WITH_PAIR": 64
+    },
+    "flush": {
+      "action": "play",
+      "cards": [
+        "H5",
+        "H6",
+        "H7",
+        "H2",
+        "H9"
+      ],
+      "wildcard": {
+        "H2": "H8"
+      }
+    },
+    "nonpass_preserving_flush": 0,
+    "post_match_only": {
+      "south": [
+        "SQ",
+        "S3",
+        "H3",
+        "H3",
+        "D3",
+        "C3"
+      ],
+      "at_42_our_legal_counters": 0,
+      "immediate_flush_takes_lead": true,
+      "delayed_flush_beats_bomb_if_south_leads_it": true,
+      "head_outcome_of_alternatives": "unknown"
+    }
+  },
+  "game18_post_head": {
+    "seq": 54,
+    "actual": {
+      "action": "play",
+      "cards": [
+        "DK",
+        "SK"
+      ]
+    },
+    "north_sweep_strategy_against_ew_lines": 66,
+    "alternative": [
+      {
+        "action": "pass"
+      },
+      {
+        "action": "play",
+        "cards": [
+          "CK",
+          "HK"
+        ]
+      }
+    ],
+    "east_left": [
+      "C2",
+      "RJ"
+    ],
+    "north_replies_checked": [
+      {
+        "north_reply": {
+          "action": "pass"
+        },
+        "forced_singles": [
+          "BJ",
+          "S2",
+          "D9"
+        ],
+        "north_bombs": 1,
+        "east_leads": true
+      },
+      {
+        "north_reply": {
+          "action": "play",
+          "cards": [
+            "DQ",
+            "DQ",
+            "HQ",
+            "SQ"
+          ]
+        },
+        "forced_singles": [
+          "BJ",
+          "S2",
+          "D9"
+        ],
+        "north_bombs": 0,
+        "east_leads": false
+      },
+      {
+        "north_reply": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "DA"
+          ]
+        },
+        "forced_singles": [
+          "BJ",
+          "S2",
+          "SA",
+          "D9"
+        ],
+        "north_bombs": 1,
+        "east_leads": false
+      },
+      {
+        "north_reply": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "SA"
+          ]
+        },
+        "forced_singles": [
+          "BJ",
+          "S2",
+          "DA",
+          "D9"
+        ],
+        "north_bombs": 1,
+        "east_leads": false
+      },
+      {
+        "north_reply": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "SA"
+          ]
+        },
+        "forced_singles": [
+          "BJ",
+          "S2",
+          "CA",
+          "D9"
+        ],
+        "north_bombs": 1,
+        "east_leads": false
+      }
+    ],
+    "west_continues_passing": true,
+    "east_can_guarantee_second_in_recorded_position": true
+  }
+}

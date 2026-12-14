@@ -1,0 +1,7680 @@
+{
+  "hashes": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "7a452b52062809a3bdee924f6d8ea285bba934aeea2723684e0a66ce2123a0cd",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "b27c1e9cbfe379b1b345c6ec348316832a3358e6d7296de7ba6660394976889c",
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "a2716b77eb6877cac355ad15c7c3adbf983cecda4a92fd85fee6cc088d0fbdb6",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "ce4d78de13fc6205078a3e1b0f01a791c3a2a00bfa6931b8c128eda7188565ce",
+    "handoff.py": "b7d7445a18d966941651120b710e795f0b81dabb20592d8db5e279e4feb37e72",
+    "hand_plan.py": "b5383687041702008ae603738621b4afb885c2ac679b3e78ceab5f76e42218d4",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "mc_rollout.py": "2c9f9e5872e2119a97868b8356c089c3cfe87353d1287f379a938bb5d1099d0d",
+    "mc_search.py": "9ae8aaf566be992f895dcff81219385a10974bb1f53a9013516ba0db2509381e",
+    "mc_team.py": "feabbb2c9c6180c849116aac059a94a9ed7e01a330a02abcc3cd4327e6295679",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_guard.py": "2584d70ec864a11da37556983174e5651686cde4c1a3be8a543db47ad5138ee4",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "reserve_plan.py": "af65a2b3c1e68fbf22b77ef126d3fd3260e4e3ae0953a730d607af06a5dea2d5",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "cab6552ae620131ce72761d63baa2912ce2cce873da3bcbb4a5bc4f762f6ba36",
+    "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "review/versions_duel.py": "80e3a03dc0482963eaf85ea16e5153bd272bec0af38dec0f417b67541d6441b0",
+    "review/p0_compare.py": "d37a4d62ccddd64d81d661f58dfb63070e955992631ba740d434d59ad9a9806d",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/phase2_compare.py": "19dca1eaddcc66afd42bbfc08f0870e96e4e31909bbbeddb14eb111bbbe1bec5",
+    "review/reserve_replay.py": "d74738ed5b8f06b8d128ded48201dc29a7d0a31dfd0ee057d27da82212e904ce",
+    "review/reserve_audit.json": "800aa75574b1e0d467c794bd725d47d22b7f602cdc41c4607e024d72ab4e8742"
+  },
+  "cases": 66,
+  "changed": 36,
+  "reasons": {
+    "keep_shape": 30,
+    "high_cost": 11,
+    "slow_exit": 18,
+    "lost_cover": 2,
+    "break_chain": 3,
+    "yield_lead": 1,
+    "keep_counter": 1
+  },
+  "rows": [
+    {
+      "seed": 9514000,
+      "step": 6,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "HJ",
+          "DQ",
+          "SK",
+          "HA"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "DJ",
+          "DQ",
+          "SK",
+          "HA"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "DJ",
+          "DQ",
+          "SK",
+          "HA"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "HJ",
+            "DQ",
+            "SK",
+            "HA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "DJ",
+            "DQ",
+            "SK",
+            "HA"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          4,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.013499,
+        "original_q": -0.510147,
+        "pass_q": -0.8098346590995789,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "DJ",
+              "DQ",
+              "DK",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "DA"
+            }
+          },
+          "q": -1.34983,
+          "q_gap": 0.839683,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 8,
+            "singles": 4,
+            "run_cards": 11,
+            "cover": false
+          },
+          "selected": {
+            "turns": 11,
+            "singles": 7,
+            "run_cards": 11,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 8,
+            "singles": 4,
+            "run_cards": 11,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514001,
+      "step": 16,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "C9",
+          "D10",
+          "HJ",
+          "HQ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "C9",
+          "C10",
+          "HJ",
+          "HQ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "C9",
+          "C10",
+          "HJ",
+          "HQ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H8",
+            "C9",
+            "D10",
+            "HJ",
+            "HQ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H8",
+            "C9",
+            "C10",
+            "HJ",
+            "HQ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          13,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.011577,
+        "original_q": 1.829533,
+        "pass_q": 1.2699891328811646,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "H2",
+              "DQ",
+              "DK",
+              "DA"
+            ],
+            "wildcard": {
+              "H2": "DJ"
+            }
+          },
+          "q": 0.721456,
+          "q_gap": 1.108076,
+          "left": 12,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": -1.1080761551856995
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 4,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "selected": {
+            "turns": 4,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514006,
+      "step": 2,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S6",
+          "D7",
+          "H8",
+          "S9",
+          "C10"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D7",
+          "H8",
+          "S9",
+          "C10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D7",
+          "H8",
+          "S9",
+          "C10"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S6",
+            "D7",
+            "H8",
+            "S9",
+            "C10"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D7",
+            "H8",
+            "S9",
+            "C10"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          1
+        ],
+        "after": [
+          3,
+          5,
+          11,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.01172,
+        "original_q": 0.647329,
+        "pass_q": -0.10944121330976486,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "CJ",
+              "CQ",
+              "H2",
+              "CA"
+            ],
+            "wildcard": {
+              "H2": "CK"
+            }
+          },
+          "q": -0.902889,
+          "q_gap": 1.550219,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 15,
+            "cover": false
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 6,
+            "run_cards": 10,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 15,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514012,
+      "step": 7,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "D8",
+          "H9",
+          "C10",
+          "CJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "D8",
+          "H9",
+          "S10",
+          "CJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "D8",
+          "H9",
+          "S10",
+          "CJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "D8",
+            "H9",
+            "C10",
+            "CJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "D8",
+            "H9",
+            "S10",
+            "CJ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          13,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.020533,
+        "original_q": 0.719485,
+        "pass_q": 0.6474363207817078,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "CJ",
+              "H2",
+              "CK",
+              "CA"
+            ],
+            "wildcard": {
+              "H2": "CQ"
+            }
+          },
+          "q": -0.184204,
+          "q_gap": 0.903689,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": false
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 7,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514025,
+      "step": 13,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S8"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          11,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          9,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.009707,
+        "original_q": -1.270982,
+        "pass_q": -1.3278343677520752,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "H8",
+              "H9",
+              "H10",
+              "HJ"
+            ]
+          },
+          "q": -1.704446,
+          "q_gap": 0.433464,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 17,
+            "cover": true
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 16,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 17,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514030,
+      "step": 42,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "DA",
+          "HA"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "HA"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "HA"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "HA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "HA"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          4,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.008497,
+        "original_q": 0.915557,
+        "pass_q": 0.6867275834083557,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ]
+          },
+          "q": -0.210507,
+          "q_gap": 1.126065,
+          "left": 18,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 10,
+            "cover": false
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 10,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514037,
+      "step": 1,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H7",
+          "S7",
+          "S7",
+          "HQ",
+          "SQ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "H10",
+          "HQ",
+          "SQ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H7",
+          "S7",
+          "S7",
+          "HQ",
+          "SQ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "S7",
+            "S7",
+            "HQ",
+            "SQ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "S7",
+            "S7",
+            "HQ",
+            "SQ"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          9,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          9,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 1.976506,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S5",
+              "S6",
+              "S7",
+              "H2",
+              "S9"
+            ],
+            "wildcard": {
+              "H2": "S8"
+            }
+          },
+          "q": 0.046007,
+          "q_gap": 1.930499,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "C10",
+                "H10",
+                "HQ",
+                "SQ"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514050,
+      "step": 9,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D4"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D4"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D4"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          6,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          12,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 1.068068,
+        "pass_q": 0.3602485954761505,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D2",
+              "D3",
+              "D4",
+              "D5",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "D6"
+            }
+          },
+          "q": -0.422758,
+          "q_gap": 1.490826,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "S9"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514060,
+      "step": 1,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "H4",
+          "S5",
+          "S6",
+          "H7"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H4",
+          "S5",
+          "C6",
+          "H7",
+          "D8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "H4",
+          "S5",
+          "S6",
+          "H7"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "H4",
+            "S5",
+            "S6",
+            "H7"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "H4",
+            "S5",
+            "S6",
+            "H7"
+          ]
+        },
+        "changed": false,
+        "before": [
+          3,
+          5,
+          3,
+          0
+        ],
+        "after": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.872496,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H3",
+              "H3",
+              "S3",
+              "S3"
+            ]
+          },
+          "q": -1.606184,
+          "q_gap": 0.733689,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 6
+          },
+          "checked": 6,
+          "base": {
+            "turns": 7,
+            "singles": 1,
+            "run_cards": 11,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "H4",
+                "S5",
+                "C6",
+                "C7",
+                "D8"
+              ]
+            },
+            "route": {
+              "turns": 7,
+              "singles": 2,
+              "run_cards": 6,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514066,
+      "step": 20,
+      "category": "same_main",
+      "original": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "SK",
+          "SK",
+          "H8",
+          "S8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "SK",
+          "SK",
+          "D3",
+          "S3"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "SK",
+          "SK",
+          "C8",
+          "S8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "SK",
+            "SK",
+            "H8",
+            "S8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "SK",
+            "SK",
+            "C8",
+            "S8"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          12,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          10,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.025486,
+        "original_q": -1.172081,
+        "pass_q": -1.3514008522033691,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H9",
+              "H10",
+              "H2",
+              "HQ"
+            ],
+            "wildcard": {
+              "H2": "HJ"
+            }
+          },
+          "q": -1.71394,
+          "q_gap": 0.541859,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 2
+          },
+          "checked": 3,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 16,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "SK",
+                "SK",
+                "D3",
+                "D3"
+              ]
+            },
+            "route": {
+              "turns": 8,
+              "singles": 3,
+              "run_cards": 15,
+              "cover": false
+            }
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 4,
+            "run_cards": 10,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 16,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514073,
+      "step": 34,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "C5",
+          "S6",
+          "C7",
+          "S8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "C5",
+          "S6",
+          "C7",
+          "D8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "C5",
+          "S6",
+          "C7",
+          "S8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "C5",
+            "S6",
+            "C7",
+            "S8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "C5",
+            "S6",
+            "C7",
+            "S8"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          4
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reason": "lost_cover",
+        "q_gap": null,
+        "original_q": -1.911694,
+        "pass_q": -1.9548676013946533,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "SJ"
+            ]
+          },
+          "q": -1.925034,
+          "q_gap": 0.01334,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": -0.013339877128601074
+        },
+        "plan": {
+          "rejected": {
+            "lost_cover": 4
+          },
+          "checked": 4,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 6,
+            "cover": true
+          },
+          "veto": {
+            "reason": "lost_cover",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C4",
+                "C5",
+                "S6",
+                "C7",
+                "D8"
+              ]
+            },
+            "route": {
+              "turns": 9,
+              "singles": 3,
+              "run_cards": 11,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514080,
+      "step": 2,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "C7",
+          "S8",
+          "D9",
+          "H10"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "C7",
+          "S8",
+          "D9",
+          "D10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "C7",
+          "S8",
+          "D9",
+          "D10"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "C7",
+            "S8",
+            "D9",
+            "H10"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "C7",
+            "S8",
+            "D9",
+            "D10"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          11,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.065703,
+        "original_q": -1.073177,
+        "pass_q": -1.1562795639038086,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H10",
+              "HJ",
+              "HQ",
+              "H2",
+              "HA"
+            ],
+            "wildcard": {
+              "H2": "HK"
+            }
+          },
+          "q": -1.801785,
+          "q_gap": 0.728608,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 6,
+            "cover": false
+          },
+          "selected": {
+            "turns": 9,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 6,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514088,
+      "step": 11,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "S7",
+          "C8",
+          "S9",
+          "H10"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "S7",
+          "C8",
+          "S9",
+          "S10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "S7",
+          "C8",
+          "S9",
+          "S10"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S7",
+            "C8",
+            "S9",
+            "H10"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S7",
+            "C8",
+            "S9",
+            "S10"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          13,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.064078,
+        "original_q": 1.367572,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H10",
+              "HJ",
+              "HQ",
+              "HK",
+              "HA"
+            ]
+          },
+          "q": -0.152493,
+          "q_gap": 1.520065,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 4,
+            "run_cards": 11,
+            "cover": false
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 4,
+            "run_cards": 11,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514096,
+      "step": 17,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S8",
+          "D9",
+          "D10",
+          "DJ",
+          "HQ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "D9",
+          "D10",
+          "DJ",
+          "HQ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "D9",
+          "D10",
+          "DJ",
+          "HQ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S8",
+            "D9",
+            "D10",
+            "DJ",
+            "HQ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H8",
+            "D9",
+            "D10",
+            "DJ",
+            "HQ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          8,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          7,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.041025,
+        "original_q": 1.072991,
+        "pass_q": 0.3241303563117981,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "S8"
+            ]
+          },
+          "q": -0.550211,
+          "q_gap": 1.623201,
+          "left": 20,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 6,
+            "cover": false
+          },
+          "selected": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514109,
+      "step": 18,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H5"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C5"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C5"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H5"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C5"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          9,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          4,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.025845,
+        "original_q": -2.101459,
+        "pass_q": -2.1814873218536377,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H6",
+              "H7",
+              "H8",
+              "H9"
+            ]
+          },
+          "q": -2.36719,
+          "q_gap": 0.265732,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 7,
+            "singles": 1,
+            "run_cards": 10,
+            "cover": true
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 1,
+            "run_cards": 10,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514126,
+      "step": 15,
+      "category": "lower",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S6",
+          "S7",
+          "D8",
+          "S9",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C10"
+        }
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "S6",
+          "S7",
+          "D8",
+          "S9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "S6",
+          "S7",
+          "D8",
+          "S9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S6",
+            "S7",
+            "D8",
+            "S9",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C10"
+          }
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "S6",
+            "S7",
+            "D8",
+            "S9"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          9,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          5,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.006477,
+        "original_q": 1.794608,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S5",
+              "S6",
+              "S7",
+              "H2",
+              "S9"
+            ],
+            "wildcard": {
+              "H2": "S8"
+            }
+          },
+          "q": -0.025074,
+          "q_gap": 1.819682,
+          "left": 12,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 3,
+            "singles": 1,
+            "run_cards": 11,
+            "cover": false
+          },
+          "selected": {
+            "turns": 3,
+            "singles": 1,
+            "run_cards": 11,
+            "cover": false
+          },
+          "kind": "rank",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514127,
+      "step": 8,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D3"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D3"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D3"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D3"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": -2.077558,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ]
+          },
+          "q": -2.153737,
+          "q_gap": 0.076179,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": -0.07617855072021484
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514128,
+      "step": 4,
+      "category": "same_main",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S6",
+          "C7",
+          "C8",
+          "H2",
+          "H10"
+        ],
+        "wildcard": {
+          "H2": "C9"
+        }
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S6",
+          "C7",
+          "H8",
+          "D9",
+          "H10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S6",
+          "C7",
+          "H8",
+          "D9",
+          "H10"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S6",
+            "C7",
+            "C8",
+            "H2",
+            "H10"
+          ],
+          "wildcard": {
+            "H2": "C9"
+          }
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S6",
+            "C7",
+            "H8",
+            "D9",
+            "H10"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          9,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.031989,
+        "original_q": -1.181938,
+        "pass_q": -1.1820577383041382,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H2",
+              "SJ",
+              "SQ",
+              "SK",
+              "SA"
+            ],
+            "wildcard": {
+              "H2": "S10"
+            }
+          },
+          "q": -1.503595,
+          "q_gap": 0.321657,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": -0.32165658473968506
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 6,
+            "cover": false
+          },
+          "selected": {
+            "turns": 11,
+            "singles": 6,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "rank",
+          "flexible": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 6,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514133,
+      "step": 21,
+      "category": "same_main",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "D7",
+          "H7",
+          "D5",
+          "S5"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "D7",
+          "H7",
+          "D9",
+          "D9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "D7",
+          "H7",
+          "D5",
+          "S5"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "D7",
+            "H7",
+            "D5",
+            "S5"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "D7",
+            "H7",
+            "D5",
+            "S5"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.798128,
+        "pass_q": 0.11704622954130173,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ]
+          },
+          "q": -1.393542,
+          "q_gap": 2.191671,
+          "left": 20,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 0,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "D7",
+                "D7",
+                "H7",
+                "D9",
+                "D9"
+              ]
+            },
+            "route": {
+              "turns": 7,
+              "singles": 3,
+              "run_cards": 10,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514140,
+      "step": 8,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "C4",
+          "H2",
+          "D6",
+          "D7"
+        ],
+        "wildcard": {
+          "H2": "C5"
+        }
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "D6",
+          "D7",
+          "H8",
+          "C9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "C4",
+          "H2",
+          "D6",
+          "D7"
+        ],
+        "wildcard": {
+          "H2": "C5"
+        }
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "C4",
+            "H2",
+            "D6",
+            "D7"
+          ],
+          "wildcard": {
+            "H2": "C5"
+          }
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "C4",
+            "H2",
+            "D6",
+            "D7"
+          ],
+          "wildcard": {
+            "H2": "C5"
+          }
+        },
+        "changed": false,
+        "before": [
+          5,
+          6,
+          14,
+          0
+        ],
+        "after": [
+          3,
+          5,
+          14,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.592022,
+        "pass_q": -0.8346424698829651,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "HA",
+              "SA",
+              "SA",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "CA"
+            }
+          },
+          "q": -2.259279,
+          "q_gap": 1.667257,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "H5",
+                "D6",
+                "D7",
+                "H8",
+                "C9"
+              ]
+            },
+            "route": {
+              "turns": 8,
+              "singles": 4,
+              "run_cards": 0,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514153,
+      "step": 37,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "S5"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "H5"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "S5"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H5",
+            "S5"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H5",
+            "S5"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          8,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          7,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.089086,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "S8"
+            }
+          },
+          "q": -1.727065,
+          "q_gap": 1.637979,
+          "left": 12,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 3,
+            "singles": 0,
+            "run_cards": 5,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "H5"
+              ]
+            },
+            "route": {
+              "turns": 5,
+              "singles": 1,
+              "run_cards": 5,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514160,
+      "step": 2,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "D8",
+          "H8",
+          "D3",
+          "H3"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "H8",
+          "S8",
+          "D3",
+          "H3"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "H8",
+          "S8",
+          "D3",
+          "H3"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8",
+            "H8",
+            "D3",
+            "H3"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D8",
+            "H8",
+            "S8",
+            "D3",
+            "H3"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          8,
+          1
+        ],
+        "after": [
+          3,
+          5,
+          6,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.001996,
+        "original_q": -0.195348,
+        "pass_q": -0.21334201097488403,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "C5",
+              "C6",
+              "C7",
+              "C8"
+            ]
+          },
+          "q": -0.843499,
+          "q_gap": 0.64815,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 8,
+            "singles": 4,
+            "run_cards": 10,
+            "cover": false
+          },
+          "selected": {
+            "turns": 9,
+            "singles": 5,
+            "run_cards": 10,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 8,
+            "singles": 4,
+            "run_cards": 10,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514163,
+      "step": 13,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H10",
+          "SJ",
+          "DQ",
+          "SK",
+          "CA"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H10",
+          "SJ",
+          "DQ",
+          "SK",
+          "HA"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H10",
+          "SJ",
+          "DQ",
+          "SK",
+          "HA"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H10",
+            "SJ",
+            "DQ",
+            "SK",
+            "CA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H10",
+            "SJ",
+            "DQ",
+            "SK",
+            "HA"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          5,
+          1
+        ],
+        "after": [
+          3,
+          5,
+          3,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.002652,
+        "original_q": 0.773379,
+        "pass_q": -0.2586140036582947,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ]
+          },
+          "q": -1.238064,
+          "q_gap": 2.011443,
+          "left": 16,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 3,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 6,
+            "cover": false
+          },
+          "selected": {
+            "turns": 5,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 6,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514170,
+      "step": 4,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "S6",
+          "C7",
+          "D7",
+          "S8",
+          "S8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "S6",
+          "C7",
+          "D7",
+          "S8",
+          "S8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "S6",
+          "C7",
+          "D7",
+          "S8",
+          "S8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "S6",
+            "C7",
+            "D7",
+            "S8",
+            "S8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "S6",
+            "C7",
+            "D7",
+            "S8",
+            "S8"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          7,
+          1
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.000211,
+        "original_q": -1.819341,
+        "pass_q": -2.117851495742798,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7"
+            ]
+          },
+          "q": -1.949666,
+          "q_gap": 0.130325,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 10,
+            "cover": true
+          },
+          "selected": {
+            "turns": 8,
+            "singles": 4,
+            "run_cards": 10,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 10,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514172,
+      "step": 5,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "CJ",
+          "SQ",
+          "SK",
+          "DA"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "SJ",
+          "SQ",
+          "SK",
+          "DA"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "SJ",
+          "SQ",
+          "SK",
+          "DA"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "CJ",
+            "SQ",
+            "SK",
+            "DA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D10",
+            "SJ",
+            "SQ",
+            "SK",
+            "DA"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          11,
+          1
+        ],
+        "after": [
+          3,
+          5,
+          7,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.007476,
+        "original_q": -0.535979,
+        "pass_q": -0.7463085651397705,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C8",
+              "C9",
+              "H2",
+              "CJ"
+            ],
+            "wildcard": {
+              "H2": "C10"
+            }
+          },
+          "q": -0.754801,
+          "q_gap": 0.218822,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 7,
+            "singles": 4,
+            "run_cards": 6,
+            "cover": false
+          },
+          "selected": {
+            "turns": 8,
+            "singles": 5,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 7,
+            "singles": 4,
+            "run_cards": 6,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514177,
+      "step": 2,
+      "category": "same_main",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "H10",
+          "D3",
+          "D3"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "H10",
+          "D8",
+          "H8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "H10",
+          "D3",
+          "D3"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "C10",
+            "H10",
+            "D3",
+            "D3"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "C10",
+            "H10",
+            "D3",
+            "D3"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          6,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          15,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.6048,
+        "pass_q": -0.7465826869010925,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D2",
+              "D3",
+              "D4",
+              "D5",
+              "D6"
+            ]
+          },
+          "q": -1.283955,
+          "q_gap": 0.679156,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 9,
+            "singles": 5,
+            "run_cards": 5,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "C10",
+                "H10",
+                "D8",
+                "H8"
+              ]
+            },
+            "route": {
+              "turns": 10,
+              "singles": 6,
+              "run_cards": 5,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514179,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "S9",
+          "C10",
+          "H10",
+          "HJ",
+          "SJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9",
+          "C10",
+          "H10",
+          "HJ",
+          "SJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "S9",
+          "C10",
+          "H10",
+          "HJ",
+          "SJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C9",
+            "S9",
+            "C10",
+            "H10",
+            "HJ",
+            "SJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C9",
+            "S9",
+            "C10",
+            "H10",
+            "HJ",
+            "SJ"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "reason": "break_chain",
+        "q_gap": null,
+        "original_q": -0.458658,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "SJ"
+            ]
+          },
+          "q": -1.025685,
+          "q_gap": 0.567028,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "break_chain": 1,
+            "slow_exit": 1
+          },
+          "checked": 2,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 15,
+            "cover": false
+          },
+          "veto": {
+            "reason": "break_chain",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C9",
+                "D9",
+                "C10",
+                "H10",
+                "HJ",
+                "SJ"
+              ]
+            },
+            "route": {
+              "turns": 5,
+              "singles": 1,
+              "run_cards": 11,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514182,
+      "step": 7,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H7",
+          "S7",
+          "S7",
+          "C4",
+          "D4"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H7",
+          "S7",
+          "S7",
+          "C4",
+          "H4"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H7",
+          "S7",
+          "S7",
+          "C4",
+          "H4"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "S7",
+            "S7",
+            "C4",
+            "D4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "S7",
+            "S7",
+            "C4",
+            "H4"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.048297,
+        "original_q": 0.535801,
+        "pass_q": -0.2922096848487854,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ]
+          },
+          "q": -0.42121,
+          "q_gap": 0.957011,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 16,
+            "cover": true
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 7,
+            "run_cards": 10,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 16,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514191,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "S3",
+          "D4",
+          "H4",
+          "H5",
+          "S5"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "S3",
+          "H4",
+          "H4",
+          "H5",
+          "S5"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "S3",
+          "D4",
+          "H4",
+          "H5",
+          "S5"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "S3",
+            "D4",
+            "H4",
+            "H5",
+            "S5"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "S3",
+            "D4",
+            "H4",
+            "H5",
+            "S5"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          8,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          10,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.948544,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D4",
+              "D5",
+              "D6",
+              "H2",
+              "D8"
+            ],
+            "wildcard": {
+              "H2": "D7"
+            }
+          },
+          "q": -0.29312,
+          "q_gap": 1.241664,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 15,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "H3",
+                "S3",
+                "H4",
+                "H4",
+                "H5",
+                "S5"
+              ]
+            },
+            "route": {
+              "turns": 8,
+              "singles": 4,
+              "run_cards": 10,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514195,
+      "step": 11,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "D10",
+          "H6",
+          "S6"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "HK",
+          "SK",
+          "H6",
+          "S6"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "D10",
+          "H6",
+          "S6"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "C10",
+            "D10",
+            "H6",
+            "S6"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "C10",
+            "D10",
+            "H6",
+            "S6"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          12,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          13,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 1.225444,
+        "pass_q": 0.8204943537712097,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "D9",
+              "D10",
+              "DJ",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "DQ"
+            }
+          },
+          "q": 0.219555,
+          "q_gap": 1.005888,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "HK",
+                "SK",
+                "H6",
+                "S6"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514198,
+      "step": 8,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S6"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H7"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S6"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S6"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S6"
+          ]
+        },
+        "changed": false,
+        "before": [
+          3,
+          5,
+          6,
+          0
+        ],
+        "after": [
+          2,
+          4,
+          14,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 1.928249,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C6",
+              "H6",
+              "H6",
+              "S6",
+              "S6"
+            ]
+          },
+          "q": 1.78597,
+          "q_gap": 0.142278,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": -0.14227819442749023
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 3,
+            "high_cost": 1
+          },
+          "checked": 4,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 0,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C7"
+              ]
+            },
+            "route": {
+              "turns": 8,
+              "singles": 2,
+              "run_cards": 0,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514212,
+      "step": 2,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D6",
+          "D6",
+          "CJ",
+          "DJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "C6",
+          "D6",
+          "CJ",
+          "DJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "C6",
+          "D6",
+          "CJ",
+          "DJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "D6",
+            "CJ",
+            "DJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "C6",
+            "D6",
+            "CJ",
+            "DJ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          9,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          3,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.019654,
+        "original_q": 1.363035,
+        "pass_q": 1.1899064779281616,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D5",
+              "D6",
+              "D7",
+              "D8",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "D9"
+            }
+          },
+          "q": 1.112751,
+          "q_gap": 0.250285,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 11,
+            "cover": true
+          },
+          "selected": {
+            "turns": 9,
+            "singles": 4,
+            "run_cards": 5,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 11,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514218,
+      "step": 7,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S3"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S3"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S3"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S3"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          7,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          14,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 0.888141,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S3",
+              "S4",
+              "H2",
+              "S6",
+              "S7"
+            ],
+            "wildcard": {
+              "H2": "S5"
+            }
+          },
+          "q": -0.45905,
+          "q_gap": 1.347191,
+          "left": 18,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514231,
+      "step": 1,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "S3",
+          "C4",
+          "D4",
+          "D5",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C5"
+        }
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "HQ",
+          "SQ",
+          "CK",
+          "SK"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "S3",
+          "C4",
+          "D4",
+          "D5",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C5"
+        }
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "S3",
+            "C4",
+            "D4",
+            "D5",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C5"
+          }
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "S3",
+            "C4",
+            "D4",
+            "D5",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C5"
+          }
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          9,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 0.975911,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "D2",
+              "H2",
+              "D4",
+              "D5"
+            ],
+            "wildcard": {
+              "H2": "D3"
+            }
+          },
+          "q": 0.01242,
+          "q_gap": 0.963491,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "DJ",
+                "HQ",
+                "SQ",
+                "CK",
+                "SK"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514244,
+      "step": 23,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "S5",
+          "H6",
+          "C7",
+          "C8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "S5",
+          "H6",
+          "C7",
+          "D8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "S5",
+          "H6",
+          "C7",
+          "C8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "S5",
+            "H6",
+            "C7",
+            "C8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "S5",
+            "H6",
+            "C7",
+            "C8"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          12,
+          1
+        ],
+        "after": [
+          3,
+          5,
+          10,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.268085,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C9",
+              "C10",
+              "H2",
+              "CQ"
+            ],
+            "wildcard": {
+              "H2": "CJ"
+            }
+          },
+          "q": -1.37457,
+          "q_gap": 1.642655,
+          "left": 20,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 2
+          },
+          "checked": 2,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 0,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C4",
+                "C5",
+                "H6",
+                "C7",
+                "D8"
+              ]
+            },
+            "route": {
+              "turns": 6,
+              "singles": 1,
+              "run_cards": 5,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514246,
+      "step": 2,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H6"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S6"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S6"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H6"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S6"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          8,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          13,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.053493,
+        "original_q": 0.017928,
+        "pass_q": -0.3917123079299927,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H4",
+              "H5",
+              "H6",
+              "H2",
+              "H8"
+            ],
+            "wildcard": {
+              "H2": "H7"
+            }
+          },
+          "q": -0.640225,
+          "q_gap": 0.658153,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 11,
+            "cover": true
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 3,
+            "run_cards": 5,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 11,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514249,
+      "step": 16,
+      "category": "lower",
+      "original": {
+        "action": "play",
+        "cards": [
+          "HK"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CQ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "HK"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "HK"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "HK"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          14,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          11,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.788533,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H10",
+              "HJ",
+              "H2",
+              "HK",
+              "HA"
+            ],
+            "wildcard": {
+              "H2": "HQ"
+            }
+          },
+          "q": -1.345745,
+          "q_gap": 2.134277,
+          "left": 11,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 3,
+            "singles": 0,
+            "run_cards": 0,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "CQ"
+              ]
+            },
+            "route": {
+              "turns": 5,
+              "singles": 2,
+              "run_cards": 11,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514259,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S5",
+          "D6",
+          "H7",
+          "D8",
+          "S9"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S5",
+          "D6",
+          "C7",
+          "D8",
+          "S9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S5",
+          "D6",
+          "H7",
+          "D8",
+          "S9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S5",
+            "D6",
+            "H7",
+            "D8",
+            "S9"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S5",
+            "D6",
+            "H7",
+            "D8",
+            "S9"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          4,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.12801,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "H8",
+              "H9",
+              "H10",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "HJ"
+            }
+          },
+          "q": -0.805339,
+          "q_gap": 0.677329,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 12,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "S5",
+                "D6",
+                "C7",
+                "D8",
+                "S9"
+              ]
+            },
+            "route": {
+              "turns": 9,
+              "singles": 5,
+              "run_cards": 10,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514263,
+      "step": 6,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D5"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C5"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D5"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D5"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D5"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -1.892147,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ]
+          },
+          "q": -2.083935,
+          "q_gap": 0.191788,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 17,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5"
+              ]
+            },
+            "route": {
+              "turns": 7,
+              "singles": 3,
+              "run_cards": 11,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514268,
+      "step": 20,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "D6",
+          "H6",
+          "D8",
+          "D8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "D10",
+          "D10",
+          "D8",
+          "D8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "D6",
+          "H6",
+          "D8",
+          "D8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "D6",
+            "H6",
+            "D8",
+            "D8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "D6",
+            "H6",
+            "D8",
+            "D8"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          12,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          15,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 0.505054,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "H2",
+              "D10",
+              "DJ",
+              "DQ"
+            ],
+            "wildcard": {
+              "H2": "D9"
+            }
+          },
+          "q": -1.563272,
+          "q_gap": 2.068326,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "D10",
+                "D10",
+                "D8",
+                "D8"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514286,
+      "step": 27,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H4"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "HQ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H4"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "changed": false,
+        "before": [
+          5,
+          6,
+          4,
+          0
+        ],
+        "after": [
+          3,
+          5,
+          14,
+          0
+        ],
+        "reason": "break_chain",
+        "q_gap": null,
+        "original_q": 2.707238,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4",
+              "H4",
+              "H4",
+              "S4",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "C4"
+            }
+          },
+          "q": 1.867329,
+          "q_gap": 0.83991,
+          "left": 16,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "break_chain": 1,
+            "high_cost": 1
+          },
+          "checked": 2,
+          "base": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": true
+          },
+          "veto": {
+            "reason": "break_chain",
+            "action": {
+              "action": "play",
+              "cards": [
+                "S3"
+              ]
+            },
+            "route": {
+              "turns": 6,
+              "singles": 2,
+              "run_cards": 0,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514298,
+      "step": 24,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D2",
+          "S2"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C2",
+          "D2"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C2",
+          "D2"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D2",
+            "S2"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C2",
+            "D2"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          6,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          7,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.007759,
+        "original_q": 1.406061,
+        "pass_q": 1.2053711414337158,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S2",
+              "S3",
+              "S4",
+              "H2",
+              "S6"
+            ],
+            "wildcard": {
+              "H2": "S5"
+            }
+          },
+          "q": 0.064917,
+          "q_gap": 1.341144,
+          "left": 20,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 15,
+            "cover": false
+          },
+          "selected": {
+            "turns": 9,
+            "singles": 4,
+            "run_cards": 10,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 15,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514307,
+      "step": 10,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "SA"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CA"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "CA"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "SA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          10,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.011544,
+        "original_q": -0.773608,
+        "pass_q": -0.7786266803741455,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S10",
+              "SJ",
+              "SQ",
+              "SK",
+              "SA"
+            ]
+          },
+          "q": -1.763943,
+          "q_gap": 0.990335,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 16,
+            "cover": false
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 21,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 16,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514317,
+      "step": 5,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D9"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D9"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D9"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          2
+        ],
+        "after": [
+          2,
+          4,
+          7,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": -0.154379,
+        "pass_q": -0.3999086022377014,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D7",
+              "D8",
+              "D9",
+              "D10",
+              "DJ"
+            ]
+          },
+          "q": -0.881877,
+          "q_gap": 0.727498,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514324,
+      "step": 14,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D6",
+          "H6",
+          "D8",
+          "D8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "H6",
+          "S6",
+          "D8",
+          "D8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "H6",
+          "S6",
+          "D8",
+          "D8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "D8",
+            "D8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D6",
+            "H6",
+            "S6",
+            "D8",
+            "D8"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          8,
+          1
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.01159,
+        "original_q": -1.576569,
+        "pass_q": -1.6309535503387451,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "C5",
+              "C6",
+              "C7",
+              "C8"
+            ]
+          },
+          "q": -2.015584,
+          "q_gap": 0.439015,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": false
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 6,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514335,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S5",
+          "D6",
+          "H7",
+          "D8",
+          "H9"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S5",
+          "D6",
+          "H7",
+          "D8",
+          "C9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S5",
+          "D6",
+          "H7",
+          "D8",
+          "H9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S5",
+            "D6",
+            "H7",
+            "D8",
+            "H9"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S5",
+            "D6",
+            "H7",
+            "D8",
+            "H9"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          13,
+          3
+        ],
+        "after": [
+          3,
+          5,
+          14,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.852964,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "H10",
+              "HJ",
+              "HQ",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "HK"
+            }
+          },
+          "q": -0.56908,
+          "q_gap": 1.422044,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 2
+          },
+          "checked": 2,
+          "base": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 5,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "S5",
+                "D6",
+                "D7",
+                "D8",
+                "C9"
+              ]
+            },
+            "route": {
+              "turns": 9,
+              "singles": 3,
+              "run_cards": 5,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514343,
+      "step": 8,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "HJ",
+          "SJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "HJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "HJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "HJ",
+            "SJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CJ",
+            "HJ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          8,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.009606,
+        "original_q": -0.57157,
+        "pass_q": -0.7454498410224915,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S10",
+              "SJ",
+              "SQ",
+              "SK",
+              "SA"
+            ]
+          },
+          "q": -1.02944,
+          "q_gap": 0.45787,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 15,
+            "cover": true
+          },
+          "selected": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 15,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514354,
+      "step": 2,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "C6",
+          "C7",
+          "D8",
+          "C9"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "C6",
+          "D7",
+          "D8",
+          "H9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "C6",
+          "C7",
+          "D8",
+          "C9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H5",
+            "C6",
+            "C7",
+            "D8",
+            "C9"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H5",
+            "C6",
+            "C7",
+            "D8",
+            "C9"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          10,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          12,
+          0
+        ],
+        "reason": "lost_cover",
+        "q_gap": null,
+        "original_q": -1.457878,
+        "pass_q": -1.5221984386444092,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C6",
+              "C7",
+              "H2",
+              "C9",
+              "C10"
+            ],
+            "wildcard": {
+              "H2": "C8"
+            }
+          },
+          "q": -2.064203,
+          "q_gap": 0.606324,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "lost_cover": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 0,
+            "run_cards": 15,
+            "cover": true
+          },
+          "veto": {
+            "reason": "lost_cover",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "C6",
+                "D7",
+                "D8",
+                "H9"
+              ]
+            },
+            "route": {
+              "turns": 8,
+              "singles": 4,
+              "run_cards": 16,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514359,
+      "step": 35,
+      "category": "same_main",
+      "original": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "HK",
+          "C4",
+          "D4"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "HK",
+          "D10",
+          "H10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "HK",
+          "C4",
+          "D4"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "HK",
+            "C4",
+            "D4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "HK",
+            "C4",
+            "D4"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          5,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          14,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": 1.519189,
+        "pass_q": 1.1698431968688965,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ]
+          },
+          "q": 1.222209,
+          "q_gap": 0.29698,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "DK",
+                "HK",
+                "D10",
+                "H10"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514369,
+      "step": 40,
+      "category": "pass",
+      "original": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "SQ",
+          "SQ",
+          "C4",
+          "S4"
+        ]
+      },
+      "prior": {
+        "action": "pass"
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "SQ",
+          "SQ",
+          "C4",
+          "S4"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "SQ",
+            "SQ",
+            "C4",
+            "S4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "SQ",
+            "SQ",
+            "C4",
+            "S4"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          12,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          9,
+          0
+        ],
+        "reason": "yield_lead",
+        "q_gap": null,
+        "original_q": -1.233351,
+        "pass_q": -1.4079121351242065,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C9",
+              "C10",
+              "CJ",
+              "CQ"
+            ]
+          },
+          "q": -1.696563,
+          "q_gap": 0.463213,
+          "left": 20,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "yield_lead": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 6,
+            "cover": false
+          },
+          "veto": {
+            "reason": "yield_lead",
+            "action": {
+              "action": "pass"
+            },
+            "route": {
+              "turns": 9,
+              "singles": 5,
+              "run_cards": 10,
+              "cover": false
+            }
+          }
+        },
+        "owner_left": 7,
+        "owner_exit_uniform": 0.0,
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514371,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "D5",
+          "C6",
+          "S7",
+          "H8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "D5",
+          "C6",
+          "S7",
+          "D8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "D5",
+          "C6",
+          "S7",
+          "H8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "D5",
+            "C6",
+            "S7",
+            "H8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "D5",
+            "C6",
+            "S7",
+            "H8"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          10,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          14,
+          0
+        ],
+        "reason": "break_chain",
+        "q_gap": null,
+        "original_q": -0.312497,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H6",
+              "H2",
+              "H8",
+              "H9",
+              "H10"
+            ],
+            "wildcard": {
+              "H2": "H7"
+            }
+          },
+          "q": -0.515747,
+          "q_gap": 0.203251,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "break_chain": 2
+          },
+          "checked": 2,
+          "base": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 16,
+            "cover": true
+          },
+          "veto": {
+            "reason": "break_chain",
+            "action": {
+              "action": "play",
+              "cards": [
+                "D4",
+                "C5",
+                "C6",
+                "S7",
+                "D8"
+              ]
+            },
+            "route": {
+              "turns": 7,
+              "singles": 2,
+              "run_cards": 11,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514377,
+      "step": 8,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "C4",
+          "H5",
+          "S6",
+          "S7"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "C4",
+          "H5",
+          "C6",
+          "D7"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "C4",
+          "H5",
+          "S6",
+          "S7"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "C4",
+            "H5",
+            "S6",
+            "S7"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "C4",
+            "H5",
+            "S6",
+            "S7"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          8,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          8,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.780362,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "S8"
+            }
+          },
+          "q": 0.262436,
+          "q_gap": 0.517926,
+          "left": 17,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 10,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "C4",
+                "H5",
+                "C6",
+                "D7"
+              ]
+            },
+            "route": {
+              "turns": 6,
+              "singles": 3,
+              "run_cards": 10,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514381,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S3",
+          "H4",
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S3",
+          "H4",
+          "S5",
+          "C6",
+          "S7"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S3",
+          "H4",
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S3",
+            "H4",
+            "S5",
+            "S6",
+            "S7"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S3",
+            "H4",
+            "S5",
+            "S6",
+            "S7"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          9,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.137907,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "SJ"
+            }
+          },
+          "q": -1.39653,
+          "q_gap": 1.258623,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 2
+          },
+          "checked": 2,
+          "base": {
+            "turns": 5,
+            "singles": 0,
+            "run_cards": 10,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "S3",
+                "H4",
+                "D5",
+                "C6",
+                "S7"
+              ]
+            },
+            "route": {
+              "turns": 6,
+              "singles": 2,
+              "run_cards": 10,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514391,
+      "step": 23,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S4"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C4"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C4"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C4"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          7,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          7,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.005834,
+        "original_q": -1.653968,
+        "pass_q": -1.710662841796875,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7"
+            ]
+          },
+          "q": -2.322089,
+          "q_gap": 0.668121,
+          "left": 20,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 12,
+            "cover": true
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 2,
+            "run_cards": 10,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 12,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514393,
+      "step": 9,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H9",
+          "S9"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "S9",
+          "S9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S9",
+          "S9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S9",
+            "S9"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          13,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          11,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.051847,
+        "original_q": -0.22208,
+        "pass_q": -0.709449827671051,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "H10",
+              "HJ",
+              "HQ",
+              "HK"
+            ]
+          },
+          "q": -1.170222,
+          "q_gap": 0.948142,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 16,
+            "cover": true
+          },
+          "selected": {
+            "turns": 8,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 6,
+            "singles": 1,
+            "run_cards": 16,
+            "cover": true
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514399,
+      "step": 3,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "C8",
+          "H9",
+          "H10",
+          "CJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "C8",
+          "H9",
+          "H10",
+          "SJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D7",
+          "C8",
+          "H9",
+          "H10",
+          "SJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "C8",
+            "H9",
+            "H10",
+            "CJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "C8",
+            "H9",
+            "H10",
+            "SJ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          12,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.010572,
+        "original_q": -0.670213,
+        "pass_q": -0.7916367650032043,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "CJ",
+              "CQ",
+              "CK",
+              "CA"
+            ]
+          },
+          "q": -1.433487,
+          "q_gap": 0.763274,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 15,
+            "cover": false
+          },
+          "selected": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 15,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514400,
+      "step": 1,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "C6",
+          "H7",
+          "C8",
+          "D9"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "C6",
+          "H7",
+          "D8",
+          "D9"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "C6",
+          "H7",
+          "D8",
+          "D9"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "C6",
+            "H7",
+            "C8",
+            "D9"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "C6",
+            "H7",
+            "D8",
+            "D9"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          12,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.001087,
+        "original_q": -0.08966,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C9",
+              "C10",
+              "CJ",
+              "CQ"
+            ]
+          },
+          "q": -0.76149,
+          "q_gap": 0.67183,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": true
+          },
+          "selected": {
+            "turns": 7,
+            "singles": 3,
+            "run_cards": 10,
+            "cover": true
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514402,
+      "step": 39,
+      "category": "pass",
+      "original": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "HA",
+          "SA",
+          "C7",
+          "H7"
+        ]
+      },
+      "prior": {
+        "action": "pass"
+      },
+      "current": {
+        "action": "pass"
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "HA",
+            "SA",
+            "C7",
+            "H7"
+          ]
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "reason": "keep_counter",
+        "q_gap": 0.233978,
+        "original_q": 1.042311,
+        "pass_q": 0.8083326816558838,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H10",
+              "HJ",
+              "HQ",
+              "HK",
+              "HA"
+            ]
+          },
+          "q": 0.542608,
+          "q_gap": 0.499703,
+          "left": 15,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 6,
+            "singles": 2,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "pass",
+          "selected": {
+            "turns": 10,
+            "singles": 5,
+            "run_cards": 5,
+            "cover": false
+          }
+        },
+        "owner_left": 10,
+        "owner_exit_uniform": 0.0,
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514407,
+      "step": 5,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "S8",
+          "D9",
+          "S9",
+          "C10",
+          "H10"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "S8",
+          "C9",
+          "D9",
+          "C10",
+          "H10"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "S8",
+          "D9",
+          "S9",
+          "C10",
+          "H10"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D8",
+            "S8",
+            "D9",
+            "S9",
+            "C10",
+            "H10"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D8",
+            "S8",
+            "D9",
+            "S9",
+            "C10",
+            "H10"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          13,
+          4
+        ],
+        "after": [
+          2,
+          4,
+          13,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.604128,
+        "pass_q": -0.12759257853031158,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S9",
+              "H2",
+              "SJ",
+              "SQ",
+              "SK"
+            ],
+            "wildcard": {
+              "H2": "S10"
+            }
+          },
+          "q": -0.87689,
+          "q_gap": 1.481018,
+          "left": 16,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 3,
+            "singles": 0,
+            "run_cards": 5,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "D8",
+                "S8",
+                "C9",
+                "D9",
+                "C10",
+                "H10"
+              ]
+            },
+            "route": {
+              "turns": 6,
+              "singles": 3,
+              "run_cards": 5,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514419,
+      "step": 24,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H9",
+          "S9",
+          "H10",
+          "H10",
+          "CJ",
+          "CJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "H9",
+          "S9",
+          "D10",
+          "H10",
+          "CJ",
+          "CJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "H9",
+          "S9",
+          "D10",
+          "H10",
+          "CJ",
+          "CJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9",
+            "H10",
+            "H10",
+            "CJ",
+            "CJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9",
+            "D10",
+            "H10",
+            "CJ",
+            "CJ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          12,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.017014,
+        "original_q": 1.058201,
+        "pass_q": 0.5530127286911011,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H10",
+              "HJ",
+              "HQ",
+              "HK",
+              "HA"
+            ]
+          },
+          "q": 0.490604,
+          "q_gap": 0.567598,
+          "left": 12,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": -0.5675978362560272
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 3,
+            "run_cards": 5,
+            "cover": false
+          },
+          "selected": {
+            "turns": 5,
+            "singles": 3,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": null
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514427,
+      "step": 26,
+      "category": "same_main",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D9",
+          "H9",
+          "S9",
+          "D5",
+          "H5"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D9",
+          "H9",
+          "S9",
+          "C6",
+          "H6"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D9",
+          "H9",
+          "S9",
+          "D5",
+          "H5"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "H9",
+            "S9",
+            "D5",
+            "H5"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "H9",
+            "S9",
+            "D5",
+            "H5"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          7,
+          2
+        ],
+        "after": [
+          3,
+          5,
+          7,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": -0.123712,
+        "pass_q": -0.13882848620414734,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "D4",
+              "D5",
+              "H2",
+              "D7"
+            ],
+            "wildcard": {
+              "H2": "D6"
+            }
+          },
+          "q": -1.976399,
+          "q_gap": 1.852686,
+          "left": 21,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 0,
+            "run_cards": 5,
+            "cover": true
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "D9",
+                "H9",
+                "S9",
+                "C6",
+                "H6"
+              ]
+            },
+            "route": {
+              "turns": 7,
+              "singles": 3,
+              "run_cards": 10,
+              "cover": true
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514451,
+      "step": 35,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "C5",
+          "C6",
+          "S7",
+          "S8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "C5",
+          "C6",
+          "D7",
+          "S8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "C5",
+          "C6",
+          "S7",
+          "S8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "C5",
+            "C6",
+            "S7",
+            "S8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "C5",
+            "C6",
+            "S7",
+            "S8"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          14,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.836705,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S7",
+              "S8",
+              "S9",
+              "H2",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "S10,SJ"
+            }
+          },
+          "q": -1.747545,
+          "q_gap": 2.58425,
+          "left": 15,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 3
+          },
+          "checked": 3,
+          "base": {
+            "turns": 3,
+            "singles": 0,
+            "run_cards": 0,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "D4",
+                "C5",
+                "C6",
+                "C7",
+                "S8"
+              ]
+            },
+            "route": {
+              "turns": 5,
+              "singles": 2,
+              "run_cards": 5,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514453,
+      "step": 4,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "C9",
+          "C10",
+          "H10",
+          "CJ",
+          "HJ"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "C9",
+          "C10",
+          "S10",
+          "CJ",
+          "HJ"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "C9",
+          "C10",
+          "S10",
+          "CJ",
+          "HJ"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "C9",
+            "C9",
+            "C10",
+            "H10",
+            "CJ",
+            "HJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C9",
+            "C9",
+            "C10",
+            "S10",
+            "CJ",
+            "HJ"
+          ]
+        },
+        "changed": true,
+        "before": [
+          4,
+          5,
+          14,
+          3
+        ],
+        "after": [
+          2,
+          4,
+          14,
+          0
+        ],
+        "reason": "keep_shape",
+        "q_gap": 0.044034,
+        "original_q": -0.89141,
+        "pass_q": -1.2324919700622559,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "H10",
+              "HJ",
+              "HQ",
+              "HK",
+              "HA"
+            ]
+          },
+          "q": -1.140997,
+          "q_gap": 0.249587,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {},
+          "checked": 2,
+          "base": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 5,
+            "cover": false
+          },
+          "selected": {
+            "turns": 10,
+            "singles": 5,
+            "run_cards": 5,
+            "cover": false
+          },
+          "kind": "suit",
+          "flexible": {
+            "turns": 5,
+            "singles": 1,
+            "run_cards": 5,
+            "cover": false
+          }
+        },
+        "applied": true
+      },
+      "changed": false
+    },
+    {
+      "seed": 9514460,
+      "step": 18,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S7"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "S7"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "S7"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S7"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          7,
+          4
+        ],
+        "after": [
+          3,
+          5,
+          4,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": -1.964837,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7"
+            ]
+          },
+          "q": -2.146935,
+          "q_gap": 0.182099,
+          "left": 18,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 1
+          },
+          "checked": 1,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514485,
+      "step": 14,
+      "category": "suit_only",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "H5",
+          "D6",
+          "C7",
+          "H8"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "H5",
+          "D6",
+          "D7",
+          "H8"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D4",
+          "H5",
+          "D6",
+          "C7",
+          "H8"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "H5",
+            "D6",
+            "C7",
+            "H8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D4",
+            "H5",
+            "D6",
+            "C7",
+            "H8"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          11,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          10,
+          0
+        ],
+        "reason": "slow_exit",
+        "q_gap": null,
+        "original_q": 0.353983,
+        "pass_q": null,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "H2",
+              "C9",
+              "C10",
+              "CJ"
+            ],
+            "wildcard": {
+              "H2": "C8"
+            }
+          },
+          "q": -0.652601,
+          "q_gap": 1.006583,
+          "left": 19,
+          "short_tail": null,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "slow_exit": 1
+          },
+          "checked": 1,
+          "base": {
+            "turns": 5,
+            "singles": 2,
+            "run_cards": 12,
+            "cover": false
+          },
+          "veto": {
+            "reason": "slow_exit",
+            "action": {
+              "action": "play",
+              "cards": [
+                "D4",
+                "H5",
+                "D6",
+                "D7",
+                "H8"
+              ]
+            },
+            "route": {
+              "turns": 7,
+              "singles": 1,
+              "run_cards": 5,
+              "cover": false
+            }
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    },
+    {
+      "seed": 9514489,
+      "step": 11,
+      "category": "higher",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "H8",
+          "C9",
+          "D9",
+          "D10",
+          "H10"
+        ]
+      },
+      "prior": {
+        "action": "play",
+        "cards": [
+          "DJ",
+          "DJ",
+          "CQ",
+          "HQ",
+          "CK",
+          "HK"
+        ]
+      },
+      "current": {
+        "action": "play",
+        "cards": [
+          "D8",
+          "H8",
+          "C9",
+          "D9",
+          "D10",
+          "H10"
+        ]
+      },
+      "guard": {
+        "original": {
+          "action": "play",
+          "cards": [
+            "D8",
+            "H8",
+            "C9",
+            "D9",
+            "D10",
+            "H10"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D8",
+            "H8",
+            "C9",
+            "D9",
+            "D10",
+            "H10"
+          ]
+        },
+        "changed": false,
+        "before": [
+          4,
+          5,
+          13,
+          1
+        ],
+        "after": [
+          2,
+          4,
+          11,
+          0
+        ],
+        "reason": "high_cost",
+        "q_gap": null,
+        "original_q": -1.25611,
+        "pass_q": -1.408313512802124,
+        "direct": {
+          "action": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "H2",
+              "CJ",
+              "CQ",
+              "CK"
+            ],
+            "wildcard": {
+              "H2": "C10"
+            }
+          },
+          "q": -1.75618,
+          "q_gap": 0.500069,
+          "left": 22,
+          "short_tail": false,
+          "turns": null,
+          "timing_gain": null
+        },
+        "plan": {
+          "rejected": {
+            "high_cost": 2
+          },
+          "checked": 2,
+          "veto": {
+            "reason": "high_cost",
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "DJ",
+                "CQ",
+                "HQ",
+                "CK",
+                "HK"
+              ]
+            },
+            "route": null
+          }
+        },
+        "applied": false
+      },
+      "changed": true
+    }
+  ],
+  "note": "Fixed archived prefixes. No continuation is scored. Prior = phase2 with reserve plan off."
+}

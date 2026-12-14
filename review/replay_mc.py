@@ -76,12 +76,29 @@ def action_kind(action):
             else classify(action["cards"], action.get("wildcard")).kind)
 
 
+def complete_batch(report):
+    """A downshift must stop on a full systematic grid, never a partial prefix."""
+    done, requested = report["samples"], report["requested"]
+    adaptive = report.get("adaptive")
+    if not adaptive:
+        return done == requested and done > 0
+    sizes = [requested]
+    while sizes[0] % 2 == 0 and sizes[0] >= 16:
+        sizes.insert(0, sizes[0] // 2)
+    return (done >= 8 and done in sizes and adaptive.get("reduced") is (done < requested)
+            and adaptive.get("batches") == sizes[:sizes.index(done) + 1])
+
+
 def search_log(report, hand, target):
     # Explicit allowlist. Do not export sampled hands or the player's remaining cards.
     data = {k: report[k] for k in ("mode", "status", "post_bomb", "single_enemy", "changed",
                                   "applied", "samples", "requested", "width", "unique_deals",
                                   "elapsed_ms", "original", "selected", "reason") if k in report}
     data["candidates"] = []
+    budget = report.get("adaptive")
+    if budget:
+        data["adaptive"] = {k: budget[k] for k in ("cap_ms", "reduced", "batches", "verify_requested", "verify_width")
+                            if k in budget}
     check = report.get("confirmation")
     if check:
         data["confirmation"] = {k:check[k] for k in ("action","supported","samples","unique_deals")}
@@ -95,7 +112,8 @@ def search_log(report, hand, target):
         item = {k: row[k] for k in ("action", "head", "sweep", "swept", "points", "against",
                                     "bomb_cut", "plain_cut", "enemy_exit", "control", "head_gained",
                                     "head_lost", "points_better", "points_worse", "next_exit",
-                                    "value", "q", "main", "short_tail", "reason") if k in row}
+                                    "value", "q", "main", "short_tail", "reason",
+                                    "strong_finish", "paired_tail") if k in row}
         item["kind"] = action_kind(row["action"])
         data["candidates"].append(item)
     return data
@@ -144,7 +162,8 @@ def summarize(decisions, budget):
                   timeouts=sum(r["status"] == "timeout" for r in searches),
                   samples=sum(r.get("samples", 0) for r in searches if r["status"] == "complete"),
                   confirmations=sum("confirmation" in r for r in searches),
-                  verification_rollouts=sum(2*r.get("confirmation",{}).get("samples",0) for r in searches),
+                  verification_rollouts=sum(r.get("adaptive",{}).get("verify_width",2) *
+                                            r.get("confirmation",{}).get("samples",0) for r in searches),
                   rollouts=sum(r["samples"] * len(r["candidates"]) for r in searches
                                if r["status"] == "complete"),
                   proposed_changes=sum(bool(r.get("changed")) for r in searches),

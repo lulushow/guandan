@@ -1,0 +1,254 @@
+{
+  "note": "Replay the six archived local MC cutoffs with an artificial rollout cost.\n\nThis is a deadline exercise, not an estimate of production latency. Each\nprimary set of rollouts would take at least 270 ms if evaluated in full.\nBoth arms pay the same floor per candidate and deal at a given position.\n",
+  "rows": [
+    {
+      "game": 17,
+      "seq": 47,
+      "phase2": true,
+      "floor_ms": 5.625,
+      "elapsed_ms": 161.1,
+      "request_ms": 174.0815,
+      "status": "complete",
+      "samples": 8,
+      "requested": 16,
+      "adaptive": {
+        "cap_ms": 420.0,
+        "batches": [
+          8
+        ],
+        "reduced": true
+      },
+      "applied": false
+    },
+    {
+      "game": 17,
+      "seq": 47,
+      "phase2": false,
+      "floor_ms": 5.625,
+      "elapsed_ms": 216.5,
+      "request_ms": 230.3485,
+      "status": "timeout",
+      "samples": 0,
+      "requested": 16,
+      "adaptive": {},
+      "applied": false
+    },
+    {
+      "game": 17,
+      "seq": 71,
+      "phase2": true,
+      "floor_ms": 2.813,
+      "elapsed_ms": 166.16,
+      "request_ms": 177.3862,
+      "status": "complete",
+      "samples": 12,
+      "requested": 24,
+      "adaptive": {
+        "cap_ms": 360.0,
+        "batches": [
+          12
+        ],
+        "reduced": true
+      },
+      "applied": false
+    },
+    {
+      "game": 17,
+      "seq": 71,
+      "phase2": false,
+      "floor_ms": 2.813,
+      "elapsed_ms": 227.08,
+      "request_ms": 238.9818,
+      "status": "timeout",
+      "samples": 0,
+      "requested": 24,
+      "adaptive": {},
+      "applied": false
+    },
+    {
+      "game": 18,
+      "seq": 12,
+      "phase2": true,
+      "floor_ms": 4.5,
+      "elapsed_ms": 366.05,
+      "request_ms": 378.6977,
+      "status": "complete",
+      "samples": 12,
+      "requested": 12,
+      "adaptive": {
+        "cap_ms": 420.0,
+        "batches": [
+          12
+        ],
+        "reduced": false
+      },
+      "applied": false
+    },
+    {
+      "game": 18,
+      "seq": 12,
+      "phase2": false,
+      "floor_ms": 4.5,
+      "elapsed_ms": 225.29,
+      "request_ms": 237.0626,
+      "status": "timeout",
+      "samples": 0,
+      "requested": 12,
+      "adaptive": {},
+      "applied": false
+    },
+    {
+      "game": 19,
+      "seq": 37,
+      "phase2": false,
+      "floor_ms": 3.375,
+      "elapsed_ms": 226.95,
+      "request_ms": 237.1802,
+      "status": "timeout",
+      "samples": 0,
+      "requested": 16,
+      "adaptive": {},
+      "applied": false
+    },
+    {
+      "game": 19,
+      "seq": 37,
+      "phase2": true,
+      "floor_ms": 3.375,
+      "elapsed_ms": 317.79,
+      "request_ms": 328.683,
+      "status": "complete",
+      "samples": 16,
+      "requested": 16,
+      "adaptive": {
+        "cap_ms": 420.0,
+        "batches": [
+          8,
+          16
+        ],
+        "reduced": false
+      },
+      "applied": false
+    },
+    {
+      "game": 19,
+      "seq": 51,
+      "phase2": true,
+      "floor_ms": 8.438,
+      "elapsed_ms": 154.18,
+      "request_ms": 163.2204,
+      "status": "complete",
+      "samples": 8,
+      "requested": 16,
+      "adaptive": {
+        "cap_ms": 420.0,
+        "batches": [
+          8
+        ],
+        "reduced": true
+      },
+      "applied": false
+    },
+    {
+      "game": 19,
+      "seq": 51,
+      "phase2": false,
+      "floor_ms": 8.438,
+      "elapsed_ms": 226.29,
+      "request_ms": 234.6278,
+      "status": "timeout",
+      "samples": 0,
+      "requested": 16,
+      "adaptive": {},
+      "applied": false
+    },
+    {
+      "game": 20,
+      "seq": 30,
+      "phase2": false,
+      "floor_ms": 4.5,
+      "elapsed_ms": 223.92,
+      "request_ms": 229.2251,
+      "status": "timeout",
+      "samples": 0,
+      "requested": 12,
+      "adaptive": {},
+      "applied": false
+    },
+    {
+      "game": 20,
+      "seq": 30,
+      "phase2": true,
+      "floor_ms": 4.5,
+      "elapsed_ms": 320.44,
+      "request_ms": 326.919,
+      "status": "complete",
+      "samples": 12,
+      "requested": 12,
+      "adaptive": {
+        "cap_ms": 420.0,
+        "batches": [
+          12
+        ],
+        "reduced": false
+      },
+      "applied": false
+    }
+  ],
+  "hashes": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "ff8409f46706f9c0e67a7f674ccf7d481d94cb853358ab17f5de6c08dd554be3",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "b27c1e9cbfe379b1b345c6ec348316832a3358e6d7296de7ba6660394976889c",
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "f35fb60e520660297fc8c42c951bd154b1b46304376785dc62cbcd427983f138",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "ce4d78de13fc6205078a3e1b0f01a791c3a2a00bfa6931b8c128eda7188565ce",
+    "handoff.py": "b7d7445a18d966941651120b710e795f0b81dabb20592d8db5e279e4feb37e72",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "mc_rollout.py": "2c9f9e5872e2119a97868b8356c089c3cfe87353d1287f379a938bb5d1099d0d",
+    "mc_search.py": "9ae8aaf566be992f895dcff81219385a10974bb1f53a9013516ba0db2509381e",
+    "mc_team.py": "feabbb2c9c6180c849116aac059a94a9ed7e01a330a02abcc3cd4327e6295679",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_guard.py": "a42e1ffc33035b43ad2fa477c43ef4464002047455e7c4563b820fef0061233c",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "8be0e37285b347ff9121a2434c006621ed529ec47c3882ead68cc11fa7116cf5",
+    "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "review/versions_duel.py": "80e3a03dc0482963eaf85ea16e5153bd272bec0af38dec0f417b67541d6441b0",
+    "review/p0_compare.py": "d37a4d62ccddd64d81d661f58dfb63070e955992631ba740d434d59ad9a9806d",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/phase2_compare.py": "19dca1eaddcc66afd42bbfc08f0870e96e4e31909bbbeddb14eb111bbbe1bec5",
+    "review/phase2_replay.py": "b8c5b259be77826492c1c2a4a287829de3eee6498173d9183242bc5104c70612",
+    "review/debug17_20_audit.json": "b786f65542c5ea7fac8915f8f9bc8c1a3da833aae46d4208efc4c396b2007490",
+    "review/p0_ablation_supplement.json": "e36eae2a8bf9c3bd2b15bd07c5221361e71f0e6a51bc1aba3074947ea53aaf80",
+    "review/debug17_20_switch.py": "63fa80dd0ce2a620916d2ce43e567405485669ebd1421e4cf277fcf7b4c61c10",
+    "review/replay_export.py": "faedca2c58c3c6e8c5cc89f5520a3f4d237d4710fa06d7ff5c1750f69e48aa0e",
+    "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261214-135156/manifest.json": "611dbdcd55aada316d433e20aeec29631fb7708bc1572f59287f0b630209b45b",
+    "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261214-135156/matches.json": "756fbc83aaaa9240d0c679fbe59b382231cb1768f42bf5cbe38c216f2280d7df"
+  }
+}
