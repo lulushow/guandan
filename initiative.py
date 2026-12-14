@@ -25,7 +25,7 @@ def _survives(lead, bomb, model):
         if i % 16 == 0 and perf_counter() >= model.cutoff:
             raise TimeoutError
         # With an actual regained lead the passes are already in HoldBelief.
-        weight = w if bomb is None else w * (1. - rate) ** (int(x > threshold) + int(y > threshold))
+        weight = w if bomb is None else w * model.decline(x, y, threshold, rate)
         total += weight
         if lead.tier > 1:
             blocked = max(x,y) > strength(lead)

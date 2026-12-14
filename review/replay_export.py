@@ -13,8 +13,16 @@ from review.debug1_branches import ReplayState
 from rules import DECK, beats, generate, table_target
 
 
-def read_export(path):
-    directory = path if path.is_dir() else path.parent
+def export_folder(directory):
+    """Windows ZIP extraction may wrap the export in a folder with the same name."""
+    inner = directory / directory.name
+    if not (directory / "manifest.json").exists() and (inner / "manifest.json").is_file():
+        return inner
+    return directory
+
+
+def read_matches(path):
+    directory = export_folder(path) if path.is_dir() else path.parent
     if not path.is_dir() and path.name != "matches.json":
         raise ValueError("Select the export directory or its matches.json")
     manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8-sig"))
@@ -29,8 +37,11 @@ def read_export(path):
         content = file.read_bytes()
         if len(content) != item["bytes"] or sha256(content).hexdigest() != item["sha256"]:
             raise ValueError(f"Export checksum mismatch: {file.name}")
-    matches = json.loads((directory / "matches.json").read_text(encoding="utf-8-sig"))["matches"]
-    return [game for match in matches for game in match["games"]]
+    return json.loads((directory / "matches.json").read_text(encoding="utf-8-sig"))["matches"]
+
+
+def read_export(path):
+    return [game for match in read_matches(path) for game in match["games"]]
 
 
 def recorded_action(row):

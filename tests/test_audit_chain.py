@@ -77,6 +77,23 @@ class ChainAuditTests(unittest.TestCase):
         self.assertTrue(row["actual"]["bomb_capacity"])
         self.assertEqual(summarize([row])["bomb"]["declined_legal"], 1)
 
+    def test_joint_audit_uses_public_information_and_a_real_control(self):
+        first = start()
+        hands = dict(first["initialHands"])
+        hands["E"], hands["W"] = hands["W"], hands["E"]
+        other = game(hands, ["S3 S3 H3 H3", "", "", "", "S4", "SA"])
+        def run_joint(match):
+            return predictions(match,CounterChoices(),ReserveModel(),joint=True)
+        row, = run_joint(first)
+        self.assertEqual([row],run_joint(other))
+        self.assertEqual(row["new"]["method"],"joint")
+        self.assertNotEqual(row["old"]["method"],"joint")
+        first["ranks"] = [dict(seat="S",rank=1)]
+        attach_labels(first,[row])
+        score = summarize([row],joint=True)["lead"]["bomb_cut"]
+        self.assertIn("old",score)
+        self.assertIn("new",score)
+
     def test_another_bomb_on_the_free_lead_starts_a_new_trial(self):
         match = game(start()["initialHands"], ["S3 S3 H3 H3", "", "", "", "S4 S4 H4 H4"])
         first, second = predictions(match, CounterChoices(), ReserveModel())

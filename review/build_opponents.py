@@ -14,12 +14,13 @@ if not __package__:
 from opponent_model import PROFILE, load_profile, observe_key
 from review.arena import FILES, TEAM
 from review.debug1_branches import ReplayState
-from review.replay_export import read_export, recorded_action
+from review.replay_export import export_folder, read_matches, recorded_action
+from review.sparring.pairs import clean_step, excluded_sessions, session_games, verify_sessions
 from rules import DECK, SEATS, classify
 
 
-def sample(game):
-    """Validate one whole replay before releasing any counts from that game."""
+def sample(game, *, verify_only=False):
+    """Validate the applied moves, including official fallbacks in replay-only mode."""
     if (game["kind"] != "DEBUG" or game["stage"] != "DEBUG" or game["round"] != 0
             or game["status"] != "FINISHED" or str(game["level"]) != "2"
             or game["endReason"] not in ("ONE_TEAM_FINISHED", "ALL_BUT_ONE_FINISHED")):
@@ -45,14 +46,16 @@ def sample(game):
     state.seat = game["firstSeat"]
     rows = Counter()
     for step in game["steps"]:
-        if step["source"] != "AGENT" or step["violation"] or step.get("violationReason"):
+        if not verify_only and not clean_step(step):
             return None
+        if step["source"] not in ("AGENT", "FALLBACK", "SYSTEM_MIN_CARD"):
+            raise ValueError("Unexpected step source")
         counts = {s: len(h) for s, h in state.hands.items()}
         if (state.over or (step["seq"], step["seat"]) != (state.seq, state.seat)
                 or step["handCountBefore"] != counts):
             raise ValueError("Invalid action sequence")
         action = recorded_action(step)
-        if state.seat in other:
+        if not verify_only and state.seat in other:
             # Private cards validate the replay but never enter the feature key.
             move = classify(action["cards"], action.get("wildcard")) if action["action"] == "play" else None
             rows[observe_key(state.seat, counts, state.owner, state.target, move)] += 1
@@ -69,8 +72,19 @@ def sample(game):
         points = points[::-1]
     if points != (game["result"]["myPoints"], game["result"]["opponentPoints"]):
         raise ValueError("Invalid final score")
+    if verify_only:
+        return True
     return {"id": game["gameId"], "no": game["gameNo"],
             "rows": [[*key, count] for key, count in sorted(rows.items())]}
+
+
+def training_games(path):
+    """Skip both games of a compromised pair even if only one has a fallback."""
+    matches = read_matches(path)
+    excluded = excluded_sessions(verify_sessions(matches))
+    for game in session_games(matches):
+        if game.get("debugId") not in excluded:
+            yield game
 
 
 def collect(directory, extract=sample):
@@ -79,10 +93,11 @@ def collect(directory, extract=sample):
     for path in sorted(directory.glob(f"guandan-export-{TEAM}-*")):
         if not path.is_dir():
             continue
+        path = export_folder(path)
         manifest = json.loads((path / "manifest.json").read_bytes())
         if manifest["team"]["teamId"] != TEAM or {f["path"] for f in manifest["files"]} != FILES:
             raise ValueError(f"Wrong team or missing files in {path.name}")
-        for game in read_export(path):
+        for game in training_games(path):
             try:
                 # Each daily full export repeats earlier games. Replay identical
                 # records once, but still check any changed copy for conflicts.

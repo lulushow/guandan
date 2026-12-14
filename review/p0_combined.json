@@ -1,0 +1,268 @@
+{
+  "summary": {
+    "deals": 192,
+    "games": 384,
+    "by_version": {
+      "A": {
+        "heads": 192,
+        "points": 406,
+        "doubles": 88,
+        "calls": {
+          "decisions": 15633,
+          "over2s": 1,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 0,
+          "internal_limits": 6,
+          "five_card_models": 0,
+          "over_budget": 1,
+          "limit_monte_carlo": 4,
+          "limit_pressure": 2
+        },
+        "peak_ms": 112782.4123,
+        "illegal": 0,
+        "mean_ms": 31.641314693277042
+      },
+      "B": {
+        "heads": 192,
+        "points": 408,
+        "doubles": 91,
+        "calls": {
+          "decisions": 15639,
+          "over2s": 1,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 412,
+          "internal_limits": 3,
+          "five_card_models": 586,
+          "over_budget": 1,
+          "limit_monte_carlo": 3
+        },
+        "peak_ms": 112762.1109,
+        "illegal": 0,
+        "mean_ms": 31.719886002941365
+      }
+    },
+    "points": {
+      "gained": 9,
+      "lost": 7,
+      "tie": 176,
+      "mean_B_minus_A": 0.005208333333333333,
+      "paired_se": 0.020884399673528484,
+      "sign_test_p": 0.803619384765625
+    },
+    "head": {
+      "gained": 2,
+      "lost": 2,
+      "tie": 188,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.010443899828608922,
+      "sign_test_p": 1.0
+    },
+    "doubles": {
+      "gained": 6,
+      "lost": 3,
+      "tie": 183,
+      "mean_B_minus_A": 0.0078125,
+      "paired_se": 0.0078125,
+      "sign_test_p": 0.5078125
+    },
+    "changed_deals": 33,
+    "changed_before_head": 22,
+    "tail_active_at_first_diff": 29,
+    "attribution": {
+      "other": 3,
+      "tail": 29,
+      "limit": 1
+    }
+  },
+  "batches": [
+    {
+      "file": "p0_ablation.json",
+      "sha256": "8e0d32b95cfd79648ed669111216fd852efd1b7dc6dcf69a41b820e8067a94c6",
+      "first_seed": 9460000,
+      "last_seed": 9460063,
+      "summary": {
+        "deals": 64,
+        "games": 128,
+        "by_version": {
+          "A": {
+            "heads": 65,
+            "points": 150,
+            "doubles": 36,
+            "calls": {
+              "decisions": 5178,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "peak_ms": 270.9791,
+            "illegal": 0,
+            "mean_ms": 24.155469911162612,
+            "p95_ms": 98.3235,
+            "p99_ms": 144.5287
+          },
+          "B": {
+            "heads": 63,
+            "points": 148,
+            "doubles": 38,
+            "calls": {
+              "decisions": 5193,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 121,
+              "internal_limits": 0,
+              "five_card_models": 167,
+              "over_budget": 0
+            },
+            "peak_ms": 263.6733,
+            "illegal": 0,
+            "mean_ms": 24.084947198151358,
+            "p95_ms": 98.3626,
+            "p99_ms": 147.1072
+          }
+        },
+        "points": {
+          "gained": 3,
+          "lost": 3,
+          "tie": 58,
+          "mean_B_minus_A": -0.015625,
+          "paired_se": 0.03515969449616268,
+          "sign_test_p": 1.0
+        },
+        "head": {
+          "gained": 0,
+          "lost": 1,
+          "tie": 63,
+          "mean_B_minus_A": -0.015625,
+          "paired_se": 0.015625,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 3,
+          "lost": 1,
+          "tie": 60,
+          "mean_B_minus_A": 0.015625,
+          "paired_se": 0.015625,
+          "sign_test_p": 0.625
+        },
+        "changed_deals": 12,
+        "changed_before_head": 7,
+        "tail_active_at_first_diff": 11,
+        "attribution": {
+          "other": 1,
+          "tail": 11
+        }
+      }
+    },
+    {
+      "file": "p0_ablation_supplement.json",
+      "sha256": "e36eae2a8bf9c3bd2b15bd07c5221361e71f0e6a51bc1aba3074947ea53aaf80",
+      "first_seed": 9460064,
+      "last_seed": 9460191,
+      "summary": {
+        "deals": 128,
+        "games": 256,
+        "by_version": {
+          "A": {
+            "heads": 127,
+            "points": 256,
+            "doubles": 52,
+            "calls": {
+              "decisions": 10455,
+              "over2s": 1,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 6,
+              "five_card_models": 0,
+              "over_budget": 1,
+              "limit_monte_carlo": 4,
+              "limit_pressure": 2
+            },
+            "peak_ms": 112782.4123,
+            "illegal": 0,
+            "mean_ms": 35.348794777618366,
+            "p95_ms": 101.0422,
+            "p99_ms": 154.2552
+          },
+          "B": {
+            "heads": 129,
+            "points": 260,
+            "doubles": 53,
+            "calls": {
+              "decisions": 10446,
+              "over2s": 1,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 291,
+              "internal_limits": 3,
+              "five_card_models": 419,
+              "over_budget": 1,
+              "limit_monte_carlo": 3
+            },
+            "peak_ms": 112762.1109,
+            "illegal": 0,
+            "mean_ms": 35.515428527666096,
+            "p95_ms": 100.1518,
+            "p99_ms": 155.0349
+          }
+        },
+        "points": {
+          "gained": 6,
+          "lost": 4,
+          "tie": 118,
+          "mean_B_minus_A": 0.015625,
+          "paired_se": 0.02597596699298165,
+          "sign_test_p": 0.75390625
+        },
+        "head": {
+          "gained": 2,
+          "lost": 1,
+          "tie": 125,
+          "mean_B_minus_A": 0.0078125,
+          "paired_se": 0.01356711658065162,
+          "sign_test_p": 1.0
+        },
+        "doubles": {
+          "gained": 3,
+          "lost": 2,
+          "tie": 123,
+          "mean_B_minus_A": 0.00390625,
+          "paired_se": 0.008762108027980256,
+          "sign_test_p": 1.0
+        },
+        "changed_deals": 21,
+        "changed_before_head": 15,
+        "tail_active_at_first_diff": 18,
+        "attribution": {
+          "tail": 18,
+          "limit": 1,
+          "other": 2
+        }
+      }
+    }
+  ],
+  "hashes_identical": true,
+  "files_hashed": 45,
+  "manifest_sha256": "ab96fc684a1931af26e55e4c1c0444578107c86e759cf05cb5796508468a6ad5",
+  "stage": "R1",
+  "workers": 2,
+  "hash_seed": 0,
+  "budget": 0.85,
+  "definitions": [
+    "One local interpreter per seat. A disables optimize_tail, B enables joint hidden-hand and counter-bomb inference including the five-card prior unless mirror. Same hands, South leads both games.",
+    "ReplayState.advance validates every move. An illegal move aborts the report. Tail counts the sampled models per act, tail_turns counts decisions using the sampler.",
+    "Paired deltas are B minus A per game. First divergences can reflect limits or timing, not solely the sampler. Limit attribution takes precedence over a five_card_samples flag; other includes counter-bomb model changes.",
+    "Timing is agent.act only, excluding interpreter launch, model loading, IPC and network. This is a local R1 ablation, not a game against the official baseline.",
+    "First 64 deals were examined before adding 128 consecutive deals. Both reports use identical SHA-256 source and model manifests.",
+    "Aggregate mean latency weights by decision count. Quantiles are provided separately per batch because per-call times were not saved.",
+    "One observation per paired deal. Exact two-sided sign tests exclude tied deals. B minus A is expressed per game.",
+    "Instrumented local limits include counter_timeout, MC/handoff/continuation/pressure/support timeout and reason=budget. They do not include every optional planner cutoff. Counts include two >112s wall times in distinct workers in batch 2, one per strategy. No outlier was removed."
+  ]
+}

@@ -162,7 +162,8 @@ def _integrate(risk,belief,moves,cutoff,calibrate=True):
     """Average the response law over all joint deals before sampling long games."""
     if risk.allocations is None:
         risk.scenarios()
-    draws = retained_allocations(risk,cutoff) if calibrate else risk.allocations
+    draws = (retained_allocations(risk,cutoff)
+             if calibrate and not getattr(risk, "settings", None) else risk.allocations)
     joint = belief.condition(risk,draws,cutoff)
     leads = sorted({m.main for m in moves if m and m.kind=="SINGLE"})
     if not leads:

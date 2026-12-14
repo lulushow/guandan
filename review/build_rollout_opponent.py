@@ -11,9 +11,9 @@ if not __package__:
     sys.path.insert(0, str(ROOT))
 
 from review.arena import FILES, TEAM
-from review.build_opponents import collect, sample
+from review.build_opponents import collect, sample, training_games
 from review.debug1_branches import ReplayState
-from review.replay_export import read_export, recorded_action
+from review.replay_export import export_folder, recorded_action
 from rollout_opponent import PROFILE, SCHEMA, context, load_profile, size_band
 from rules import beats, classify, generate
 
@@ -68,14 +68,15 @@ def extract(game):
 
 
 def verified_games(directory):
+    directory = export_folder(Path(directory))
     manifest = json.loads((directory / "manifest.json").read_bytes())
     if manifest["team"]["teamId"] != TEAM or {f["path"] for f in manifest["files"]} != FILES:
         raise ValueError("Wrong team or missing export files")
-    return sorted(read_export(directory), key=lambda g: g["gameNo"])
+    return sorted(training_games(directory), key=lambda g: g["gameNo"])
 
 
 def build(directory=EXPORT, output=PROFILE):
-    directory, output = Path(directory), Path(output)
+    directory, output = export_folder(Path(directory)), Path(output)
     if (directory / "manifest.json").is_file():
         games = [row for g in verified_games(directory) if (row := extract(g)) is not None]
     else:

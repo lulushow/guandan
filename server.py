@@ -1,5 +1,5 @@
 """Run one independent HTTP process: python server.py --port 8001."""
-import argparse, json, logging, os, threading, time
+import argparse, json, logging, os, queue, threading, time
 from concurrent.futures import Future, InvalidStateError, TimeoutError as FutureTimeout
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from agent import Agent
@@ -10,6 +10,41 @@ from collections import Counter
 # The platform's 2 s includes transport. Leave room for both network legs
 # even if a native inference call fails to observe the cooperative deadline.
 HTTP_DECISION_CAP = 1.30
+
+
+class ActWorker:
+    """Reuse a single native inference thread per HTTP service."""
+
+    def __init__(self):
+        self.jobs = queue.SimpleQueue()
+        threading.Thread(target=self._run, daemon=True, name="guandan-act").start()
+
+    def _run(self):
+        while True:
+            job = self.jobs.get()
+            if job is None:
+                return
+            try:
+                job()
+            except BaseException:
+                logging.exception("decision worker job failed")
+            finally:
+                # Do not retain the previous request and trace while idle.
+                del job
+
+    def submit(self, job):
+        self.jobs.put(job)
+
+    def close(self):
+        self.jobs.put(None)
+
+
+def worker_of(service):
+    """Called while holding the service lock, so only one worker can start."""
+    worker = getattr(service, "worker", None)
+    if worker is None:
+        worker = service.worker = ActWorker()
+    return worker
 
 
 def bounded_act(service, req, safe, start):
@@ -24,6 +59,9 @@ def bounded_act(service, req, safe, start):
         return safe, {}, "decision_timeout"
     if not service.lock.acquire(timeout=min(.03, max(0., stop - time.monotonic()))):
         return safe, {}, "agent_busy"
+    if time.monotonic() >= stop:
+        service.lock.release()
+        return safe, {}, "decision_timeout"
     pending = Future()
 
     def compute():
@@ -56,7 +94,7 @@ def bounded_act(service, req, safe, start):
             service.lock.release()
 
     try:
-        threading.Thread(target=compute, daemon=True, name="guandan-act").start()
+        worker_of(service).submit(compute)
     except BaseException:
         service.lock.release()
         raise
@@ -89,7 +127,7 @@ class Handler(BaseHTTPRequestHandler):
     def trace_event(self, event, req, **details):
         record = {key: req.get(key) for key in ('round', 'stage', 'game_no', 'seq', 'seat')}
         record.update(event=event, instance=self.server.instance, profile=self.server.agent.profile,
-                      budget_s=self.server.agent.budget, **details)
+                      budget_s=self.server.agent.budget, tail_belief=self.server.tail_belief, **details)
         for header, field in (('X-Game-Id', 'game_id'), ('X-Trace-Id', 'trace_id')):
             if self.headers.get(header):
                 record[field] = self.headers[header]
@@ -151,18 +189,29 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--host',default='0.0.0.0');p.add_argument('--port',type=int,required=True);p.add_argument('--instance',default='agent');p.add_argument('--budget',type=float,default=.85);p.add_argument('--profile',choices=['danlm','balanced','greedy'],default='danlm');p.add_argument('--log-level',default='INFO')
     p.add_argument('--trace-decisions', action='store_true', default=os.getenv('GUANDAN_TRACE') == '1',
                    help='log per-seat observations, candidate scores and referee callbacks')
+    p.add_argument('--tail-belief', choices=('on','off'), default='on',
+                   help='enable the DanLM opponent tail model where applicable (default: on)')
     a=p.parse_args()
     if not .05<=a.budget<=1.15:p.error('budget must be .05..1.15 seconds')
     logging.basicConfig(level=getattr(logging,a.log_level.upper()),format='%(asctime)s %(levelname)s %(message)s')
     if a.trace_decisions:
         logging.getLogger('guandan.trace').setLevel(logging.INFO)
     agent=Agent(a.budget,a.profile)
+    tail_belief = a.profile == 'danlm' and agent.model is not None and a.tail_belief == 'on'
     if agent.model is not None:
         agent.model.opponents.carry_debug = True
+        if a.profile == 'danlm':
+            agent.model.optimize_tail = tail_belief
     server=ThreadingHTTPServer((a.host,a.port),Handler);server.daemon_threads=True;server.agent=agent;server.lock=threading.Lock();server.instance=a.instance
+    server.worker = ActWorker()
     server.trace_decisions = a.trace_decisions
-    logging.info('instance=%s profile=%s trace=%s listening on %s:%d',a.instance,a.profile,a.trace_decisions,a.host,a.port)
+    server.tail_belief = tail_belief
+    logging.info('instance=%s profile=%s trace=%s tail_belief=%s listening on %s:%d',
+                 a.instance,a.profile,a.trace_decisions,tail_belief,a.host,a.port)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
-    finally:server.server_close()
+    finally:
+        server.server_close()
+        server.worker.close()
+        server.worker = None
 if __name__=='__main__':main()

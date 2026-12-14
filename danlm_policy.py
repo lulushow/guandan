@@ -1,4 +1,5 @@
 """Local DanLM V1 inference for the competition's public observations."""
+import logging
 from heapq import nlargest
 from operator import itemgetter
 from pathlib import Path
@@ -24,6 +25,7 @@ from opponent_model import OpponentModel
 from pressure import compare_ordinary
 from reserve_model import ReserveModel
 from rollout_opponent import RolloutOpponent
+import tail_belief
 from rules import CODES, PARTNER, SEATS, table_target
 from vendor.danlm.encoder import (
     CARD_STR_TO_INT, MAX_SEQ, PLAY_TYPE_TO_IDX, DanTokenizer, card2array, decision_feats,
@@ -97,12 +99,23 @@ def must_block_last_card(req, events):
     return move.n > 1 and remaining[partner] == 1
 
 
+def fault_site(exc):
+    """Innermost frame of an exception as file:function:line, for the decision trace."""
+    tb = exc.__traceback__
+    while tb is not None and tb.tb_next is not None:
+        tb = tb.tb_next
+    if tb is None:
+        return None
+    code = tb.tb_frame.f_code
+    return "%s:%s:%d" % (Path(code.co_filename).name, code.co_name, tb.tb_lineno)
+
+
 class DanLMPolicy:
     def __init__(self, checkpoint=CHECKPOINT, *, optimize_head=True, optimize_points=True,
                  optimize_bombs=True, two_stage=True, optimize_plan=True, optimize_control=True,
                  optimize_chain=True, optimize_pressure=True, optimize_mc=True, optimize_team=True,
                  optimize_support=True, optimize_continuation=True, optimize_delivery=True,
-                 optimize_handoff=True, optimize_recovery=True):
+                 optimize_handoff=True, optimize_recovery=True, optimize_tail=True):
         if not Path(checkpoint).is_file():
             raise FileNotFoundError(f"DanLM V1 checkpoint missing: {checkpoint}")
         # Each seat has its own CPU process. Avoid oversubscribing small matrix operations.
@@ -124,6 +137,7 @@ class DanLMPolicy:
         self.optimize_delivery = optimize_delivery
         self.optimize_handoff = optimize_handoff
         self.optimize_recovery = optimize_recovery
+        self.optimize_tail = optimize_tail
         self.rollout_opponent = RolloutOpponent()
         self.reserve_model = ReserveModel()
         self.counter_choices = CounterChoices()
@@ -131,8 +145,31 @@ class DanLMPolicy:
 
     @torch.inference_mode()
     def choose(self, req, legal, can_pass, deadline, trace=None, *, generated_all=True):
+        """Pick a response. A fault in any optional layer costs only that layer.
+
+        The opponent statistics, the searches and the proof layers sit on top
+        of the model's own ranking. If one of them raises, rank the candidates
+        again with all of them switched off and play the model's first choice,
+        instead of letting the caller fall back to the smallest single or pass.
+        """
         events = self.history.update(req)
-        observed = self.optimize_bombs and self.opponents.update(req, events, self.history.complete)
+        req = tail_belief.for_decision(req, self.optimize_tail, trace,
+                                       calibrate=self.rollout_opponent.calibrate_bombs)
+        before = None if trace is None else dict(trace)
+        try:
+            return self._choose(req, legal, can_pass, deadline, trace, generated_all, events, False)
+        except Exception as exc:
+            logging.exception("play logic failed; ranking the candidates again by Q alone")
+            if trace is not None:
+                trace.clear()
+                trace.update(before, fallback_reason="optional_error:" + type(exc).__name__,
+                             optional_error=fault_site(exc))
+            return self._choose(req, legal, can_pass, deadline, trace, generated_all, events, True)
+
+    def _choose(self, req, legal, can_pass, deadline, trace, generated_all, events, plain):
+        """One pass over the candidates; plain=True skips everything but the model ranking."""
+        observed = (not plain and self.optimize_bombs
+                    and self.opponents.update(req, events, self.history.complete))
         if trace is not None:
             trace.update(candidate_count=len(legal) + int(can_pass), scored_count=0,
                          truncated=False, history_events=len(events), history_tokens=None,
@@ -146,7 +183,7 @@ class DanLMPolicy:
             if trace is not None:
                 trace["reason"] = "forced_finish"
             direct = max(finish, key=lambda move: (move.tier, move.main, move.suit)).response()
-            if len(legal) > 1:
+            if len(legal) > 1 and not plain:
                 return record_bombs(trace, req, legal, can_pass, (), direct, self.history.complete)
             return direct
 
@@ -160,13 +197,14 @@ class DanLMPolicy:
         best = {"action": "pass"} if can_pass else legal[0].response()
         blocked_pass_q = None
         finished = req.get("finished", ())
-        head_race = self.optimize_head and self.history.complete and not finished
-        partner_first = (self.optimize_points and self.history.complete and bool(finished) and
+        head_race = not plain and self.optimize_head and self.history.complete and not finished
+        partner_first = (not plain and self.optimize_points and self.history.complete and bool(finished) and
                          any(p["seat"] == PARTNER[req["seat"]] and p["rank"] == 1 for p in finished))
         threat = next_opponent(req, events) if head_race else None
         # Leave the one-to-three card cases (including the split-five lead
         # exception) entirely to the existing next-opponent risk model.
-        control = (self.optimize_control and generated_all and self.history.complete and req["stage"] != "CHECK")
+        control = (not plain and self.optimize_control and generated_all and self.history.complete
+                   and req["stage"] != "CHECK")
         profile = self.reserve_model if control and self.two_stage and self.optimize_chain else None
         consider_bombs = (observed and (can_pass or control) and not finished and threat is None and
                           self.opponents.counts[SEATS[(SEATS.index(req["seat"]) + 1) % 4]] > 3
@@ -217,6 +255,8 @@ class DanLMPolicy:
                 trace["override"] = {"reason": "block_last_card", "model_action": "pass",
                                      "selected_q": best_score}
         def done(response):
+            if plain:
+                return response
             if trace is not None and "handoff" in trace:
                 detail = trace["handoff"]
                 detail["applied"] = detail["changed"] and detail["selected"] == response
@@ -334,7 +374,7 @@ class DanLMPolicy:
                 if trace is not None:
                     trace["override"] = {"reason": reason, "model_response": best}
                 return done(response)
-        if self.history.complete and len(finished) == 2:
+        if not plain and self.history.complete and len(finished) == 2:
             endgame_play = proven_endgame_play(req, events, legal, best, deadline,
                                               search=partner_first, trace=trace)
             if endgame_play is not None:

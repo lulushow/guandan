@@ -65,7 +65,7 @@ class Plan:
             return value
         return max(self.ordinary,key=utility)
 
-    def choose(self, seat, target, owner, counts, opponent, draw):
+    def choose(self, seat, target, owner, counts, opponent, draw, *, counter_choices=None):
         if self.finishes:
             finishing = next((m for m in self.finishes if beats(m,target)), None)
             if finishing:
@@ -95,6 +95,10 @@ class Plan:
 
         left = counts[owner]
         if opponent is not None and left:
+            # Immediate exits and partner leads have already been resolved.
+            # A voluntary counter uses the same conditional law as bomb_timing.
+            if target.tier > 1 and counter_choices is not None:
+                return bomb if draw < counter_choices.willingness(left)[0] else None
             if (next_count == 1 and target.kind == "SINGLE" and
                     getattr(opponent,"delivery",False) is True):
                 return opponent.intercept(self,ordinary,bomb,draw)

@@ -16,9 +16,9 @@ from counter_model import _COPIES, _strongest
 from hand_plan import has_bomb
 from reserve_model import PROFILE, SCHEMA, hold_band, load_reserve
 from review.arena import FILES, TEAM
-from review.build_opponents import collect, sample
+from review.build_opponents import collect, sample, training_games
 from review.debug1_branches import ReplayState
-from review.replay_export import read_export, recorded_action
+from review.replay_export import export_folder, recorded_action
 from rules import CODES, DECK, beats, classify, generate
 
 
@@ -95,13 +95,13 @@ def reserve_sample(game):
 
 def build(directory=ROOT / "export", output=PROFILE):
     """Rebuild from either the export root or a single verified snapshot."""
-    directory, output = Path(directory), Path(output)
+    directory, output = export_folder(Path(directory)), Path(output)
     if (directory / "manifest.json").is_file():
         manifest = json.loads((directory / "manifest.json").read_bytes())
         if manifest["team"]["teamId"] != TEAM or {f["path"] for f in manifest["files"]} != FILES:
             raise ValueError("Wrong team or missing export files")
         unique = {}
-        for game in read_export(directory):
+        for game in training_games(directory):
             row = reserve_sample(game)
             if row and unique.setdefault(row["id"], row) != row:
                 raise ValueError("Conflicting copies of the same DEBUG game")

@@ -185,7 +185,7 @@ def bomb_timing(req, events, model, scored, best, deadline, trace=None, *, choic
             # A uniform sample can miss intentionally retained bombs. Do not
             # relax the previous hold decision solely on that sample. This
             # cost guard is separate from the two-stage probability estimate.
-            if prediction and prediction["method"] == "sample":
+            if prediction and prediction.get("uniform_method", prediction["method"]) == "sample":
                 prior, count = _counter_risk(model, seat, counts, move, threats)
                 guard = -_reserve_cost(prior, count, plain_risk)
                 if guard < delta:
@@ -239,6 +239,10 @@ def bomb_timing(req, events, model, scored, best, deadline, trace=None, *, choic
             candidates.append(dict(action=move.response(), q=q, adjustment=delta,
                                    gain=value-q_plain, risk=risk, follow=follow,
                                    reserve_guard=reserve_guard))
+            if prediction:
+                candidates[-1].update({k: prediction[k] for k in
+                                       ("capacity", "uniform_capacity", "willingness", "method", "samples")
+                                       if k in prediction})
         if top_bomb is None or value > top_bomb[0]:
             top_bomb = (value, risk, similar, reserve, delta, q, prediction, move, reserve_guard, follow)
         if value > best_value or (value == best_value and move.response() == best):

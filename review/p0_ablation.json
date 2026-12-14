@@ -1,0 +1,5065 @@
+{
+  "summary": {
+    "deals": 64,
+    "games": 128,
+    "by_version": {
+      "A": {
+        "heads": 65,
+        "points": 150,
+        "doubles": 36,
+        "calls": {
+          "decisions": 5178,
+          "over2s": 0,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 0,
+          "internal_limits": 0,
+          "five_card_models": 0,
+          "over_budget": 0
+        },
+        "p95_ms": 98.3235,
+        "peak_ms": 270.9791,
+        "mean_ms": 24.155469911162612,
+        "p99_ms": 144.5287,
+        "illegal": 0
+      },
+      "B": {
+        "heads": 63,
+        "points": 148,
+        "doubles": 38,
+        "calls": {
+          "decisions": 5193,
+          "over2s": 0,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 121,
+          "internal_limits": 0,
+          "five_card_models": 167,
+          "over_budget": 0
+        },
+        "p95_ms": 98.3626,
+        "peak_ms": 263.6733,
+        "mean_ms": 24.084947198151358,
+        "p99_ms": 147.1072,
+        "illegal": 0
+      }
+    },
+    "points": {
+      "gained": 3,
+      "lost": 3,
+      "tie": 58,
+      "mean_B_minus_A": -0.015625,
+      "paired_se": 0.03515969449616268,
+      "sign_test_p": 1.0
+    },
+    "head": {
+      "gained": 0,
+      "lost": 1,
+      "tie": 63,
+      "mean_B_minus_A": -0.015625,
+      "paired_se": 0.015625,
+      "sign_test_p": 1.0
+    },
+    "doubles": {
+      "gained": 3,
+      "lost": 1,
+      "tie": 60,
+      "mean_B_minus_A": 0.015625,
+      "paired_se": 0.015625,
+      "sign_test_p": 0.625
+    },
+    "changed_deals": 12,
+    "changed_before_head": 7,
+    "tail_active_at_first_diff": 11,
+    "attribution": {
+      "other": 1,
+      "tail": 11
+    }
+  },
+  "results": [
+    {
+      "seed": 9460000,
+      "games": [
+        {
+          "south": "A",
+          "steps": 92,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "cad1f61597883099c64d5f6cc19f24f8e39cd673d91d30c26f01ab3b89bb5937"
+        },
+        {
+          "south": "B",
+          "steps": 92,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "cad1f61597883099c64d5f6cc19f24f8e39cd673d91d30c26f01ab3b89bb5937"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460001,
+      "games": [
+        {
+          "south": "B",
+          "steps": 59,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 26,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "d6a6869fef1bc5ec5b9c23e95fe7b68109e0dc2af981dbb1fc642ac576dd5bd4"
+        },
+        {
+          "south": "A",
+          "steps": 59,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 26,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "d6a6869fef1bc5ec5b9c23e95fe7b68109e0dc2af981dbb1fc642ac576dd5bd4"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460002,
+      "games": [
+        {
+          "south": "A",
+          "steps": 71,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9b4654e4455736a9dac56befef5eaed4adf06f7fb4e7190756ab8c16c7606c78"
+        },
+        {
+          "south": "B",
+          "steps": 71,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9b4654e4455736a9dac56befef5eaed4adf06f7fb4e7190756ab8c16c7606c78"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460003,
+      "games": [
+        {
+          "south": "B",
+          "steps": 70,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 34,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "bbd499cc5329cc9b9cddc271b8648baa38939aba255ac6013b649120b5609d74"
+        },
+        {
+          "south": "A",
+          "steps": 66,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2e6ca896a65f4d06c0bfb66cab2f1d08425d5872c89fd8eb0a061588576f3545"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 50,
+          "seat": "E",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4",
+              "H4",
+              "H4"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 50,
+          "seat": "E",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3",
+              "S3",
+              "C6",
+              "S6"
+            ]
+          },
+          "reason": "model",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460004,
+      "games": [
+        {
+          "south": "A",
+          "steps": 75,
+          "first": "S",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "d08e9470493b0838a436c204b7a70a700be54581ccdab3d491b7432885dc3588"
+        },
+        {
+          "south": "B",
+          "steps": 101,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 52,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 49,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "five_card_models": 7,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9e0d7cb5d7ac30d8f1d0fc8e996519d4d44703b0d43faa09e02ddab32e857e3a"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 45,
+          "seat": "S",
+          "version": "A",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 45,
+          "seat": "S",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "D5",
+              "H5",
+              "H5",
+              "S5"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 1,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460005,
+      "games": [
+        {
+          "south": "B",
+          "steps": 95,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "five_card_models": 7,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "579e342c4bfe8afc0af756a62dec2cc571a300ae6de266b3ba843fb7b20edaf6"
+        },
+        {
+          "south": "A",
+          "steps": 95,
+          "first": "S",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "579e342c4bfe8afc0af756a62dec2cc571a300ae6de266b3ba843fb7b20edaf6"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460006,
+      "games": [
+        {
+          "south": "A",
+          "steps": 81,
+          "first": "N",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "5dd585ac71cd463fb2c2e807a64d01bd6588041c814720e54f541f4ddbb2500f"
+        },
+        {
+          "south": "B",
+          "steps": 81,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "5dd585ac71cd463fb2c2e807a64d01bd6588041c814720e54f541f4ddbb2500f"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460007,
+      "games": [
+        {
+          "south": "B",
+          "steps": 76,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "465e2536dcd0c3ef3970d4344f69e41bde4975545187f25db2e7bb3aea3ac564"
+        },
+        {
+          "south": "A",
+          "steps": 76,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "465e2536dcd0c3ef3970d4344f69e41bde4975545187f25db2e7bb3aea3ac564"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460008,
+      "games": [
+        {
+          "south": "A",
+          "steps": 73,
+          "first": "S",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "356ee554c5a3e94f84903d20f2c7487b295638221b37b2146b0903dd3992aa00"
+        },
+        {
+          "south": "B",
+          "steps": 73,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 5,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "356ee554c5a3e94f84903d20f2c7487b295638221b37b2146b0903dd3992aa00"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460009,
+      "games": [
+        {
+          "south": "B",
+          "steps": 76,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "657320befbddd07044d7d0ced6d3efd2a525c7d88f2f84da1b4a366bf1f99cb0"
+        },
+        {
+          "south": "A",
+          "steps": 91,
+          "first": "N",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 50,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 3,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "89d86cb50f2f6e0cc9dd55001fff3955a4df2056e2335ecc3c4cd7dc23d8b626"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 74,
+          "seat": "E",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "D7",
+              "D7",
+              "S7",
+              "C5",
+              "S5"
+            ]
+          },
+          "reason": "model",
+          "tail": 0,
+          "limits": [],
+          "before_first": false
+        },
+        {
+          "step": 74,
+          "seat": "E",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H3"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 1,
+          "limits": [],
+          "before_first": false
+        }
+      ]
+    },
+    {
+      "seed": 9460010,
+      "games": [
+        {
+          "south": "A",
+          "steps": 87,
+          "first": "S",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "eefe81e3f8451d74552cd4e8feff59ea91193d6f978c4815c271bb7264088903"
+        },
+        {
+          "south": "B",
+          "steps": 87,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "eefe81e3f8451d74552cd4e8feff59ea91193d6f978c4815c271bb7264088903"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460011,
+      "games": [
+        {
+          "south": "B",
+          "steps": 88,
+          "first": "E",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "7bb2e7ce76206dd83c0e85bde67d63bcf63d6499703befc2d74f1efbcd02243e"
+        },
+        {
+          "south": "A",
+          "steps": 88,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "7bb2e7ce76206dd83c0e85bde67d63bcf63d6499703befc2d74f1efbcd02243e"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460012,
+      "games": [
+        {
+          "south": "A",
+          "steps": 80,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "c53cf9497dc82937b9cf33e694830d1ec4b851fb941f7c2bc9dc3a859c9cf885"
+        },
+        {
+          "south": "B",
+          "steps": 80,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "c53cf9497dc82937b9cf33e694830d1ec4b851fb941f7c2bc9dc3a859c9cf885"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460013,
+      "games": [
+        {
+          "south": "B",
+          "steps": 101,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 52,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 49,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "f2b774d92ac0b93bb42e28b5d9eadfd1d93cd36733f3f536c2ede645accffdae"
+        },
+        {
+          "south": "A",
+          "steps": 90,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 4,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9f60a9ee622fc669949e3c62e8384525ff332b4ef537fd56fb94cfabcbd266f8"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 76,
+          "seat": "W",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "reason": "model",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 76,
+          "seat": "W",
+          "version": "B",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "support",
+          "tail": 2,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460014,
+      "games": [
+        {
+          "south": "A",
+          "steps": 91,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "057275d139cf9d4cee5c3fb10910c7849b5df9576417ee4e77c52f6459ac07ae"
+        },
+        {
+          "south": "B",
+          "steps": 91,
+          "first": "E",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "057275d139cf9d4cee5c3fb10910c7849b5df9576417ee4e77c52f6459ac07ae"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460015,
+      "games": [
+        {
+          "south": "B",
+          "steps": 106,
+          "first": "E",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 59,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 6,
+              "internal_limits": 0,
+              "five_card_models": 6,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "74fed2fdd8be9f4f1181f2eb6690dc93569cf07b74e8c5e6b30a5ad8921000ec"
+        },
+        {
+          "south": "A",
+          "steps": 93,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 52,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9841b96a485c9d87b511f9cf37c71fa10f661ea7f9552aa0cfb3e64327da78c7"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 72,
+          "seat": "N",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "H10"
+            ]
+          },
+          "reason": "model",
+          "tail": 1,
+          "limits": [],
+          "before_first": false
+        },
+        {
+          "step": 72,
+          "seat": "N",
+          "version": "A",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "monte_carlo",
+          "tail": 0,
+          "limits": [],
+          "before_first": false
+        }
+      ]
+    },
+    {
+      "seed": 9460016,
+      "games": [
+        {
+          "south": "A",
+          "steps": 82,
+          "first": "N",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 3,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "26be54ec7ecd030efc845eed00fdfc97e1c26356c18ee4e8ee4dd6491e215f87"
+        },
+        {
+          "south": "B",
+          "steps": 82,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "26be54ec7ecd030efc845eed00fdfc97e1c26356c18ee4e8ee4dd6491e215f87"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460017,
+      "games": [
+        {
+          "south": "B",
+          "steps": 93,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "6e19180f45094ff79cb29add6d75f279cd704d2acc54b38b6b742f5d411e9383"
+        },
+        {
+          "south": "A",
+          "steps": 93,
+          "first": "S",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "6e19180f45094ff79cb29add6d75f279cd704d2acc54b38b6b742f5d411e9383"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460018,
+      "games": [
+        {
+          "south": "A",
+          "steps": 75,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "86a134dab7b584b2c45eeb58d11dbbf9a9ca1ff81a808742fc2c214090508a13"
+        },
+        {
+          "south": "B",
+          "steps": 75,
+          "first": "W",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 5,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "86a134dab7b584b2c45eeb58d11dbbf9a9ca1ff81a808742fc2c214090508a13"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460019,
+      "games": [
+        {
+          "south": "B",
+          "steps": 78,
+          "first": "E",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 4,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "bbebad3d4c5c4c0a7ae50419f24a91f6dff22ae2735c446a01f6e6801310355f"
+        },
+        {
+          "south": "A",
+          "steps": 78,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "bbebad3d4c5c4c0a7ae50419f24a91f6dff22ae2735c446a01f6e6801310355f"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460020,
+      "games": [
+        {
+          "south": "A",
+          "steps": 94,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 49,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 6,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "cf099ef3ddd50a9c00a465aea886f1811caa71239f389ae4bbb0da0a26c891e1"
+        },
+        {
+          "south": "B",
+          "steps": 94,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 49,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "33d869b509ebc776e4ed60b1e69a41381b0d339dcfb4505b589f0894a8e00835"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 82,
+          "seat": "W",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "S9"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 1,
+          "limits": [],
+          "before_first": false
+        },
+        {
+          "step": 82,
+          "seat": "W",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "D5",
+              "H5",
+              "C6",
+              "D6",
+              "D6"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 0,
+          "limits": [],
+          "before_first": false
+        }
+      ]
+    },
+    {
+      "seed": 9460021,
+      "games": [
+        {
+          "south": "B",
+          "steps": 83,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "67df23bc1f568d26893722652117d62729b4bb0a759f783fc5c77021a3ac7d13"
+        },
+        {
+          "south": "A",
+          "steps": 83,
+          "first": "N",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "67df23bc1f568d26893722652117d62729b4bb0a759f783fc5c77021a3ac7d13"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460022,
+      "games": [
+        {
+          "south": "A",
+          "steps": 99,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 50,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 49,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "five_card_models": 10,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "df073e29c180874bd435598fa27cd8c132a9ff6e61450511c0f2d08f1a8c37f8"
+        },
+        {
+          "south": "B",
+          "steps": 99,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 49,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 50,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 6,
+              "internal_limits": 0,
+              "five_card_models": 12,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "df073e29c180874bd435598fa27cd8c132a9ff6e61450511c0f2d08f1a8c37f8"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460023,
+      "games": [
+        {
+          "south": "B",
+          "steps": 74,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "60d7c516fe0e14c0510a429e5da2c65a525df42a132ca6e8bad13ef6efbec995"
+        },
+        {
+          "south": "A",
+          "steps": 74,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "five_card_models": 5,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "60d7c516fe0e14c0510a429e5da2c65a525df42a132ca6e8bad13ef6efbec995"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460024,
+      "games": [
+        {
+          "south": "A",
+          "steps": 71,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "8810e9fbc7bf2208acb82a7665e3744d722ff899b4813bc284c3f60f2d99a8e1"
+        },
+        {
+          "south": "B",
+          "steps": 71,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "f6cd7001c6d55f37dec9cbf4e803f0a768edde4b334c01699c9c90642fd05153"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 64,
+          "seat": "W",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "S2"
+            ]
+          },
+          "reason": "model",
+          "tail": 1,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 64,
+          "seat": "W",
+          "version": "A",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "support",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460025,
+      "games": [
+        {
+          "south": "B",
+          "steps": 95,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "a17f0b46775449a11026538973c1598061e56aed6b7b4b8870f5fe19c6a4a4d3"
+        },
+        {
+          "south": "A",
+          "steps": 95,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "a17f0b46775449a11026538973c1598061e56aed6b7b4b8870f5fe19c6a4a4d3"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460026,
+      "games": [
+        {
+          "south": "A",
+          "steps": 88,
+          "first": "N",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "f6bba78bdefff1cd58613249a937f00b2d973b79a8bba782fb645c9902d1bc4a"
+        },
+        {
+          "south": "B",
+          "steps": 88,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "f6bba78bdefff1cd58613249a937f00b2d973b79a8bba782fb645c9902d1bc4a"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460027,
+      "games": [
+        {
+          "south": "B",
+          "steps": 71,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 30,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "5afb1111c844d7fe027d7377ddd87b59044579eb243c0b1db6038c360ec6c6c5"
+        },
+        {
+          "south": "A",
+          "steps": 71,
+          "first": "S",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 30,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "5afb1111c844d7fe027d7377ddd87b59044579eb243c0b1db6038c360ec6c6c5"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460028,
+      "games": [
+        {
+          "south": "A",
+          "steps": 62,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "fbf464c675aed693c27aa0bd5c2b10e88a784f61323444955ec9ca3cc72459bd"
+        },
+        {
+          "south": "B",
+          "steps": 62,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "fbf464c675aed693c27aa0bd5c2b10e88a784f61323444955ec9ca3cc72459bd"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460029,
+      "games": [
+        {
+          "south": "B",
+          "steps": 73,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "608a5c88a4c5a9928ae99e46241b9f79250b66bb57c71d15445efe1180b8db2c"
+        },
+        {
+          "south": "A",
+          "steps": 73,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "608a5c88a4c5a9928ae99e46241b9f79250b66bb57c71d15445efe1180b8db2c"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460030,
+      "games": [
+        {
+          "south": "A",
+          "steps": 78,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "dc69178d3e46f0dd66e7dafa7de3556af28e74b3cc55c548a1506bfc98be1235"
+        },
+        {
+          "south": "B",
+          "steps": 78,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "five_card_models": 8,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "dc69178d3e46f0dd66e7dafa7de3556af28e74b3cc55c548a1506bfc98be1235"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460031,
+      "games": [
+        {
+          "south": "B",
+          "steps": 99,
+          "first": "W",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 52,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 4,
+              "internal_limits": 0,
+              "five_card_models": 6,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "8933f8266eec2a1cb51c9ecd8e812edcb0b297fe367bf88fe5e93bc5eac6e2c9"
+        },
+        {
+          "south": "A",
+          "steps": 80,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "4010ec3861fc317e478d7825f7a55a9f5fc434a05f60e60222d6fd6f5a624b20"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 63,
+          "seat": "N",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "HJ",
+              "SJ",
+              "SJ"
+            ]
+          },
+          "reason": "support",
+          "tail": 2,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 63,
+          "seat": "N",
+          "version": "A",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460032,
+      "games": [
+        {
+          "south": "A",
+          "steps": 78,
+          "first": "N",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "d8faa83d258c06b6db23b04a7442e36e077a311997d1d2133624c84c4d2a56f0"
+        },
+        {
+          "south": "B",
+          "steps": 82,
+          "first": "W",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 6,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9cc5468ad3d1d657ae09466c50162a8252a4c3f76c1c876e640618b3b52e40d8"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 69,
+          "seat": "S",
+          "version": "A",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 69,
+          "seat": "S",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "HA",
+              "HA",
+              "SA",
+              "SA"
+            ]
+          },
+          "reason": "support",
+          "tail": 2,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460033,
+      "games": [
+        {
+          "south": "B",
+          "steps": 78,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "853021bd9c509afc819057ced57c1228f29b2f3bfdfdcc23f9f77b90fc0af2b6"
+        },
+        {
+          "south": "A",
+          "steps": 78,
+          "first": "S",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "853021bd9c509afc819057ced57c1228f29b2f3bfdfdcc23f9f77b90fc0af2b6"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460034,
+      "games": [
+        {
+          "south": "A",
+          "steps": 76,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "91eeedf22b11eff5b292219d10063155c1aa7cf08ea37152447f4a293569b710"
+        },
+        {
+          "south": "B",
+          "steps": 76,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "91eeedf22b11eff5b292219d10063155c1aa7cf08ea37152447f4a293569b710"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460035,
+      "games": [
+        {
+          "south": "B",
+          "steps": 74,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "ac730f8126a75a65989aba9ae0c4e024938a44f4567a9ad44505bd6744a776da"
+        },
+        {
+          "south": "A",
+          "steps": 74,
+          "first": "S",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "five_card_models": 6,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "ac730f8126a75a65989aba9ae0c4e024938a44f4567a9ad44505bd6744a776da"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460036,
+      "games": [
+        {
+          "south": "A",
+          "steps": 88,
+          "first": "N",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "908cb653806b87fc6e07f5d589d67c94dd90c2c74c82c77020cd10320e051234"
+        },
+        {
+          "south": "B",
+          "steps": 88,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "908cb653806b87fc6e07f5d589d67c94dd90c2c74c82c77020cd10320e051234"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460037,
+      "games": [
+        {
+          "south": "B",
+          "steps": 79,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "124bc7d6c237ca4fa9ce7eddbeaba5bb0861df8bce39573bd3712e61b4610298"
+        },
+        {
+          "south": "A",
+          "steps": 76,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 34,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "06c0a9201de5e82e64391c81681f9ae06b9702b5d75b109ba24b28847258354f"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 71,
+          "seat": "N",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "DJ",
+              "SJ",
+              "SJ"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 1,
+          "limits": [],
+          "before_first": false
+        },
+        {
+          "step": 71,
+          "seat": "N",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ",
+              "SJ",
+              "SJ"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 0,
+          "limits": [],
+          "before_first": false
+        }
+      ]
+    },
+    {
+      "seed": 9460038,
+      "games": [
+        {
+          "south": "A",
+          "steps": 71,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9b78a9f2aa3023df4fb83d11f0b7dfbee4746ec4cbd48fb58a98249775b09348"
+        },
+        {
+          "south": "B",
+          "steps": 71,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "9b78a9f2aa3023df4fb83d11f0b7dfbee4746ec4cbd48fb58a98249775b09348"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460039,
+      "games": [
+        {
+          "south": "B",
+          "steps": 68,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 34,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 34,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "8296fe41b07e7cc06a0a5c787e94854a645ee28264a7503e41245fdda3da9b3d"
+        },
+        {
+          "south": "A",
+          "steps": 68,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 34,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 34,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "8296fe41b07e7cc06a0a5c787e94854a645ee28264a7503e41245fdda3da9b3d"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460040,
+      "games": [
+        {
+          "south": "A",
+          "steps": 66,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "b17f1ac89cd485729ddac36ede76e22ad37b762eaea5423d76d6860c1bbd6caf"
+        },
+        {
+          "south": "B",
+          "steps": 66,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "b17f1ac89cd485729ddac36ede76e22ad37b762eaea5423d76d6860c1bbd6caf"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460041,
+      "games": [
+        {
+          "south": "B",
+          "steps": 84,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "ca76fff638f326d9801d9358b91454a19f51a3305ad9894b500f934e22595a54"
+        },
+        {
+          "south": "A",
+          "steps": 84,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "ca76fff638f326d9801d9358b91454a19f51a3305ad9894b500f934e22595a54"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460042,
+      "games": [
+        {
+          "south": "A",
+          "steps": 97,
+          "first": "N",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 51,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "943f04f5a69eedb08d1a5f6ff589343358408893ded7853e372385baf92061c0"
+        },
+        {
+          "south": "B",
+          "steps": 97,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 51,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "943f04f5a69eedb08d1a5f6ff589343358408893ded7853e372385baf92061c0"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460043,
+      "games": [
+        {
+          "south": "B",
+          "steps": 78,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "85676d4bab8f29eb8196bc264ef9ba6b643a6ba3352c2d4bf4c7ec3dcf34b116"
+        },
+        {
+          "south": "A",
+          "steps": 78,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "85676d4bab8f29eb8196bc264ef9ba6b643a6ba3352c2d4bf4c7ec3dcf34b116"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460044,
+      "games": [
+        {
+          "south": "A",
+          "steps": 67,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "85385c9cde0d6e05fa97879b99f93d61256ad33376bd7ec2fbf3a57e910e7ef5"
+        },
+        {
+          "south": "B",
+          "steps": 67,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 36,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "85385c9cde0d6e05fa97879b99f93d61256ad33376bd7ec2fbf3a57e910e7ef5"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460045,
+      "games": [
+        {
+          "south": "B",
+          "steps": 74,
+          "first": "E",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "bdf15d071dce95c2c3bda4da544edb8f055eabf283387f63530f52ac2ad5fe8f"
+        },
+        {
+          "south": "A",
+          "steps": 74,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 7,
+              "internal_limits": 0,
+              "five_card_models": 7,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "bdf15d071dce95c2c3bda4da544edb8f055eabf283387f63530f52ac2ad5fe8f"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460046,
+      "games": [
+        {
+          "south": "A",
+          "steps": 81,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "7dd5505f8552ff6817711cc3f191972e6b865c208b44bbbe9cdc820da256e77c"
+        },
+        {
+          "south": "B",
+          "steps": 81,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 3,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "7dd5505f8552ff6817711cc3f191972e6b865c208b44bbbe9cdc820da256e77c"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460047,
+      "games": [
+        {
+          "south": "B",
+          "steps": 98,
+          "first": "E",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 51,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2d939b0bd5d6bfa730a3e622de1003d026d3110aaa371856829991ac8b2b91ee"
+        },
+        {
+          "south": "A",
+          "steps": 98,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 51,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2d939b0bd5d6bfa730a3e622de1003d026d3110aaa371856829991ac8b2b91ee"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460048,
+      "games": [
+        {
+          "south": "A",
+          "steps": 73,
+          "first": "N",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "3baad88e5a291fd441a45e0bc01614edcb9ec5d9f950f026e4b2755bde3a9881"
+        },
+        {
+          "south": "B",
+          "steps": 73,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 38,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "3baad88e5a291fd441a45e0bc01614edcb9ec5d9f950f026e4b2755bde3a9881"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460049,
+      "games": [
+        {
+          "south": "B",
+          "steps": 78,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "906b80b9db8ac9e853f0735d047554739db38224dcfd8c88d8cb477e3a99dacd"
+        },
+        {
+          "south": "A",
+          "steps": 78,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "906b80b9db8ac9e853f0735d047554739db38224dcfd8c88d8cb477e3a99dacd"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460050,
+      "games": [
+        {
+          "south": "A",
+          "steps": 74,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "d5664f3852173e5992bcbb7e2fe73125b12deffd3e528092a653c308f22af347"
+        },
+        {
+          "south": "B",
+          "steps": 74,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "d5664f3852173e5992bcbb7e2fe73125b12deffd3e528092a653c308f22af347"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460051,
+      "games": [
+        {
+          "south": "B",
+          "steps": 98,
+          "first": "W",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 52,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 9,
+              "internal_limits": 0,
+              "five_card_models": 13,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "ae8ffbbf40463086b634ebb39bff5c26a76d644ad115d85f220c107cb8d24465"
+        },
+        {
+          "south": "A",
+          "steps": 88,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 44,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "e54e58277e8044c204cc8ecfa588e72ef5f963f26bc47c5b731b106804881ca1"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 65,
+          "seat": "S",
+          "version": "B",
+          "action": {
+            "action": "play",
+            "cards": [
+              "HQ"
+            ]
+          },
+          "reason": "model",
+          "tail": 2,
+          "limits": [],
+          "before_first": true
+        },
+        {
+          "step": 65,
+          "seat": "S",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "S8"
+            ]
+          },
+          "reason": "support",
+          "tail": 0,
+          "limits": [],
+          "before_first": true
+        }
+      ]
+    },
+    {
+      "seed": 9460052,
+      "games": [
+        {
+          "south": "A",
+          "steps": 87,
+          "first": "N",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "31a8fc1d30c96ecee3de8f5201526ebe9ae74c7d6f757a24f91e0e13cbe86df8"
+        },
+        {
+          "south": "B",
+          "steps": 87,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 39,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "31a8fc1d30c96ecee3de8f5201526ebe9ae74c7d6f757a24f91e0e13cbe86df8"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460053,
+      "games": [
+        {
+          "south": "B",
+          "steps": 85,
+          "first": "W",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "725d7d4175a17dd984c60fe9fd56e537e28b45d95f866449bfac496ac874de5e"
+        },
+        {
+          "south": "A",
+          "steps": 85,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "725d7d4175a17dd984c60fe9fd56e537e28b45d95f866449bfac496ac874de5e"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460054,
+      "games": [
+        {
+          "south": "A",
+          "steps": 62,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "c3170de79ab010177ef48d44a138a429df47f61cfee4cee336b9e09cf8324d49"
+        },
+        {
+          "south": "B",
+          "steps": 62,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "c3170de79ab010177ef48d44a138a429df47f61cfee4cee336b9e09cf8324d49"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460055,
+      "games": [
+        {
+          "south": "B",
+          "steps": 98,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 52,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0,
+              "five_card_models": 4,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "c4cb816d3cdaadbbfa95eb0696f40adb6c3d119b1da0dc013ba7001eb8946e14"
+        },
+        {
+          "south": "A",
+          "steps": 100,
+          "first": "S",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 53,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "093b47e2bae21cb565cf085f7b0e27b5bcd6396aa5266d915ab2b19545128fc6"
+        }
+      ],
+      "first_difference": [
+        {
+          "step": 88,
+          "seat": "N",
+          "version": "B",
+          "action": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "tail": 1,
+          "limits": [],
+          "before_first": false
+        },
+        {
+          "step": 88,
+          "seat": "N",
+          "version": "A",
+          "action": {
+            "action": "play",
+            "cards": [
+              "S4"
+            ]
+          },
+          "reason": "monte_carlo",
+          "tail": 0,
+          "limits": [],
+          "before_first": false
+        }
+      ]
+    },
+    {
+      "seed": 9460056,
+      "games": [
+        {
+          "south": "A",
+          "steps": 59,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 26,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "6e49aeaf40e4f81f38828760431c5763a38c0e1696aa514139b0f97c809ce060"
+        },
+        {
+          "south": "B",
+          "steps": 59,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 26,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 33,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "6e49aeaf40e4f81f38828760431c5763a38c0e1696aa514139b0f97c809ce060"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460057,
+      "games": [
+        {
+          "south": "B",
+          "steps": 88,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2b8a74c1405be4136d59ff9f571b46a201f621ca2fe4ecc2221a57b5364f530a"
+        },
+        {
+          "south": "A",
+          "steps": 88,
+          "first": "S",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 45,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2b8a74c1405be4136d59ff9f571b46a201f621ca2fe4ecc2221a57b5364f530a"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460058,
+      "games": [
+        {
+          "south": "A",
+          "steps": 82,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "fe59810e248bdd2a813d37ca71837f00932e4fac61fdea77cd9e2385992c8345"
+        },
+        {
+          "south": "B",
+          "steps": 82,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "fe59810e248bdd2a813d37ca71837f00932e4fac61fdea77cd9e2385992c8345"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460059,
+      "games": [
+        {
+          "south": "B",
+          "steps": 88,
+          "first": "W",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "38c9268f1c4ce72e5d588b20f8e5858ab12ecc683d7e6028d5f61700f7ba0fcc"
+        },
+        {
+          "south": "A",
+          "steps": 88,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 46,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "five_card_models": 3,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "38c9268f1c4ce72e5d588b20f8e5858ab12ecc683d7e6028d5f61700f7ba0fcc"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460060,
+      "games": [
+        {
+          "south": "A",
+          "steps": 85,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 1,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "48f0b15568c98ec672b716e9be57a2afc9ad818c72ef4ae84c66cafaa0def18f"
+        },
+        {
+          "south": "B",
+          "steps": 85,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "48f0b15568c98ec672b716e9be57a2afc9ad818c72ef4ae84c66cafaa0def18f"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460061,
+      "games": [
+        {
+          "south": "B",
+          "steps": 55,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 27,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 28,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "49434811751f46cc10948f7a562d11dbbadde4938e0e0a825fed7827f17f5c23"
+        },
+        {
+          "south": "A",
+          "steps": 55,
+          "first": "S",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 28,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 27,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "five_card_models": 2,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "49434811751f46cc10948f7a562d11dbbadde4938e0e0a825fed7827f17f5c23"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460062,
+      "games": [
+        {
+          "south": "A",
+          "steps": 104,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 54,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 50,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2b40e65c018436e4658430ed8171aa74d7bdf6eb98d3506d63e577b8eaed82e5"
+        },
+        {
+          "south": "B",
+          "steps": 104,
+          "first": "W",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 50,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 54,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "2b40e65c018436e4658430ed8171aa74d7bdf6eb98d3506d63e577b8eaed82e5"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9460063,
+      "games": [
+        {
+          "south": "B",
+          "steps": 83,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "7a6999152918aedd57acd91bfe0583e063d07be46b1f8e2ae66c86bfe1d4aec0"
+        },
+        {
+          "south": "A",
+          "steps": 83,
+          "first": "N",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 41,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "five_card_models": 0,
+              "over_budget": 0
+            }
+          },
+          "path_sha256": "7a6999152918aedd57acd91bfe0583e063d07be46b1f8e2ae66c86bfe1d4aec0"
+        }
+      ],
+      "first_difference": null
+    }
+  ],
+  "hashes": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "b27c1e9cbfe379b1b345c6ec348316832a3358e6d7296de7ba6660394976889c",
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "450755c0dddf287188c582f8266f0915003f8fc054197d93fe3396482f00eb5a",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "handoff.py": "b7d7445a18d966941651120b710e795f0b81dabb20592d8db5e279e4feb37e72",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "mc_rollout.py": "4bae1e64618af65b713726f25a910988aae43245eda911ab05298df3e81fa2aa",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_team.py": "feabbb2c9c6180c849116aac059a94a9ed7e01a330a02abcc3cd4327e6295679",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "708591d10f70a33e8c7114128c658a8e262025c1d6026f86b93c4c5c2779053f",
+    "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "review/versions_duel.py": "80e3a03dc0482963eaf85ea16e5153bd272bec0af38dec0f417b67541d6441b0",
+    "review/p0_compare.py": "d37a4d62ccddd64d81d661f58dfb63070e955992631ba740d434d59ad9a9806d",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114"
+  },
+  "groups": [
+    {
+      "A": [
+        {
+          "pid": 39660,
+          "tail": false,
+          "torch": "2.12.0+cpu"
+        },
+        {
+          "pid": 48904,
+          "tail": false,
+          "torch": "2.12.0+cpu"
+        }
+      ],
+      "B": [
+        {
+          "pid": 35104,
+          "tail": true,
+          "torch": "2.12.0+cpu"
+        },
+        {
+          "pid": 9812,
+          "tail": true,
+          "torch": "2.12.0+cpu"
+        }
+      ]
+    },
+    {
+      "A": [
+        {
+          "pid": 50616,
+          "tail": false,
+          "torch": "2.12.0+cpu"
+        },
+        {
+          "pid": 25248,
+          "tail": false,
+          "torch": "2.12.0+cpu"
+        }
+      ],
+      "B": [
+        {
+          "pid": 1812,
+          "tail": true,
+          "torch": "2.12.0+cpu"
+        },
+        {
+          "pid": 50920,
+          "tail": true,
+          "torch": "2.12.0+cpu"
+        }
+      ]
+    }
+  ],
+  "stage": "R1",
+  "workers": 2,
+  "hash_seed": 0,
+  "start": 9460000,
+  "mirror": false,
+  "elapsed_s": 134.7,
+  "budget": 0.85,
+  "definitions": [
+    "One local interpreter per seat. A disables optimize_tail, B enables joint hidden-hand and counter-bomb inference including the five-card prior unless mirror. Same hands, South leads both games.",
+    "ReplayState.advance validates every move. An illegal move aborts the report. Tail counts the sampled models per act, tail_turns counts decisions using the sampler.",
+    "Paired deltas are B minus A per game. First divergences can reflect limits or timing, not solely the sampler. Limit attribution takes precedence over a five_card_samples flag; other includes counter-bomb model changes.",
+    "Timing is agent.act only, excluding interpreter launch, model loading, IPC and network. This is a local R1 ablation, not a game against the official baseline."
+  ]
+}

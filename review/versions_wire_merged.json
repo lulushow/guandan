@@ -1,0 +1,406 @@
+{
+  "sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "b27c1e9cbfe379b1b345c6ec348316832a3358e6d7296de7ba6660394976889c",
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "450755c0dddf287188c582f8266f0915003f8fc054197d93fe3396482f00eb5a",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "handoff.py": "b7d7445a18d966941651120b710e795f0b81dabb20592d8db5e279e4feb37e72",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "mc_rollout.py": "4bae1e64618af65b713726f25a910988aae43245eda911ab05298df3e81fa2aa",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_team.py": "feabbb2c9c6180c849116aac059a94a9ed7e01a330a02abcc3cd4327e6295679",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "708591d10f70a33e8c7114128c658a8e262025c1d6026f86b93c4c5c2779053f",
+    "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+  },
+  "script_sha256": "5bfe760419880cd11aadd4574d5f372dadb295be9022d4ffd432623018585659",
+  "host": "127.0.0.1",
+  "platform": "win32",
+  "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+  "seed": 11340000,
+  "default_http": {
+    "ready_ms": 2084.74,
+    "initial": {
+      "requests": 160,
+      "checked_traces": 320,
+      "http_ms": {
+        "n": 160,
+        "mean": 51.87,
+        "p95": 81.722,
+        "maximum": 90.375,
+        "p99": 90.367
+      },
+      "server_ms": {
+        "n": 160,
+        "mean": 40.519,
+        "p95": 63.0,
+        "maximum": 79.0
+      },
+      "callback_ms": {
+        "n": 160,
+        "mean": 13.461,
+        "p95": 24.896,
+        "maximum": 26.193
+      },
+      "act_over_2s": 0,
+      "callbacks_over_2s": 0,
+      "server_over_budget": 0,
+      "fallbacks": {},
+      "truncated": 0,
+      "mc_status": {},
+      "mc_applied": 0,
+      "mc_ms": null
+    },
+    "challenge": {
+      "requests": 320,
+      "checked_traces": 640,
+      "http_ms": {
+        "n": 320,
+        "mean": 12.044,
+        "p95": 18.31,
+        "maximum": 27.925,
+        "p99": 26.716
+      },
+      "server_ms": {
+        "n": 320,
+        "mean": 2.297,
+        "p95": 16.0,
+        "maximum": 16.0
+      },
+      "callback_ms": {
+        "n": 320,
+        "mean": 10.516,
+        "p95": 21.591,
+        "maximum": 26.221
+      },
+      "act_over_2s": 0,
+      "callbacks_over_2s": 0,
+      "server_over_budget": 0,
+      "fallbacks": {},
+      "truncated": 0,
+      "mc_status": {},
+      "mc_applied": 0,
+      "mc_ms": null
+    },
+    "all_calls": {
+      "requests": 480,
+      "checked_traces": 960,
+      "http_ms": {
+        "n": 480,
+        "mean": 25.319,
+        "p95": 75.982,
+        "maximum": 90.375,
+        "p99": 85.024
+      },
+      "server_ms": {
+        "n": 480,
+        "mean": 15.037,
+        "p95": 63.0,
+        "maximum": 79.0
+      },
+      "callback_ms": {
+        "n": 480,
+        "mean": 11.498,
+        "p95": 24.203,
+        "maximum": 26.221
+      },
+      "act_over_2s": 0,
+      "callbacks_over_2s": 0,
+      "server_over_budget": 0,
+      "fallbacks": {},
+      "truncated": 0,
+      "mc_status": {},
+      "mc_applied": 0,
+      "mc_ms": null
+    },
+    "stderr_errors": 0,
+    "private_mib_by_opening_request": {
+      "16": 1040.33,
+      "64": 1040.35,
+      "112": 1041.69,
+      "160": 1041.12
+    },
+    "private_growth_mib": 0.79,
+    "counts": {
+      "opening_sequences": 45,
+      "STRAIGHT_FLUSH": 163,
+      "wild": 296,
+      "double_H2": 200,
+      "ace_low": 22,
+      "ace_high": 45,
+      "STRAIGHT": 157
+    },
+    "examples": [
+      {
+        "input": [
+          "H2",
+          "H7",
+          "H6",
+          "H5",
+          "H4"
+        ],
+        "action": {
+          "action": "play",
+          "cards": [
+            "H4",
+            "H5",
+            "H6",
+            "H7",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "H8"
+          }
+        },
+        "highest_position": 8
+      },
+      {
+        "input": [
+          "C5",
+          "S4",
+          "D3",
+          "C2",
+          "SA"
+        ],
+        "action": {
+          "action": "play",
+          "cards": [
+            "SA",
+            "C2",
+            "D3",
+            "S4",
+            "C5"
+          ]
+        },
+        "highest_position": 5
+      },
+      {
+        "input": [
+          "HA",
+          "SK",
+          "DQ",
+          "CJ",
+          "S10"
+        ],
+        "action": {
+          "action": "play",
+          "cards": [
+            "S10",
+            "CJ",
+            "DQ",
+            "SK",
+            "HA"
+          ]
+        },
+        "highest_position": 14
+      },
+      {
+        "input": [
+          "H2",
+          "S10",
+          "S9",
+          "S8",
+          "H2"
+        ],
+        "action": {
+          "action": "play",
+          "cards": [
+            "S8",
+            "S9",
+            "S10",
+            "H2",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "SJ,SQ"
+          }
+        },
+        "highest_position": 12
+      },
+      {
+        "input": [
+          "H2",
+          "H4",
+          "H3",
+          "H2",
+          "HA"
+        ],
+        "action": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "H2",
+            "H3",
+            "H4",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "H2,H5"
+          }
+        },
+        "highest_position": 5
+      },
+      {
+        "input": [
+          "C5",
+          "S4",
+          "D3",
+          "H2",
+          "SA"
+        ],
+        "action": {
+          "action": "play",
+          "cards": [
+            "SA",
+            "H2",
+            "D3",
+            "S4",
+            "C5"
+          ]
+        },
+        "highest_position": 5
+      }
+    ]
+  },
+  "cli": [
+    {
+      "status": "ok",
+      "profile": "danlm",
+      "flag": "on",
+      "checked_flags": 122,
+      "active": [
+        [
+          1,
+          41,
+          1
+        ],
+        [
+          1,
+          45,
+          3
+        ]
+      ],
+      "summary": {
+        "requests": 61,
+        "checked_traces": 122,
+        "http_ms": {
+          "n": 61,
+          "mean": 41.096,
+          "p95": 119.619,
+          "maximum": 145.842,
+          "p99": 145.842
+        },
+        "server_ms": {
+          "n": 61,
+          "mean": 30.279,
+          "p95": 110.0,
+          "maximum": 156.0
+        },
+        "callback_ms": {
+          "n": 61,
+          "mean": 13.487,
+          "p95": 24.931,
+          "maximum": 26.193
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 13
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 13,
+          "mean": 69.342,
+          "p95": 113.14,
+          "maximum": 113.14
+        }
+      },
+      "stderr_errors": 0,
+      "private_mib": 1042.34
+    },
+    {
+      "status": "ok",
+      "profile": "danlm",
+      "flag": "off",
+      "checked_flags": 122,
+      "active": [],
+      "summary": {
+        "requests": 61,
+        "checked_traces": 122,
+        "http_ms": {
+          "n": 61,
+          "mean": 39.409,
+          "p95": 106.896,
+          "maximum": 130.591,
+          "p99": 130.591
+        },
+        "server_ms": {
+          "n": 61,
+          "mean": 29.721,
+          "p95": 110.0,
+          "maximum": 125.0
+        },
+        "callback_ms": {
+          "n": 61,
+          "mean": 13.265,
+          "p95": 24.108,
+          "maximum": 26.046
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 13
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 13,
+          "mean": 59.538,
+          "p95": 101.25,
+          "maximum": 101.25
+        }
+      },
+      "stderr_errors": 0,
+      "private_mib": 1042.38
+    }
+  ],
+  "notes": [
+    "Default DanLM via versions_wire.check_http on 127.0.0.1. Windows private memory is measured at opening 16, 64, 112 and 160. Synthetic first decisions and synthetic five-card finishing snapshots.",
+    "On/off are separate sequential servers. Replayed the first registered team seat from the first four local debug histories until first place. All /act and /callback traces checked against the exact CLI switch. No requests to competition services.",
+    "Other CPU workloads ran concurrently. Timing is illustrative and not evidence of a relative speed ranking."
+  ]
+}

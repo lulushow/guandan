@@ -29,7 +29,13 @@ def _deals(model, samples, rng, cutoff, *, reshuffle=False, calibrated=False, de
             model._sample()
         finally:
             model.cutoff = original
-    allocations = retained_allocations(model,cutoff) if calibrated else model.allocations
+    if reshuffle and getattr(model, "unretained", None) is not None:
+        # Pressure checks deliberately omit the DEBUG hold adjustment.
+        allocations = model.unretained
+    elif calibrated and not getattr(model, "settings", None):
+        allocations = retained_allocations(model,cutoff)  # legacy control
+    else:
+        allocations = model.allocations
     if delivery is not None:
         allocations = delivery.condition(model,allocations,cutoff)
     if reshuffle:
@@ -140,7 +146,8 @@ class _Menu:
                     moves = [m for m in self.moves if (guarded - m.bits) & GUARD == GUARD]
                 plan = self.plans[hand] = Plan(hand,moves)
             opponent = model.team_model if seat in model.enemies else None
-            return plan.choose(seat,target,owner,counts,opponent,draw)
+            return plan.choose(seat,target,owner,counts,opponent,draw,
+                               counter_choices=getattr(model, "counter_choices", None))
         # No two-move exit is possible above twice the longest play. In
         # that case unrelated shapes cannot influence _policy's exit check.
         if target is None and hand in self.leads:
@@ -277,6 +284,8 @@ def simulate(req, model, choices, deadline, samples, *, stress=False, team_model
             raise ValueError("Illegal simulation root")
     stock = sum(model.stock)
     policy = None if stress else SimpleNamespace(enemies=model.enemies, profile=model.profile, choices=model.choices)
+    if policy is not None and getattr(model, "settings", None):
+        policy.counter_choices = model.choices
     if team_model is not None and not stress:
         team_model.prepare(req["stage"],req["game_no"])
         policy.team_model = team_model

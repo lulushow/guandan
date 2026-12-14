@@ -1,0 +1,3561 @@
+{
+  "export": "guandan-export-TEAM-2ec89dd62cfb4d22-20261214-013700",
+  "games": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "matches_sha256": "94a60a06b914ca5ca7903899a5ac8b70b0b4ecac665109c8eda785e0c3dbb4a6",
+  "source_sha256": {
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "review/build_counter_choices.py": "2871929f9a9b10ea69f03254294fd72458b2250bf60ef0970fd8f28775c1f681",
+    "review/build_reserve.py": "6ade91a59416c008124dfd30336cb42a503365887f2b9c8cd504898bed2d8c58",
+    "review/build_opponents.py": "5aae7bf2eceec0ec193f7f3c7d0da38863eb0a691fe4d6c2be143cae893fefed",
+    "review/replay_export.py": "faedca2c58c3c6e8c5cc89f5520a3f4d237d4710fa06d7ff5c1750f69e48aa0e",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/audit_chain.py": "913c9570fdaab76d80127db9a568f7d9da7ae43fd90e8ac62679da81e2187555",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "review/sparring/pairs.py": "51b3d8a3d45957b49edccac0d4376a54c5bb7f816e6fc9157bee1160f0d2a8dc"
+  },
+  "protocol": [
+    "Each actual non-final team bomb before first place is one trial. Prior games only. Each forecast uses the acting seat's public prefix, hand and actual candidate move.",
+    "Lead forecasts use the actual first free lead after the confirmed passes. An exit on that lead is already a first place and is excluded from interruption denominators.",
+    "Both arms use revealed hands only for labels. Old is the original control and new is the shared posterior. The five-card prior was designed using these same games.",
+    "Partner takeover censors behavior, not capacity. Otherwise use the first non-pass reply. A free lead means the same player led again. Immediate exit means the rival reply went out.",
+    "Declined legal means a bomb held despite an eligible enemy counter. Lower bomb only counts lead trials with a legal bomb reply but no enemy capable of beating the original bomb.",
+    "Brier is binary squared error, lower is better. Paths are associations with the final team first, not causal gains. Multiple events per game share that result. Chain means first exit or second free lead. Open groups exclude already settled outcomes. Groups prefixed game_ count each verified game once."
+  ],
+  "summary": {
+    "bomb": {
+      "capacity": {
+        "n": 35,
+        "hits": 24,
+        "old": {
+          "mean": 0.6596566463995575,
+          "brier": 0.12516620541821327
+        },
+        "new": {
+          "mean": 0.7016284207262733,
+          "brier": 0.1304999280536096
+        }
+      },
+      "counter_risk": {
+        "n": 35,
+        "hits": 9,
+        "old": {
+          "mean": 0.20440140799273368,
+          "brier": 0.14436383668221697
+        },
+        "new": {
+          "mean": 0.24159478107405427,
+          "brier": 0.12157280287556024
+        }
+      },
+      "declined_legal": 15
+    },
+    "lead": {
+      "n": 26,
+      "exit": 3,
+      "at_risk": 23,
+      "lower_bomb_only": 7,
+      "partner_censored": 1,
+      "ability": {
+        "n": 23,
+        "hits": 23,
+        "old": {
+          "mean": 0.9559448432719373,
+          "brier": 0.028418256141537382
+        },
+        "new": {
+          "mean": 0.9828289302771789,
+          "brier": 0.0033549501326919488
+        }
+      },
+      "bomb_capacity": {
+        "n": 23,
+        "hits": 22,
+        "old": {
+          "mean": 0.8797369606790688,
+          "brier": 0.03183787986587256
+        },
+        "new": {
+          "mean": 0.9212284454256112,
+          "brier": 0.005549799338001606
+        }
+      },
+      "plain_capacity": {
+        "n": 23,
+        "hits": 21,
+        "old": {
+          "mean": 0.9103404862283321,
+          "brier": 0.0014900597851294408
+        },
+        "new": {
+          "mean": 0.9105895291887698,
+          "brier": 0.0014871054156513077
+        }
+      },
+      "bomb_cut": {
+        "n": 22,
+        "hits": 2,
+        "old": {
+          "mean": 0.09732167586924612,
+          "brier": 0.06243177706313843
+        },
+        "new": {
+          "mean": 0.1294004571937895,
+          "brier": 0.0355180313691664
+        }
+      },
+      "plain_cut": {
+        "n": 22,
+        "hits": 20,
+        "old": {
+          "mean": 0.756673913869238,
+          "brier": 0.04448538874237215
+        },
+        "new": {
+          "mean": 0.7605131879173649,
+          "brier": 0.04307200069362341
+        }
+      },
+      "survive": {
+        "n": 22,
+        "hits": 0,
+        "old": {
+          "mean": 0.14600441026151564,
+          "brier": 0.054275935410076054
+        },
+        "new": {
+          "mean": 0.11008635488884545,
+          "brier": 0.021972272213366215
+        }
+      },
+      "immediate_exit": {
+        "n": 22,
+        "hits": 0,
+        "old": {
+          "mean": 0.0,
+          "brier": 0.0
+        },
+        "new": {
+          "mean": 0.02443824117363461,
+          "brier": 0.012030928336486429
+        }
+      }
+    },
+    "paths": {
+      "countered": {
+        "n": 9,
+        "team_first": 4
+      },
+      "partner_counter": {
+        "n": 0,
+        "team_first": 0
+      },
+      "first_exit": {
+        "n": 3,
+        "team_first": 3
+      },
+      "second_lead": {
+        "n": 0,
+        "team_first": 0
+      },
+      "partner_take": {
+        "n": 1,
+        "team_first": 1
+      },
+      "ordinary_cut": {
+        "n": 20,
+        "team_first": 12
+      },
+      "bomb_cut": {
+        "n": 2,
+        "team_first": 1
+      }
+    }
+  },
+  "associations": {
+    "chain": {
+      "n": 3,
+      "team_first": 3
+    },
+    "no_chain": {
+      "n": 32,
+      "team_first": 18
+    },
+    "open_second": {
+      "n": 0,
+      "team_first": 0
+    },
+    "open_cut": {
+      "n": 23,
+      "team_first": 14
+    },
+    "game_chain": {
+      "n": 3,
+      "team_first": 3
+    },
+    "game_no_chain": {
+      "n": 10,
+      "team_first": 3
+    },
+    "game_no_bomb": {
+      "n": 1,
+      "team_first": 0
+    }
+  },
+  "events": [
+    {
+      "step": 41,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "D10",
+          "D10",
+          "S10"
+        ]
+      },
+      "left": 12,
+      "old": {
+        "capacity": 0.370367053355944,
+        "counter_risk": 0.185183526677972,
+        "uniform_capacity": 0.3671875,
+        "willingness": 0.5,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.3508503820574255,
+        "counter_risk": 0.2096322480583841,
+        "uniform_capacity": 0.3671875,
+        "willingness": 0.597497562434099,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 1.0,
+        "W": 1.0
+      },
+      "reserve_samples": {
+        "E": 0,
+        "W": 0
+      },
+      "game": 1,
+      "lead": {
+        "step": 45,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "S5"
+          ]
+        },
+        "left": 10,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9058147621311058,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.4529073810655529,
+          "plain_cut": 0.3449483455957099,
+          "immediate_exit": 0.0,
+          "survive": 0.2021442733387367,
+          "through": 0.2021442733387367
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.8991424411629203,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.5020605268056433,
+          "plain_cut": 0.3706447249801403,
+          "survive": 0.12729474821421635,
+          "immediate_exit": 0.02371727008876712
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 46,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "D8"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 0,
+      "team_first": false,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 45,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "S5"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 11,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "left": 22,
+      "old": {
+        "capacity": 0.6054947319526388,
+        "counter_risk": 0.31055793366222245,
+        "uniform_capacity": 0.6015625,
+        "willingness": 0.5128994808273807,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.5114749211956526,
+        "counter_risk": 0.274907908376363,
+        "uniform_capacity": 0.6015625,
+        "willingness": 0.5374807189641336,
+        "method": "joint",
+        "samples": 164
+      },
+      "reserve_odds": {
+        "E": 0.9856,
+        "W": 1.1759
+      },
+      "reserve_samples": {
+        "E": 2,
+        "W": 2
+      },
+      "game": 2,
+      "lead": {
+        "step": 15,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H6"
+          ]
+        },
+        "left": 20,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9928155682213604,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.0887222315879222,
+          "plain_cut": 0.8208346082936604,
+          "immediate_exit": 0.0,
+          "survive": 0.09044316011841738,
+          "through": 0.09044316011841738
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9966260111264036,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.09551386512944418,
+          "plain_cut": 0.8336686887409759,
+          "survive": 0.07081744612957888,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 16,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "HA",
+              "DA"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 1,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 15,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "H6"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 27,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "H7",
+          "H7",
+          "S7"
+        ]
+      },
+      "left": 12,
+      "old": {
+        "capacity": 0.8207412664332563,
+        "counter_risk": 0.4325646406683445,
+        "uniform_capacity": 0.8046875,
+        "willingness": 0.5270414177517431,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.8846653037156144,
+        "counter_risk": 0.5374168764099055,
+        "uniform_capacity": 0.8046875,
+        "willingness": 0.6074804495584291,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 0.9856,
+        "W": 1.1759
+      },
+      "reserve_samples": {
+        "E": 2,
+        "W": 2
+      },
+      "game": 2,
+      "lead": {
+        "step": 31,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "C4"
+          ]
+        },
+        "left": 10,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.8711775350569596,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.2906295047312563,
+          "plain_cut": 0.6352290141542654,
+          "immediate_exit": 0.0,
+          "survive": 0.07414148111447898,
+          "through": 0.07414148111447898
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9551658865658346,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.33842031203561224,
+          "plain_cut": 0.6012181018059277,
+          "survive": 0.06036158615845976,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 32,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "H9"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 1,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 31,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C4",
+            "C4"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 53,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "DQ",
+          "HQ",
+          "SQ"
+        ]
+      },
+      "left": 1,
+      "old": {
+        "capacity": 0.3852136747108366,
+        "counter_risk": 0.19471684405378978,
+        "uniform_capacity": 0.390625,
+        "willingness": 0.5054774968722369,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.7686040421548598,
+        "counter_risk": 0.42995093808319923,
+        "uniform_capacity": 0.390625,
+        "willingness": 0.559391981439218,
+        "method": "joint",
+        "samples": 192
+      },
+      "reserve_odds": {
+        "E": 1.6564,
+        "W": 0.9856
+      },
+      "reserve_samples": {
+        "E": 1,
+        "W": 2
+      },
+      "game": 2,
+      "lead": null,
+      "earlier_games": 1,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 54,
+        "next_seat": "E",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "D8",
+            "H2",
+            "D10",
+            "DJ"
+          ],
+          "wildcard": {
+            "H2": "D9"
+          }
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 25,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "C7",
+          "D7",
+          "S7"
+        ]
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.9803272279840552,
+        "counter_risk": 0.40633656682214403,
+        "uniform_capacity": 0.9765625,
+        "willingness": 0.4144907488265265,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9946636298251536,
+        "counter_risk": 0.48290181850353664,
+        "uniform_capacity": 0.9765625,
+        "willingness": 0.48549258666311473,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 1.3552,
+        "W": 1.2166
+      },
+      "reserve_samples": {
+        "E": 4,
+        "W": 4
+      },
+      "game": 3,
+      "lead": {
+        "step": 29,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "S2",
+            "H3",
+            "S4",
+            "C5"
+          ]
+        },
+        "left": 9,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9950372307490071,
+          "plain_capacity": 0.9912045604868027,
+          "bomb_cut": 0.11712997640378692,
+          "plain_cut": 0.8409676916403979,
+          "immediate_exit": 0.0,
+          "survive": 0.041902331955815025,
+          "through": 0.041902331955815025
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9982692105859203,
+          "plain_capacity": 0.996932548576871,
+          "bomb_cut": 0.11972049224566675,
+          "plain_cut": 0.8504510951461768,
+          "survive": 0.029828412608156087,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 30,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "S2",
+              "D3",
+              "C4",
+              "D5",
+              "C6"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 2,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 29,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "S2",
+            "H3",
+            "S4",
+            "C5"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 49,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "DQ",
+          "DQ",
+          "SQ"
+        ]
+      },
+      "left": 2,
+      "old": {
+        "capacity": 0.617535959387589,
+        "counter_risk": 0.2565740426715466,
+        "uniform_capacity": 0.6171875,
+        "willingness": 0.4154803275358917,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.6466953374429079,
+        "counter_risk": 0.27693885275173574,
+        "uniform_capacity": 0.6171875,
+        "willingness": 0.4282369714412619,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 1.2166,
+        "W": 1.9642
+      },
+      "reserve_samples": {
+        "E": 4,
+        "W": 2
+      },
+      "game": 3,
+      "lead": null,
+      "earlier_games": 2,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 52,
+        "next_seat": "W",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "DJ",
+            "HJ",
+            "HJ",
+            "SJ",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "CJ"
+          }
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 9,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "H10",
+          "H10",
+          "S10"
+        ]
+      },
+      "left": 22,
+      "old": {
+        "capacity": 0.9927702629351521,
+        "counter_risk": 0.3186196559592704,
+        "uniform_capacity": 0.9921875,
+        "willingness": 0.32093996753817217,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9949453661952862,
+        "counter_risk": 0.3197590401492738,
+        "uniform_capacity": 0.9921875,
+        "willingness": 0.3213835161342036,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.5293,
+        "W": 1.5293
+      },
+      "reserve_samples": {
+        "E": 6,
+        "W": 6
+      },
+      "game": 4,
+      "lead": {
+        "step": 13,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "H5"
+          ]
+        },
+        "left": 20,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.05959263540590097,
+          "plain_cut": 0.8349465629329799,
+          "immediate_exit": 0.0,
+          "survive": 0.10546080166111822,
+          "through": 0.10546080166111822
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.05959263540590097,
+          "plain_cut": 0.8349465629329799,
+          "survive": 0.10546080166111822,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 14,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "SJ",
+              "DJ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 3,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 13,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "D5",
+            "H5"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 21,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "D3",
+          "D3",
+          "H3",
+          "S3"
+        ]
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.9930520440581534,
+        "counter_risk": 0.32268636571593856,
+        "uniform_capacity": 0.9921875,
+        "willingness": 0.3249440627474726,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9960241586787161,
+        "counter_risk": 0.32560844025033825,
+        "uniform_capacity": 0.9921875,
+        "willingness": 0.32690817528188953,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.5293,
+        "W": 1.5293
+      },
+      "reserve_samples": {
+        "E": 6,
+        "W": 6
+      },
+      "game": 4,
+      "lead": {
+        "step": 25,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H6"
+          ]
+        },
+        "left": 13,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9955233050678367,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.05616959336744585,
+          "plain_cut": 0.8296037055949173,
+          "immediate_exit": 0.0,
+          "survive": 0.11422670103763582,
+          "through": 0.11422670103763582
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9955233050678367,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.05616959336744585,
+          "plain_cut": 0.8296037055949173,
+          "survive": 0.11422670103763582,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 26,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 3,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 25,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H6"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 41,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "D4",
+          "D4",
+          "H4"
+        ]
+      },
+      "left": 4,
+      "old": {
+        "capacity": 0.6429672352326132,
+        "counter_risk": 0.3055345830899243,
+        "uniform_capacity": 0.5234375,
+        "willingness": 0.47519463877407025,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9319763043296224,
+        "counter_risk": 0.42671572074427694,
+        "uniform_capacity": 0.5234375,
+        "willingness": 0.4578611266852077,
+        "method": "joint",
+        "samples": 192
+      },
+      "reserve_odds": {
+        "E": 2.0696,
+        "W": 1.4024
+      },
+      "reserve_samples": {
+        "E": 3,
+        "W": 6
+      },
+      "game": 4,
+      "lead": null,
+      "earlier_games": 3,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 42,
+        "next_seat": "E",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "H9",
+            "S9",
+            "S9",
+            "C9"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 43,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "HJ",
+          "HJ",
+          "SJ"
+        ]
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.5385140669393541,
+        "counter_risk": 0.10770281338787083,
+        "uniform_capacity": 0.5546875,
+        "willingness": 0.2,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.6423864904682443,
+        "counter_risk": 0.132084573752717,
+        "uniform_capacity": 0.5546875,
+        "willingness": 0.205615428893031,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 2.0696,
+        "W": 1.4024
+      },
+      "reserve_samples": {
+        "E": 3,
+        "W": 6
+      },
+      "game": 4,
+      "lead": {
+        "step": 47,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C3"
+          ]
+        },
+        "left": 13,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9257657462513975,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.04495449374981547,
+          "plain_cut": 0.7992862251273669,
+          "immediate_exit": 0.0,
+          "survive": 0.1557592811228178,
+          "through": 0.1557592811228178
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9751886478958893,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.03491536964182537,
+          "plain_cut": 0.813359513218215,
+          "survive": 0.15172511713995823,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 48,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "D2"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 3,
+      "team_first": false,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 47,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C3"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 39,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "H9",
+          "S9",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C9"
+        }
+      },
+      "left": 10,
+      "old": {
+        "capacity": 0.9101383890881347,
+        "counter_risk": 0.5872872014018956,
+        "uniform_capacity": 0.8828125,
+        "willingness": 0.6452724205934189,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.916546863086222,
+        "counter_risk": 0.5928881705744155,
+        "uniform_capacity": 0.8828125,
+        "willingness": 0.6468716379411588,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.7049,
+        "W": 1.7049
+      },
+      "reserve_samples": {
+        "E": 8,
+        "W": 8
+      },
+      "game": 5,
+      "lead": null,
+      "earlier_games": 4,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 42,
+        "next_seat": "E",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "SK",
+            "CK",
+            "HK"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 59,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "D3",
+          "H3",
+          "S3",
+          "S3"
+        ]
+      },
+      "left": 4,
+      "old": {
+        "capacity": 0.8379617478057888,
+        "counter_risk": 0.4465834255132806,
+        "uniform_capacity": 0.75,
+        "willingness": 0.5329401093578123,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9253324775529963,
+        "counter_risk": 0.5852285160475837,
+        "uniform_capacity": 0.75,
+        "willingness": 0.6324521512475132,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 2.1799,
+        "W": 1.7049
+      },
+      "reserve_samples": {
+        "E": 5,
+        "W": 8
+      },
+      "game": 5,
+      "lead": null,
+      "earlier_games": 4,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 60,
+        "next_seat": "W",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "HA",
+            "SA",
+            "SA"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 81,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "HJ",
+          "SJ",
+          "SJ"
+        ]
+      },
+      "left": 1,
+      "old": {
+        "capacity": 0.026523463131445733,
+        "counter_risk": 0.013279533131028504,
+        "uniform_capacity": 0.027567670424813284,
+        "willingness": 0.5006711629328876,
+        "method": "exact",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.14451066421522096,
+        "counter_risk": 0.11511717664028819,
+        "uniform_capacity": 0.027567670424813284,
+        "willingness": 0.7965998721647504,
+        "method": "joint",
+        "samples": 192
+      },
+      "reserve_odds": {
+        "E": 0.7988,
+        "W": 0.7988
+      },
+      "reserve_samples": {
+        "E": 3,
+        "W": 3
+      },
+      "game": 5,
+      "lead": {
+        "step": 85,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "S9"
+          ]
+        },
+        "left": 0,
+        "old": {
+          "ability": 0.0,
+          "bomb_capacity": 0.0,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.0,
+          "plain_cut": 0.0,
+          "immediate_exit": 0.0,
+          "survive": 1.0,
+          "through": 1.0
+        },
+        "new": {
+          "ability": 0.0,
+          "bomb_capacity": 0.0,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.0,
+          "plain_cut": 0.0,
+          "survive": 1.0,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "outcome": "exit"
+        }
+      },
+      "earlier_games": 4,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 85,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "S9"
+          ]
+        },
+        "next_out": true
+      },
+      "path": "first_exit"
+    },
+    {
+      "step": 15,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "D10",
+          "H10",
+          "S10",
+          "S10"
+        ]
+      },
+      "left": 23,
+      "old": {
+        "capacity": 0.7999855192857952,
+        "counter_risk": 0.12956300510662894,
+        "uniform_capacity": 0.7421875,
+        "willingness": 0.16195668794392576,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.806406879658886,
+        "counter_risk": 0.13118005305491878,
+        "uniform_capacity": 0.7421875,
+        "willingness": 0.1626722890935759,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.8779,
+        "W": 1.8779
+      },
+      "reserve_samples": {
+        "E": 10,
+        "W": 10
+      },
+      "game": 6,
+      "lead": {
+        "step": 19,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H4",
+            "C5",
+            "S6",
+            "H7",
+            "C8"
+          ]
+        },
+        "left": 18,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9808295232238317,
+          "plain_capacity": 0.9776677038542996,
+          "bomb_cut": 0.04443489226598545,
+          "plain_cut": 0.8058927759283364,
+          "immediate_exit": 0.0,
+          "survive": 0.14967233180567902,
+          "through": 0.14967233180567902
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9808295232238317,
+          "plain_capacity": 0.9776677038542996,
+          "bomb_cut": 0.04443489226598545,
+          "plain_cut": 0.8058927759283364,
+          "survive": 0.14967233180567902,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 22,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "S6",
+              "C7",
+              "C8",
+              "D9"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 5,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 19,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H4",
+            "C5",
+            "S6",
+            "H7",
+            "C8"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 35,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D6",
+          "H6",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C6"
+        }
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.7719008945236037,
+        "counter_risk": 0.11094392997784551,
+        "uniform_capacity": 0.671875,
+        "willingness": 0.1437282049612303,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.7833948784152166,
+        "counter_risk": 0.11369419150054265,
+        "uniform_capacity": 0.671875,
+        "willingness": 0.14513011845385362,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.8779,
+        "W": 1.8779
+      },
+      "reserve_samples": {
+        "E": 10,
+        "W": 10
+      },
+      "game": 6,
+      "lead": {
+        "step": 39,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "D3",
+            "S3"
+          ]
+        },
+        "left": 12,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.8920209887642019,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.0407665803013964,
+          "plain_cut": 0.9439022317490008,
+          "immediate_exit": 0.0,
+          "survive": 0.015331187949602032,
+          "through": 0.015331187949602032
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.8920209887642019,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.0407665803013964,
+          "plain_cut": 0.9439022317490008,
+          "survive": 0.015331187949602032,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 40,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "DJ",
+              "SJ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 5,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 39,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "D3",
+            "S3"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 59,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "DA",
+          "HA",
+          "SA",
+          "SA"
+        ]
+      },
+      "left": 1,
+      "old": {
+        "capacity": 0.03919241628475232,
+        "counter_risk": 0.0213776816098649,
+        "uniform_capacity": 0.03125,
+        "willingness": 0.5454545454545454,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.5473803552997699,
+        "counter_risk": 0.306621552946559,
+        "uniform_capacity": 0.03125,
+        "willingness": 0.5601617777799851,
+        "method": "joint",
+        "samples": 192
+      },
+      "reserve_odds": {
+        "E": 1.8467,
+        "W": 0.7009
+      },
+      "reserve_samples": {
+        "E": 7,
+        "W": 5
+      },
+      "game": 6,
+      "lead": {
+        "step": 63,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H9"
+          ]
+        },
+        "left": 0,
+        "old": {
+          "ability": 0.0,
+          "bomb_capacity": 0.0,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.0,
+          "plain_cut": 0.0,
+          "immediate_exit": 0.0,
+          "survive": 1.0,
+          "through": 1.0
+        },
+        "new": {
+          "ability": 0.0,
+          "bomb_capacity": 0.0,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.0,
+          "plain_cut": 0.0,
+          "survive": 1.0,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "outcome": "exit"
+        }
+      },
+      "earlier_games": 5,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 63,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H9"
+          ]
+        },
+        "next_out": true
+      },
+      "path": "first_exit"
+    },
+    {
+      "step": 17,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "D4",
+          "S4",
+          "S4"
+        ]
+      },
+      "left": 12,
+      "old": {
+        "capacity": 1.0,
+        "counter_risk": 0.7427206584315226,
+        "uniform_capacity": 1.0,
+        "willingness": 0.7427206584315226,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 1.0,
+        "counter_risk": 0.7459159607334837,
+        "uniform_capacity": 1.0,
+        "willingness": 0.7459159607334837,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 2.0506,
+        "W": 2.0506
+      },
+      "reserve_samples": {
+        "E": 12,
+        "W": 12
+      },
+      "game": 7,
+      "lead": null,
+      "earlier_games": 6,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 18,
+        "next_seat": "E",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "C10",
+            "D10",
+            "H10"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 21,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "HJ",
+          "SJ"
+        ]
+      },
+      "left": 8,
+      "old": {
+        "capacity": 0.936917723546425,
+        "counter_risk": 0.5640667944049153,
+        "uniform_capacity": 0.9375,
+        "willingness": 0.6020451745429761,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9683240983122933,
+        "counter_risk": 0.659310568558776,
+        "uniform_capacity": 0.9375,
+        "willingness": 0.6808779929239583,
+        "method": "joint",
+        "samples": 175
+      },
+      "reserve_odds": {
+        "E": 1.4907,
+        "W": 2.0506
+      },
+      "reserve_samples": {
+        "E": 12,
+        "W": 12
+      },
+      "game": 7,
+      "lead": null,
+      "earlier_games": 6,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 22,
+        "next_seat": "E",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "DA",
+            "H2",
+            "D3",
+            "D4",
+            "D5"
+          ],
+          "wildcard": {
+            "H2": "D2"
+          }
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 35,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C2",
+          "C2",
+          "D2",
+          "S2"
+        ]
+      },
+      "left": 12,
+      "old": {
+        "capacity": 0.27330339922014957,
+        "counter_risk": 0.14907458139280885,
+        "uniform_capacity": 0.24613899613899615,
+        "willingness": 0.5454545454545454,
+        "method": "exact",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.23182331426579095,
+        "counter_risk": 0.1264490805086132,
+        "uniform_capacity": 0.24613899613899615,
+        "willingness": 0.5454545454545453,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 0.6621,
+        "W": 2.0506
+      },
+      "reserve_samples": {
+        "E": 6,
+        "W": 12
+      },
+      "game": 7,
+      "lead": {
+        "step": 39,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "left": 11,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.8905868502879101,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.04443097245594343,
+          "plain_cut": 0.9384640516568272,
+          "immediate_exit": 0.0,
+          "survive": 0.0171049758872287,
+          "through": 0.0171049758872287
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9013788596128066,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.0441647158322776,
+          "plain_cut": 0.939338933092552,
+          "survive": 0.016496351075170824,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 40,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 6,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 39,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 59,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA",
+          "HA",
+          "SA"
+        ]
+      },
+      "left": 4,
+      "old": {
+        "capacity": 0.0,
+        "counter_risk": 0.0,
+        "uniform_capacity": 0.0,
+        "willingness": null,
+        "method": "exact",
+        "samples": 0
+      },
+      "new": {
+        "capacity": 0.0,
+        "counter_risk": 0.0,
+        "uniform_capacity": 0.0,
+        "willingness": null,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 1.0,
+        "W": 0.6621
+      },
+      "reserve_samples": {
+        "E": 0,
+        "W": 6
+      },
+      "game": 7,
+      "lead": {
+        "step": 63,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C7"
+          ]
+        },
+        "left": 3,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.03694768141666608,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.001847384070833304,
+          "plain_cut": 0.970816157679423,
+          "immediate_exit": 0.0,
+          "survive": 0.02733645824974533,
+          "through": 0.02733645824974533
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.10596026490066245,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.005298013245033123,
+          "plain_cut": 0.9681898454746132,
+          "survive": 0.02651214128035316,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": false,
+          "plain_capacity": true,
+          "outcome": "partner",
+          "next_step": 65,
+          "next_seat": "S",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 6,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 63,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C7"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "partner_take"
+    },
+    {
+      "step": 7,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "C9",
+          "C10",
+          "CJ",
+          "CQ"
+        ]
+      },
+      "left": 21,
+      "old": {
+        "capacity": 0.7670032765101613,
+        "counter_risk": 0.07478462142551963,
+        "uniform_capacity": 0.75,
+        "willingness": 0.09750234935864564,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.769202227666451,
+        "counter_risk": 0.07506817710841852,
+        "uniform_capacity": 0.75,
+        "willingness": 0.09759225130711702,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 2.4,
+        "W": 2.4
+      },
+      "reserve_samples": {
+        "E": 16,
+        "W": 16
+      },
+      "game": 9,
+      "lead": {
+        "step": 11,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "S7",
+            "D8",
+            "H8",
+            "S9",
+            "S9"
+          ]
+        },
+        "left": 15,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 0.9819721093653121,
+          "bomb_cut": 0.04455524329073498,
+          "plain_cut": 0.8154347819174109,
+          "immediate_exit": 0.0,
+          "survive": 0.14000997479185426,
+          "through": 0.14000997479185426
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 0.9819721093653121,
+          "bomb_cut": 0.04455524329073498,
+          "plain_cut": 0.8154347819174109,
+          "survive": 0.14000997479185426,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 12,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "S8",
+              "C9",
+              "H2",
+              "H10",
+              "D10"
+            ],
+            "wildcard": {
+              "H2": "C9"
+            }
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 8,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 11,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "D7",
+            "S7",
+            "D8",
+            "H8",
+            "S9",
+            "S9"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 21,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "D5",
+          "H5",
+          "S5"
+        ]
+      },
+      "left": 21,
+      "old": {
+        "capacity": 0.9681865336374036,
+        "counter_risk": 0.10263894469122037,
+        "uniform_capacity": 0.953125,
+        "willingness": 0.10601153922851377,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9900273525900513,
+        "counter_risk": 0.12366828779709525,
+        "uniform_capacity": 0.953125,
+        "willingness": 0.12491401118722786,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 2.4,
+        "W": 1.8067
+      },
+      "reserve_samples": {
+        "E": 16,
+        "W": 16
+      },
+      "game": 9,
+      "lead": {
+        "step": 25,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "H7"
+          ]
+        },
+        "left": 19,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9881813094895782,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.01883451250706647,
+          "plain_cut": 0.8855670871609873,
+          "immediate_exit": 0.0,
+          "survive": 0.09559840033194594,
+          "through": 0.09559840033194594
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.994913902241579,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.020142434481431774,
+          "plain_cut": 0.9029810394575278,
+          "survive": 0.07687652606104085,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 26,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "S10"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 8,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 25,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H7",
+            "H7"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 29,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "D4",
+          "H4",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C4"
+        }
+      },
+      "left": 15,
+      "old": {
+        "capacity": 0.9244912460302608,
+        "counter_risk": 0.09216645074521107,
+        "uniform_capacity": 0.8828125,
+        "willingness": 0.09969423847004631,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9751634268700669,
+        "counter_risk": 0.11253680000677829,
+        "uniform_capacity": 0.8828125,
+        "willingness": 0.11540301543914748,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 2.4,
+        "W": 1.8067
+      },
+      "reserve_samples": {
+        "E": 16,
+        "W": 16
+      },
+      "game": 9,
+      "lead": {
+        "step": 33,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "HJ"
+          ]
+        },
+        "left": 14,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9724710771926421,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.018199670223247165,
+          "plain_cut": 0.8825071277233099,
+          "immediate_exit": 0.0,
+          "survive": 0.09929320205344334,
+          "through": 0.09929320205344334
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9895304573167781,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.019985056196388414,
+          "plain_cut": 0.9032260624096908,
+          "survive": 0.07678888139392076,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 34,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 8,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 33,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "HJ"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 79,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA",
+          "DA",
+          "SA"
+        ]
+      },
+      "left": 6,
+      "old": {
+        "capacity": 0.00492450643161418,
+        "counter_risk": 0.003030465496377957,
+        "uniform_capacity": 0.0027472527472527475,
+        "willingness": 0.6153846153846154,
+        "method": "exact",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.05243526543280785,
+        "counter_risk": 0.032267855650958674,
+        "uniform_capacity": 0.0027472527472527475,
+        "willingness": 0.6153846153846154,
+        "method": "joint",
+        "samples": 192
+      },
+      "reserve_odds": {
+        "E": 3.0,
+        "W": 3.0
+      },
+      "reserve_samples": {
+        "E": 9,
+        "W": 9
+      },
+      "game": 9,
+      "lead": {
+        "step": 83,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C2",
+            "S3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "left": 1,
+        "old": {
+          "ability": 0.2246965447414666,
+          "bomb_capacity": 0.2246965447414666,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.14539188189153726,
+          "plain_cut": 0.0,
+          "immediate_exit": 0.0,
+          "survive": 0.8546081181084614,
+          "through": 0.8546081181084614
+        },
+        "new": {
+          "ability": 0.8430305458620191,
+          "bomb_capacity": 0.8430305458620191,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.7543982648393329,
+          "plain_cut": 0.0,
+          "survive": 0.24560173516066752,
+          "immediate_exit": 0.5139240357311943
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": false,
+          "outcome": "bomb",
+          "next_step": 84,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "CK",
+              "DK",
+              "SK"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 8,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 83,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C2",
+            "S3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "bomb_cut"
+    },
+    {
+      "step": 93,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "DQ",
+          "HQ",
+          "SQ"
+        ]
+      },
+      "left": 1,
+      "old": {
+        "capacity": 0.0,
+        "counter_risk": 0.0,
+        "uniform_capacity": 0.0,
+        "willingness": null,
+        "method": "exact",
+        "samples": 0
+      },
+      "new": {
+        "capacity": 0.0,
+        "counter_risk": 0.0,
+        "uniform_capacity": 0.0,
+        "willingness": null,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 3.0,
+        "W": 1.0
+      },
+      "reserve_samples": {
+        "E": 9,
+        "W": 0
+      },
+      "game": 9,
+      "lead": {
+        "step": 97,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C10"
+          ]
+        },
+        "left": 0,
+        "old": {
+          "ability": 0.0,
+          "bomb_capacity": 0.0,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.0,
+          "plain_cut": 0.0,
+          "immediate_exit": 0.0,
+          "survive": 1.0,
+          "through": 1.0
+        },
+        "new": {
+          "ability": 0.0,
+          "bomb_capacity": 0.0,
+          "plain_capacity": 0.0,
+          "bomb_cut": 0.0,
+          "plain_cut": 0.0,
+          "survive": 1.0,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "outcome": "exit"
+        }
+      },
+      "earlier_games": 8,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 97,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C10"
+          ]
+        },
+        "next_out": true
+      },
+      "path": "first_exit"
+    },
+    {
+      "step": 27,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "CQ",
+          "HQ",
+          "SQ"
+        ]
+      },
+      "left": 17,
+      "old": {
+        "capacity": 0.6482703566997525,
+        "counter_risk": 0.0432180237799835,
+        "uniform_capacity": 0.65625,
+        "willingness": 0.06666666666666667,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.6784232613317642,
+        "counter_risk": 0.205024028042461,
+        "uniform_capacity": 0.65625,
+        "willingness": 0.302206660249227,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 0.962,
+        "W": 3.0
+      },
+      "reserve_samples": {
+        "E": 18,
+        "W": 11
+      },
+      "game": 10,
+      "lead": null,
+      "earlier_games": 9,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 28,
+        "next_seat": "W",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "CK",
+            "DK",
+            "HK"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    },
+    {
+      "step": 29,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "D7",
+          "D7",
+          "H7",
+          "H7"
+        ]
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.5259179331762757,
+        "counter_risk": 0.03506119554508504,
+        "uniform_capacity": 0.53125,
+        "willingness": 0.06666666666666667,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.5255823651955975,
+        "counter_risk": 0.03503882434637318,
+        "uniform_capacity": 0.53125,
+        "willingness": 0.0666666666666667,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 0.962,
+        "W": 1.0
+      },
+      "reserve_samples": {
+        "E": 18,
+        "W": 0
+      },
+      "game": 10,
+      "lead": {
+        "step": 33,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H8",
+            "H8",
+            "S8",
+            "C9",
+            "D9",
+            "H9"
+          ]
+        },
+        "left": 8,
+        "old": {
+          "ability": 0.7709930249301277,
+          "bomb_capacity": 0.7709930249301277,
+          "plain_capacity": 0.12250039575946683,
+          "bomb_cut": 0.4488096662734127,
+          "plain_cut": 0.09783017716901866,
+          "immediate_exit": 0.0,
+          "survive": 0.4533601565575688,
+          "through": 0.4533601565575688
+        },
+        "new": {
+          "ability": 0.7709930249301277,
+          "bomb_capacity": 0.7709930249301277,
+          "plain_capacity": 0.12250039575946683,
+          "bomb_cut": 0.4488096662734127,
+          "plain_cut": 0.09783017716901866,
+          "survive": 0.4533601565575688,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": false,
+          "outcome": "bomb",
+          "next_step": 34,
+          "next_seat": "E",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "D5",
+              "S5",
+              "C5",
+              "S5"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 9,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 33,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H8",
+            "H8",
+            "S8",
+            "C9",
+            "D9",
+            "H9"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "bomb_cut"
+    },
+    {
+      "step": 3,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "DJ",
+          "SJ"
+        ]
+      },
+      "left": 23,
+      "old": {
+        "capacity": 0.9375295852269858,
+        "counter_risk": 0.1606061049340821,
+        "uniform_capacity": 0.9375,
+        "willingness": 0.1713077725383969,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9375425271620986,
+        "counter_risk": 0.16061045067728735,
+        "uniform_capacity": 0.9375,
+        "willingness": 0.1713100430371392,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.0026,
+        "W": 1.0026
+      },
+      "reserve_samples": {
+        "E": 20,
+        "W": 20
+      },
+      "game": 11,
+      "lead": {
+        "step": 7,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "C2",
+            "S3",
+            "D4",
+            "C5"
+          ]
+        },
+        "left": 18,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.01755411676095998,
+          "plain_cut": 0.922015853915702,
+          "immediate_exit": 0.0,
+          "survive": 0.06043002932333934,
+          "through": 0.06043002932333934
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.01755411676095998,
+          "plain_cut": 0.922015853915702,
+          "survive": 0.06043002932333934,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 8,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "H9",
+              "D10",
+              "CJ",
+              "DQ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 10,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 7,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "C2",
+            "S3",
+            "D4",
+            "C5"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 9,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "S10",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C10"
+        }
+      },
+      "left": 18,
+      "old": {
+        "capacity": 0.9421950976855993,
+        "counter_risk": 0.15313225456913618,
+        "uniform_capacity": 0.9453125,
+        "willingness": 0.16252711879449283,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9405953574716517,
+        "counter_risk": 0.15274156854759063,
+        "uniform_capacity": 0.9453125,
+        "willingness": 0.16238818035224467,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.0026,
+        "W": 1.0026
+      },
+      "reserve_samples": {
+        "E": 20,
+        "W": 20
+      },
+      "game": 11,
+      "lead": {
+        "step": 13,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "SK",
+            "C4",
+            "S4"
+          ]
+        },
+        "left": 13,
+        "old": {
+          "ability": 0.991041825582966,
+          "bomb_capacity": 0.9641673023318639,
+          "plain_capacity": 0.8644864137857562,
+          "bomb_cut": 0.049940014685870164,
+          "plain_cut": 0.6799336594145671,
+          "immediate_exit": 0.0,
+          "survive": 0.27012632589956376,
+          "through": 0.27012632589956376
+        },
+        "new": {
+          "ability": 0.991041825582966,
+          "bomb_capacity": 0.9641673023318639,
+          "plain_capacity": 0.8644864137857562,
+          "bomb_cut": 0.049940014685870164,
+          "plain_cut": 0.6799336594145671,
+          "survive": 0.27012632589956376,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 16,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "HA",
+              "SA",
+              "D4",
+              "C4"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 10,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 13,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "DK",
+            "SK",
+            "C4",
+            "S4"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 19,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9",
+          "S9",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C9"
+        }
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.6152707107252356,
+        "counter_risk": 0.08395198492481722,
+        "uniform_capacity": 0.6015625,
+        "willingness": 0.13644723121284422,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.6830585779576281,
+        "counter_risk": 0.11210844888817494,
+        "uniform_capacity": 0.6015625,
+        "willingness": 0.16412713712399832,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 1.0026,
+        "W": 1.9021
+      },
+      "reserve_samples": {
+        "E": 20,
+        "W": 20
+      },
+      "game": 11,
+      "lead": {
+        "step": 23,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H3"
+          ]
+        },
+        "left": 13,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9641342455301841,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.012755581489697541,
+          "plain_cut": 0.9272734461464266,
+          "immediate_exit": 0.0,
+          "survive": 0.059970972363875635,
+          "through": 0.059970972363875635
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9794179343131241,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.014803076294167298,
+          "plain_cut": 0.9270119657541768,
+          "survive": 0.05818495795165789,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 24,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 10,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 23,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H3"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 41,
+      "seat": "S",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "C7",
+          "D7",
+          "S7",
+          "S7"
+        ]
+      },
+      "left": 6,
+      "old": {
+        "capacity": 0.554108409461932,
+        "counter_risk": 0.340989790438112,
+        "uniform_capacity": 0.5625,
+        "willingness": 0.6153846153846154,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.30439065975742124,
+        "counter_risk": 0.19629496264914387,
+        "uniform_capacity": 0.5625,
+        "willingness": 0.644878403317558,
+        "method": "joint",
+        "samples": 160
+      },
+      "reserve_odds": {
+        "E": 1.0026,
+        "W": 2.9197
+      },
+      "reserve_samples": {
+        "E": 20,
+        "W": 17
+      },
+      "game": 11,
+      "lead": {
+        "step": 45,
+        "seat": "S",
+        "action": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8"
+          ]
+        },
+        "left": 4,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 0.8627874002324413,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.03435617076763826,
+          "plain_cut": 0.9045432152507041,
+          "immediate_exit": 0.0,
+          "survive": 0.06110061398165645,
+          "through": 0.06110061398165645
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 0.9460959388872562,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.02992145251162878,
+          "plain_cut": 0.9221847172030658,
+          "survive": 0.04789383028530602,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 48,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "HQ",
+              "SQ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 10,
+      "team_first": true,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 45,
+        "next_seat": "S",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "D8"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 3,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "D3",
+          "H2",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "wildcard": {
+          "H2": "D4"
+        }
+      },
+      "left": 22,
+      "old": {
+        "capacity": 0.772780638901348,
+        "counter_risk": 0.07718476440638883,
+        "uniform_capacity": 0.7734375,
+        "willingness": 0.099879267829641,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.7727242562515446,
+        "counter_risk": 0.07719372509488362,
+        "uniform_capacity": 0.7734375,
+        "willingness": 0.09989815185736163,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.0693,
+        "W": 1.0693
+      },
+      "reserve_samples": {
+        "E": 22,
+        "W": 22
+      },
+      "game": 12,
+      "lead": {
+        "step": 7,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "S3"
+          ]
+        },
+        "left": 21,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.016021759827123498,
+          "plain_cut": 0.9343450332007595,
+          "immediate_exit": 0.0,
+          "survive": 0.04963320697211543,
+          "through": 0.04963320697211543
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.016021759827123498,
+          "plain_cut": 0.9343450332007595,
+          "survive": 0.04963320697211543,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 8,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "DQ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 11,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 7,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "S3"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 63,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "D7",
+          "H7",
+          "S7"
+        ]
+      },
+      "left": 14,
+      "old": {
+        "capacity": 0.9999999999999999,
+        "counter_risk": 0.14028032694155848,
+        "uniform_capacity": 1.0,
+        "willingness": 0.1402803269415585,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 1.0,
+        "counter_risk": 0.14035375769347558,
+        "uniform_capacity": 1.0,
+        "willingness": 0.14035375769347558,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 1.0693,
+        "W": 1.0693
+      },
+      "reserve_samples": {
+        "E": 22,
+        "W": 22
+      },
+      "game": 12,
+      "lead": {
+        "step": 67,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9",
+            "S9",
+            "H4",
+            "S4"
+          ]
+        },
+        "left": 9,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.08089627241403075,
+          "plain_cut": 0.8810819660684576,
+          "immediate_exit": 0.0,
+          "survive": 0.03802176151751095,
+          "through": 0.03802176151751095
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.08089627241403075,
+          "plain_cut": 0.8810819660684576,
+          "survive": 0.03802176151751095,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 68,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "HJ",
+              "DJ",
+              "D6",
+              "S6",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "CJ"
+            }
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 11,
+      "team_first": true,
+      "actual": {
+        "ability": false,
+        "bomb_capacity": false,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 67,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9",
+            "S9",
+            "H4",
+            "S4"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 3,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7"
+        ]
+      },
+      "left": 22,
+      "old": {
+        "capacity": 0.8924615790624948,
+        "counter_risk": 0.0989591668891826,
+        "uniform_capacity": 0.8984375,
+        "willingness": 0.11088339174571119,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.890581221117167,
+        "counter_risk": 0.09856931475196114,
+        "uniform_capacity": 0.8984375,
+        "willingness": 0.11067975880775183,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 0.6775,
+        "W": 0.6775
+      },
+      "reserve_samples": {
+        "E": 24,
+        "W": 24
+      },
+      "game": 13,
+      "lead": {
+        "step": 7,
+        "seat": "N",
+        "action": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "left": 21,
+        "old": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.014023717657089832,
+          "plain_cut": 0.9222185444824308,
+          "immediate_exit": 0.0,
+          "survive": 0.06375773786047888,
+          "through": 0.06375773786047888
+        },
+        "new": {
+          "ability": 1.0,
+          "bomb_capacity": 1.0,
+          "plain_capacity": 1.0,
+          "bomb_cut": 0.014023717657089832,
+          "plain_cut": 0.9222185444824308,
+          "survive": 0.06375773786047888,
+          "immediate_exit": 0.0
+        },
+        "actual": {
+          "ability": true,
+          "bomb_capacity": true,
+          "plain_capacity": true,
+          "outcome": "ordinary",
+          "next_step": 8,
+          "next_seat": "W",
+          "next_action": {
+            "action": "play",
+            "cards": [
+              "DJ"
+            ]
+          },
+          "next_out": false
+        }
+      },
+      "earlier_games": 12,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "free",
+        "next_step": 7,
+        "next_seat": "N",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "ordinary_cut"
+    },
+    {
+      "step": 11,
+      "seat": "N",
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "D7",
+          "S7",
+          "S7"
+        ]
+      },
+      "left": 22,
+      "old": {
+        "capacity": 0.9919356745597618,
+        "counter_risk": 0.1426714012801896,
+        "uniform_capacity": 0.9921875,
+        "willingness": 0.1438313037218967,
+        "method": "sample",
+        "samples": 128
+      },
+      "new": {
+        "capacity": 0.9912627597454344,
+        "counter_risk": 0.14201944869238564,
+        "uniform_capacity": 0.9921875,
+        "willingness": 0.14327124397254423,
+        "method": "joint",
+        "samples": 128
+      },
+      "reserve_odds": {
+        "E": 0.7135,
+        "W": 0.7135
+      },
+      "reserve_samples": {
+        "E": 26,
+        "W": 26
+      },
+      "game": 14,
+      "lead": null,
+      "earlier_games": 13,
+      "team_first": false,
+      "actual": {
+        "ability": true,
+        "bomb_capacity": true,
+        "plain_capacity": false,
+        "outcome": "bomb",
+        "next_step": 14,
+        "next_seat": "E",
+        "next_action": {
+          "action": "play",
+          "cards": [
+            "C9",
+            "C9",
+            "H9",
+            "D9"
+          ]
+        },
+        "next_out": false
+      },
+      "path": "countered"
+    }
+  ]
+}

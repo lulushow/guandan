@@ -1,0 +1,97 @@
+{
+  "script": "2d3108b8f6d7fc89d17e778e94e3c1f439388e2a00f9d6acf332771a26bc4672",
+  "A": {
+    "api": "http://111.170.16.180:8000/api/v1",
+    "debug_request": {
+      "games": 1
+    },
+    "follows_redirects": false,
+    "counter": {
+      "stock": "S10 H10 D10 C10 S10 C3 H4 D6 S8 CK DA",
+      "target": "S5 H5 D5 C5 S5",
+      "8": {
+        "method": "exact",
+        "capacity": 0.0021645021645021645,
+        "full_of_128": 0,
+        "sample_of_32": 0
+      },
+      "9": {
+        "method": "exact",
+        "capacity": 0.0021645021645021645,
+        "full_of_128": 0,
+        "sample_of_32": 0
+      }
+    },
+    "symmetric": {
+      "stock": "S3 H3 D3 S4 H4 H5 S7 D9 HJ DA RJ",
+      "total": 128,
+      "whole_by_seat": {
+        "E": 0,
+        "W": 0
+      }
+    }
+  },
+  "B": {
+    "api": "https://111.170.16.180/api/v1",
+    "debug_request": {
+      "games": 1
+    },
+    "follows_redirects": false,
+    "stages": {
+      "R1": true,
+      "R1P1": true,
+      "R2": false,
+      "CHECK": false,
+      "DEBUG": true
+    },
+    "pair_counts": {
+      "same_session": 1,
+      "other_session": 1,
+      "other_kind": 1
+    },
+    "single_play": {
+      "D10 D10 H10 H2 S10": {
+        "legal": [
+          "BOMB"
+        ],
+        "forced_available": false
+      },
+      "S3 H3 D3 BJ BJ": {
+        "legal": [
+          "TRIPLET_WITH_PAIR"
+        ],
+        "forced_available": false
+      },
+      "S3 H3 D3 S4 H4": {
+        "legal": [
+          "TRIPLET_WITH_PAIR"
+        ],
+        "forced_available": true
+      }
+    },
+    "counter": {
+      "stock": "S10 H10 D10 C10 S10 C3 H4 D6 S8 CK DA",
+      "target": "S5 H5 D5 C5 S5",
+      "8": {
+        "method": "exact",
+        "capacity": 0.0021645021645021645,
+        "full_of_128": 96,
+        "sample_of_32": 32
+      },
+      "9": {
+        "method": "exact",
+        "capacity": 0.0021645021645021645,
+        "full_of_128": 96,
+        "sample_of_32": 0
+      }
+    },
+    "symmetric": {
+      "stock": "S3 H3 D3 S4 H4 H5 S7 D9 HJ DA RJ",
+      "total": 128,
+      "whole_by_seat": {
+        "E": 96,
+        "W": 0
+      }
+    }
+  }
+}

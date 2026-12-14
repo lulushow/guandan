@@ -19,11 +19,13 @@ from hold_belief import HoldBelief
 from initiative import _survives
 from reserve_model import ReserveModel
 from review.build_counter_choices import choice_sample
+from review.build_opponents import training_games
 from review.build_reserve import reserve_sample
 from review.control_audit import EXPORT
 from review.debug1_branches import ReplayState
-from review.replay_export import read_export, recorded_action
+from review.replay_export import export_folder, read_export, recorded_action
 from rules import PARTNER, beats, classify, generate
+from tail_belief import for_decision
 
 
 # Use the same event definitions as compare_chain without loading the policy.
@@ -45,20 +47,25 @@ def old_capacities(model, lead):
                 bomb_capacity=bombs / total, plain_capacity=plain / total)
 
 
-def predict(req, events, move, choices, profile, *, lead):
+def predict(req, events, move, choices, profile, *, lead, joint=False):
     """Accept only one seat's observations and a proposed legal action."""
     position = public_remainder(req, events)
     if position is None:
         raise ValueError("Incomplete public game prefix")
     counts, pool = position
-    old = CounterRisk(choices, req, counts, pool, belief=HoldBelief(req, events))
+    if joint:
+        old = make_risk(choices, req, counts, pool, events, profile)
+        req = for_decision(req, True)
+    else:
+        old = CounterRisk(choices, req, counts, pool, belief=HoldBelief(req, events))
     new = make_risk(choices, req, counts, pool, events, profile)
     row = dict(step=req["seq"], seat=req["seat"], action=move.response(),
                left=len(req["hand"]) - move.n)
     if lead:
         # All intervening passes are already observed. Do not condition on
         # declining the previous bomb again.
-        row["old"] = old_capacities(old, move) if row["left"] else None
+        row["old"] = (response_risk(old,move) if joint else
+                      old_capacities(old, move) if row["left"] else None)
         risk = response_risk(new, move)
         row["new"] = {k:risk[k] for k in ("ability", "bomb_capacity", "plain_capacity",
                                           "bomb_cut", "plain_cut", "survive", "immediate_exit")}
@@ -68,12 +75,14 @@ def predict(req, events, move, choices, profile, *, lead):
         for name, model in (("old", old), ("new", new)):
             result = model.estimate(move)
             row[name] = {k:result[k] for k in ("capacity", "counter_risk")}
+            if joint:
+                row[name].update({k:result[k] for k in ("uniform_capacity","willingness","method","samples")})
             if name == "new":
                 row.update(reserve_odds=result["reserve_odds"], reserve_samples=result["reserve_samples"])
     return row
 
 
-def predictions(game, choices, profile):
+def predictions(game, choices, profile, *, joint=False):
     """Collect real proposed actions without looking at how the opponents answered."""
     rows = {}
     observers = {s: ObservedHistory() for s in game["mySeats"]}
@@ -94,9 +103,9 @@ def predictions(game, choices, profile):
                 # following an earlier bomb and the start of a new trial.
                 previous = rows.get(state.seq - 4)
                 if previous and previous["seat"] == state.seat and state.owner is None:
-                    previous["lead"] = predict(req, events, move, choices, profile, lead=True)
+                    previous["lead"] = predict(req, events, move, choices, profile, lead=True,joint=joint)
                 if move.tier > 1 and move.n < len(req["hand"]):
-                    row = predict(req, events, move, choices, profile, lead=False)
+                    row = predict(req, events, move, choices, profile, lead=False,joint=joint)
                     rows[state.seq] = dict(row, game=number, lead=None,
                                            earlier_games=len(profile.games))
             observer.remember(action)
@@ -191,7 +200,7 @@ def score(rows, key, label, compare=True):
     return result
 
 
-def summarize(rows):
+def summarize(rows, *, joint=False):
     leads = [row["lead"] for row in rows if row["lead"]]
     at_risk = [r for r in leads if r["left"]]
     # A partner may take the lead before the second enemy can decide.
@@ -208,20 +217,23 @@ def summarize(rows):
                   partner_censored=len(at_risk) - len(observed),
                   **{key:score(at_risk, key, lambda a:a[key])
                      for key in ("ability", "bomb_capacity", "plain_capacity")},
-                  bomb_cut=score(observed, "bomb_cut", lambda a:a["outcome"] == "bomb", False),
-                  plain_cut=score(observed, "plain_cut", lambda a:a["outcome"] == "ordinary", False),
-                  survive=score(observed, "survive", lambda a:a["outcome"] == "free", False),
+                  bomb_cut=score(observed, "bomb_cut", lambda a:a["outcome"] == "bomb", joint),
+                  plain_cut=score(observed, "plain_cut", lambda a:a["outcome"] == "ordinary", joint),
+                  survive=score(observed, "survive", lambda a:a["outcome"] == "free", joint),
                   immediate_exit=score(observed, "immediate_exit",
-                                       lambda a:a["outcome"] != "free" and a["next_out"], False)),
+                                       lambda a:a["outcome"] != "free" and a["next_out"], joint)),
         paths={path:dict(n=paths[path], team_first=sum(r["team_first"] for r in rows if r["path"] == path))
                for path in ("countered", "partner_counter", *LEAD_PATHS.values())})
 
 
-def run(folder):
+def run(folder, *, joint=False):
     choices, profile = CounterChoices(), ReserveModel()
     choices.games = profile.games = ()  # Rebuild both priors step by step, ignoring local model files.
     ids, rows, games = set(), [], {}
-    for game in sorted(read_export(folder), key=lambda g:g["gameNo"]):
+    if folder is not None:
+        folder = export_folder(folder)
+    source = training_games(folder) if joint else read_export(folder)
+    for game in sorted(source, key=lambda g:g["gameNo"]):
         record = choice_sample(game)
         if not record or record["id"] in ids:
             continue
@@ -229,7 +241,7 @@ def run(folder):
         if choices.games and choices.games[-1][0] >= no:
             raise ValueError("Ambiguous DEBUG game order")
         ids.add(record["id"])
-        batch = predictions(game, choices, profile)
+        batch = predictions(game, choices, profile, joint=True) if joint else predictions(game, choices, profile)
         attach_labels(game, batch)
         winner = min(game["ranks"], key=lambda rank: rank["rank"])["seat"]
         games[no] = winner in game["mySeats"]
@@ -243,6 +255,8 @@ def run(folder):
                "opponent_model.py", "review/build_counter_choices.py", "review/build_reserve.py",
                "review/build_opponents.py", "review/replay_export.py", "review/debug1_branches.py",
                "review/audit_chain.py")
+    if joint:
+        sources += ("tail_belief.py","bomb_belief.py","review/sparring/pairs.py")
     return dict(export=folder.name, games=[no for no, _ in choices.games],
                 matches_sha256=sha256((folder / "matches.json").read_bytes()).hexdigest(),
                 source_sha256={s:sha256((ROOT / s).read_bytes()).hexdigest() for s in sources},
@@ -251,6 +265,9 @@ def run(folder):
                     "Each forecast uses the acting seat's public prefix, hand and actual candidate move.",
                     "Lead forecasts use the actual first free lead after the confirmed passes. An exit on "
                     "that lead is already a first place and is excluded from interruption denominators.",
+                    "Both arms use revealed hands only for labels. Old is the original control and new is "
+                    "the shared posterior. The five-card prior was designed using these same games."
+                    if joint else
                     "Capacity labels check both revealed opponent hands after prediction. Old lead ability "
                     "uses the previous survival estimate. Its ordinary and bomb capacity components are "
                     "reconstructed on the old weighted deals. Only the new model scores actual post-bomb choices.",
@@ -262,14 +279,15 @@ def run(folder):
                     "team first, not causal gains. Multiple events per game share that result. Chain means "
                     "first exit or second free lead. Open groups exclude already settled outcomes. Groups "
                     "prefixed game_ count each verified game once."
-                ], summary=summarize(rows), associations=first_associations(rows, games), events=rows)
+                ], summary=summarize(rows,joint=joint), associations=first_associations(rows, games), events=rows)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", nargs="?", type=Path, default=EXPORT)
+    parser.add_argument("--joint",action="store_true",help="Compare current --tail-belief off and on")
     parser.add_argument("--output", type=Path, default=Path(__file__).with_name("chain_audit.json"))
     args = parser.parse_args()
-    data = run(args.folder)
+    data = run(args.folder,joint=args.joint)
     args.output.write_text(json.dumps(data, indent=2) + "\n", encoding="utf8")
     print(json.dumps(data["summary"], indent=2))

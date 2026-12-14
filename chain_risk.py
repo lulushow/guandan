@@ -1,7 +1,8 @@
 """Risk of losing the lead after a bomb. No seat's private observations are shared."""
 from time import perf_counter
 
-from counter_model import CounterRisk, _COPIES, _RANKS, _WILD, strength
+from bomb_belief import retained_allocations
+from counter_model import CounterRisk, _COPIES, _RANKS, _WILD, _strongest, strength
 from hold_belief import HoldBelief
 from rules import POWER, SEATS, SUITS, WINDOW
 
@@ -80,13 +81,20 @@ class ReserveRisk(CounterRisk):
     def has_weights(self):
         return super().has_weights() or any(lift != 1 for lift, _ in self.lifts)
 
-    def _sample(self):
-        super()._sample()
+    def _adjust(self):
         # Only increase the odds of deals that physically contain a bomb.
         # Do not attribute the absence of a counter to all possible holdings.
         (left, _), (right, _) = self.lifts
         self.allocations = [(a, b, w * (left if x[0] else 1.) * (right if y[0] else 1.))
                             for (x, y), (a, b, w) in zip(self.draws, self.allocations)]
+        if self.settings and self.settings.calibrate:
+            self.unretained = self.allocations
+            combined = retained_allocations(self, self.cutoff)
+            if combined is not self.allocations:
+                extra = [(_strongest(a), _strongest(b))
+                         for a,b,_ in combined[len(self.draws):]]
+                self.draws = self.draws + extra
+                self.allocations = combined
 
     def estimate(self, move):
         p = super().estimate(move)
@@ -174,7 +182,7 @@ def response_risk(model, lead, bomb=None, second=None):
     total = able = capacity = plain = bomb_cut = plain_cut = exit_risk = survive = through = 0.
     for i, ((x, y), (_, _, w)) in enumerate(model.scenarios()):
         if bomb:
-            w *= (1. - rate) ** (int(x > threshold) + int(y > threshold))
+            w *= model.decline(x, y, threshold, rate)
         available, p, q, immediate, stay = replies[i]
         total += w
         if available:
@@ -190,6 +198,10 @@ def response_risk(model, lead, bomb=None, second=None):
         through += w * stay * (later[i][-1] if later else 1.)
     if perf_counter() >= model.cutoff:
         raise TimeoutError
+    if not total:
+        # Every sampled deal ends before the hypothetical follow-up.
+        return dict(ability=0., bomb_capacity=0., plain_capacity=0., bomb_cut=0., plain_cut=0.,
+                    immediate_exit=0., survive=0., through=0.)
     return dict(ability=able/total, bomb_capacity=capacity/total, plain_capacity=plain/total,
                 bomb_cut=bomb_cut/total, plain_cut=plain_cut/total, immediate_exit=exit_risk/total,
                 survive=survive/total, through=through/total)

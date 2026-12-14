@@ -6,6 +6,7 @@ from pathlib import Path
 from random import Random
 from time import perf_counter
 
+import tail_belief
 from opponent_model import BOMBS, load_profile
 from rules import CODES, INDEX, PARTNER, POWER, RANKS, SEATS, SUITS, WINDOW
 
@@ -149,24 +150,69 @@ class CounterRisk:
         self.cutoff = cutoff
         self.draws = None
         self.allocations = None
+        self.settings = req.get("_belief")
+        self.plan = tail_belief.schedule(self.sizes, self.SAMPLES) if self.settings else None
+        self.unretained = None
+        self.uniform_draws = None
+        self.shaped = False
+
+    def _adjust(self):
+        """ReserveRisk also applies reserve odds and optional retained-bomb deals."""
 
     def _sample(self):
         stock = self.stock.copy()
         a,b = self.sizes
-        rng = Random(sum(stock) ^ (a << 112) ^ (b << 120))
+        whole = sum(stock)
+        seed = whole ^ (a << 112) ^ (b << 120)
+        rng = Random(seed)
+        # Separate streams preserve the genuine uniform reference even if
+        # making a particular proposal consumes extra random numbers.
+        menu = tail_belief.FiveCardHands(stock) if self.plan else None
+        forced = bool(menu and menu.shapes)
+        if forced:
+            proposal = Random(seed ^ (1 << 140))
+        uniform = []
         pairs, allocations = [], []
         for i in range(self.SAMPLES):
             if i % 8 == 0 and perf_counter() >= self.cutoff:
                 raise TimeoutError
             rng.shuffle(stock)
             x, y = sum(stock[:a]), sum(stock[a:a+b])
+            if forced and self.plan[i]:
+                uniform.append((_strongest(x), _strongest(y)))
+                x, y = tail_belief.allocate(menu, stock, self.sizes, self.plan[i], proposal)
             w = 1.
             if self.belief is not None and self.belief.evidence:
                 w = self.belief.weight({self.enemies[0]: x, self.enemies[1]: y,
-                                        self.mate: sum(stock[a+b:])})
+                                        self.mate: whole ^ x ^ y})
             pairs.append((_strongest(x), _strongest(y)))
+            if not forced or not self.plan[i]:
+                uniform.append(pairs[-1])
             allocations.append((x, y, w))
         self.draws, self.allocations = pairs, allocations
+        try:
+            self._adjust()
+            self.shaped = forced or len(self.allocations) != len(pairs)
+            if self.shaped:
+                # A threshold on the strongest counter is a single interval.
+                # Systematic resampling then differs by <1 hit from its
+                # weighted expectation, even when the stride is exactly 4.
+                rows = list(zip(self.draws, self.allocations, strict=True))
+                Random(seed ^ (1 << 141)).shuffle(rows)
+                rows.sort(key=lambda row: max(row[0]))
+                self.draws = [row[0] for row in rows]
+                self.allocations = [row[1] for row in rows]
+            if perf_counter() >= self.cutoff:
+                raise TimeoutError
+        except Exception:
+            # No partial posterior may be reused by another candidate.
+            self.draws = self.allocations = self.unretained = None
+            self.__dict__.pop("_retained", None)
+            raise
+        self.uniform_draws = uniform
+        if forced and self.settings.trace is not None:
+            trace = self.settings.trace
+            trace["five_card_samples"] = trace.get("five_card_samples", 0) + 1
 
     def scenarios(self):
         if self.draws is None:
@@ -175,6 +221,25 @@ class CounterRisk:
 
     def has_weights(self):
         return self.belief is not None and self.belief.evidence > 0
+
+    def decline(self, x, y, key, rate):
+        """Probability neither opponent counters on this particular deal."""
+        if self.settings and ((x > key and x[1] == self.sizes[0])
+                              or (y > key and y[1] == self.sizes[1])):
+            return 0.  # A legal immediate exit also takes priority in rollouts.
+        return (1. - rate) ** (int(x > key) + int(y > key))
+
+    def _joint_estimate(self, move, rate):
+        total = capable = counter = 0.
+        key = strength(move)
+        for (x,y), (_,_,w) in self.scenarios():
+            total += w
+            if x > key or y > key:
+                capable += w
+                counter += w * (1. - self.decline(x,y,key,rate))
+        if total <= 0:
+            raise ValueError("Missing hidden-deal mass")
+        return capable / total, counter / capable if capable else 0.
 
     def _posterior(self, move, joint):
         """Reweight four mutually exclusive capability events, keeping rare exact mass."""
@@ -204,19 +269,29 @@ class CounterRisk:
             if self.draws is None:
                 self._sample()
             key = strength(move)
-            joint = (sum(x > key for x, _ in self.draws) / self.SAMPLES,
-                     sum(y > key for _, y in self.draws) / self.SAMPLES,
-                     sum(x > key and y > key for x,y in self.draws) / self.SAMPLES)
+            joint = (sum(x > key for x, _ in self.uniform_draws) / self.SAMPLES,
+                     sum(y > key for _, y in self.uniform_draws) / self.SAMPLES,
+                     sum(x > key and y > key for x,y in self.uniform_draws) / self.SAMPLES)
             method = "sample"
         base = min(1., max(0., joint[0] + joint[1] - joint[2]))
         evidence = self.belief.evidence if self.belief is not None else 0
+        left = self.own - move.n
+        rate, support = self.choices.willingness(left)
+        if self.settings:
+            # The exact combinatorial result is a *uniform* diagnostic. Do
+            # not impose its marginal probabilities on a non-uniform prior.
+            able, willing = self._joint_estimate(move, rate)
+            if perf_counter() >= self.cutoff:
+                raise TimeoutError
+            return dict(capacity=able, willingness=willing if able else None,
+                        counter_risk=able*willing, similar=support, method="joint",
+                        samples=len(self.allocations), uniform_method=method,
+                        uniform_capacity=base, evidence=evidence)
         if self.has_weights() and base > 0.:
             joint = self._posterior(move, joint)
         if perf_counter() >= self.cutoff:
             raise TimeoutError
         pa, pb, both = joint
-        left = self.own - move.n
-        rate, support = self.choices.willingness(left)
         able = min(1., max(0., pa + pb - both))
         # Replies are sequential. If both can counter, the second has to
         # act on our bomb only when the first declines.
