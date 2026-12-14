@@ -1,0 +1,1500 @@
+{
+  "game_id": "GAME-532575453ea84e2f",
+  "step": 59,
+  "samples": 48,
+  "seed": 20261213,
+  "python_hash_seed": "0",
+  "continuation_sources_sha256": {
+    "agent.py": "3d924d9790ddec613c6c8d95178215b4db629157f9d5a6a3f4047029713746bc",
+    "danlm_policy.py": "7013f6035f869eca88ff857296e46c4fc13e058e984c30b7c237c9c97fc68105",
+    "rules.py": "64ead1f564bfc37e03f89cff5f2981a49cab5205d94ea65a3ccb38d48d5e72e6",
+    "danlm_history.py": "8fa2898bc792fb2d00b2aa7224700f85370af4854872c3b43e5e882e475a1ef5"
+  },
+  "fixed_deal": {
+    "danlm": {
+      "pass": {
+        "branch": 59,
+        "choice": "pass",
+        "profile": "danlm",
+        "opponent": "danlm",
+        "score_SN_EW": [
+          0,
+          1
+        ],
+        "finish": [
+          "E",
+          "S",
+          "N"
+        ],
+        "steps": 78,
+        "first_steps": [
+          [
+            59,
+            "N",
+            "pass"
+          ],
+          [
+            60,
+            "W",
+            "pass"
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            [
+              "S2"
+            ]
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            "pass"
+          ],
+          [
+            65,
+            "S",
+            [
+              "BJ"
+            ]
+          ],
+          [
+            66,
+            "N",
+            "pass"
+          ],
+          [
+            67,
+            "W",
+            [
+              "RJ"
+            ]
+          ]
+        ]
+      },
+      "four_eights": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "D8",
+          "H8",
+          "H8"
+        ],
+        "profile": "danlm",
+        "opponent": "danlm",
+        "score_SN_EW": [
+          1,
+          0
+        ],
+        "finish": [
+          "S",
+          "W",
+          "E"
+        ],
+        "steps": 83,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "D8",
+              "H8",
+              "H8"
+            ]
+          ],
+          [
+            60,
+            "W",
+            "pass"
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            [
+              "CJ"
+            ]
+          ],
+          [
+            64,
+            "W",
+            "pass"
+          ],
+          [
+            65,
+            "S",
+            [
+              "BJ"
+            ]
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      },
+      "888QQ": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "H8",
+          "H8",
+          "CQ",
+          "SQ"
+        ],
+        "profile": "danlm",
+        "opponent": "danlm",
+        "score_SN_EW": [
+          0,
+          3
+        ],
+        "finish": [
+          "W",
+          "E"
+        ],
+        "steps": 80,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "H8",
+              "H8",
+              "CQ",
+              "SQ"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "S10",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "S8",
+              "S9",
+              "H10",
+              "DJ",
+              "DQ"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      },
+      "888KK": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "H8",
+          "H8",
+          "DK",
+          "HK"
+        ],
+        "profile": "danlm",
+        "opponent": "danlm",
+        "score_SN_EW": [
+          0,
+          3
+        ],
+        "finish": [
+          "W",
+          "E"
+        ],
+        "steps": 80,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "H8",
+              "H8",
+              "DK",
+              "HK"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "S10",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "S8",
+              "S9",
+              "H10",
+              "DJ",
+              "DQ"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      }
+    },
+    "balanced": {
+      "pass": {
+        "branch": 59,
+        "choice": "pass",
+        "profile": "danlm",
+        "opponent": "balanced",
+        "score_SN_EW": [
+          0,
+          1
+        ],
+        "finish": [
+          "E",
+          "S",
+          "N"
+        ],
+        "steps": 78,
+        "first_steps": [
+          [
+            59,
+            "N",
+            "pass"
+          ],
+          [
+            60,
+            "W",
+            "pass"
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            [
+              "S2"
+            ]
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            "pass"
+          ],
+          [
+            65,
+            "S",
+            [
+              "BJ"
+            ]
+          ],
+          [
+            66,
+            "N",
+            "pass"
+          ],
+          [
+            67,
+            "W",
+            [
+              "RJ"
+            ]
+          ]
+        ]
+      },
+      "four_eights": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "D8",
+          "H8",
+          "H8"
+        ],
+        "profile": "danlm",
+        "opponent": "balanced",
+        "score_SN_EW": [
+          3,
+          0
+        ],
+        "finish": [
+          "S",
+          "N"
+        ],
+        "steps": 87,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "D8",
+              "H8",
+              "H8"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "H10",
+              "S10"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "C3",
+              "C3",
+              "S3",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      },
+      "888QQ": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "H8",
+          "H8",
+          "CQ",
+          "SQ"
+        ],
+        "profile": "danlm",
+        "opponent": "balanced",
+        "score_SN_EW": [
+          0,
+          2
+        ],
+        "finish": [
+          "W",
+          "S",
+          "E"
+        ],
+        "steps": 83,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "H8",
+              "H8",
+              "CQ",
+              "SQ"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "H10",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "S8",
+              "S9",
+              "S10",
+              "DJ",
+              "DQ"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      },
+      "888KK": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "H8",
+          "H8",
+          "DK",
+          "HK"
+        ],
+        "profile": "danlm",
+        "opponent": "balanced",
+        "score_SN_EW": [
+          0,
+          2
+        ],
+        "finish": [
+          "W",
+          "S",
+          "E"
+        ],
+        "steps": 83,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "H8",
+              "H8",
+              "DK",
+              "HK"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "H10",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "S8",
+              "S9",
+              "S10",
+              "DJ",
+              "DQ"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      }
+    },
+    "greedy": {
+      "pass": {
+        "branch": 59,
+        "choice": "pass",
+        "profile": "danlm",
+        "opponent": "greedy",
+        "score_SN_EW": [
+          0,
+          1
+        ],
+        "finish": [
+          "E",
+          "S",
+          "N"
+        ],
+        "steps": 78,
+        "first_steps": [
+          [
+            59,
+            "N",
+            "pass"
+          ],
+          [
+            60,
+            "W",
+            "pass"
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            [
+              "S2"
+            ]
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            "pass"
+          ],
+          [
+            65,
+            "S",
+            [
+              "BJ"
+            ]
+          ],
+          [
+            66,
+            "N",
+            "pass"
+          ],
+          [
+            67,
+            "W",
+            [
+              "RJ"
+            ]
+          ]
+        ]
+      },
+      "four_eights": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "D8",
+          "H8",
+          "H8"
+        ],
+        "profile": "danlm",
+        "opponent": "greedy",
+        "score_SN_EW": [
+          2,
+          0
+        ],
+        "finish": [
+          "S",
+          "E",
+          "N"
+        ],
+        "steps": 86,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "D8",
+              "H8",
+              "H8"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "H10",
+              "S10"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "C3",
+              "C3",
+              "D4",
+              "H4",
+              "C5",
+              "C5"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      },
+      "888QQ": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "H8",
+          "H8",
+          "CQ",
+          "SQ"
+        ],
+        "profile": "danlm",
+        "opponent": "greedy",
+        "score_SN_EW": [
+          1,
+          0
+        ],
+        "finish": [
+          "S",
+          "W",
+          "E"
+        ],
+        "steps": 79,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "H8",
+              "H8",
+              "CQ",
+              "SQ"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "H10",
+              "C3",
+              "C3"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "C5",
+              "C5",
+              "D5",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      },
+      "888KK": {
+        "branch": 59,
+        "choice": [
+          "C8",
+          "H8",
+          "H8",
+          "DK",
+          "HK"
+        ],
+        "profile": "danlm",
+        "opponent": "greedy",
+        "score_SN_EW": [
+          1,
+          0
+        ],
+        "finish": [
+          "S",
+          "W",
+          "E"
+        ],
+        "steps": 79,
+        "first_steps": [
+          [
+            59,
+            "N",
+            [
+              "C8",
+              "H8",
+              "H8",
+              "DK",
+              "HK"
+            ]
+          ],
+          [
+            60,
+            "W",
+            [
+              "C10",
+              "D10",
+              "H10",
+              "C3",
+              "C3"
+            ]
+          ],
+          [
+            61,
+            "S",
+            "pass"
+          ],
+          [
+            62,
+            "E",
+            "pass"
+          ],
+          [
+            63,
+            "N",
+            "pass"
+          ],
+          [
+            64,
+            "W",
+            [
+              "C5",
+              "C5",
+              "D5",
+              "D4",
+              "H4"
+            ]
+          ],
+          [
+            65,
+            "S",
+            "pass"
+          ],
+          [
+            66,
+            "E",
+            "pass"
+          ],
+          [
+            67,
+            "N",
+            "pass"
+          ]
+        ]
+      }
+    }
+  },
+  "draw_policy": "Uniform physical unseen cards at step 59, seat capacities and legal prefix fixed; no likelihood weighting of earlier choices.",
+  "sample_continuation": "All four seats use DanLM with private observations",
+  "sample_summary": {
+    "pass": {
+      "SN_first": 0,
+      "SN_net_sum": -80
+    },
+    "four_eights": {
+      "SN_first": 30,
+      "SN_net_sum": 10
+    },
+    "888QQ": {
+      "SN_first": 25,
+      "SN_net_sum": -28
+    },
+    "888KK": {
+      "SN_first": 24,
+      "SN_net_sum": -32
+    }
+  },
+  "bomb_vs_pass": {
+    "better": 30,
+    "equal": 11,
+    "worse": 7
+  },
+  "sample_rows": [
+    {
+      "S_single": "S10",
+      "E_single": "C5",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "D5",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 3
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "C3",
+      "net": {
+        "pass": -1,
+        "four_eights": 1,
+        "888QQ": -1,
+        "888KK": -1
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "D5",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C3",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "D4",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 3,
+        "888KK": 3
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "D4",
+      "net": {
+        "pass": -1,
+        "four_eights": 2,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "DJ",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "BJ",
+      "net": {
+        "pass": -2,
+        "four_eights": -2,
+        "888QQ": 1,
+        "888KK": -2
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S10",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "D10",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "C5",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "RJ",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": -2,
+        "888KK": -2
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "D5",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "C3",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "BJ",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "C3",
+      "net": {
+        "pass": -1,
+        "four_eights": 2,
+        "888QQ": 2,
+        "888KK": 2
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "C3",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "C5",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S10",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "H10",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "S8",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "C3",
+      "net": {
+        "pass": -1,
+        "four_eights": 2,
+        "888QQ": 2,
+        "888KK": 2
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "S3",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "D4",
+      "net": {
+        "pass": -1,
+        "four_eights": 2,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S9",
+      "net": {
+        "pass": -2,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "S3",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "RJ",
+      "net": {
+        "pass": -2,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "DQ",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "DJ",
+      "net": {
+        "pass": -2,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "C3",
+      "net": {
+        "pass": -2,
+        "four_eights": 1,
+        "888QQ": -1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "D10",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "C5",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "H4",
+      "net": {
+        "pass": -1,
+        "four_eights": 2,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "C5",
+      "net": {
+        "pass": -1,
+        "four_eights": 1,
+        "888QQ": -1,
+        "888KK": -1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "RJ",
+      "net": {
+        "pass": -2,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "D5",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "H10",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "C3",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 3,
+        "888KK": 3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "RJ",
+      "net": {
+        "pass": -2,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C5",
+      "net": {
+        "pass": -1,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "D4",
+      "net": {
+        "pass": -1,
+        "four_eights": 3,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "H10",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C3",
+      "net": {
+        "pass": -3,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "S8",
+      "net": {
+        "pass": -1,
+        "four_eights": 1,
+        "888QQ": 2,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "DJ",
+      "net": {
+        "pass": -1,
+        "four_eights": 1,
+        "888QQ": 1,
+        "888KK": 1
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C5",
+      "net": {
+        "pass": -1,
+        "four_eights": -3,
+        "888QQ": -3,
+        "888KK": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "D4",
+      "net": {
+        "pass": -1,
+        "four_eights": -1,
+        "888QQ": -1,
+        "888KK": -1
+      }
+    }
+  ]
+}

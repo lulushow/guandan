@@ -1,0 +1,2249 @@
+{
+  "passed": true,
+  "host": "127.0.0.1",
+  "budget_s": 0.85,
+  "python": "3.12.9",
+  "hash_seed": 0,
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "bb598dd47c0f5858a6025e98815e8b9f1053065ca54e32ce02f088285363733e",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261213-101420/manifest.json": "e5911e47046a43c3a04c038cffd8b732b90e9e1ef60254371211432d0cbf9067",
+    "export/guandan-export-TEAM-2ec89dd62cfb4d22-20261213-101420/matches.json": "37c74f708984409217205c82c297ffb944e27a15908f91f4723d9f6c539b2d5d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "hold_belief.py": "c6bbf0a320529d89077ff21a58e6969f5145add23a771854000360923c1fdb42",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "mc_rollout.py": "0bcc1d2ec1c32c331eecef777c774e62965e5f30286ada4c5836241aef799246",
+    "mc_search.py": "3e318feada7dcc9b765e8ab6ecc01f89922697c15b5507c1d1cfb964ce1043a6",
+    "mc_team.py": "5dfd7bd4816e9d25a70667fa3da1605dc32e5dccd7bceffef612af433f084b00",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/http_mc.py": "a2728f345cab7df7ff85c21a7999a6c676e154dc11a37f669bf99509c2186051",
+    "review/replay_export.py": "61d0363942bb7e38a28d8d9d826174c4b693e81fe949b193de1e3b2bdd79d022",
+    "review/replay_mc.py": "5301022f8d1d1bb37448eba2706d9f7bb03e684f6b2efe9f428a86b8c42bf3d7",
+    "rollout_opponent.py": "aa5d2125a7cdb5cda502726872c3919d98c4f3cb42c96b9e2ad516cbcf325e68",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+  },
+  "instances": [
+    {
+      "status": "ok",
+      "instance": "A",
+      "profile": "danlm",
+      "pid": 44212,
+      "port": 56899,
+      "ready_ms": 2090.49
+    },
+    {
+      "status": "ok",
+      "instance": "B",
+      "profile": "danlm",
+      "pid": 15476,
+      "port": 56900,
+      "ready_ms": 2080.06
+    }
+  ],
+  "checks": [
+    {
+      "instance": "A",
+      "seq": 0,
+      "http_ms": 46.198,
+      "callback_ms": 1.211,
+      "server_ms": 16.0,
+      "fallback": null,
+      "history_events": 0,
+      "truncated": false,
+      "mc": {}
+    },
+    {
+      "instance": "B",
+      "seq": 0,
+      "http_ms": 26.069,
+      "callback_ms": 14.345,
+      "server_ms": 15.0,
+      "fallback": null,
+      "history_events": 0,
+      "truncated": false,
+      "mc": {}
+    }
+  ],
+  "note": "Local timing only. S/N use separate HTTP DanLM processes, E/W independent balanced agents.",
+  "games": [
+    {
+      "seed": 8610000,
+      "finishers": [
+        "S",
+        "N"
+      ],
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "steps": 68,
+      "summary": {
+        "requests": 30,
+        "checked_traces": 60,
+        "http_ms": {
+          "n": 30,
+          "mean": 37.476,
+          "p95": 118.511,
+          "maximum": 120.881,
+          "p99": 120.881
+        },
+        "server_ms": {
+          "n": 30,
+          "mean": 31.667,
+          "p95": 109.0,
+          "maximum": 109.0
+        },
+        "callback_ms": {
+          "n": 30,
+          "mean": 12.475,
+          "p95": 25.784,
+          "maximum": 26.142
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 6
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 6,
+          "mean": 47.033,
+          "p95": 81.73,
+          "maximum": 81.73
+        }
+      },
+      "decisions": [
+        {
+          "instance": "A",
+          "seq": 1,
+          "http_ms": 61.282,
+          "callback_ms": 16.108,
+          "server_ms": 46.0,
+          "fallback": null,
+          "history_events": 0,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 3,
+          "http_ms": 15.55,
+          "callback_ms": 1.194,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 2,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 5,
+          "http_ms": 13.599,
+          "callback_ms": 1.342,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 4,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 7,
+          "http_ms": 23.404,
+          "callback_ms": 18.832,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 6,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 9,
+          "http_ms": 46.986,
+          "callback_ms": 24.793,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 8,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 11,
+          "http_ms": 24.452,
+          "callback_ms": 1.281,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 10,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 13,
+          "http_ms": 29.14,
+          "callback_ms": 17.56,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 12,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 15,
+          "http_ms": 26.466,
+          "callback_ms": 1.069,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 14,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 17,
+          "http_ms": 118.511,
+          "callback_ms": 18.76,
+          "server_ms": 109.0,
+          "fallback": null,
+          "history_events": 16,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 19,
+          "http_ms": 18.592,
+          "callback_ms": 26.142,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 18,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 21,
+          "http_ms": 8.564,
+          "callback_ms": 21.213,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 20,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 23,
+          "http_ms": 12.579,
+          "callback_ms": 17.126,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 22,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 25,
+          "http_ms": 69.188,
+          "callback_ms": 1.064,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 24,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 27,
+          "http_ms": 32.187,
+          "callback_ms": 22.698,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 26,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 29,
+          "http_ms": 120.881,
+          "callback_ms": 1.252,
+          "server_ms": 109.0,
+          "fallback": null,
+          "history_events": 28,
+          "truncated": false,
+          "mc": {
+            "mode": "post_bomb",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 81.73,
+            "samples": 12,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 31,
+          "http_ms": 10.575,
+          "callback_ms": 1.353,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 30,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 33,
+          "http_ms": 61.569,
+          "callback_ms": 21.984,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 32,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 35,
+          "http_ms": 26.415,
+          "callback_ms": 19.628,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 34,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 37,
+          "http_ms": 2.245,
+          "callback_ms": 12.082,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 36,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 39,
+          "http_ms": 28.007,
+          "callback_ms": 1.174,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 38,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 41,
+          "http_ms": 26.308,
+          "callback_ms": 21.916,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 40,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 44,
+          "http_ms": 24.279,
+          "callback_ms": 19.844,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 43,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 47,
+          "http_ms": 25.842,
+          "callback_ms": 1.287,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 46,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 50,
+          "http_ms": 57.769,
+          "callback_ms": 1.327,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 49,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 46.76,
+            "samples": 24,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 53,
+          "http_ms": 13.822,
+          "callback_ms": 1.212,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 52,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 56,
+          "http_ms": 91.846,
+          "callback_ms": 20.045,
+          "server_ms": 94.0,
+          "fallback": null,
+          "history_events": 55,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 78.92,
+            "samples": 24,
+            "width": 4
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 59,
+          "http_ms": 42.999,
+          "callback_ms": 1.316,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 58,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 27.29,
+            "samples": 24,
+            "width": 4
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 62,
+          "http_ms": 40.47,
+          "callback_ms": 19.756,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 61,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 25.94,
+            "samples": 24,
+            "width": 3
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 65,
+          "http_ms": 35.493,
+          "callback_ms": 25.784,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 64,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 21.56,
+            "samples": 24,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 68,
+          "http_ms": 15.274,
+          "callback_ms": 15.096,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 67,
+          "truncated": false,
+          "mc": {}
+        }
+      ]
+    },
+    {
+      "seed": 8610001,
+      "finishers": [
+        "S",
+        "N"
+      ],
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "steps": 67,
+      "summary": {
+        "requests": 31,
+        "checked_traces": 62,
+        "http_ms": {
+          "n": 31,
+          "mean": 26.817,
+          "p95": 69.402,
+          "maximum": 77.213,
+          "p99": 77.213
+        },
+        "server_ms": {
+          "n": 31,
+          "mean": 14.645,
+          "p95": 62.0,
+          "maximum": 62.0
+        },
+        "callback_ms": {
+          "n": 31,
+          "mean": 10.554,
+          "p95": 24.984,
+          "maximum": 25.5
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 7
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 7,
+          "mean": 20.97,
+          "p95": 46.47,
+          "maximum": 46.47
+        }
+      },
+      "decisions": [
+        {
+          "instance": "A",
+          "seq": 1,
+          "http_ms": 35.742,
+          "callback_ms": 1.255,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 0,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 3,
+          "http_ms": 28.348,
+          "callback_ms": 12.066,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 2,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 5,
+          "http_ms": 8.509,
+          "callback_ms": 16.744,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 4,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 7,
+          "http_ms": 12.973,
+          "callback_ms": 22.226,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 6,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 9,
+          "http_ms": 23.776,
+          "callback_ms": 22.932,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 8,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 11,
+          "http_ms": 3.378,
+          "callback_ms": 10.713,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 10,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 13,
+          "http_ms": 30.804,
+          "callback_ms": 1.227,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 12,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 15,
+          "http_ms": 20.21,
+          "callback_ms": 1.097,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 14,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 17,
+          "http_ms": 19.103,
+          "callback_ms": 1.187,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 16,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 19,
+          "http_ms": 11.001,
+          "callback_ms": 24.984,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 18,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 21,
+          "http_ms": 20.984,
+          "callback_ms": 1.209,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 20,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 23,
+          "http_ms": 23.283,
+          "callback_ms": 1.054,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 22,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 25,
+          "http_ms": 43.401,
+          "callback_ms": 0.953,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 24,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 27,
+          "http_ms": 26.247,
+          "callback_ms": 1.143,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 26,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 29,
+          "http_ms": 15.645,
+          "callback_ms": 11.566,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 28,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 31,
+          "http_ms": 3.757,
+          "callback_ms": 11.303,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 30,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 33,
+          "http_ms": 31.532,
+          "callback_ms": 13.655,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 32,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 35,
+          "http_ms": 17.694,
+          "callback_ms": 13.411,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 34,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 37,
+          "http_ms": 77.213,
+          "callback_ms": 15.52,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 36,
+          "truncated": false,
+          "mc": {
+            "mode": "relay",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 46.47,
+            "samples": 16,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 39,
+          "http_ms": 16.89,
+          "callback_ms": 14.039,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 38,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 41,
+          "http_ms": 69.402,
+          "callback_ms": 22.651,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 40,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 38.55,
+            "samples": 16,
+            "width": 3
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 43,
+          "http_ms": 17.994,
+          "callback_ms": 1.099,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 42,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 45,
+          "http_ms": 13.373,
+          "callback_ms": 0.935,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 44,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 47,
+          "http_ms": 2.842,
+          "callback_ms": 25.5,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 46,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 49,
+          "http_ms": 32.016,
+          "callback_ms": 1.169,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 48,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 52,
+          "http_ms": 38.999,
+          "callback_ms": 19.275,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 51,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 14.81,
+            "samples": 24,
+            "width": 2
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 55,
+          "http_ms": 45.128,
+          "callback_ms": 1.49,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 54,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 13.6,
+            "samples": 24,
+            "width": 4
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 58,
+          "http_ms": 40.575,
+          "callback_ms": 20.834,
+          "server_ms": 32.0,
+          "fallback": null,
+          "history_events": 57,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 13.17,
+            "samples": 24,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 61,
+          "http_ms": 40.396,
+          "callback_ms": 20.589,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 60,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 11.35,
+            "samples": 32,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 64,
+          "http_ms": 37.259,
+          "callback_ms": 1.374,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 63,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 8.84,
+            "samples": 32,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 67,
+          "http_ms": 22.839,
+          "callback_ms": 13.967,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 66,
+          "truncated": false,
+          "mc": {}
+        }
+      ]
+    },
+    {
+      "seed": 8610002,
+      "finishers": [
+        "N",
+        "S"
+      ],
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "steps": 56,
+      "summary": {
+        "requests": 27,
+        "checked_traces": 54,
+        "http_ms": {
+          "n": 27,
+          "mean": 21.963,
+          "p95": 53.682,
+          "maximum": 61.274,
+          "p99": 61.274
+        },
+        "server_ms": {
+          "n": 27,
+          "mean": 9.296,
+          "p95": 47.0,
+          "maximum": 47.0
+        },
+        "callback_ms": {
+          "n": 27,
+          "mean": 12.49,
+          "p95": 23.524,
+          "maximum": 25.26
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 3
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 3,
+          "mean": 30.337,
+          "p95": 37.31,
+          "maximum": 37.31
+        }
+      },
+      "decisions": [
+        {
+          "instance": "A",
+          "seq": 1,
+          "http_ms": 20.271,
+          "callback_ms": 1.049,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 0,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 3,
+          "http_ms": 23.489,
+          "callback_ms": 22.361,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 2,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 5,
+          "http_ms": 20.074,
+          "callback_ms": 1.176,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 4,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 7,
+          "http_ms": 12.817,
+          "callback_ms": 0.927,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 6,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 9,
+          "http_ms": 3.03,
+          "callback_ms": 0.866,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 8,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 11,
+          "http_ms": 3.189,
+          "callback_ms": 0.848,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 10,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 13,
+          "http_ms": 30.529,
+          "callback_ms": 18.237,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 12,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 15,
+          "http_ms": 14.842,
+          "callback_ms": 12.956,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 14,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 17,
+          "http_ms": 16.258,
+          "callback_ms": 13.172,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 16,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 19,
+          "http_ms": 20.576,
+          "callback_ms": 23.524,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 18,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 21,
+          "http_ms": 9.996,
+          "callback_ms": 1.346,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 20,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 23,
+          "http_ms": 13.539,
+          "callback_ms": 19.426,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 22,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 25,
+          "http_ms": 10.727,
+          "callback_ms": 18.682,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 24,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 27,
+          "http_ms": 29.203,
+          "callback_ms": 16.797,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 26,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 29,
+          "http_ms": 10.264,
+          "callback_ms": 19.957,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 28,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 31,
+          "http_ms": 27.487,
+          "callback_ms": 18.289,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 30,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 33,
+          "http_ms": 26.243,
+          "callback_ms": 17.784,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 32,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 35,
+          "http_ms": 16.846,
+          "callback_ms": 14.463,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 34,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 37,
+          "http_ms": 53.682,
+          "callback_ms": 22.709,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 36,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 39,
+          "http_ms": 61.274,
+          "callback_ms": 1.268,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 38,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 37.31,
+            "samples": 16,
+            "width": 3
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 41,
+          "http_ms": 11.103,
+          "callback_ms": 17.692,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 40,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 43,
+          "http_ms": 16.218,
+          "callback_ms": 14.456,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 42,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 45,
+          "http_ms": 10.228,
+          "callback_ms": 1.191,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 44,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 47,
+          "http_ms": 17.483,
+          "callback_ms": 16.765,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 46,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 50,
+          "http_ms": 52.505,
+          "callback_ms": 25.26,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 49,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 27.19,
+            "samples": 24,
+            "width": 4
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 53,
+          "http_ms": 39.032,
+          "callback_ms": 1.21,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 52,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 26.51,
+            "samples": 24,
+            "width": 4
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 56,
+          "http_ms": 22.102,
+          "callback_ms": 14.826,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 55,
+          "truncated": false,
+          "mc": {}
+        }
+      ]
+    },
+    {
+      "seed": 8610003,
+      "finishers": [
+        "S",
+        "N"
+      ],
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "steps": 82,
+      "summary": {
+        "requests": 40,
+        "checked_traces": 80,
+        "http_ms": {
+          "n": 40,
+          "mean": 34.752,
+          "p95": 85.927,
+          "maximum": 150.623,
+          "p99": 150.623
+        },
+        "server_ms": {
+          "n": 40,
+          "mean": 23.05,
+          "p95": 63.0,
+          "maximum": 141.0
+        },
+        "callback_ms": {
+          "n": 40,
+          "mean": 12.085,
+          "p95": 22.333,
+          "maximum": 26.104
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 12
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 12,
+          "mean": 38.852,
+          "p95": 115.3,
+          "maximum": 115.3
+        }
+      },
+      "decisions": [
+        {
+          "instance": "A",
+          "seq": 1,
+          "http_ms": 55.161,
+          "callback_ms": 1.139,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 0,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 3,
+          "http_ms": 13.828,
+          "callback_ms": 16.31,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 2,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 5,
+          "http_ms": 21.454,
+          "callback_ms": 21.079,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 4,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 7,
+          "http_ms": 25.241,
+          "callback_ms": 19.177,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 6,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 9,
+          "http_ms": 22.446,
+          "callback_ms": 22.333,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 8,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 11,
+          "http_ms": 24.646,
+          "callback_ms": 17.086,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 10,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 13,
+          "http_ms": 30.697,
+          "callback_ms": 23.625,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 12,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 15,
+          "http_ms": 11.334,
+          "callback_ms": 19.056,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 14,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 17,
+          "http_ms": 23.553,
+          "callback_ms": 20.423,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 16,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 19,
+          "http_ms": 26.253,
+          "callback_ms": 20.326,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 18,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 21,
+          "http_ms": 38.221,
+          "callback_ms": 1.132,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 20,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 23,
+          "http_ms": 30.198,
+          "callback_ms": 16.868,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 22,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 25,
+          "http_ms": 11.763,
+          "callback_ms": 1.066,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 24,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 27,
+          "http_ms": 27.211,
+          "callback_ms": 1.249,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 26,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 29,
+          "http_ms": 129.198,
+          "callback_ms": 14.009,
+          "server_ms": 141.0,
+          "fallback": null,
+          "history_events": 28,
+          "truncated": false,
+          "mc": {
+            "mode": "post_bomb",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 115.3,
+            "samples": 16,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 31,
+          "http_ms": 80.289,
+          "callback_ms": 13.139,
+          "server_ms": 63.0,
+          "fallback": null,
+          "history_events": 30,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 51.88,
+            "samples": 16,
+            "width": 3
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 33,
+          "http_ms": 62.181,
+          "callback_ms": 15.856,
+          "server_ms": 63.0,
+          "fallback": null,
+          "history_events": 32,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 53.82,
+            "samples": 16,
+            "width": 2
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 35,
+          "http_ms": 27.612,
+          "callback_ms": 18.711,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 34,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 37,
+          "http_ms": 150.623,
+          "callback_ms": 20.501,
+          "server_ms": 125.0,
+          "fallback": null,
+          "history_events": 36,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 67.06,
+            "samples": 16,
+            "width": 3
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 39,
+          "http_ms": 25.172,
+          "callback_ms": 1.058,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 38,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 41,
+          "http_ms": 1.962,
+          "callback_ms": 15.695,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 40,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 43,
+          "http_ms": 43.029,
+          "callback_ms": 19.928,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 42,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 45,
+          "http_ms": 15.255,
+          "callback_ms": 1.07,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 44,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 47,
+          "http_ms": 12.812,
+          "callback_ms": 1.319,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 46,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 49,
+          "http_ms": 2.134,
+          "callback_ms": 0.844,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 48,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 51,
+          "http_ms": 85.927,
+          "callback_ms": 1.457,
+          "server_ms": 63.0,
+          "fallback": null,
+          "history_events": 50,
+          "truncated": false,
+          "mc": {
+            "mode": "post_bomb",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 44.81,
+            "samples": 24,
+            "width": 5
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 53,
+          "http_ms": 16.044,
+          "callback_ms": 0.822,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 52,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 55,
+          "http_ms": 34.472,
+          "callback_ms": 26.104,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 54,
+          "truncated": false,
+          "mc": {
+            "mode": "relay",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 22.32,
+            "samples": 24,
+            "width": 3
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 57,
+          "http_ms": 16.314,
+          "callback_ms": 13.837,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 56,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 59,
+          "http_ms": 57.166,
+          "callback_ms": 1.398,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 58,
+          "truncated": false,
+          "mc": {
+            "mode": "endgame",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 28.47,
+            "samples": 24,
+            "width": 4
+          }
+        },
+        {
+          "instance": "A",
+          "seq": 61,
+          "http_ms": 57.57,
+          "callback_ms": 1.38,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 60,
+          "truncated": false,
+          "mc": {
+            "mode": "endgame",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 27.21,
+            "samples": 24,
+            "width": 2
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 63,
+          "http_ms": 2.296,
+          "callback_ms": 18.141,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 62,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 65,
+          "http_ms": 49.924,
+          "callback_ms": 1.027,
+          "server_ms": 46.0,
+          "fallback": null,
+          "history_events": 64,
+          "truncated": false,
+          "mc": {
+            "mode": "endgame",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 22.54,
+            "samples": 24,
+            "width": 2
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 67,
+          "http_ms": 27.122,
+          "callback_ms": 14.821,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 66,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "A",
+          "seq": 69,
+          "http_ms": 15.651,
+          "callback_ms": 14.305,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 68,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 71,
+          "http_ms": 2.415,
+          "callback_ms": 12.144,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 70,
+          "truncated": false,
+          "mc": {}
+        },
+        {
+          "instance": "B",
+          "seq": 73,
+          "http_ms": 28.097,
+          "callback_ms": 18.328,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 72,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 14.17,
+            "samples": 32,
+            "width": 5
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 76,
+          "http_ms": 24.374,
+          "callback_ms": 21.621,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 75,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 10.31,
+            "samples": 32,
+            "width": 4
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 79,
+          "http_ms": 35.779,
+          "callback_ms": 1.323,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 78,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 8.34,
+            "samples": 32,
+            "width": 2
+          }
+        },
+        {
+          "instance": "B",
+          "seq": 82,
+          "http_ms": 24.644,
+          "callback_ms": 13.691,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 81,
+          "truncated": false,
+          "mc": {}
+        }
+      ]
+    }
+  ],
+  "game_summary": {
+    "requests": 128,
+    "checked_traces": 256,
+    "http_ms": {
+      "n": 128,
+      "mean": 30.771,
+      "p95": 80.289,
+      "maximum": 150.623,
+      "p99": 129.198
+    },
+    "server_ms": {
+      "n": 128,
+      "mean": 20.133,
+      "p95": 63.0,
+      "maximum": 141.0
+    },
+    "callback_ms": {
+      "n": 128,
+      "mean": 11.891,
+      "p95": 24.793,
+      "maximum": 26.142
+    },
+    "act_over_2s": 0,
+    "callbacks_over_2s": 0,
+    "server_over_budget": 0,
+    "fallbacks": {},
+    "truncated": 0,
+    "mc_status": {
+      "complete": 28
+    },
+    "mc_applied": 0,
+    "mc_ms": {
+      "n": 28,
+      "mean": 35.223,
+      "p95": 81.73,
+      "maximum": 115.3
+    }
+  },
+  "debug10": {
+    "game_no": 10,
+    "through": 33,
+    "summary": {
+      "requests": 17,
+      "checked_traces": 34,
+      "http_ms": {
+        "n": 17,
+        "mean": 32.936,
+        "p95": 179.467,
+        "maximum": 179.467,
+        "p99": 179.467
+      },
+      "server_ms": {
+        "n": 17,
+        "mean": 28.529,
+        "p95": 172.0,
+        "maximum": 172.0
+      },
+      "callback_ms": {
+        "n": 17,
+        "mean": 13.482,
+        "p95": 24.618,
+        "maximum": 24.618
+      },
+      "act_over_2s": 0,
+      "callbacks_over_2s": 0,
+      "server_over_budget": 0,
+      "fallbacks": {},
+      "truncated": 0,
+      "mc_status": {
+        "complete": 2
+      },
+      "mc_applied": 1,
+      "mc_ms": {
+        "n": 2,
+        "mean": 108.335,
+        "p95": 152.23,
+        "maximum": 152.23
+      }
+    },
+    "decisions": [
+      {
+        "instance": "A",
+        "seq": 1,
+        "http_ms": 17.608,
+        "callback_ms": 1.242,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 0,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 3,
+        "http_ms": 8.375,
+        "callback_ms": 0.938,
+        "server_ms": 15.0,
+        "fallback": null,
+        "history_events": 2,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 5,
+        "http_ms": 32.73,
+        "callback_ms": 0.892,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 4,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 7,
+        "http_ms": 7.772,
+        "callback_ms": 13.586,
+        "server_ms": 15.0,
+        "fallback": null,
+        "history_events": 6,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 9,
+        "http_ms": 35.327,
+        "callback_ms": 11.049,
+        "server_ms": 31.0,
+        "fallback": null,
+        "history_events": 8,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 11,
+        "http_ms": 8.943,
+        "callback_ms": 21.433,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 10,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 13,
+        "http_ms": 26.22,
+        "callback_ms": 20.727,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 12,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 15,
+        "http_ms": 24.823,
+        "callback_ms": 21.153,
+        "server_ms": 15.0,
+        "fallback": null,
+        "history_events": 14,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 17,
+        "http_ms": 14.124,
+        "callback_ms": 17.175,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 16,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 19,
+        "http_ms": 26.082,
+        "callback_ms": 19.947,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 18,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 21,
+        "http_ms": 25.915,
+        "callback_ms": 21.322,
+        "server_ms": 15.0,
+        "fallback": null,
+        "history_events": 20,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 23,
+        "http_ms": 21.843,
+        "callback_ms": 24.618,
+        "server_ms": 15.0,
+        "fallback": null,
+        "history_events": 22,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 25,
+        "http_ms": 11.546,
+        "callback_ms": 18.772,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 24,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 27,
+        "http_ms": 13.469,
+        "callback_ms": 1.341,
+        "server_ms": 16.0,
+        "fallback": null,
+        "history_events": 26,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 29,
+        "http_ms": 88.589,
+        "callback_ms": 19.078,
+        "server_ms": 79.0,
+        "fallback": null,
+        "history_events": 28,
+        "truncated": false,
+        "mc": {
+          "mode": "single_enemy",
+          "status": "complete",
+          "applied": false,
+          "elapsed_ms": 64.44,
+          "samples": 16,
+          "width": 2
+        },
+        "same_as_recorded": true
+      },
+      {
+        "instance": "B",
+        "seq": 31,
+        "http_ms": 17.087,
+        "callback_ms": 14.708,
+        "server_ms": 0.0,
+        "fallback": null,
+        "history_events": 30,
+        "truncated": false,
+        "mc": {},
+        "same_as_recorded": true
+      },
+      {
+        "instance": "A",
+        "seq": 33,
+        "http_ms": 179.467,
+        "callback_ms": 1.214,
+        "server_ms": 172.0,
+        "fallback": null,
+        "history_events": 32,
+        "truncated": false,
+        "mc": {
+          "mode": "post_bomb",
+          "status": "complete",
+          "applied": true,
+          "elapsed_ms": 152.23,
+          "samples": 16,
+          "width": 5
+        },
+        "same_as_recorded": false
+      }
+    ],
+    "different_steps": [
+      33
+    ],
+    "incomplete_history": [],
+    "note": "Advance recorded actions even on disagreement. HTTP cannot overwrite proposed moves."
+  },
+  "all_calls": {
+    "requests": 147,
+    "checked_traces": 294,
+    "http_ms": {
+      "n": 147,
+      "mean": 31.094,
+      "p95": 85.927,
+      "maximum": 179.467,
+      "p99": 150.623
+    },
+    "server_ms": {
+      "n": 147,
+      "mean": 21.041,
+      "p95": 63.0,
+      "maximum": 172.0
+    },
+    "callback_ms": {
+      "n": 147,
+      "mean": 12.019,
+      "p95": 24.618,
+      "maximum": 26.142
+    },
+    "act_over_2s": 0,
+    "callbacks_over_2s": 0,
+    "server_over_budget": 0,
+    "fallbacks": {},
+    "truncated": 0,
+    "mc_status": {
+      "complete": 30
+    },
+    "mc_applied": 1,
+    "mc_ms": {
+      "n": 30,
+      "mean": 40.097,
+      "p95": 115.3,
+      "maximum": 152.23
+    }
+  }
+}

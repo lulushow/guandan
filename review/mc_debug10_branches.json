@@ -1,0 +1,1780 @@
+{
+  "protocol": [
+    "Local simulations only. Each branch uses the same deal and recorded plays 1-32, then forces one step-33 action. All subsequent actions come from independent local agents.",
+    "South and North always use DanLM with optimize_mc disabled. East and West use the indicated proxy. All DanLM seats have only DEBUG 1-9 profiles, their own cards and public observations.",
+    "Control means the first free lead or earlier exit following step 33. The three proxies share one deal and do not provide independent win-rate samples or platform results."
+  ],
+  "game_no": 10,
+  "game_id": "GAME-57aeaeee381a4056",
+  "root_step": 33,
+  "simulations": 15,
+  "hash_seed": 0,
+  "budget_seconds": 0.85,
+  "replay_sha256": "8a8624ec2a4c4754146ba80fb95f36fd2608521720cc38738c8088d1e0d238bf",
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "danlm_policy.py": "87e7700819307d71fae24181fd454a174bd8b49c2ad705522185e8d4dd9e8e7b",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "hold_belief.py": "c6bbf0a320529d89077ff21a58e6969f5145add23a771854000360923c1fdb42",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "mc_search.py": "71479c5f4745a5c68762afe5dcbc797ed89b07425eb2a80ed6315668b1158981",
+    "mc_rollout.py": "d0e6a20920c0a186db7324fc38b696f62964bd5059e5d9f8b0d96468bd47f374",
+    "review/replay_mc.py": "5db2ade614d665e50f85c2b459f8f6e59acafcf416c700abbc4c92f43235d9ae",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/replay_export.py": "85369df28aa373895db34ac321c144dce81f0ab60520e9c4ca2a256f14eca778",
+    "review/mc_debug10_branches.py": "858f73129e769f888a58fc211d62bb696f14c38d0d474d332add83ffe7bf6664"
+  },
+  "branches": [
+    {
+      "action": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "H8",
+          "S8",
+          "C9",
+          "D9",
+          "H9"
+        ]
+      },
+      "kind": "STEEL_PLATE",
+      "original": true,
+      "selected": true,
+      "simulations": [
+        {
+          "opponent": "danlm",
+          "points": 0,
+          "against": 3,
+          "head": false,
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "first_exit_step": 50,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "STRAIGHT_FLUSH"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 21,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "STRAIGHT_FLUSH",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6",
+                  "H2",
+                  "S8",
+                  "S9",
+                  "S10"
+                ],
+                "wildcard": {
+                  "H2": "S7"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C8",
+                  "D9",
+                  "S10",
+                  "DJ"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "HK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 54,
+              "seat": "W",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "greedy",
+          "points": 2,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "first_exit_step": 83,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "BOMB"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 56,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA",
+                  "H2",
+                  "C2",
+                  "S2",
+                  "S2"
+                ],
+                "wildcard": {
+                  "H2": "CA"
+                }
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 49,
+              "seat": "S",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA"
+                ]
+              }
+            },
+            {
+              "seq": 53,
+              "seat": "S",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C4"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "balanced",
+          "points": 2,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "first_exit_step": 75,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "BOMB"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 52,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA",
+                  "H2",
+                  "C2",
+                  "S2",
+                  "S2"
+                ],
+                "wildcard": {
+                  "H2": "CA"
+                }
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6"
+                ]
+              }
+            },
+            {
+              "seq": 47,
+              "seat": "N",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              }
+            },
+            {
+              "seq": 51,
+              "seat": "N",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H5",
+                  "D6",
+                  "S7",
+                  "D8",
+                  "S9"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "H8",
+          "S8"
+        ]
+      },
+      "kind": "TRIPLET",
+      "original": false,
+      "selected": false,
+      "simulations": [
+        {
+          "opponent": "danlm",
+          "points": 0,
+          "against": 2,
+          "head": false,
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "first_exit_step": 62,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "STRAIGHT_FLUSH"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 58,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "STRAIGHT_FLUSH",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6",
+                  "H2",
+                  "S8",
+                  "S9",
+                  "S10"
+                ],
+                "wildcard": {
+                  "H2": "S7"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C8",
+                  "D9",
+                  "S10",
+                  "DJ"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 49,
+              "seat": "S",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "greedy",
+          "points": 2,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "first_exit_step": 87,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "TRIPLET"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 60,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "TRIPLET",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "S9",
+                  "H2"
+                ],
+                "wildcard": {
+                  "H2": "C9"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "C8",
+                  "S8"
+                ]
+              }
+            },
+            {
+              "seq": 41,
+              "seat": "S",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "CA",
+                  "DA"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 49,
+              "seat": "S",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "RJ",
+                  "RJ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "balanced",
+          "points": 2,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "first_exit_step": 75,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "BOMB"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 52,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA",
+                  "H2",
+                  "C2",
+                  "S2",
+                  "S2"
+                ],
+                "wildcard": {
+                  "H2": "CA"
+                }
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6"
+                ]
+              }
+            },
+            {
+              "seq": 47,
+              "seat": "N",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              }
+            },
+            {
+              "seq": 51,
+              "seat": "N",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H5",
+                  "D6",
+                  "S7",
+                  "D8",
+                  "S9"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA"
+        ]
+      },
+      "kind": "PAIR",
+      "original": false,
+      "selected": false,
+      "simulations": [
+        {
+          "opponent": "danlm",
+          "points": 0,
+          "against": 3,
+          "head": false,
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "first_exit_step": 50,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "STRAIGHT_FLUSH"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 21,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "STRAIGHT_FLUSH",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6",
+                  "H2",
+                  "S8",
+                  "S9",
+                  "S10"
+                ],
+                "wildcard": {
+                  "H2": "S7"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C8",
+                  "D9",
+                  "S10",
+                  "DJ"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              }
+            },
+            {
+              "seq": 45,
+              "seat": "S",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "RJ",
+                  "RJ"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "HK",
+                  "SK"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "greedy",
+          "points": 0,
+          "against": 3,
+          "head": false,
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "first_exit_step": 94,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "PAIR"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 63,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "H2",
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9"
+                ],
+                "wildcard": {
+                  "H2": "C7"
+                }
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 45,
+              "seat": "S",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "H8",
+                  "S8"
+                ]
+              }
+            },
+            {
+              "seq": 49,
+              "seat": "S",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "DJ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "balanced",
+          "points": 3,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "first_exit_step": 81,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "BOMB"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 58,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA",
+                  "H2",
+                  "C2",
+                  "S2",
+                  "S2"
+                ],
+                "wildcard": {
+                  "H2": "CA"
+                }
+              }
+            },
+            {
+              "seq": 45,
+              "seat": "S",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H8",
+                  "H8",
+                  "S8",
+                  "C9",
+                  "D9",
+                  "H9"
+                ]
+              }
+            },
+            {
+              "seq": 49,
+              "seat": "S",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              }
+            },
+            {
+              "seq": 51,
+              "seat": "N",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "H8",
+          "S8",
+          "CA",
+          "DA"
+        ]
+      },
+      "kind": "TRIPLET_WITH_PAIR",
+      "original": false,
+      "selected": false,
+      "simulations": [
+        {
+          "opponent": "danlm",
+          "points": 0,
+          "against": 3,
+          "head": false,
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "first_exit_step": 50,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "STRAIGHT_FLUSH"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 21,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "STRAIGHT_FLUSH",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6",
+                  "H2",
+                  "S8",
+                  "S9",
+                  "S10"
+                ],
+                "wildcard": {
+                  "H2": "S7"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C8",
+                  "D9",
+                  "S10",
+                  "DJ"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "HK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 54,
+              "seat": "W",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "greedy",
+          "points": 0,
+          "against": 2,
+          "head": false,
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "first_exit_step": 84,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "TRIPLET_WITH_PAIR"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 65,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "S9",
+                  "H2",
+                  "C5",
+                  "D5"
+                ],
+                "wildcard": {
+                  "H2": "C9"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8"
+                ]
+              }
+            },
+            {
+              "seq": 43,
+              "seat": "N",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "DK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S10",
+                  "S10"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "balanced",
+          "points": 2,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "first_exit_step": 79,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "TRIPLET_WITH_PAIR"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 60,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "S6",
+                  "H2"
+                ],
+                "wildcard": {
+                  "H2": "C6"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7"
+                ]
+              }
+            },
+            {
+              "seq": 47,
+              "seat": "N",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              }
+            },
+            {
+              "seq": 51,
+              "seat": "N",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H5",
+                  "D6",
+                  "S7",
+                  "D8",
+                  "S9"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "kind": "SINGLE",
+      "original": false,
+      "selected": false,
+      "simulations": [
+        {
+          "opponent": "danlm",
+          "points": 0,
+          "against": 3,
+          "head": false,
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "first_exit_step": 50,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "STRAIGHT_FLUSH"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 21,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "STRAIGHT_FLUSH",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S6",
+                  "H2",
+                  "S8",
+                  "S9",
+                  "S10"
+                ],
+                "wildcard": {
+                  "H2": "S7"
+                }
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STRAIGHT",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C8",
+                  "D9",
+                  "S10",
+                  "DJ"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "TRIPLET_WITH_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2",
+                  "S2",
+                  "HK",
+                  "SK"
+                ]
+              }
+            },
+            {
+              "seq": 50,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 54,
+              "seat": "W",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "greedy",
+          "points": 2,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "first_exit_step": 83,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "BOMB"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 56,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA",
+                  "H2",
+                  "C2",
+                  "S2",
+                  "S2"
+                ],
+                "wildcard": {
+                  "H2": "CA"
+                }
+              }
+            },
+            {
+              "seq": 41,
+              "seat": "S",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H8",
+                  "H8",
+                  "S8",
+                  "C9",
+                  "D9",
+                  "H9"
+                ]
+              }
+            },
+            {
+              "seq": 45,
+              "seat": "S",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              }
+            },
+            {
+              "seq": 46,
+              "seat": "E",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "DJ"
+                ]
+              }
+            },
+            {
+              "seq": 47,
+              "seat": "N",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "opponent": "balanced",
+          "points": 1,
+          "against": 0,
+          "head": true,
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "first_exit_step": 85,
+          "direct_reply": {
+            "seq": 34,
+            "seat": "E",
+            "kind": "BOMB"
+          },
+          "control": {
+            "seq": 38,
+            "seat": "E",
+            "ours": false,
+            "exit": false
+          },
+          "simulated_calls": 60,
+          "first_plays": [
+            {
+              "seq": 34,
+              "seat": "E",
+              "kind": "BOMB",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "S5",
+                  "S5"
+                ]
+              }
+            },
+            {
+              "seq": 38,
+              "seat": "E",
+              "kind": "TRIPLE_PAIR",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "S8",
+                  "D9",
+                  "S9",
+                  "S10",
+                  "S10"
+                ]
+              }
+            },
+            {
+              "seq": 42,
+              "seat": "E",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA",
+                  "H2",
+                  "C2",
+                  "S2",
+                  "S2"
+                ],
+                "wildcard": {
+                  "H2": "CA"
+                }
+              }
+            },
+            {
+              "seq": 45,
+              "seat": "S",
+              "kind": "STEEL_PLATE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H8",
+                  "H8",
+                  "S8",
+                  "C9",
+                  "D9",
+                  "H9"
+                ]
+              }
+            },
+            {
+              "seq": 49,
+              "seat": "S",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              }
+            },
+            {
+              "seq": 51,
+              "seat": "N",
+              "kind": "SINGLE",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

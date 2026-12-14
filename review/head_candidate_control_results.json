@@ -1,0 +1,503 @@
+{
+  "seed": 4051000,
+  "deals": 128,
+  "totals": {
+    "baseline": 128,
+    "candidate": 126,
+    "changed_games": 17,
+    "gains": 0,
+    "losses": 2
+  },
+  "changes": [
+    {
+      "seed": 4051005,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "S",
+      "candidate": "S",
+      "changes": [
+        {
+          "seq": 57,
+          "seat": "S",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "DK",
+              "HK",
+              "HK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051007,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "E",
+      "candidate": "W",
+      "changes": [
+        {
+          "seq": 69,
+          "seat": "S",
+          "old": {
+            "action": "play",
+            "cards": [
+              "C7"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ",
+              "DJ",
+              "CA",
+              "DA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051021,
+      "team": [
+        "E",
+        "W"
+      ],
+      "original": "E",
+      "candidate": "E",
+      "changes": [
+        {
+          "seq": 66,
+          "seat": "E",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "HK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051035,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "N",
+      "candidate": "N",
+      "changes": [
+        {
+          "seq": 39,
+          "seat": "N",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ",
+              "HJ",
+              "HJ",
+              "SJ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051038,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "N",
+      "candidate": "N",
+      "changes": [
+        {
+          "seq": 55,
+          "seat": "N",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CQ",
+              "DQ",
+              "DQ",
+              "SQ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051039,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "S",
+      "candidate": "S",
+      "changes": [
+        {
+          "seq": 53,
+          "seat": "S",
+          "old": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "SK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051041,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "S",
+      "candidate": "E",
+      "changes": [
+        {
+          "seq": 55,
+          "seat": "N",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "C9",
+              "S9",
+              "S9"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051041,
+      "team": [
+        "E",
+        "W"
+      ],
+      "original": "S",
+      "candidate": "S",
+      "changes": [
+        {
+          "seq": 64,
+          "seat": "W",
+          "old": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "S10"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "S10",
+              "DA",
+              "DA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051064,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "N",
+      "candidate": "S",
+      "changes": [
+        {
+          "seq": 71,
+          "seat": "N",
+          "old": {
+            "action": "play",
+            "cards": [
+              "S10"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051067,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "N",
+      "candidate": "N",
+      "changes": [
+        {
+          "seq": 65,
+          "seat": "S",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "D7",
+              "S7"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051070,
+      "team": [
+        "E",
+        "W"
+      ],
+      "original": "W",
+      "candidate": "W",
+      "changes": [
+        {
+          "seq": 80,
+          "seat": "W",
+          "old": {
+            "action": "play",
+            "cards": [
+              "SA",
+              "SA"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "C9",
+              "D9",
+              "H9"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051072,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "N",
+      "candidate": "N",
+      "changes": [
+        {
+          "seq": 19,
+          "seat": "N",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "HJ",
+              "HJ",
+              "SJ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051082,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "W",
+      "candidate": "E",
+      "changes": [
+        {
+          "seq": 61,
+          "seat": "S",
+          "old": {
+            "action": "play",
+            "cards": [
+              "CQ"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "SK",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "CK"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051087,
+      "team": [
+        "S",
+        "N"
+      ],
+      "original": "S",
+      "candidate": "S",
+      "changes": [
+        {
+          "seq": 45,
+          "seat": "S",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CQ",
+              "CQ",
+              "DQ",
+              "DQ",
+              "HQ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051112,
+      "team": [
+        "E",
+        "W"
+      ],
+      "original": "W",
+      "candidate": "N",
+      "changes": [
+        {
+          "seq": 44,
+          "seat": "W",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "SK",
+              "SK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051117,
+      "team": [
+        "E",
+        "W"
+      ],
+      "original": "E",
+      "candidate": "E",
+      "changes": [
+        {
+          "seq": 22,
+          "seat": "E",
+          "old": {
+            "action": "pass"
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "D8",
+              "H8",
+              "S8",
+              "S8"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4051119,
+      "team": [
+        "E",
+        "W"
+      ],
+      "original": "S",
+      "candidate": "S",
+      "changes": [
+        {
+          "seq": 46,
+          "seat": "E",
+          "old": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "D8",
+              "H8",
+              "S9",
+              "S9"
+            ]
+          },
+          "new": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

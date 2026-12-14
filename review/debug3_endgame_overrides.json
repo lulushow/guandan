@@ -1,0 +1,728 @@
+{
+  "games": 192,
+  "seed_start": 20261220,
+  "baseline": "All four seats use pre-third-game DanLM by disabling only the new guard; audit actual guard against independent complete subset enumerator, preserving true pass/wind rules.",
+  "stats": {
+    "two_active_turns": 750,
+    "actual_overrides": 5,
+    "old_guaranteed_any_horizon": 4
+  },
+  "changes": [
+    {
+      "seed": 20261301,
+      "seq": 87,
+      "original": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "C8",
+          "S8",
+          "D4",
+          "S4"
+        ]
+      },
+      "changed": {
+        "action": "play",
+        "cards": [
+          "CA"
+        ]
+      },
+      "hands": {
+        "E": [
+          "CA",
+          "S8",
+          "C8",
+          "C8",
+          "S4",
+          "D4"
+        ],
+        "S": [
+          "HJ",
+          "DJ",
+          "S9",
+          "D9",
+          "C9"
+        ]
+      },
+      "owner": null,
+      "finished": [
+        "N",
+        "W"
+      ],
+      "old_evaluation": {
+        "certificate": true,
+        "selected": false,
+        "old_wins": false,
+        "strong": true,
+        "hands": [
+          [
+            "CA",
+            "S8",
+            "C8",
+            "C8",
+            "S4",
+            "D4"
+          ],
+          [
+            "HJ",
+            "DJ",
+            "S9",
+            "D9",
+            "C9"
+          ]
+        ],
+        "target": null,
+        "old": {
+          "action": "play",
+          "cards": [
+            "C8",
+            "C8",
+            "S8",
+            "D4",
+            "S4"
+          ]
+        },
+        "proof": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "strong_example": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        }
+      },
+      "top": [
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C8",
+              "S8",
+              "D4",
+              "S4"
+            ]
+          },
+          "q": -1.3305127620697021
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "q": -1.345221757888794
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C8",
+              "S8"
+            ]
+          },
+          "q": -1.4299513101577759
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "D4",
+              "S4"
+            ]
+          },
+          "q": -1.569756031036377
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "S8"
+            ]
+          },
+          "q": -1.6377019882202148
+        }
+      ],
+      "seat": "E"
+    },
+    {
+      "seed": 20261342,
+      "seq": 79,
+      "original": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "changed": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D6",
+          "H6",
+          "S6"
+        ]
+      },
+      "hands": {
+        "S": [
+          "S2",
+          "D2",
+          "S6",
+          "H6",
+          "D6",
+          "C6"
+        ],
+        "W": [
+          "DA",
+          "HQ",
+          "DQ",
+          "D8",
+          "C7",
+          "S6",
+          "S5",
+          "D4",
+          "H3",
+          "H3"
+        ]
+      },
+      "owner": "W",
+      "finished": [
+        "N",
+        "E"
+      ],
+      "old_evaluation": {
+        "certificate": true,
+        "selected": false,
+        "old_wins": true,
+        "strong": true,
+        "hands": [
+          [
+            "S2",
+            "D2",
+            "S6",
+            "H6",
+            "D6",
+            "C6"
+          ],
+          [
+            "DA",
+            "HQ",
+            "DQ",
+            "D8",
+            "C7",
+            "S6",
+            "S5",
+            "D4",
+            "H3",
+            "H3"
+          ]
+        ],
+        "target": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "old": {
+          "action": "play",
+          "cards": [
+            "D2"
+          ]
+        },
+        "proof": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "S6"
+          ]
+        },
+        "strong_example": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "D6",
+            "H6",
+            "S6"
+          ]
+        }
+      },
+      "top": [
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "D2"
+            ]
+          },
+          "q": 1.996788501739502
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "q": 1.9967188835144043
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "C6",
+              "D6",
+              "H6",
+              "S6"
+            ]
+          },
+          "q": 1.890278935432434
+        },
+        {
+          "response": {
+            "action": "pass"
+          },
+          "q": 1.823476791381836
+        }
+      ],
+      "seat": "S"
+    },
+    {
+      "seed": 20261365,
+      "seq": 86,
+      "original": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3"
+        ]
+      },
+      "changed": {
+        "action": "play",
+        "cards": [
+          "HA",
+          "SA"
+        ]
+      },
+      "hands": {
+        "E": [
+          "SA",
+          "HA",
+          "S5",
+          "S5",
+          "H5",
+          "H3",
+          "C3"
+        ],
+        "N": [
+          "S8",
+          "S8",
+          "H8",
+          "C5",
+          "C5"
+        ]
+      },
+      "owner": null,
+      "finished": [
+        "S",
+        "W"
+      ],
+      "old_evaluation": {
+        "certificate": true,
+        "selected": false,
+        "old_wins": true,
+        "strong": true,
+        "hands": [
+          [
+            "SA",
+            "HA",
+            "S5",
+            "S5",
+            "H5",
+            "H3",
+            "C3"
+          ],
+          [
+            "S8",
+            "S8",
+            "H8",
+            "C5",
+            "C5"
+          ]
+        ],
+        "target": null,
+        "old": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "H3"
+          ]
+        },
+        "proof": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "SA"
+          ]
+        },
+        "strong_example": {
+          "action": "play",
+          "cards": [
+            "HA",
+            "SA"
+          ]
+        }
+      },
+      "top": [
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3"
+            ]
+          },
+          "q": -1.4154870510101318
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "HA",
+              "SA"
+            ]
+          },
+          "q": -1.5317213535308838
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "S5",
+              "S5"
+            ]
+          },
+          "q": -1.590569257736206
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "S5"
+            ]
+          },
+          "q": -1.6405107975006104
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "S5",
+              "S5"
+            ]
+          },
+          "q": -1.6624298095703125
+        }
+      ],
+      "seat": "E"
+    },
+    {
+      "seed": 20261392,
+      "seq": 85,
+      "original": {
+        "action": "play",
+        "cards": [
+          "HJ"
+        ]
+      },
+      "changed": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "hands": {
+        "N": [
+          "RJ",
+          "SJ",
+          "HJ"
+        ],
+        "E": [
+          "S3",
+          "D3",
+          "C3"
+        ]
+      },
+      "owner": null,
+      "finished": [
+        "W",
+        "S"
+      ],
+      "old_evaluation": {
+        "certificate": true,
+        "selected": false,
+        "old_wins": true,
+        "strong": true,
+        "hands": [
+          [
+            "RJ",
+            "SJ",
+            "HJ"
+          ],
+          [
+            "S3",
+            "D3",
+            "C3"
+          ]
+        ],
+        "target": null,
+        "old": {
+          "action": "play",
+          "cards": [
+            "HJ"
+          ]
+        },
+        "proof": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "strong_example": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        }
+      },
+      "top": [
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "HJ"
+            ]
+          },
+          "q": -0.9796267747879028
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "SJ"
+            ]
+          },
+          "q": -0.9894861578941345
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "q": -1.0212178230285645
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "HJ",
+              "SJ"
+            ]
+          },
+          "q": -1.0408127307891846
+        }
+      ],
+      "seat": "N"
+    },
+    {
+      "seed": 20261407,
+      "seq": 82,
+      "original": {
+        "action": "play",
+        "cards": [
+          "C2"
+        ]
+      },
+      "changed": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "CK",
+          "HK",
+          "HK",
+          "SK"
+        ]
+      },
+      "hands": {
+        "S": [
+          "S2",
+          "C2",
+          "SK",
+          "HK",
+          "HK",
+          "CK",
+          "CK",
+          "S10",
+          "H10",
+          "C10"
+        ],
+        "W": [
+          "SA",
+          "HA",
+          "DA",
+          "CA",
+          "DQ",
+          "DJ",
+          "H10",
+          "S9",
+          "H8"
+        ]
+      },
+      "owner": "W",
+      "finished": [
+        "E",
+        "N"
+      ],
+      "old_evaluation": {
+        "certificate": true,
+        "selected": false,
+        "old_wins": true,
+        "strong": true,
+        "hands": [
+          [
+            "S2",
+            "C2",
+            "SK",
+            "HK",
+            "HK",
+            "CK",
+            "CK",
+            "S10",
+            "H10",
+            "C10"
+          ],
+          [
+            "SA",
+            "HA",
+            "DA",
+            "CA",
+            "DQ",
+            "DJ",
+            "H10",
+            "S9",
+            "H8"
+          ]
+        ],
+        "target": {
+          "action": "play",
+          "cards": [
+            "C7"
+          ]
+        },
+        "old": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "proof": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "CK",
+            "HK",
+            "HK",
+            "SK"
+          ]
+        },
+        "strong_example": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "CK",
+            "HK",
+            "HK",
+            "SK"
+          ]
+        }
+      },
+      "top": [
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "q": -1.2001267671585083
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "q": -1.202842354774475
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "SK"
+            ]
+          },
+          "q": -1.2587792873382568
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "CK"
+            ]
+          },
+          "q": -1.2628542184829712
+        },
+        {
+          "response": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "q": -1.2667162418365479
+        }
+      ],
+      "seat": "S"
+    }
+  ],
+  "old_source_sha256": "fd2dc3137c6e0bc2ee9a2f6320761d63616c4c2f5b0ece5cea26240fb70565d8",
+  "adversarial_example": {
+    "seed": 20261301,
+    "seq": 87,
+    "NW_already_finished": true,
+    "score_order": [
+      "SN",
+      "EW"
+    ],
+    "actual_baseline_continuation": [
+      2,
+      0
+    ],
+    "same_deal_with_override": [
+      1,
+      0
+    ]
+  }
+}

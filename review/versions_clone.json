@@ -1,0 +1,695 @@
+{
+  "summary": {
+    "deals": 256,
+    "games_per_arm": 512,
+    "total_games": 1024,
+    "by_arm": {
+      "candidate": {
+        "heads": 331,
+        "head_rate": 0.646484375,
+        "points": 829,
+        "mean_points": 1.619140625,
+        "opp_points": 309,
+        "net_points": 520,
+        "doubles": 217,
+        "own_distribution": {
+          "0": 181,
+          "1": 50,
+          "2": 64,
+          "3": 217
+        },
+        "calls": 21455,
+        "mean_ms": 38.935194593334884,
+        "peak_ms": 479.7,
+        "faults": {}
+      },
+      "control": {
+        "heads": 327,
+        "head_rate": 0.638671875,
+        "points": 814,
+        "mean_points": 1.58984375,
+        "opp_points": 311,
+        "net_points": 503,
+        "doubles": 210,
+        "own_distribution": {
+          "0": 185,
+          "1": 50,
+          "2": 67,
+          "3": 210
+        },
+        "calls": 21392,
+        "mean_ms": 36.70548335826477,
+        "peak_ms": null,
+        "faults": {}
+      }
+    },
+    "candidate_minus_control": {
+      "head": {
+        "mean_delta_per_game": 0.0078125,
+        "paired_se": 0.006761399914146449,
+        "normal95": [
+          -0.005439843831727039,
+          0.02106484383172704
+        ],
+        "by_deal": {
+          "higher": 8,
+          "lower": 4,
+          "same": 244,
+          "sign_test_p": 0.3876953125
+        },
+        "by_game": {
+          "higher": 8,
+          "lower": 4,
+          "same": 500
+        }
+      },
+      "own": {
+        "mean_delta_per_game": 0.029296875,
+        "paired_se": 0.01837045321793373,
+        "normal95": [
+          -0.0067092133071501095,
+          0.0653029633071501
+        ],
+        "by_deal": {
+          "higher": 12,
+          "lower": 8,
+          "same": 236,
+          "sign_test_p": 0.5034446716308594
+        },
+        "by_game": {
+          "higher": 13,
+          "lower": 8,
+          "same": 491
+        }
+      },
+      "opponents": {
+        "mean_delta_per_game": -0.00390625,
+        "paired_se": 0.015156502676284708,
+        "normal95": [
+          -0.03361299524551803,
+          0.025800495245518026
+        ],
+        "by_deal": {
+          "higher": 9,
+          "lower": 12,
+          "same": 235,
+          "sign_test_p": 0.6636238098144531
+        },
+        "by_game": {
+          "higher": 9,
+          "lower": 12,
+          "same": 491
+        }
+      },
+      "net": {
+        "mean_delta_per_game": 0.033203125,
+        "paired_se": 0.03030881027612038,
+        "normal95": [
+          -0.02620214314119594,
+          0.09260839314119594
+        ],
+        "by_deal": {
+          "higher": 16,
+          "lower": 13,
+          "same": 227,
+          "sign_test_p": 0.711071103811264
+        },
+        "by_game": {
+          "higher": 17,
+          "lower": 13,
+          "same": 482
+        }
+      },
+      "doubles": {
+        "mean_delta_per_game": 0.013671875,
+        "paired_se": 0.007003750349405772,
+        "normal95": [
+          -5.547568483531273e-05,
+          0.027399225684835313
+        ],
+        "by_deal": {
+          "higher": 10,
+          "lower": 3,
+          "same": 243,
+          "sign_test_p": 0.09228515625
+        },
+        "by_game": {
+          "higher": 10,
+          "lower": 3,
+          "same": 499
+        }
+      }
+    },
+    "changed_score_games": 30,
+    "changed_deals": 29,
+    "copied_games": 0,
+    "unfinished_games": 0,
+    "violations": {}
+  },
+  "results_source": "review/versions_clone.jsonl",
+  "sha256_raw": "4b6486e921d21b4b1744bef2412da763028accc6835b7193415c6eb1cd55a80c",
+  "config": {
+    "root": "D:/code/guandan_agents",
+    "stage": "R1",
+    "first_to_lead": "S",
+    "sides": [
+      "SN",
+      "WE"
+    ],
+    "workers": 4,
+    "seed": 9261000,
+    "candidate": "full",
+    "control": "full:off=optimize_tail",
+    "opponent": "clone",
+    "budget_s": 0.85,
+    "elapsed_s_rounded": 601,
+    "env": {
+      "PYTHONHASHSEED": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "python": "3.12.9",
+    "torch": "2.12.0",
+    "command": "$env:PYTHONHASHSEED='0'; $env:PYTHONDONTWRITEBYTECODE='1'; $env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; python -B -X utf8 D:/code/guandan_agents/review/sparring/match.py --output review/versions_clone.jsonl --stage R1 --seed 9261000 --deals 256 --workers 4 --candidate full --control full:off=optimize_tail --opponent clone --budget 0.85"
+  },
+  "notes": [
+    "Both arms use the D tree. This isolates optimize_tail within that tree.",
+    "The opponent is the local fitted clone. No platform matches or ECS calls.",
+    "Results in each comparison are matched by seed and seat. A deal is the independent unit for standard errors and sign tests.",
+    "Confidence intervals are approximate. Few changed scores and time-limited search can make repeated results noisy.",
+    "Head rate is the fraction with positive points. Doubles count 3-point wins.",
+    "Each changed score lists own and opponent points. The file omits individual actions.",
+    "Time covers local Agent.act only. The offline referee does not enforce the two-second platform timeout.",
+    "Per-seat maxima are unavailable for the control. Means use the total seconds reported for each deal rounded to 0.1 ms."
+  ],
+  "changed_scores": [
+    {
+      "seed": 9261005,
+      "side": "SN",
+      "candidate": [
+        1,
+        0
+      ],
+      "control": [
+        3,
+        0
+      ]
+    },
+    {
+      "seed": 9261015,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261016,
+      "side": "WE",
+      "candidate": [
+        2,
+        0
+      ],
+      "control": [
+        3,
+        0
+      ]
+    },
+    {
+      "seed": 9261034,
+      "side": "SN",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        0,
+        3
+      ]
+    },
+    {
+      "seed": 9261038,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        0,
+        3
+      ]
+    },
+    {
+      "seed": 9261052,
+      "side": "WE",
+      "candidate": [
+        0,
+        3
+      ],
+      "control": [
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 9261075,
+      "side": "WE",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 9261096,
+      "side": "WE",
+      "candidate": [
+        0,
+        1
+      ],
+      "control": [
+        0,
+        3
+      ]
+    },
+    {
+      "seed": 9261098,
+      "side": "SN",
+      "candidate": [
+        1,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261098,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 9261118,
+      "side": "WE",
+      "candidate": [
+        2,
+        0
+      ],
+      "control": [
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 9261127,
+      "side": "WE",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261136,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 9261152,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261154,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261158,
+      "side": "WE",
+      "candidate": [
+        2,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261160,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261167,
+      "side": "WE",
+      "candidate": [
+        1,
+        0
+      ],
+      "control": [
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 9261171,
+      "side": "WE",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 9261179,
+      "side": "SN",
+      "candidate": [
+        0,
+        3
+      ],
+      "control": [
+        0,
+        2
+      ]
+    },
+    {
+      "seed": 9261182,
+      "side": "SN",
+      "candidate": [
+        0,
+        1
+      ],
+      "control": [
+        0,
+        3
+      ]
+    },
+    {
+      "seed": 9261189,
+      "side": "WE",
+      "candidate": [
+        0,
+        3
+      ],
+      "control": [
+        2,
+        0
+      ]
+    },
+    {
+      "seed": 9261194,
+      "side": "WE",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261200,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 9261203,
+      "side": "SN",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261204,
+      "side": "WE",
+      "candidate": [
+        0,
+        1
+      ],
+      "control": [
+        0,
+        3
+      ]
+    },
+    {
+      "seed": 9261206,
+      "side": "WE",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261250,
+      "side": "WE",
+      "candidate": [
+        2,
+        0
+      ],
+      "control": [
+        3,
+        0
+      ]
+    },
+    {
+      "seed": 9261252,
+      "side": "SN",
+      "candidate": [
+        0,
+        2
+      ],
+      "control": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 9261254,
+      "side": "WE",
+      "candidate": [
+        3,
+        0
+      ],
+      "control": [
+        2,
+        0
+      ]
+    }
+  ],
+  "original_summary": {
+    "deals": 256,
+    "games": 512,
+    "copied": 0,
+    "candidate": {
+      "own": [
+        1.619140625,
+        0.04975679376116014
+      ],
+      "opponents": 0.603515625,
+      "first": 0.646484375,
+      "calls": 21455,
+      "mean_ms": 38.935194593334884,
+      "reasons": {
+        "monte_carlo": 90,
+        "support": 55,
+        "immediate_head_threat": 26,
+        "play_bomb": 19,
+        "continuation": 17,
+        "proven_team_first": 16,
+        "receive_wind": 15,
+        "hand_plan": 13,
+        "secure_second": 8,
+        "two_turn_finish": 7,
+        "block_last_card": 5,
+        "pressure": 5,
+        "secure_third": 4,
+        "feed_partner": 3,
+        "yield_partner": 3,
+        "hold_bomb": 2,
+        "deny_wind": 2,
+        "continue_lead": 2,
+        "cover_partner": 1
+      },
+      "faults": {}
+    },
+    "control": {
+      "own": [
+        1.58984375,
+        0.049264441521002
+      ],
+      "opponents": 0.607421875,
+      "first": 0.638671875,
+      "calls": 21392,
+      "mean_ms": 36.70548335826477,
+      "reasons": {
+        "monte_carlo": 82,
+        "support": 54,
+        "immediate_head_threat": 26,
+        "play_bomb": 19,
+        "continuation": 19,
+        "receive_wind": 16,
+        "proven_team_first": 16,
+        "hand_plan": 15,
+        "two_turn_finish": 10,
+        "secure_second": 9,
+        "pressure": 5,
+        "block_last_card": 4,
+        "secure_third": 4,
+        "hold_bomb": 3,
+        "feed_partner": 3,
+        "yield_partner": 2,
+        "continue_lead": 2,
+        "deny_wind": 1,
+        "cover_partner": 1
+      },
+      "faults": {}
+    },
+    "own": [
+      0.029296875,
+      0.01837045321793373
+    ],
+    "opponents": [
+      -0.00390625,
+      0.015156502676284708
+    ],
+    "net": [
+      0.033203125,
+      0.03030881027612038
+    ],
+    "changed": 0.05859375,
+    "higher": 13,
+    "lower": 8,
+    "by_parity": [
+      0.06640625,
+      -0.0078125
+    ],
+    "slowest_ms": 479.7,
+    "violations": {},
+    "unfinished": 0
+  },
+  "sha256_files": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "8cd1021d3b2ca90b84cc289df615d4f44f00d87e508594cca8d2ae74696c7eb3",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "d99785e3223140c67d54bf0412f16abb4f03db8667fbc4d9b86dbb64117dd939",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "handoff.py": "d36ac761432aa6fc46b90c6a02a9a22020b929930dddc341f24425191ceba4b4",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "mc_rollout.py": "a3d099dd970e5cf803976a0d2ca5a0403973fb4e97e0b397cef1a12b0c708d39",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "1272291c55aa9bb10510fb420d0656cd5a9ee345988bec6f4536f6f3821be1ce",
+    "simulate.py": "bff251a173a7f24c66ac93f0925a06b8c5739a862ed661fd1b2059d51591a61c",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "65ff5d4bee60b9a16b8b8a2326752b2cb2e13406994e42704cd239eff351f08b",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/sparring/clone.py": "164760d06a084fb67459a0567933bd8ca9d8b6ac472960ec0810235332e71a35",
+    "review/sparring/dataset.py": "e8de43eb6cf31e8034177d5f61a40a426415f61b7d99a8223eeb0744ddc046b9",
+    "review/sparring/features.py": "fb9ebc10f58c6f77b1b2102d5a5ed349ccebabd37f59c8b5003af183957bc800",
+    "review/sparring/fit.py": "620b319e62e62059ac43ca579b0e3529b5645990a03a5544c1c4c17f8a418e83",
+    "review/sparring/match.py": "76c09c58f535114d4e593e9c30ea532342043490c8f719b930602a7dee9c5c24",
+    "review/sparring/pairs.py": "33ed022f98729c216838a648a3fe7b4fe1aae13f4efa7ac3a444a2c7eaf2be29",
+    "review/sparring/planner.py": "eea05e48aaf96b5811024d6957c08161002cae2065af686652dfb337adcaf34e",
+    "review/sparring/players.py": "118f982e693751ba4620c4e6681ded9b82b5a53ee8b613042cd0c7586f83f9e5",
+    "review/sparring/style.py": "4c059eddd428dea2b33ab1a22eadd6a8f2647122970230ce2809a6ddfd5255e4",
+    "review/sparring/table.py": "58c342f728e54368e4bb0de0ecabc26aabd5e691ea0953071030d28f33a83c00",
+    "review/sparring/__init__.py": "d6310aecaf6081b8a6a8aec148a4f00d51163c51631e2492e8c5aca82ddb1951",
+    "review/sparring/weights/full.json": "88e6912297fb335efa579463fadbd05fa38a172fdd278ff7c2d6414fff6dae06"
+  }
+}

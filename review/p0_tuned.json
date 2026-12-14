@@ -1,0 +1,7131 @@
+{
+  "complete": true,
+  "summary": {
+    "deals": 96,
+    "games": 192,
+    "candidate_firsts": 96,
+    "baseline_firsts": 96,
+    "swept": 0,
+    "split": 96,
+    "lost_both": 0,
+    "paired_first_sign_test_p": 1.0,
+    "candidate_points": 198,
+    "baseline_points": 196,
+    "points_pairs": {
+      "gain": 2,
+      "tie": 94,
+      "loss": 0
+    },
+    "no_bomb_teams": {
+      "units": 0,
+      "candidate_firsts": 0,
+      "baseline_firsts": 0,
+      "gained_firsts": 0,
+      "lost_firsts": 0,
+      "candidate_points": 0,
+      "baseline_points": 0
+    },
+    "no_bomb_players": {
+      "units": 20,
+      "candidate_firsts": 1,
+      "baseline_firsts": 1,
+      "gained_firsts": 0,
+      "lost_firsts": 0,
+      "candidate_points": 4,
+      "baseline_points": 4
+    },
+    "changed_deals": 4,
+    "first_changes": {
+      "counter": 4
+    },
+    "latency": {
+      "candidate": {
+        "p95_ms": 16.778,
+        "p99_ms": 38.704,
+        "peak_ms": 92.001,
+        "mean_ms": 8.064
+      },
+      "baseline": {
+        "p95_ms": 16.534,
+        "p99_ms": 34.813,
+        "peak_ms": 92.354,
+        "mean_ms": 7.887
+      }
+    },
+    "calls": {
+      "candidate_decisions": 8058,
+      "baseline_decisions": 8064,
+      "baseline_bombs": 615,
+      "candidate_bombs": 615,
+      "candidate_bomb_timing_evaluations": 380,
+      "candidate_counter_sample": 352,
+      "baseline_bomb_timing_evaluations": 365,
+      "candidate_hold_bomb": 17,
+      "baseline_hold_bomb": 17,
+      "candidate_counter_exact": 28,
+      "candidate_hand_plan_evaluations": 91,
+      "candidate_hand_plan_incomplete": 1,
+      "candidate_play_bomb": 4
+    },
+    "fallbacks": 0,
+    "timeouts": 0,
+    "budget_limited": 0,
+    "counter_timeouts": 0,
+    "plan_incomplete": 1,
+    "illegal": 0
+  },
+  "seed": 9136000,
+  "workers": 4,
+  "budget_seconds": 0.85,
+  "elapsed_seconds": 34.41,
+  "hash_seed": "0",
+  "mode": "both",
+  "no_bomb": false,
+  "debug_prior": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "source_sha256": {
+    "agent.py": "108f36d4d06277c1758407920424b962563702f00372d9177d5742083bc1604f",
+    "danlm_policy.py": "48a60aab8969756dc1b05d8b236b382031f8966f0f5bee8c46b80d38208872fc",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/compare_rival.py": "bd7e5e85a809b17dc52ea308bf965e0d3640983f3235879dd6f7c8100fc6290e",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "e58686c98c8d2ffe27469832ae2d089eb8b1762f0b7a012173d60d2444067a14",
+    "models/debug_opponents.json": "00f4859608a6d934b9c2f23e66085c47599fb7f1984cf6756ec62f86743f4443",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "530f9f6f00628f03b750809fc9a7f46c503ac0a26954e002c8e110625e26a239",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "review/compare_p0.py": "b1b5ca0e3a99fa91849c82b2a3eb20051b1c4c5cb8985287f913469f47c53462"
+  },
+  "results": [
+    {
+      "seed": 9136000,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 47,
+            "baseline_decisions": 47,
+            "baseline_bombs": 3,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 47,
+            "candidate_decisions": 47,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136001,
+      "no_bomb_seats": [
+        "N"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 39,
+            "baseline_bombs": 6,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 39,
+            "candidate_bombs": 6,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136002,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 51,
+            "baseline_decisions": 42,
+            "baseline_bombs": 4,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 51,
+            "candidate_decisions": 42,
+            "candidate_bombs": 4,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136003,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 30,
+            "baseline_decisions": 39,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hold_bomb": 1,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 3,
+            "baseline_bombs": 2
+          },
+          "overrides": [
+            {
+              "step": 17,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C4",
+                    "D4",
+                    "H4",
+                    "S4"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.6357248520710059,
+                "owner_left": 19,
+                "single_turn_tail": false,
+                "adjustment": -0.05759,
+                "q_bomb": 2.03989,
+                "q_other": 2.00944,
+                "capacity": 0.921875,
+                "willingness": 0.6895998395346505,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C10",
+                    "C10",
+                    "D10",
+                    "S10"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 30,
+            "candidate_decisions": 39,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_hold_bomb": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 3,
+            "candidate_bombs": 2
+          },
+          "overrides": [
+            {
+              "step": 17,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C4",
+                    "D4",
+                    "H4",
+                    "S4"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.59356,
+                "owner_left": 19,
+                "single_turn_tail": false,
+                "adjustment": -0.05194,
+                "q_bomb": 2.04476,
+                "q_other": 2.00944
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136004,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 39,
+            "candidate_bomb_timing_evaluations": 9,
+            "candidate_counter_sample": 9,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 4,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 39,
+            "baseline_bomb_timing_evaluations": 9,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 4,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136005,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 42,
+            "baseline_bomb_timing_evaluations": 6,
+            "baseline_bombs": 6,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 42,
+            "candidate_bomb_timing_evaluations": 6,
+            "candidate_counter_sample": 6,
+            "candidate_bombs": 6,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136006,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 44,
+            "baseline_decisions": 42,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 5,
+            "baseline_bomb_timing_evaluations": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 44,
+            "candidate_decisions": 42,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136007,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 43,
+            "baseline_bombs": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 6
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 43,
+            "candidate_bombs": 5,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 6,
+            "candidate_counter_sample": 5,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136008,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 44,
+            "baseline_decisions": 46,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 44,
+            "candidate_decisions": 46,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "baseline_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136009,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 43,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 43,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136010,
+      "no_bomb_seats": [
+        "N"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 45,
+            "baseline_decisions": 39,
+            "candidate_hand_plan_evaluations": 3,
+            "candidate_bombs": 2,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 45,
+            "candidate_decisions": 39,
+            "baseline_bombs": 2,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136011,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 36,
+            "baseline_decisions": 40,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 36,
+            "candidate_decisions": 40,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136012,
+      "no_bomb_seats": [
+        "S"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 36,
+            "baseline_decisions": 35,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 2,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 36,
+            "candidate_decisions": 35,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 2,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136013,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 48,
+            "baseline_decisions": 48,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 48,
+            "candidate_decisions": 48,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136014,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 39,
+            "candidate_bombs": 3,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_hand_plan_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 39,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136015,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 32,
+            "baseline_decisions": 33,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 32,
+            "candidate_decisions": 33,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "baseline_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136016,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 28,
+            "baseline_decisions": 28,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hand_plan_evaluations": 4,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 28,
+            "candidate_decisions": 28,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136017,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 45,
+            "baseline_decisions": 46,
+            "candidate_bomb_timing_evaluations": 6,
+            "candidate_counter_sample": 6,
+            "candidate_bombs": 5,
+            "baseline_bombs": 1,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 59,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "SJ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.3076923076923077,
+                "owner_left": 14,
+                "single_turn_tail": false,
+                "adjustment": -0.04461,
+                "q_bomb": 0.41938,
+                "q_other": 0.39818,
+                "capacity": 0.5,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "SJ"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 45,
+            "candidate_decisions": 46,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bomb_timing_evaluations": 6,
+            "baseline_bombs": 5,
+            "candidate_bombs": 1,
+            "baseline_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 59,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "SJ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.50985,
+                "owner_left": 14,
+                "single_turn_tail": false,
+                "adjustment": -0.04461,
+                "q_bomb": 0.41938,
+                "q_other": 0.39818
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136018,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "W"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 44,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "candidate_bombs": 3,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bomb_timing_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 44,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 4,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136019,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "W"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 37,
+            "baseline_decisions": 43,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 37,
+            "candidate_decisions": 43,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136020,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 52,
+            "baseline_decisions": 50,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 52,
+            "candidate_decisions": 50,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136021,
+      "no_bomb_seats": [
+        "W"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 45,
+            "baseline_decisions": 59,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 3,
+            "candidate_bombs": 6,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 45,
+            "candidate_decisions": 59,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 3,
+            "baseline_bombs": 6,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136022,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 47,
+            "baseline_decisions": 43,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 4,
+            "candidate_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 47,
+            "candidate_decisions": 43,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 4,
+            "baseline_bombs": 4,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136023,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 40,
+            "baseline_decisions": 39,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 40,
+            "candidate_decisions": 39,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136024,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 28,
+            "baseline_decisions": 30,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hold_bomb": 1,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 3
+          },
+          "overrides": [
+            {
+              "step": 17,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "CQ",
+                    "CQ",
+                    "DQ",
+                    "SQ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.17973372781065092,
+                "owner_left": 23,
+                "single_turn_tail": false,
+                "adjustment": -0.04559,
+                "q_bomb": 1.92844,
+                "q_other": 1.91636,
+                "capacity": 0.2890625,
+                "willingness": 0.621781544858468,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "CQ",
+                    "CQ",
+                    "DQ",
+                    "SQ"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 28,
+            "candidate_decisions": 30,
+            "candidate_bombs": 4,
+            "candidate_hand_plan_evaluations": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_hold_bomb": 1,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 3
+          },
+          "overrides": [
+            {
+              "step": 17,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "CQ",
+                    "CQ",
+                    "DQ",
+                    "SQ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.52098,
+                "owner_left": 23,
+                "single_turn_tail": false,
+                "adjustment": -0.04559,
+                "q_bomb": 1.92844,
+                "q_other": 1.91636
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136025,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 42,
+            "baseline_decisions": 42,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 4,
+            "baseline_bombs": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 42,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 4,
+            "candidate_bombs": 1,
+            "candidate_hand_plan_evaluations": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136026,
+      "no_bomb_seats": [
+        "N"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 50,
+            "baseline_decisions": 38,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 50,
+            "candidate_decisions": 38,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136027,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 49,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 49,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136028,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 38,
+            "baseline_decisions": 37,
+            "baseline_bomb_timing_evaluations": 4,
+            "baseline_hold_bomb": 1,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 2
+          },
+          "overrides": [
+            {
+              "step": 38,
+              "seat": "E",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "D7",
+                    "H7",
+                    "H7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.52081,
+                "owner_left": 17,
+                "single_turn_tail": false,
+                "adjustment": -0.04557,
+                "q_bomb": 0.06199,
+                "q_other": 0.02205
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 38,
+            "candidate_decisions": 37,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "candidate_hold_bomb": 1,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 2
+          },
+          "overrides": [
+            {
+              "step": 38,
+              "seat": "E",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "D7",
+                    "H7",
+                    "H7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.3746301775147929,
+                "owner_left": 17,
+                "single_turn_tail": false,
+                "adjustment": -0.04557,
+                "q_bomb": 0.06199,
+                "q_other": 0.02205,
+                "capacity": 0.59375,
+                "willingness": 0.630956088445967,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "D7",
+                    "H7",
+                    "H7"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136029,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 44,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 2,
+            "candidate_bombs": 2,
+            "candidate_hand_plan_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 44,
+            "candidate_hand_plan_evaluations": 3,
+            "candidate_hand_plan_incomplete": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 2,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136030,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 49,
+            "baseline_decisions": 49,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 49,
+            "candidate_decisions": 49,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136031,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "W"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 40,
+            "baseline_decisions": 51,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "candidate_bombs": 4,
+            "baseline_bombs": 5,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_hand_plan_evaluations": 1,
+            "candidate_play_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 53,
+              "seat": "S",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "play_bomb",
+                "model_response": {
+                  "action": "pass"
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.10576923076923078,
+                "owner_left": 11,
+                "single_turn_tail": true,
+                "adjustment": 0.07154,
+                "q_bomb": 1.41309,
+                "q_other": 1.41505,
+                "capacity": 0.171875,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "D9",
+                    "D9",
+                    "H9",
+                    "S9"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 44,
+            "candidate_decisions": 52,
+            "baseline_bomb_timing_evaluations": 4,
+            "baseline_bombs": 4,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": 53,
+      "divergence": {
+        "candidate": {
+          "step": 53,
+          "seat": "S",
+          "action": {
+            "action": "play",
+            "cards": [
+              "D9",
+              "D9",
+              "H9",
+              "S9"
+            ]
+          },
+          "before_first": true,
+          "policy": "candidate",
+          "opening_without_bomb": false,
+          "override": {
+            "reason": "play_bomb",
+            "model_response": {
+              "action": "pass"
+            }
+          },
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 11,
+            "counter_risk": 0.10576923076923078,
+            "owner_left": 11,
+            "single_turn_tail": true,
+            "adjustment": 0.07154,
+            "q_bomb": 1.41309,
+            "q_other": 1.41505,
+            "capacity": 0.171875,
+            "willingness": 0.6153846153846154,
+            "method": "sample",
+            "samples": 128,
+            "candidate": {
+              "action": "play",
+              "cards": [
+                "D9",
+                "D9",
+                "H9",
+                "S9"
+              ]
+            },
+            "reserve_guard": false
+          },
+          "counter_timeout": false
+        },
+        "baseline": {
+          "step": 53,
+          "seat": "S",
+          "action": {
+            "action": "pass"
+          },
+          "before_first": true,
+          "policy": "baseline",
+          "opening_without_bomb": false,
+          "override": {},
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 8,
+            "counter_risk": 0.4034,
+            "owner_left": 11,
+            "single_turn_tail": true,
+            "adjustment": 0.0,
+            "q_bomb": 1.41309,
+            "q_other": 1.41505
+          },
+          "counter_timeout": false
+        }
+      }
+    },
+    {
+      "seed": 9136032,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "S"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 45,
+            "candidate_bombs": 6,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 5,
+            "candidate_counter_sample": 5,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_hold_bomb": 2
+          },
+          "overrides": [
+            {
+              "step": 41,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D6",
+                    "H6",
+                    "H6",
+                    "S6"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.4056952662721894,
+                "owner_left": 19,
+                "single_turn_tail": false,
+                "adjustment": -0.04652,
+                "q_bomb": 0.18968,
+                "q_other": 0.14379,
+                "capacity": 0.65625,
+                "willingness": 0.6182023105100029,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "D6",
+                    "H6",
+                    "H6",
+                    "S6"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            },
+            {
+              "step": 45,
+              "seat": "S",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D6",
+                    "H6",
+                    "H6",
+                    "S6"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.38831360946745563,
+                "owner_left": 18,
+                "single_turn_tail": false,
+                "adjustment": -0.04652,
+                "q_bomb": -0.28812,
+                "q_other": -0.28843,
+                "capacity": 0.625,
+                "willingness": 0.6213017751479291,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "D6",
+                    "H6",
+                    "H6",
+                    "S6"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 45,
+            "baseline_bombs": 6,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_hold_bomb": 2
+          },
+          "overrides": [
+            {
+              "step": 41,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D6",
+                    "H6",
+                    "H6",
+                    "S6"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.53161,
+                "owner_left": 19,
+                "single_turn_tail": false,
+                "adjustment": -0.04652,
+                "q_bomb": 0.18968,
+                "q_other": 0.14379
+              },
+              "counter_timeout": false
+            },
+            {
+              "step": 45,
+              "seat": "S",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D6",
+                    "H6",
+                    "H6",
+                    "S6"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.53161,
+                "owner_left": 18,
+                "single_turn_tail": false,
+                "adjustment": -0.04652,
+                "q_bomb": -0.28812,
+                "q_other": -0.28843
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136033,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 40,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 36,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 2,
+            "candidate_play_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 52,
+              "seat": "W",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "CK",
+                  "DK",
+                  "HK",
+                  "HK"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "play_bomb",
+                "model_response": {
+                  "action": "pass"
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.11538461538461539,
+                "owner_left": 8,
+                "single_turn_tail": true,
+                "adjustment": 0.07077,
+                "q_bomb": 2.01217,
+                "q_other": 2.05092,
+                "capacity": 0.1875,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "CK",
+                    "DK",
+                    "HK",
+                    "HK"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": 52,
+      "divergence": {
+        "baseline": {
+          "step": 52,
+          "seat": "W",
+          "action": {
+            "action": "pass"
+          },
+          "before_first": true,
+          "policy": "baseline",
+          "opening_without_bomb": false,
+          "override": {},
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 8,
+            "counter_risk": 0.66194,
+            "owner_left": 8,
+            "single_turn_tail": true,
+            "adjustment": 0.0,
+            "q_bomb": 2.01217,
+            "q_other": 2.05092
+          },
+          "counter_timeout": false
+        },
+        "candidate": {
+          "step": 52,
+          "seat": "W",
+          "action": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "HK",
+              "HK"
+            ]
+          },
+          "before_first": true,
+          "policy": "candidate",
+          "opening_without_bomb": false,
+          "override": {
+            "reason": "play_bomb",
+            "model_response": {
+              "action": "pass"
+            }
+          },
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 11,
+            "counter_risk": 0.11538461538461539,
+            "owner_left": 8,
+            "single_turn_tail": true,
+            "adjustment": 0.07077,
+            "q_bomb": 2.01217,
+            "q_other": 2.05092,
+            "capacity": 0.1875,
+            "willingness": 0.6153846153846154,
+            "method": "sample",
+            "samples": 128,
+            "candidate": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "DK",
+                "HK",
+                "HK"
+              ]
+            },
+            "reserve_guard": false
+          },
+          "counter_timeout": false
+        }
+      }
+    },
+    {
+      "seed": 9136034,
+      "no_bomb_seats": [
+        "N"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 31,
+            "baseline_decisions": 38,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bombs": 2,
+            "candidate_bombs": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 31,
+            "candidate_decisions": 38,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 2,
+            "baseline_bombs": 1,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136035,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 40,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 40,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136036,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 42,
+            "candidate_bombs": 5,
+            "baseline_decisions": 48,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 1,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 42,
+            "baseline_bombs": 5,
+            "candidate_decisions": 48,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 1,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_hand_plan_evaluations": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136037,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 60,
+            "baseline_decisions": 54,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 2,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 60,
+            "candidate_decisions": 54,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 2,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136038,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 51,
+            "baseline_decisions": 51,
+            "baseline_bomb_timing_evaluations": 5,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hand_plan_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 51,
+            "candidate_decisions": 51,
+            "candidate_bomb_timing_evaluations": 5,
+            "candidate_counter_sample": 5,
+            "baseline_bombs": 3,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136039,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 42,
+            "baseline_decisions": 40,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_hand_plan_evaluations": 1,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 40,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136040,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 49,
+            "baseline_decisions": 46,
+            "candidate_bombs": 6,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_hold_bomb": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [
+            {
+              "step": 20,
+              "seat": "W",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C4",
+                    "D4",
+                    "S4",
+                    "S4"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.52644,
+                "owner_left": 12,
+                "single_turn_tail": false,
+                "adjustment": -0.04606,
+                "q_bomb": 0.34916,
+                "q_other": 0.31297
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 49,
+            "candidate_decisions": 46,
+            "baseline_bombs": 6,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hold_bomb": 1,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [
+            {
+              "step": 20,
+              "seat": "W",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C4",
+                    "D4",
+                    "S4",
+                    "S4"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.3579881656804733,
+                "owner_left": 12,
+                "single_turn_tail": false,
+                "adjustment": -0.04606,
+                "q_bomb": 0.34916,
+                "q_other": 0.31297,
+                "capacity": 0.5546875,
+                "willingness": 0.645387115592966,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C4",
+                    "D4",
+                    "S4",
+                    "S4"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136041,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 47,
+            "baseline_decisions": 50,
+            "baseline_bombs": 5,
+            "candidate_bombs": 5,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 47,
+            "candidate_decisions": 50,
+            "candidate_bombs": 5,
+            "baseline_bombs": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136042,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 37,
+            "baseline_decisions": 32,
+            "candidate_bombs": 3,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 37,
+            "candidate_decisions": 32,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136043,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 42,
+            "baseline_decisions": 35,
+            "candidate_bombs": 3,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 35,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136044,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 39,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 39,
+            "candidate_hand_plan_evaluations": 2,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136045,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 40,
+            "baseline_decisions": 39,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 2,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bombs": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 40,
+            "candidate_decisions": 39,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 2,
+            "candidate_bombs": 1,
+            "candidate_hand_plan_evaluations": 3,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136046,
+      "no_bomb_seats": [
+        "S"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 58,
+            "baseline_decisions": 52,
+            "candidate_hand_plan_evaluations": 1,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "baseline_bombs": 5,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 43,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C9",
+                    "C9",
+                    "D9",
+                    "S9"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.4182692307692308,
+                "owner_left": 8,
+                "single_turn_tail": false,
+                "adjustment": -0.04491,
+                "q_bomb": -1.44063,
+                "q_other": -1.48003,
+                "capacity": 0.6796875,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C9",
+                    "C9",
+                    "D9",
+                    "S9"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 58,
+            "candidate_decisions": 52,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "baseline_hold_bomb": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [
+            {
+              "step": 43,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C9",
+                    "C9",
+                    "D9",
+                    "S9"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.51323,
+                "owner_left": 8,
+                "single_turn_tail": false,
+                "adjustment": -0.04491,
+                "q_bomb": -1.44063,
+                "q_other": -1.48003
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136047,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 38,
+            "baseline_decisions": 32,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 3,
+            "candidate_hand_plan_evaluations": 2,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 38,
+            "candidate_decisions": 32,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 3,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136048,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 43,
+            "baseline_bombs": 1,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bomb_timing_evaluations": 5,
+            "candidate_counter_sample": 3,
+            "candidate_counter_exact": 2,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 43,
+            "candidate_bombs": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hand_plan_evaluations": 3,
+            "baseline_bomb_timing_evaluations": 5,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136049,
+      "no_bomb_seats": [
+        "S"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "W"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 42,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_decisions": 52,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 3,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 19,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "DJ",
+                    "DJ",
+                    "HJ",
+                    "SJ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.4929733727810651,
+                "owner_left": 17,
+                "single_turn_tail": false,
+                "adjustment": -0.05165,
+                "q_bomb": 2.11788,
+                "q_other": 2.09812,
+                "capacity": 0.75,
+                "willingness": 0.6572978303747535,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "DJ",
+                    "DJ",
+                    "HJ",
+                    "SJ"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 52,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 3,
+            "baseline_hold_bomb": 1,
+            "candidate_hand_plan_evaluations": 3
+          },
+          "overrides": [
+            {
+              "step": 19,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "DJ",
+                    "DJ",
+                    "HJ",
+                    "SJ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.59031,
+                "owner_left": 17,
+                "single_turn_tail": false,
+                "adjustment": -0.05165,
+                "q_bomb": 2.11788,
+                "q_other": 2.09812
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136050,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 30,
+            "baseline_decisions": 39,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 3,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 30,
+            "candidate_decisions": 39,
+            "candidate_hand_plan_evaluations": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 3,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136051,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 36,
+            "baseline_decisions": 35,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 36,
+            "candidate_decisions": 35,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136052,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 44,
+            "baseline_decisions": 43,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 44,
+            "candidate_decisions": 43,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136053,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 41,
+            "candidate_bomb_timing_evaluations": 5,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 7,
+            "candidate_bombs": 3,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bombs": 4,
+            "candidate_counter_exact": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 41,
+            "baseline_bomb_timing_evaluations": 5,
+            "candidate_bomb_timing_evaluations": 7,
+            "candidate_counter_sample": 6,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136054,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 41,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 41,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136055,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 52,
+            "baseline_decisions": 48,
+            "candidate_bombs": 3,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 52,
+            "candidate_decisions": 48,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136056,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 38,
+            "baseline_decisions": 42,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 2,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1,
+            "candidate_play_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 57,
+              "seat": "S",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "DA",
+                  "DA",
+                  "HA",
+                  "SA",
+                  "SA"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "play_bomb",
+                "model_response": {
+                  "action": "pass"
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.002117309750369887,
+                "owner_left": 12,
+                "single_turn_tail": true,
+                "adjustment": 0.07983,
+                "q_bomb": 1.11202,
+                "q_other": 1.12272,
+                "capacity": 0.0034406283443510657,
+                "willingness": 0.6153846153846154,
+                "method": "exact",
+                "samples": 0,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "DA",
+                    "DA",
+                    "HA",
+                    "SA",
+                    "SA"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 40,
+            "candidate_decisions": 44,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": 57,
+      "divergence": {
+        "candidate": {
+          "step": 57,
+          "seat": "S",
+          "action": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "DA",
+              "HA",
+              "SA",
+              "SA"
+            ]
+          },
+          "before_first": true,
+          "policy": "candidate",
+          "opening_without_bomb": false,
+          "override": {
+            "reason": "play_bomb",
+            "model_response": {
+              "action": "pass"
+            }
+          },
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 11,
+            "counter_risk": 0.002117309750369887,
+            "owner_left": 12,
+            "single_turn_tail": true,
+            "adjustment": 0.07983,
+            "q_bomb": 1.11202,
+            "q_other": 1.12272,
+            "capacity": 0.0034406283443510657,
+            "willingness": 0.6153846153846154,
+            "method": "exact",
+            "samples": 0,
+            "candidate": {
+              "action": "play",
+              "cards": [
+                "DA",
+                "DA",
+                "HA",
+                "SA",
+                "SA"
+              ]
+            },
+            "reserve_guard": false
+          },
+          "counter_timeout": false
+        },
+        "baseline": {
+          "step": 57,
+          "seat": "S",
+          "action": {
+            "action": "pass"
+          },
+          "before_first": true,
+          "policy": "baseline",
+          "opening_without_bomb": false,
+          "override": {},
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 8,
+            "counter_risk": 0.2881,
+            "owner_left": 12,
+            "single_turn_tail": true,
+            "adjustment": 0.0,
+            "q_bomb": 1.11202,
+            "q_other": 1.12272
+          },
+          "counter_timeout": false
+        }
+      }
+    },
+    {
+      "seed": 9136057,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 57,
+            "baseline_decisions": 56,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_hold_bomb": 1,
+            "baseline_bombs": 2,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 3,
+            "candidate_hold_bomb": 1,
+            "candidate_counter_exact": 1,
+            "candidate_bombs": 2
+          },
+          "overrides": [
+            {
+              "step": 32,
+              "seat": "W",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D3",
+                    "D3",
+                    "H3",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "C3"
+                  }
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.59356,
+                "owner_left": 19,
+                "single_turn_tail": false,
+                "adjustment": -0.05194,
+                "q_bomb": 0.28049,
+                "q_other": 0.25078
+              },
+              "counter_timeout": false
+            },
+            {
+              "step": 53,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "C7",
+                    "D7",
+                    "D7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.0625,
+                "owner_left": 10,
+                "single_turn_tail": false,
+                "adjustment": -0.03807,
+                "q_bomb": -1.68985,
+                "q_other": -1.71872,
+                "capacity": 0.1015625,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "C7",
+                    "D7",
+                    "D7"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 57,
+            "candidate_decisions": 56,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_hold_bomb": 1,
+            "candidate_bombs": 2,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_hold_bomb": 1,
+            "baseline_bombs": 2
+          },
+          "overrides": [
+            {
+              "step": 32,
+              "seat": "W",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D3",
+                    "D3",
+                    "H3",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "C3"
+                  }
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.4001479289940828,
+                "owner_left": 19,
+                "single_turn_tail": false,
+                "adjustment": -0.05194,
+                "q_bomb": 0.28049,
+                "q_other": 0.25078,
+                "capacity": 0.6171875,
+                "willingness": 0.6483409482435772,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "D3",
+                    "D3",
+                    "H3",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "C3"
+                  }
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            },
+            {
+              "step": 53,
+              "seat": "S",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "C7",
+                    "D7",
+                    "D7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.43503,
+                "owner_left": 10,
+                "single_turn_tail": false,
+                "adjustment": -0.03807,
+                "q_bomb": -1.68985,
+                "q_other": -1.71872
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136058,
+      "no_bomb_seats": [
+        "W"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 30,
+            "baseline_decisions": 37,
+            "baseline_bombs": 2,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 30,
+            "candidate_decisions": 37,
+            "candidate_bombs": 2,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136059,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 42,
+            "baseline_decisions": 42,
+            "baseline_bombs": 3,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 42,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136060,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 45,
+            "baseline_decisions": 45,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 45,
+            "candidate_decisions": 45,
+            "baseline_bombs": 3,
+            "candidate_bombs": 1,
+            "candidate_hand_plan_evaluations": 4,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136061,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 33,
+            "baseline_decisions": 39,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 33,
+            "candidate_decisions": 39,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136062,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 47,
+            "baseline_decisions": 44,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 5,
+            "candidate_hold_bomb": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [
+            {
+              "step": 43,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C8",
+                    "C8",
+                    "D8",
+                    "S8"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.4286242603550296,
+                "owner_left": 18,
+                "single_turn_tail": false,
+                "adjustment": -0.05179,
+                "q_bomb": 1.71292,
+                "q_other": 1.69292,
+                "capacity": 0.6484375,
+                "willingness": 0.6610109075354673,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C8",
+                    "C8",
+                    "D8",
+                    "S8"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 47,
+            "candidate_decisions": 44,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 5,
+            "baseline_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 43,
+              "seat": "N",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C8",
+                    "C8",
+                    "D8",
+                    "S8"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.59183,
+                "owner_left": 18,
+                "single_turn_tail": false,
+                "adjustment": -0.05179,
+                "q_bomb": 1.71292,
+                "q_other": 1.69292
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136063,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 37,
+            "baseline_decisions": 40,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 46,
+              "seat": "E",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D7",
+                    "D7",
+                    "H7",
+                    "S7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.52441,
+                "owner_left": 15,
+                "single_turn_tail": false,
+                "adjustment": -0.04589,
+                "q_bomb": -0.83486,
+                "q_other": -0.8509
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 37,
+            "candidate_decisions": 40,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 46,
+              "seat": "E",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "D7",
+                    "D7",
+                    "H7",
+                    "S7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.27292899408284027,
+                "owner_left": 15,
+                "single_turn_tail": false,
+                "adjustment": -0.04589,
+                "q_bomb": -0.83486,
+                "q_other": -0.8509,
+                "capacity": 0.4375,
+                "willingness": 0.6238377007607777,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "D7",
+                    "D7",
+                    "H7",
+                    "S7"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136064,
+      "no_bomb_seats": [
+        "W"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 31,
+            "baseline_decisions": 34,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 31,
+            "candidate_decisions": 34,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136065,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 44,
+            "baseline_decisions": 42,
+            "candidate_bombs": 4,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 44,
+            "candidate_decisions": 42,
+            "baseline_bombs": 4,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136066,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "W"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 46,
+            "candidate_bombs": 3,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 46,
+            "baseline_bombs": 3,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136067,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 41,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 3,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 41,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "candidate_hand_plan_evaluations": 2,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136068,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 48,
+            "candidate_bombs": 1,
+            "candidate_hand_plan_evaluations": 2,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 48,
+            "baseline_bombs": 1,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136069,
+      "no_bomb_seats": [
+        "E"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 49,
+            "baseline_decisions": 47,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 49,
+            "candidate_decisions": 47,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 4
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136070,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 45,
+            "baseline_decisions": 39,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 2,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 45,
+            "candidate_decisions": 39,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 2,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136071,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 40,
+            "baseline_decisions": 44,
+            "candidate_bombs": 5,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 2,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_play_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 63,
+              "seat": "N",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "DJ",
+                  "SJ",
+                  "SJ"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "play_bomb",
+                "model_response": {
+                  "action": "pass"
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.07692307692307693,
+                "owner_left": 10,
+                "single_turn_tail": true,
+                "adjustment": 0.07385,
+                "q_bomb": 0.95961,
+                "q_other": 0.96134,
+                "capacity": 0.125,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "DJ",
+                    "SJ",
+                    "SJ"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 46,
+            "baseline_bombs": 5,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 2,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": 63,
+      "divergence": {
+        "candidate": {
+          "step": 63,
+          "seat": "N",
+          "action": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ",
+              "SJ",
+              "SJ"
+            ]
+          },
+          "before_first": true,
+          "policy": "candidate",
+          "opening_without_bomb": false,
+          "override": {
+            "reason": "play_bomb",
+            "model_response": {
+              "action": "pass"
+            }
+          },
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 11,
+            "counter_risk": 0.07692307692307693,
+            "owner_left": 10,
+            "single_turn_tail": true,
+            "adjustment": 0.07385,
+            "q_bomb": 0.95961,
+            "q_other": 0.96134,
+            "capacity": 0.125,
+            "willingness": 0.6153846153846154,
+            "method": "sample",
+            "samples": 128,
+            "candidate": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "DJ",
+                "SJ",
+                "SJ"
+              ]
+            },
+            "reserve_guard": false
+          },
+          "counter_timeout": false
+        },
+        "baseline": {
+          "step": 63,
+          "seat": "N",
+          "action": {
+            "action": "pass"
+          },
+          "before_first": true,
+          "policy": "baseline",
+          "opening_without_bomb": false,
+          "override": {},
+          "hand_plan": null,
+          "bomb_timing": {
+            "prior_games": 7,
+            "similar": 8,
+            "counter_risk": 0.6528,
+            "owner_left": 10,
+            "single_turn_tail": true,
+            "adjustment": 0.0,
+            "q_bomb": 0.95961,
+            "q_other": 0.96134
+          },
+          "counter_timeout": false
+        }
+      }
+    },
+    {
+      "seed": 9136072,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 39,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 5,
+            "candidate_counter_sample": 5,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "N"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 39,
+            "baseline_bombs": 5,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 4,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136073,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 42,
+            "candidate_bomb_timing_evaluations": 9,
+            "candidate_counter_sample": 9,
+            "candidate_bombs": 7,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 35,
+              "seat": "N",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "C7",
+                    "H7",
+                    "H7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.7137573964497042,
+                "owner_left": 22,
+                "single_turn_tail": false,
+                "adjustment": -0.08083,
+                "q_bomb": 2.45651,
+                "q_other": 2.45512,
+                "capacity": 0.9765625,
+                "willingness": 0.7308875739644971,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "C7",
+                    "H7",
+                    "H7"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 42,
+            "baseline_bomb_timing_evaluations": 8,
+            "baseline_bombs": 7,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 35,
+              "seat": "N",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C7",
+                    "C7",
+                    "H7",
+                    "H7"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.59514,
+                "owner_left": 22,
+                "single_turn_tail": false,
+                "adjustment": -0.0677,
+                "q_bomb": 2.45651,
+                "q_other": 2.45512
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136074,
+      "no_bomb_seats": [
+        "N"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 45,
+            "candidate_bombs": 3,
+            "baseline_decisions": 41,
+            "candidate_hand_plan_evaluations": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 2,
+            "baseline_bomb_timing_evaluations": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "W"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 45,
+            "baseline_bombs": 3,
+            "candidate_decisions": 41,
+            "candidate_bombs": 2,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_exact": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136075,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 54,
+            "baseline_decisions": 54,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 54,
+            "candidate_decisions": 54,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 5,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136076,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 55,
+            "candidate_bombs": 2,
+            "baseline_decisions": 56,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 55,
+            "baseline_bombs": 2,
+            "candidate_decisions": 56,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136077,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 50,
+            "baseline_decisions": 40,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 50,
+            "candidate_decisions": 40,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 3,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136078,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 40,
+            "baseline_bombs": 4,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 40,
+            "candidate_bombs": 4,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136079,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 38,
+            "baseline_bombs": 3,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_hold_bomb": 1,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [
+            {
+              "step": 20,
+              "seat": "W",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "CK",
+                    "SK",
+                    "SK",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "CK"
+                  }
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.51687,
+                "owner_left": 7,
+                "single_turn_tail": false,
+                "adjustment": -0.04523,
+                "q_bomb": -1.71186,
+                "q_other": -1.74889
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 38,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_hold_bomb": 1,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [
+            {
+              "step": 20,
+              "seat": "W",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "CK",
+                    "SK",
+                    "SK",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "CK"
+                  }
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.10096153846153846,
+                "owner_left": 7,
+                "single_turn_tail": false,
+                "adjustment": -0.04523,
+                "q_bomb": -1.71186,
+                "q_other": -1.74889,
+                "capacity": 0.1640625,
+                "willingness": 0.6153846153846154,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "CK",
+                    "SK",
+                    "SK",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "CK"
+                  }
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136080,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 38,
+            "baseline_decisions": 38,
+            "candidate_bombs": 2,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 38,
+            "candidate_decisions": 38,
+            "baseline_bombs": 2,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136081,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 44,
+            "baseline_decisions": 49,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 4,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 44,
+            "candidate_decisions": 49,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 4,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136082,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 32,
+            "baseline_decisions": 36,
+            "baseline_bombs": 3,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 32,
+            "candidate_decisions": 36,
+            "candidate_bombs": 3,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_hand_plan_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136083,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 38,
+            "baseline_decisions": 37,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 5,
+            "candidate_counter_sample": 5,
+            "baseline_bombs": 4
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 38,
+            "candidate_decisions": 37,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 5,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136084,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 37,
+            "baseline_decisions": 38,
+            "candidate_bombs": 4,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "finishers": [
+            "N",
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "baseline_decisions": 37,
+            "candidate_decisions": 38,
+            "baseline_bombs": 4,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136085,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 47,
+            "baseline_decisions": 45,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 5
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "W"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 47,
+            "candidate_decisions": 45,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 5
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136086,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "candidate_decisions": 43,
+            "baseline_decisions": 38,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 3,
+            "candidate_bombs": 2
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "E"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 43,
+            "candidate_decisions": 38,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 3,
+            "baseline_bombs": 2,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136087,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 35,
+            "baseline_decisions": 32,
+            "baseline_bombs": 6,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 3,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 22,
+              "seat": "E",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C3",
+                    "D3",
+                    "H3",
+                    "S3"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.59024,
+                "owner_left": 16,
+                "single_turn_tail": false,
+                "adjustment": -0.05165,
+                "q_bomb": 1.48104,
+                "q_other": 1.4559
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "S",
+            "E"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 35,
+            "candidate_decisions": 32,
+            "candidate_bombs": 6,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 3,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 22,
+              "seat": "E",
+              "action": {
+                "action": "pass"
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "C3",
+                    "D3",
+                    "H3",
+                    "S3"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.6878698224852071,
+                "owner_left": 16,
+                "single_turn_tail": false,
+                "adjustment": -0.06231,
+                "q_bomb": 1.48104,
+                "q_other": 1.4559,
+                "capacity": 0.9765625,
+                "willingness": 0.7043786982248521,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "C3",
+                    "D3",
+                    "H3",
+                    "S3"
+                  ]
+                },
+                "reserve_guard": false
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136088,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 39,
+            "baseline_decisions": 42,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3,
+            "baseline_bombs": 3,
+            "baseline_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 48,
+              "seat": "W",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA"
+                ]
+              },
+              "before_first": true,
+              "policy": "baseline",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "HQ",
+                    "HQ",
+                    "SQ",
+                    "SQ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 10,
+                "counter_risk": 0.48619,
+                "owner_left": 18,
+                "single_turn_tail": false,
+                "adjustment": -0.04254,
+                "q_bomb": -0.72957,
+                "q_other": -0.75824
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 39,
+            "candidate_decisions": 42,
+            "baseline_bomb_timing_evaluations": 1,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "candidate_bombs": 3,
+            "candidate_hold_bomb": 1
+          },
+          "overrides": [
+            {
+              "step": 48,
+              "seat": "W",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HA"
+                ]
+              },
+              "before_first": true,
+              "policy": "candidate",
+              "opening_without_bomb": false,
+              "override": {
+                "reason": "hold_bomb",
+                "model_response": {
+                  "action": "play",
+                  "cards": [
+                    "HQ",
+                    "HQ",
+                    "SQ",
+                    "SQ"
+                  ]
+                }
+              },
+              "hand_plan": null,
+              "bomb_timing": {
+                "prior_games": 7,
+                "similar": 11,
+                "counter_risk": 0.44415680473372776,
+                "owner_left": 18,
+                "single_turn_tail": false,
+                "adjustment": -0.04254,
+                "q_bomb": -0.72957,
+                "q_other": -0.75824,
+                "capacity": 0.71875,
+                "willingness": 0.6179572935425778,
+                "method": "sample",
+                "samples": 128,
+                "candidate": {
+                  "action": "play",
+                  "cards": [
+                    "HQ",
+                    "HQ",
+                    "SQ",
+                    "SQ"
+                  ]
+                },
+                "reserve_guard": true
+              },
+              "counter_timeout": false
+            }
+          ],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136089,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 55,
+            "baseline_decisions": 43,
+            "candidate_bombs": 3,
+            "baseline_bombs": 4,
+            "candidate_bomb_timing_evaluations": 4,
+            "candidate_counter_sample": 3,
+            "candidate_hand_plan_evaluations": 1,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "finishers": [
+            "W",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 55,
+            "candidate_decisions": 43,
+            "baseline_bombs": 3,
+            "candidate_bombs": 4,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136090,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 33,
+            "baseline_decisions": 42,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "E",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 33,
+            "candidate_decisions": 42,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136091,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 3,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 29,
+            "baseline_decisions": 32,
+            "candidate_bombs": 5,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 3,
+          "calls": {
+            "baseline_decisions": 29,
+            "candidate_decisions": 32,
+            "baseline_bombs": 5,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bomb_timing_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136092,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 42,
+            "baseline_decisions": 36,
+            "baseline_bombs": 5,
+            "baseline_bomb_timing_evaluations": 2,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 2,
+            "candidate_counter_exact": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "W"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 42,
+            "candidate_decisions": 36,
+            "candidate_bombs": 5,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "baseline_bombs": 5,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136093,
+      "no_bomb_seats": [
+        "S"
+      ],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "S"
+          ],
+          "points": 0,
+          "baseline_points": 1,
+          "calls": {
+            "candidate_decisions": 49,
+            "candidate_hand_plan_evaluations": 3,
+            "baseline_decisions": 37,
+            "baseline_bomb_timing_evaluations": 2,
+            "baseline_bombs": 4,
+            "candidate_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "N",
+            "S"
+          ],
+          "points": 1,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 49,
+            "candidate_decisions": 37,
+            "candidate_bomb_timing_evaluations": 2,
+            "candidate_counter_sample": 2,
+            "candidate_bombs": 4,
+            "baseline_bombs": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136094,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "W"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "candidate_decisions": 41,
+            "baseline_decisions": 39,
+            "candidate_bomb_timing_evaluations": 3,
+            "candidate_counter_sample": 3,
+            "baseline_bombs": 3,
+            "baseline_bomb_timing_evaluations": 1,
+            "candidate_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "finishers": [
+            "E",
+            "S",
+            "W"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "baseline_decisions": 41,
+            "candidate_decisions": 39,
+            "baseline_bomb_timing_evaluations": 3,
+            "candidate_bombs": 3,
+            "candidate_bomb_timing_evaluations": 1,
+            "candidate_counter_sample": 1,
+            "baseline_bombs": 3
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    },
+    {
+      "seed": 9136095,
+      "no_bomb_seats": [],
+      "no_bomb_sides": [],
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 2,
+          "baseline_points": 0,
+          "calls": {
+            "candidate_decisions": 37,
+            "baseline_decisions": 41,
+            "baseline_bombs": 3,
+            "candidate_bombs": 5
+          },
+          "overrides": [],
+          "issues": []
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "finishers": [
+            "S",
+            "W",
+            "N"
+          ],
+          "points": 0,
+          "baseline_points": 2,
+          "calls": {
+            "baseline_decisions": 37,
+            "candidate_decisions": 41,
+            "candidate_bombs": 3,
+            "baseline_bombs": 5,
+            "candidate_hand_plan_evaluations": 1
+          },
+          "overrides": [],
+          "issues": []
+        }
+      ],
+      "first_difference": null,
+      "divergence": null
+    }
+  ]
+}

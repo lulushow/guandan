@@ -1,0 +1,815 @@
+{
+  "game": 11,
+  "matched_baseline": 32,
+  "matched_new": 32,
+  "changes": 0,
+  "steps": [
+    {
+      "step": 1,
+      "old": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "S2",
+          "D3",
+          "H4",
+          "S5"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "S2",
+          "D3",
+          "H4",
+          "S5"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "S2",
+          "D3",
+          "H4",
+          "S5"
+        ]
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 3,
+      "old": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "DJ",
+          "SJ"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "DJ",
+          "SJ"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ",
+          "DJ",
+          "SJ"
+        ]
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 5,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 7,
+      "old": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "C2",
+          "S3",
+          "D4",
+          "C5"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "C2",
+          "S3",
+          "D4",
+          "C5"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "C2",
+          "S3",
+          "D4",
+          "C5"
+        ]
+      },
+      "different": false,
+      "mc_mode": "post_bomb",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 9,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "S10",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C10"
+        }
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "S10",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C10"
+        }
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "S10",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C10"
+        }
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 11,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 13,
+      "old": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "SK",
+          "C4",
+          "S4"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "SK",
+          "C4",
+          "S4"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "SK",
+          "C4",
+          "S4"
+        ]
+      },
+      "different": false,
+      "mc_mode": "post_bomb",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 15,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 17,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 19,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9",
+          "S9",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C9"
+        }
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9",
+          "S9",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C9"
+        }
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9",
+          "S9",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C9"
+        }
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 21,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 23,
+      "old": {
+        "action": "play",
+        "cards": [
+          "H3"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "H3"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "H3"
+        ]
+      },
+      "different": false,
+      "mc_mode": "post_bomb",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 25,
+      "old": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "different": false,
+      "mc_mode": "return_lead",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 27,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 29,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C9"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C9"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C9"
+        ]
+      },
+      "different": false,
+      "mc_mode": "return_lead",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 31,
+      "old": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "different": false,
+      "mc_mode": "return_lead",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 33,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 35,
+      "old": {
+        "action": "play",
+        "cards": [
+          "D7"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "D7"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "D7"
+        ]
+      },
+      "different": false,
+      "mc_mode": "return_lead",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 37,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 39,
+      "old": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "different": false,
+      "mc_mode": "return_lead",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 41,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "C7",
+          "D7",
+          "S7",
+          "S7"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "C7",
+          "D7",
+          "S7",
+          "S7"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "C7",
+          "D7",
+          "S7",
+          "S7"
+        ]
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 43,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 45,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "D8"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "D8"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "D8"
+        ]
+      },
+      "different": false,
+      "mc_mode": "post_bomb",
+      "mc_applied": false,
+      "before_head": true
+    },
+    {
+      "step": 47,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 49,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "C6",
+          "D6",
+          "H6"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "C6",
+          "D6",
+          "H6"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "C6",
+          "D6",
+          "H6"
+        ]
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": true
+    },
+    {
+      "step": 51,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": false
+    },
+    {
+      "step": 54,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": "placement",
+      "mc_applied": false,
+      "before_head": false
+    },
+    {
+      "step": 57,
+      "old": {
+        "action": "pass"
+      },
+      "new": {
+        "action": "pass"
+      },
+      "actual": {
+        "action": "pass"
+      },
+      "different": false,
+      "mc_mode": "placement",
+      "mc_applied": false,
+      "before_head": false
+    },
+    {
+      "step": 60,
+      "old": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "CQ",
+          "DQ",
+          "SQ"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "CQ",
+          "DQ",
+          "SQ"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "CQ",
+          "DQ",
+          "SQ"
+        ]
+      },
+      "different": false,
+      "mc_mode": "placement",
+      "mc_applied": false,
+      "before_head": false
+    },
+    {
+      "step": 63,
+      "old": {
+        "action": "play",
+        "cards": [
+          "S10"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "S10"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "S10"
+        ]
+      },
+      "different": false,
+      "mc_mode": "placement",
+      "mc_applied": false,
+      "before_head": false
+    },
+    {
+      "step": 66,
+      "old": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "HK",
+          "SK"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "HK",
+          "SK"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "DK",
+          "HK",
+          "SK"
+        ]
+      },
+      "different": false,
+      "mc_mode": "placement",
+      "mc_applied": false,
+      "before_head": false
+    },
+    {
+      "step": 69,
+      "old": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "new": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "actual": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "different": false,
+      "mc_mode": null,
+      "mc_applied": null,
+      "before_head": false
+    }
+  ],
+  "release": ".release-bomb-f66af967f9f0"
+}

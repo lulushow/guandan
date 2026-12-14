@@ -1,0 +1,3647 @@
+{
+  "summary": {
+    "deals": 128,
+    "games": 256,
+    "candidate_firsts": 129,
+    "baseline_firsts": 127,
+    "candidate_rate": 0.50390625,
+    "swept": 2,
+    "split": 125,
+    "lost_both": 1,
+    "paired_sign_test_p_two_sided": 1.0,
+    "candidate_firsts_by_side": {
+      "SN": 80,
+      "EW": 49
+    },
+    "overrides_by_reason": {
+      "proven_team_first": 12,
+      "immediate_head_threat": 16
+    },
+    "comparison_to_unaltered_deal_where_observed": {
+      "same_team_first": 251,
+      "lost_first": 1,
+      "gained_first": 2,
+      "unknown": 2
+    },
+    "overridden_turns": 28,
+    "budget_limited_calls": 0
+  },
+  "field": "first seat to finish from the opening deal; paired seat assignment",
+  "seed_start": 4103000,
+  "hash_seed": "0",
+  "budget_seconds": 0.85,
+  "baseline_mirror": false,
+  "source_sha256": {
+    "agent.py": "3d924d9790ddec613c6c8d95178215b4db629157f9d5a6a3f4047029713746bc",
+    "danlm_policy.py": "5563a1e0cc00aa00219c93a2975d7b529f663b9ab11bf95c7b7c37f658121c07",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "c688bc33105c440fc36003d302af239c02161a820b4e3365799209555ecf1e58",
+    "headrace.py": "da9c7bdf965139b9b579689ce083b6fae719cc4cc88cec14d64ac2f89554c5e8",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "head_threat.py": "8030a3f5d609950fc9aada78ba3a0692a9d087937c5c76817f52a9d48dd20ab6"
+  },
+  "worker_seconds": [
+    59.14,
+    61.56
+  ],
+  "details": [
+    {
+      "deal": 4103000,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 55
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 55
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103001,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103002,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103003,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 70
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 70
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103004,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 42
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 42
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103005,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103006,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 67
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 67
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103007,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103008,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": [
+            {
+              "step": 67,
+              "seat": "N",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "HK",
+                  "HK"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103009,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103010,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 45
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 45
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103011,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 99
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 99
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103012,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 72
+          },
+          "overrides": [
+            {
+              "step": 68,
+              "seat": "W",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C10",
+                  "D10",
+                  "H10",
+                  "S10"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103013,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103014,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 91
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 91
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103015,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": [
+            {
+              "step": 72,
+              "seat": "W",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103016,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 70
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 70
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103017,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103018,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": [
+            {
+              "step": 53,
+              "seat": "S",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "SQ",
+                  "SQ"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103019,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103020,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 58
+          },
+          "overrides": [
+            {
+              "step": 49,
+              "seat": "S",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "HA"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 50
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103021,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 45
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 45
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103022,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 43
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 59
+          },
+          "overrides": [
+            {
+              "step": 42,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D5",
+                  "D5",
+                  "H5",
+                  "S5",
+                  "S5"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            },
+            {
+              "step": 58,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103023,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103024,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 77
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 77
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103025,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 49
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 49
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103026,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103027,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": [
+            {
+              "step": 57,
+              "seat": "S",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "H9"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103028,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 55
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 55
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103029,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 59
+          },
+          "overrides": [
+            {
+              "step": 55,
+              "seat": "N",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "HQ"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103030,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 87
+          },
+          "overrides": [
+            {
+              "step": 83,
+              "seat": "N",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "SA"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 85
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103031,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103032,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 77
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 77
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103033,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 53
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 53
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103034,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 78
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 78
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103035,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 91
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 91
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103036,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 58
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 58
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103037,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 53
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 53
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103038,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 58
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 58
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103039,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 93
+          },
+          "overrides": [
+            {
+              "step": 89,
+              "seat": "S",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CK",
+                  "DK",
+                  "DK",
+                  "CA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "D5",
+                  "H5",
+                  "S5"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 97
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103040,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 62
+          },
+          "overrides": [
+            {
+              "step": 61,
+              "seat": "S",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 62
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103041,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 59
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 59
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103042,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 56
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 56
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103043,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103044,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103045,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103046,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 38
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 38
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103047,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 48
+          },
+          "overrides": [
+            {
+              "step": 47,
+              "seat": "N",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "DJ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 48
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103048,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103049,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 46
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 46
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103050,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 39
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 39
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103051,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 80
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 80
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103052,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103053,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103054,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103055,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 75
+          },
+          "overrides": [
+            {
+              "step": 72,
+              "seat": "W",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HJ"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "C9"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103056,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 85
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 85
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103057,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 59
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 59
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103058,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 51
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 51
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103059,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 92
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 88
+          },
+          "overrides": [
+            {
+              "step": 84,
+              "seat": "W",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CK",
+                  "DK",
+                  "DK",
+                  "SK"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103060,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 43
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 43
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103061,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 45
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 45
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103062,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 60
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 60
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103063,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103064,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 80
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 80
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103065,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103066,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103067,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 38
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 38
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103068,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103069,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103070,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 26
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 26
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103071,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103072,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 95
+          },
+          "overrides": [
+            {
+              "step": 91,
+              "seat": "N",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "H3",
+                  "S3"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "HQ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 99
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103073,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 72
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": [
+            {
+              "step": 60,
+              "seat": "W",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "HJ",
+                  "HJ",
+                  "SJ"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103074,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 84
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 84
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103075,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 75
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 75
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103076,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103077,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 83
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 83
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103078,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 72
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 72
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103079,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 96
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 96
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103080,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 68
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 68
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103081,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103082,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103083,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 28
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 28
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103084,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103085,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 33
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 33
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103086,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 78
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 78
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103087,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 80
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 101
+          },
+          "overrides": [
+            {
+              "step": 66,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "H4",
+                  "H4"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "CQ"
+                ]
+              }
+            },
+            {
+              "step": 70,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "D8"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "CQ"
+                ]
+              }
+            },
+            {
+              "step": 74,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S6",
+                  "S6"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "CQ"
+                ]
+              }
+            },
+            {
+              "step": 78,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DJ",
+                  "SJ"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "CQ"
+                ]
+              }
+            },
+            {
+              "step": 90,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "CQ"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103088,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 47
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 47
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103089,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 63
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103090,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 65
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 86
+          },
+          "overrides": [
+            {
+              "step": 64,
+              "seat": "W",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "H2",
+                  "C3",
+                  "S3"
+                ],
+                "wildcard": {
+                  "H2": "CQ"
+                }
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "C3",
+                  "S3"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103091,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103092,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 61
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103093,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103094,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103095,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 79
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 79
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103096,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 71
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103097,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 67
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 67
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103098,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 62
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 62
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103099,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 75
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 75
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103100,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 81
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 81
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103101,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 77
+          },
+          "overrides": [
+            {
+              "step": 73,
+              "seat": "S",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "SA"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "DJ",
+                  "HJ"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 77
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103102,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 37
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 37
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103103,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103104,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 96
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 96
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103105,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 51
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 51
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103106,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 57
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103107,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 56
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 56
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103108,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 79
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 79
+          },
+          "overrides": [
+            {
+              "step": 78,
+              "seat": "E",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "model": {
+                "action": "pass"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103109,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 43
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 43
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103110,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 69
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103111,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 74
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103112,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 60
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 60
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103113,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 56
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 56
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103114,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 55
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 55
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103115,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 52
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103116,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 84
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 84
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103117,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 33
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 33
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103118,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 73
+          },
+          "overrides": [
+            {
+              "step": 63,
+              "seat": "N",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C4",
+                  "D4"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "S7"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 64
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103119,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 67
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 67
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103120,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 79
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 79
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103121,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 76
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 76
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103122,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 78
+          },
+          "overrides": [
+            {
+              "step": 63,
+              "seat": "N",
+              "reason": "immediate_head_threat",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S2"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "DK"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 66
+          },
+          "overrides": [
+            {
+              "step": 62,
+              "seat": "E",
+              "reason": "proven_team_first",
+              "response": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "model": {
+                "action": "play",
+                "cards": [
+                  "SQ"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deal": 4103123,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "E",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 50
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "E",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 50
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103124,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 85
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 85
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103125,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "N",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 87
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "N",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 87
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103126,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "W",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 32
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "W",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 32
+          },
+          "overrides": []
+        }
+      ]
+    },
+    {
+      "deal": 4103127,
+      "opening": "S",
+      "games": [
+        {
+          "candidate_side": "SN",
+          "first": "S",
+          "candidate_won": true,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        },
+        {
+          "candidate_side": "EW",
+          "first": "S",
+          "candidate_won": false,
+          "calls": {
+            "decisions": 41
+          },
+          "overrides": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "release": ".release-bomb-f66af967f9f0",
+  "files": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "bb598dd47c0f5858a6025e98815e8b9f1053065ca54e32ce02f088285363733e",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "mc_rollout.py": "58fdcea714c9de87eeb2d987f9ffaa47f57768ae6768ab334e8b645d43f42d1c",
+    "mc_search.py": "3e318feada7dcc9b765e8ab6ecc01f89922697c15b5507c1d1cfb964ce1043a6",
+    "mc_team.py": "5dfd7bd4816e9d25a70667fa3da1605dc32e5dccd7bceffef612af433f084b00",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+    "analyze_game.py": "0ddfdebea83ae3c4c12818069cd036eed3e401e377e44e4930fe21d063c6e5b3"
+  },
+  "tests": {
+    "tests/test_bomb_belief.py": "3bca7afb9698fa92cbeeaf927d5343aebc27ddc2babc78caf36a11fc3e4fe542",
+    "tests/test_hold_belief.py": "ce2e6a45dbe4b4a4adadd583a111f5dd7d53ba892f85029925f10ea0a3db64d8",
+    "tests/test_chain_risk.py": "e28ace91cbc470f5df641ab30d2d55ce33488d7936050041c737946b579bb093"
+  },
+  "pinned": {
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+  },
+  "archive": "f66af967f9f0839f1fd60e13de0374b22673a68bd8f15fc70d5a32ed9617ef44",
+  "installer": "dd620cf4f2c9ae30e609acf6c3a314027faeab846778efd651acb26a81aaddfb",
+  "changed": [
+    "bomb_belief.py",
+    "danlm_policy.py",
+    "hold_belief.py",
+    "mc_rollout.py",
+    "mc_search.py",
+    "mc_team.py",
+    "models/rollout_opponent.json",
+    "rollout_opponent.py",
+    "server.py",
+    "analyze_game.py"
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "seed": 11340000,
+  "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+  "host": "127.0.0.1",
+  "platform": "win32",
+  "source_sha256": "5bfe760419880cd11aadd4574d5f372dadb295be9022d4ffd432623018585659",
+  "definitions": [
+    "Manual 4.4.2 order is checked independently by applying comma-separated H2 targets in appearance order and looking for an exact ascending window in A23456789 10 JQKA.",
+    "Exhaustive cases include all ten consecutive windows, suit choices and zero, one or two H2 substitution positions. Physically impossible triples of H2 are skipped. Distinct constructions may encode the same message.",
+    "The generator sample uses 512 hands without replacement, with exactly 0/1/2 H2 by rotation. Negative tests swap two different cards.",
+    "Both real server processes listen only on loopback. Each receives the same 160 synthetic 27-card first decisions, then synthetic five-card finishing snapshots at seq 61 without history. All requests have a corresponding callback.",
+    "Initial memory growth is Windows private bytes after opening 160 minus opening 16. This single-process workload is not a Linux ECS benchmark. Neither server received an arena match.",
+    "The outgoing order for mixed natural and substituted H2 was tested locally. Remote acceptance of wildcard syntax was not measured."
+  ],
+  "initial_differences": [],
+  "challenge_differences": [],
+  "versions": {
+    "workspace": {
+      "root": "C:\\Users\\chenlu\\Downloads\\guandan_agents_v1\\guandan_agents",
+      "sha256": {
+        "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+        "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+        "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+        "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+        "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+        "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+        "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+        "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+        "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+        "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+        "danlm_policy.py": "bd21554f8ee48fb767aed274c46acef9f09267af63d2aea91779c5b28e86e7e4",
+        "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+        "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+        "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+        "handoff.py": "d36ac761432aa6fc46b90c6a02a9a22020b929930dddc341f24425191ceba4b4",
+        "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+        "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+        "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+        "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+        "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+        "mc_rollout.py": "a3d099dd970e5cf803976a0d2ca5a0403973fb4e97e0b397cef1a12b0c708d39",
+        "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+        "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+        "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+        "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+        "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+        "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+        "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+        "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+        "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+        "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+        "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+        "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+        "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+        "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+        "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+        "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+        "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+        "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+      },
+      "rules": {
+        "exhaustive": {
+          "checked": 160768,
+          "STRAIGHT_FLUSH": 628,
+          "wild": 150016,
+          "double_H2": 101376,
+          "STRAIGHT": 160140,
+          "physically_impossible": 3072
+        },
+        "directed": 320,
+        "random_hands": 512,
+        "generated": {
+          "STRAIGHT_FLUSH": 3641,
+          "checked": 45244,
+          "ace_low": 4286,
+          "ace_high": 4439,
+          "wild": 25046,
+          "double_H2": 8839,
+          "STRAIGHT": 41603
+        },
+        "negative_tests": 58
+      },
+      "http": {
+        "ready_ms": 2095.54,
+        "initial": {
+          "requests": 160,
+          "checked_traces": 320,
+          "http_ms": {
+            "n": 160,
+            "mean": 62.137,
+            "p95": 96.992,
+            "maximum": 139.15,
+            "p99": 123.642
+          },
+          "server_ms": {
+            "n": 160,
+            "mean": 47.013,
+            "p95": 79.0,
+            "maximum": 125.0
+          },
+          "callback_ms": {
+            "n": 160,
+            "mean": 15.45,
+            "p95": 25.432,
+            "maximum": 26.336
+          },
+          "act_over_2s": 0,
+          "callbacks_over_2s": 0,
+          "server_over_budget": 0,
+          "fallbacks": {},
+          "truncated": 0,
+          "mc_status": {},
+          "mc_applied": 0,
+          "mc_ms": null
+        },
+        "challenge": {
+          "requests": 320,
+          "checked_traces": 640,
+          "http_ms": {
+            "n": 320,
+            "mean": 15.114,
+            "p95": 18.733,
+            "maximum": 28.769,
+            "p99": 26.081
+          },
+          "server_ms": {
+            "n": 320,
+            "mean": 1.703,
+            "p95": 16.0,
+            "maximum": 16.0
+          },
+          "callback_ms": {
+            "n": 320,
+            "mean": 11.795,
+            "p95": 14.141,
+            "maximum": 26.226
+          },
+          "act_over_2s": 0,
+          "callbacks_over_2s": 0,
+          "server_over_budget": 0,
+          "fallbacks": {},
+          "truncated": 0,
+          "mc_status": {},
+          "mc_applied": 0,
+          "mc_ms": null
+        },
+        "all_calls": {
+          "requests": 480,
+          "checked_traces": 960,
+          "http_ms": {
+            "n": 480,
+            "mean": 30.788,
+            "p95": 87.323,
+            "maximum": 139.15,
+            "p99": 101.615
+          },
+          "server_ms": {
+            "n": 480,
+            "mean": 16.806,
+            "p95": 78.0,
+            "maximum": 125.0
+          },
+          "callback_ms": {
+            "n": 480,
+            "mean": 13.014,
+            "p95": 24.014,
+            "maximum": 26.336
+          },
+          "act_over_2s": 0,
+          "callbacks_over_2s": 0,
+          "server_over_budget": 0,
+          "fallbacks": {},
+          "truncated": 0,
+          "mc_status": {},
+          "mc_applied": 0,
+          "mc_ms": null
+        },
+        "stderr_errors": 0,
+        "private_mib_by_opening_request": {
+          "16": 1430.75,
+          "64": 2689.27,
+          "112": 3950.94,
+          "160": 5208.06
+        },
+        "private_growth_mib": 3777.31,
+        "counts": {
+          "opening_sequences": 45,
+          "STRAIGHT_FLUSH": 163,
+          "wild": 296,
+          "double_H2": 200,
+          "ace_low": 22,
+          "ace_high": 45,
+          "STRAIGHT": 157
+        },
+        "examples": [
+          {
+            "input": [
+              "H2",
+              "H7",
+              "H6",
+              "H5",
+              "H4"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "H4",
+                "H5",
+                "H6",
+                "H7",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "H8"
+              }
+            },
+            "highest_position": 8
+          },
+          {
+            "input": [
+              "C5",
+              "S4",
+              "D3",
+              "C2",
+              "SA"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "SA",
+                "C2",
+                "D3",
+                "S4",
+                "C5"
+              ]
+            },
+            "highest_position": 5
+          },
+          {
+            "input": [
+              "HA",
+              "SK",
+              "DQ",
+              "CJ",
+              "S10"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "S10",
+                "CJ",
+                "DQ",
+                "SK",
+                "HA"
+              ]
+            },
+            "highest_position": 14
+          },
+          {
+            "input": [
+              "H2",
+              "S10",
+              "S9",
+              "S8",
+              "H2"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "S8",
+                "S9",
+                "S10",
+                "H2",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "SJ,SQ"
+              }
+            },
+            "highest_position": 12
+          },
+          {
+            "input": [
+              "H2",
+              "H4",
+              "H3",
+              "H2",
+              "HA"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA",
+                "H2",
+                "H3",
+                "H4",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "H2,H5"
+              }
+            },
+            "highest_position": 5
+          },
+          {
+            "input": [
+              "C5",
+              "S4",
+              "D3",
+              "H2",
+              "SA"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "SA",
+                "H2",
+                "D3",
+                "S4",
+                "C5"
+              ]
+            },
+            "highest_position": 5
+          }
+        ]
+      }
+    },
+    "claude": {
+      "root": "D:\\code\\guandan_agents",
+      "sha256": {
+        "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+        "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+        "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+        "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+        "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+        "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+        "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+        "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+        "counter_model.py": "8cd1021d3b2ca90b84cc289df615d4f44f00d87e508594cca8d2ae74696c7eb3",
+        "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+        "danlm_policy.py": "d99785e3223140c67d54bf0412f16abb4f03db8667fbc4d9b86dbb64117dd939",
+        "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+        "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+        "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+        "handoff.py": "d36ac761432aa6fc46b90c6a02a9a22020b929930dddc341f24425191ceba4b4",
+        "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+        "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+        "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+        "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+        "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+        "mc_rollout.py": "a3d099dd970e5cf803976a0d2ca5a0403973fb4e97e0b397cef1a12b0c708d39",
+        "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+        "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+        "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+        "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+        "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+        "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+        "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+        "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+        "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+        "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+        "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+        "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+        "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+        "server.py": "1272291c55aa9bb10510fb420d0656cd5a9ee345988bec6f4536f6f3821be1ce",
+        "simulate.py": "bff251a173a7f24c66ac93f0925a06b8c5739a862ed661fd1b2059d51591a61c",
+        "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+        "tail_belief.py": "65ff5d4bee60b9a16b8b8a2326752b2cb2e13406994e42704cd239eff351f08b",
+        "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+        "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+      },
+      "rules": {
+        "exhaustive": {
+          "checked": 160768,
+          "STRAIGHT_FLUSH": 628,
+          "wild": 150016,
+          "double_H2": 101376,
+          "STRAIGHT": 160140,
+          "physically_impossible": 3072
+        },
+        "directed": 320,
+        "random_hands": 512,
+        "generated": {
+          "STRAIGHT_FLUSH": 3641,
+          "checked": 45244,
+          "ace_low": 4286,
+          "ace_high": 4439,
+          "wild": 25046,
+          "double_H2": 8839,
+          "STRAIGHT": 41603
+        },
+        "negative_tests": 58
+      },
+      "http": {
+        "ready_ms": 2070.96,
+        "initial": {
+          "requests": 160,
+          "checked_traces": 320,
+          "http_ms": {
+            "n": 160,
+            "mean": 56.175,
+            "p95": 84.586,
+            "maximum": 121.189,
+            "p99": 93.005
+          },
+          "server_ms": {
+            "n": 160,
+            "mean": 39.656,
+            "p95": 63.0,
+            "maximum": 109.0
+          },
+          "callback_ms": {
+            "n": 160,
+            "mean": 18.075,
+            "p95": 25.741,
+            "maximum": 26.576
+          },
+          "act_over_2s": 0,
+          "callbacks_over_2s": 0,
+          "server_over_budget": 0,
+          "fallbacks": {},
+          "truncated": 0,
+          "mc_status": {},
+          "mc_applied": 0,
+          "mc_ms": null
+        },
+        "challenge": {
+          "requests": 320,
+          "checked_traces": 640,
+          "http_ms": {
+            "n": 320,
+            "mean": 14.913,
+            "p95": 18.154,
+            "maximum": 27.437,
+            "p99": 25.764
+          },
+          "server_ms": {
+            "n": 320,
+            "mean": 0.922,
+            "p95": 15.0,
+            "maximum": 16.0
+          },
+          "callback_ms": {
+            "n": 320,
+            "mean": 11.581,
+            "p95": 14.361,
+            "maximum": 25.86
+          },
+          "act_over_2s": 0,
+          "callbacks_over_2s": 0,
+          "server_over_budget": 0,
+          "fallbacks": {},
+          "truncated": 0,
+          "mc_status": {},
+          "mc_applied": 0,
+          "mc_ms": null
+        },
+        "all_calls": {
+          "requests": 480,
+          "checked_traces": 960,
+          "http_ms": {
+            "n": 480,
+            "mean": 28.667,
+            "p95": 78.324,
+            "maximum": 121.189,
+            "p99": 86.263
+          },
+          "server_ms": {
+            "n": 480,
+            "mean": 13.833,
+            "p95": 63.0,
+            "maximum": 109.0
+          },
+          "callback_ms": {
+            "n": 480,
+            "mean": 13.745,
+            "p95": 25.077,
+            "maximum": 26.576
+          },
+          "act_over_2s": 0,
+          "callbacks_over_2s": 0,
+          "server_over_budget": 0,
+          "fallbacks": {},
+          "truncated": 0,
+          "mc_status": {},
+          "mc_applied": 0,
+          "mc_ms": null
+        },
+        "stderr_errors": 0,
+        "private_mib_by_opening_request": {
+          "16": 1040.55,
+          "64": 1040.78,
+          "112": 1040.75,
+          "160": 1041.06
+        },
+        "private_growth_mib": 0.51,
+        "counts": {
+          "opening_sequences": 45,
+          "STRAIGHT_FLUSH": 163,
+          "wild": 296,
+          "double_H2": 200,
+          "ace_low": 22,
+          "ace_high": 45,
+          "STRAIGHT": 157
+        },
+        "examples": [
+          {
+            "input": [
+              "H2",
+              "H7",
+              "H6",
+              "H5",
+              "H4"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "H4",
+                "H5",
+                "H6",
+                "H7",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "H8"
+              }
+            },
+            "highest_position": 8
+          },
+          {
+            "input": [
+              "C5",
+              "S4",
+              "D3",
+              "C2",
+              "SA"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "SA",
+                "C2",
+                "D3",
+                "S4",
+                "C5"
+              ]
+            },
+            "highest_position": 5
+          },
+          {
+            "input": [
+              "HA",
+              "SK",
+              "DQ",
+              "CJ",
+              "S10"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "S10",
+                "CJ",
+                "DQ",
+                "SK",
+                "HA"
+              ]
+            },
+            "highest_position": 14
+          },
+          {
+            "input": [
+              "H2",
+              "S10",
+              "S9",
+              "S8",
+              "H2"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "S8",
+                "S9",
+                "S10",
+                "H2",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "SJ,SQ"
+              }
+            },
+            "highest_position": 12
+          },
+          {
+            "input": [
+              "H2",
+              "H4",
+              "H3",
+              "H2",
+              "HA"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA",
+                "H2",
+                "H3",
+                "H4",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "H2,H5"
+              }
+            },
+            "highest_position": 5
+          },
+          {
+            "input": [
+              "C5",
+              "S4",
+              "D3",
+              "H2",
+              "SA"
+            ],
+            "action": {
+              "action": "play",
+              "cards": [
+                "SA",
+                "H2",
+                "D3",
+                "S4",
+                "C5"
+              ]
+            },
+            "highest_position": 5
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4059 @@
+{
+  "release": "dccb8169c8caac9b2f260e58d9e6bf434ab7beb690e5e775189141f12a5d57ed",
+  "export": "63a8a6dbf8bb9875e3ccdd492e2f1bdc269689f2b0e3896da287f397a83edc3a",
+  "journal": "11e2a00d0799360c9835e15b808ede6826f160ae5ac28dfcbc97ee3b2dad2b21",
+  "method": "Server actions matched to official replay. Risk estimates recomputed locally using only the frozen DEBUG 1\u20137 frequencies plus each seat's confirmed prefix. Control disables optimize_bombs. Hidden hands only label legality after each choice.",
+  "capacity": "Uniform physical allocations including partner. No conditioning on prior preferences. Ability only. A player may pass even when a counter is legal.",
+  "games": [
+    {
+      "game": 8,
+      "game_id": "GAME-43c7077483b34868",
+      "result": {
+        "myPoints": 0,
+        "opponentPoints": 2,
+        "myBestRank": 2,
+        "opponentBestRank": 1
+      },
+      "first": "E",
+      "head_step": 74,
+      "ranks": [
+        "E",
+        "N",
+        "W",
+        "S"
+      ],
+      "matched": 43,
+      "changed": [],
+      "opportunities": {},
+      "nonfinishing_bombs": [],
+      "counter_brier": null,
+      "decisions": [
+        {
+          "seq": 1,
+          "seat": "S",
+          "count": 27,
+          "platform_ms": 318,
+          "server_ms": 251.9,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "S3",
+              "H4",
+              "H5",
+              "D6",
+              "D7"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "S3",
+              "H4",
+              "H5",
+              "D6",
+              "D7"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S3",
+                  "H4",
+                  "H5",
+                  "D6",
+                  "D7"
+                ]
+              },
+              "q": -0.8988417983055115
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S3",
+                  "H4",
+                  "S5",
+                  "D6",
+                  "D7"
+                ]
+              },
+              "q": -0.9016045928001404
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 3,
+          "seat": "N",
+          "count": 27,
+          "platform_ms": 98,
+          "server_ms": 28.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C6",
+              "H7",
+              "D8",
+              "S9",
+              "H10"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C6",
+              "H7",
+              "D8",
+              "S9",
+              "H10"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C6",
+                  "H7",
+                  "D8",
+                  "S9",
+                  "H10"
+                ]
+              },
+              "q": -1.177443265914917
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C6",
+                  "H7",
+                  "D8",
+                  "C9",
+                  "H10"
+                ]
+              },
+              "q": -1.1826071739196777
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 5,
+          "seat": "S",
+          "count": 22,
+          "platform_ms": 82,
+          "server_ms": 16.7,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.29771336913108826
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "H10",
+                  "CJ",
+                  "HQ",
+                  "HK"
+                ]
+              },
+              "q": -0.7084329724311829
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 7,
+          "seat": "N",
+          "count": 22,
+          "platform_ms": 94,
+          "server_ms": 24,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "S5"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "S5"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H5",
+                  "S5"
+                ]
+              },
+              "q": -0.8092649579048157
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "S5"
+                ]
+              },
+              "q": -0.8271360397338867
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 9,
+          "seat": "S",
+          "count": 22,
+          "platform_ms": 77,
+          "server_ms": 13.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.004868710413575172
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "HQ"
+                ]
+              },
+              "q": -0.1565883904695511
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 11,
+          "seat": "N",
+          "count": 20,
+          "platform_ms": 75,
+          "server_ms": 11.7,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.242152214050293
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DA",
+                  "HA"
+                ]
+              },
+              "q": -1.3706092834472656
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 13,
+          "seat": "S",
+          "count": 22,
+          "platform_ms": 76,
+          "server_ms": 13.7,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HA",
+              "SA"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "HA",
+              "SA"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "SA"
+                ]
+              },
+              "q": -0.6323391795158386
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DA",
+                  "HA"
+                ]
+              },
+              "q": -0.6360182166099548
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 15,
+          "seat": "N",
+          "count": 20,
+          "platform_ms": 71,
+          "server_ms": 2.5,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 17,
+          "seat": "S",
+          "count": 20,
+          "platform_ms": 69,
+          "server_ms": 5.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 19,
+          "seat": "N",
+          "count": 20,
+          "platform_ms": 72,
+          "server_ms": 13.8,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C9"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C9"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9"
+                ]
+              },
+              "q": -1.6860473155975342
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.8092410564422607
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 21,
+          "seat": "S",
+          "count": 20,
+          "platform_ms": 81,
+          "server_ms": 15,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": -0.8705832362174988
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DA"
+                ]
+              },
+              "q": -0.8727870583534241
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 23,
+          "seat": "N",
+          "count": 19,
+          "platform_ms": 63,
+          "server_ms": 2.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 25,
+          "seat": "S",
+          "count": 19,
+          "platform_ms": 65,
+          "server_ms": 2.5,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 27,
+          "seat": "N",
+          "count": 19,
+          "platform_ms": 78,
+          "server_ms": 14.8,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -2.1763103008270264
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              },
+              "q": -2.2505600452423096
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 29,
+          "seat": "S",
+          "count": 19,
+          "platform_ms": 75,
+          "server_ms": 2.8,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 31,
+          "seat": "N",
+          "count": 19,
+          "platform_ms": 69,
+          "server_ms": 2.7,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 33,
+          "seat": "S",
+          "count": 19,
+          "platform_ms": 79,
+          "server_ms": 17.3,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C4"
+                ]
+              },
+              "q": -1.8512005805969238
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DA"
+                ]
+              },
+              "q": -1.9059935808181763
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 35,
+          "seat": "N",
+          "count": 19,
+          "platform_ms": 87,
+          "server_ms": 19.6,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D6"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "D6"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6"
+                ]
+              },
+              "q": -1.9714586734771729
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S6"
+                ]
+              },
+              "q": -1.9725393056869507
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 37,
+          "seat": "S",
+          "count": 18,
+          "platform_ms": 86,
+          "server_ms": 3.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 39,
+          "seat": "N",
+          "count": 18,
+          "platform_ms": 66,
+          "server_ms": 2.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 41,
+          "seat": "S",
+          "count": 18,
+          "platform_ms": 85,
+          "server_ms": 23,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.911616563796997
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "D2",
+                  "S2",
+                  "C5",
+                  "S5"
+                ]
+              },
+              "q": -2.1070187091827393
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 43,
+          "seat": "N",
+          "count": 18,
+          "platform_ms": 87,
+          "server_ms": 19.7,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "HA",
+              "H3",
+              "H3"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "HA",
+              "H3",
+              "H3"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "HA",
+                  "H3",
+                  "H3"
+                ]
+              },
+              "q": -2.3331782817840576
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "HA",
+                  "D3",
+                  "H3"
+                ]
+              },
+              "q": -2.333914041519165
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 45,
+          "seat": "S",
+          "count": 18,
+          "platform_ms": 88,
+          "server_ms": 20,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.8598416447639465
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "D2",
+                  "S2",
+                  "C8",
+                  "H8"
+                ]
+              },
+              "q": -1.739344835281372
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 47,
+          "seat": "N",
+          "count": 13,
+          "platform_ms": 85,
+          "server_ms": 20.7,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "S10",
+              "HJ",
+              "SJ",
+              "CQ",
+              "DQ"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "S10",
+              "HJ",
+              "SJ",
+              "CQ",
+              "DQ"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D10",
+                  "S10",
+                  "HJ",
+                  "SJ",
+                  "CQ",
+                  "DQ"
+                ]
+              },
+              "q": -1.2625317573547363
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D3",
+                  "H4",
+                  "C5",
+                  "S6",
+                  "D7"
+                ]
+              },
+              "q": -1.3424381017684937
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 49,
+          "seat": "S",
+          "count": 18,
+          "platform_ms": 71,
+          "server_ms": 2.9,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 51,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 61,
+          "server_ms": 1.4,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 53,
+          "seat": "S",
+          "count": 18,
+          "platform_ms": 88,
+          "server_ms": 22.9,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "D9",
+              "H10",
+              "CJ",
+              "HQ"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "D9",
+              "H10",
+              "CJ",
+              "HQ"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "D9",
+                  "H10",
+                  "CJ",
+                  "HQ"
+                ]
+              },
+              "q": -0.18700441718101501
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "D9",
+                  "H10",
+                  "CJ",
+                  "CQ"
+                ]
+              },
+              "q": -0.19763898849487305
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 55,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 75,
+          "server_ms": 1.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 57,
+          "seat": "S",
+          "count": 13,
+          "platform_ms": 87,
+          "server_ms": 22.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H8",
+                  "H8"
+                ]
+              },
+              "q": -0.3385406732559204
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "S5"
+                ]
+              },
+              "q": -0.3657761216163635
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 59,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 68,
+          "server_ms": 1.4,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 61,
+          "seat": "S",
+          "count": 11,
+          "platform_ms": 84,
+          "server_ms": 23.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "D2"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "D2"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "D2"
+                ]
+              },
+              "q": -0.3699165880680084
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S2"
+                ]
+              },
+              "q": -0.38744333386421204
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 63,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 75,
+          "server_ms": 1.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 65,
+          "seat": "S",
+          "count": 9,
+          "platform_ms": 67,
+          "server_ms": 1.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 67,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 60,
+          "server_ms": 1.8,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 69,
+          "seat": "S",
+          "count": 9,
+          "platform_ms": 63,
+          "server_ms": 1.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 71,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 60,
+          "server_ms": 1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 73,
+          "seat": "S",
+          "count": 9,
+          "platform_ms": 66,
+          "server_ms": 1.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 75,
+          "seat": "N",
+          "count": 7,
+          "platform_ms": 86,
+          "server_ms": 27.4,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "DK",
+              "HK"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "DK",
+              "HK"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DK",
+                  "HK"
+                ]
+              },
+              "q": -1.8337016105651855
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -2.559281587600708
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 77,
+          "seat": "S",
+          "count": 9,
+          "platform_ms": 71,
+          "server_ms": 1.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 78,
+          "seat": "N",
+          "count": 5,
+          "platform_ms": 69,
+          "server_ms": 1.1,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H4",
+              "C5",
+              "S6",
+              "D7"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H4",
+              "C5",
+              "S6",
+              "D7"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 80,
+          "seat": "S",
+          "count": 9,
+          "platform_ms": 67,
+          "server_ms": 1.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 81,
+          "seat": "S",
+          "count": 9,
+          "platform_ms": 98,
+          "server_ms": 32.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C10"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C10"
+            ]
+          },
+          "prior_games": 7,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              },
+              "q": -1.7875086069107056
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "S5"
+                ]
+              },
+              "q": -1.8183066844940186
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 83,
+          "seat": "S",
+          "count": 8,
+          "platform_ms": 72,
+          "server_ms": 2.4,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 7,
+          "raw": [],
+          "timing": null,
+          "override": null
+        }
+      ]
+    },
+    {
+      "game": 9,
+      "game_id": "GAME-d765b86b632e4a04",
+      "result": {
+        "myPoints": 1,
+        "opponentPoints": 0,
+        "myBestRank": 1,
+        "opponentBestRank": 2
+      },
+      "first": "S",
+      "head_step": 97,
+      "ranks": [
+        "S",
+        "E",
+        "W",
+        "N"
+      ],
+      "matched": 51,
+      "changed": [],
+      "opportunities": {
+        "ordinary": 8,
+        "pass": 17,
+        "bomb": 4
+      },
+      "nonfinishing_bombs": [
+        {
+          "seq": 7,
+          "seat": "N",
+          "cards": [
+            "C8",
+            "C9",
+            "C10",
+            "CJ",
+            "CQ"
+          ],
+          "kind": "STRAIGHT_FLUSH",
+          "left": 21,
+          "risk": {
+            "model": 0.122359149,
+            "cold": 0.302775
+          },
+          "counter": false,
+          "legal": {
+            "E": [],
+            "W": []
+          },
+          "capacity": null,
+          "compared": false,
+          "override": null
+        },
+        {
+          "seq": 21,
+          "seat": "S",
+          "cards": [
+            "C5",
+            "D5",
+            "H5",
+            "S5"
+          ],
+          "kind": "BOMB",
+          "left": 21,
+          "risk": {
+            "model": 0.035406771,
+            "cold": 0.302775
+          },
+          "counter": false,
+          "legal": {
+            "E": [],
+            "W": [
+              "BOMB/4/13",
+              "BOMB/4/6"
+            ]
+          },
+          "capacity": null,
+          "compared": true,
+          "override": null
+        },
+        {
+          "seq": 29,
+          "seat": "S",
+          "cards": [
+            "C4",
+            "D4",
+            "H4",
+            "H2"
+          ],
+          "kind": "BOMB",
+          "left": 15,
+          "risk": {
+            "model": 0.026152401,
+            "cold": 0.302775
+          },
+          "counter": false,
+          "legal": {
+            "E": [],
+            "W": [
+              "BOMB/4/13",
+              "BOMB/4/6"
+            ]
+          },
+          "capacity": null,
+          "compared": false,
+          "override": null
+        },
+        {
+          "seq": 79,
+          "seat": "N",
+          "cards": [
+            "CA",
+            "DA",
+            "DA",
+            "SA"
+          ],
+          "kind": "BOMB",
+          "left": 6,
+          "risk": {
+            "model": 0.277140626,
+            "cold": 0.133333333
+          },
+          "counter": false,
+          "legal": {
+            "E": [],
+            "W": []
+          },
+          "capacity": {
+            "unseen": 16,
+            "east": 4,
+            "west": 6,
+            "layouts": 1681680,
+            "capable": 4620,
+            "probability": 0.0027472527472527475
+          },
+          "compared": true,
+          "override": null
+        },
+        {
+          "seq": 93,
+          "seat": "S",
+          "cards": [
+            "CQ",
+            "DQ",
+            "HQ",
+            "SQ"
+          ],
+          "kind": "BOMB",
+          "left": 1,
+          "risk": {
+            "model": 0.0,
+            "cold": 0.0
+          },
+          "counter": false,
+          "legal": {
+            "E": [],
+            "W": []
+          },
+          "capacity": {
+            "unseen": 6,
+            "east": 4,
+            "west": 1,
+            "layouts": 30,
+            "capable": 0,
+            "probability": 0.0
+          },
+          "compared": false,
+          "override": {
+            "reason": "proven_team_first",
+            "model_response": {
+              "action": "play",
+              "cards": [
+                "C10"
+              ]
+            }
+          }
+        }
+      ],
+      "counter_brier": {
+        "model": 0.018743255086877464,
+        "cold": 0.05855917591277778
+      },
+      "decisions": [
+        {
+          "seq": 1,
+          "seat": "S",
+          "count": 27,
+          "platform_ms": 173,
+          "server_ms": 107.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "S8"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "S8"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S8"
+                ]
+              },
+              "q": 0.8448424935340881
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D8"
+                ]
+              },
+              "q": 0.840639054775238
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 3,
+          "seat": "N",
+          "count": 27,
+          "platform_ms": 84,
+          "server_ms": 17.1,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D2"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "D2"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2"
+                ]
+              },
+              "q": -0.5207927227020264
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": -0.5228398442268372
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 5,
+          "seat": "S",
+          "count": 26,
+          "platform_ms": 91,
+          "server_ms": 25.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.6148115396499634
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "H5",
+                  "S5"
+                ]
+              },
+              "q": 0.41641634702682495
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              4
+            ],
+            [
+              "BOMB",
+              4,
+              5
+            ],
+            [
+              "BOMB",
+              4,
+              7
+            ],
+            [
+              "BOMB",
+              4,
+              12
+            ],
+            [
+              "BOMB",
+              4,
+              13
+            ],
+            [
+              "BOMB",
+              5,
+              5
+            ],
+            [
+              "BOMB",
+              5,
+              12
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              8
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              9
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 7,
+          "seat": "N",
+          "count": 26,
+          "platform_ms": 86,
+          "server_ms": 12.2,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C9",
+              "C10",
+              "CJ",
+              "CQ"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C8",
+              "C9",
+              "C10",
+              "CJ",
+              "CQ"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "C9",
+                  "C10",
+                  "CJ",
+                  "CQ"
+                ]
+              },
+              "q": -1.161015272140503
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.3442397117614746
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 9,
+          "seat": "S",
+          "count": 26,
+          "platform_ms": 83,
+          "server_ms": 19.8,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.24066266417503357
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H2",
+                  "HJ",
+                  "HQ",
+                  "HK",
+                  "HA"
+                ],
+                "wildcard": {
+                  "H2": "H10"
+                }
+              },
+              "q": -1.4191473722457886
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 11,
+          "seat": "N",
+          "count": 21,
+          "platform_ms": 91,
+          "server_ms": 23,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D7",
+              "S7",
+              "D8",
+              "H8",
+              "S9",
+              "S9"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "D7",
+              "S7",
+              "D8",
+              "H8",
+              "S9",
+              "S9"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D7",
+                  "S7",
+                  "D8",
+                  "H8",
+                  "S9",
+                  "S9"
+                ]
+              },
+              "q": -1.1196599006652832
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H5"
+                ]
+              },
+              "q": -1.2685891389846802
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 13,
+          "seat": "S",
+          "count": 26,
+          "platform_ms": 91,
+          "server_ms": 25.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.2649267315864563
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "H5",
+                  "S5"
+                ]
+              },
+              "q": -0.42264971137046814
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              4
+            ],
+            [
+              "BOMB",
+              4,
+              5
+            ],
+            [
+              "BOMB",
+              4,
+              7
+            ],
+            [
+              "BOMB",
+              4,
+              12
+            ],
+            [
+              "BOMB",
+              4,
+              13
+            ],
+            [
+              "BOMB",
+              5,
+              5
+            ],
+            [
+              "BOMB",
+              5,
+              12
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              8
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              9
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 15,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 68,
+          "server_ms": 11.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.4679932594299316
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -1.9778920412063599
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 17,
+          "seat": "S",
+          "count": 26,
+          "platform_ms": 92,
+          "server_ms": 26.3,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA"
+                ]
+              },
+              "q": -0.49518871307373047
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6"
+                ]
+              },
+              "q": -0.5096297264099121
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              4
+            ],
+            [
+              "BOMB",
+              4,
+              5
+            ],
+            [
+              "BOMB",
+              4,
+              7
+            ],
+            [
+              "BOMB",
+              4,
+              12
+            ],
+            [
+              "BOMB",
+              4,
+              13
+            ],
+            [
+              "BOMB",
+              5,
+              5
+            ],
+            [
+              "BOMB",
+              5,
+              12
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              8
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              9
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 19,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 80,
+          "server_ms": 11.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.3436599969863892
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "q": -1.6130919456481934
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 21,
+          "seat": "S",
+          "count": 25,
+          "platform_ms": 96,
+          "server_ms": 26.6,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "D5",
+              "H5",
+              "S5"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "D5",
+              "H5",
+              "S5"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "D5",
+                  "H5",
+                  "S5"
+                ]
+              },
+              "q": -0.6035581231117249
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -0.6175866723060608
+            }
+          ],
+          "timing": {
+            "prior_games": 8,
+            "similar": 16,
+            "counter_risk": 0.03541,
+            "owner_left": 18,
+            "single_turn_tail": false,
+            "adjustment": 0.0,
+            "q_bomb": -0.60356,
+            "q_other": -0.65324
+          },
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              4
+            ],
+            [
+              "BOMB",
+              4,
+              5
+            ],
+            [
+              "BOMB",
+              4,
+              7
+            ],
+            [
+              "BOMB",
+              4,
+              12
+            ],
+            [
+              "BOMB",
+              4,
+              13
+            ],
+            [
+              "BOMB",
+              5,
+              5
+            ],
+            [
+              "BOMB",
+              5,
+              12
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              8
+            ],
+            [
+              "STRAIGHT_FLUSH",
+              5,
+              9
+            ]
+          ]
+        },
+        {
+          "seq": 23,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 69,
+          "server_ms": 13.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.1158087253570557
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -2.125884771347046
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 25,
+          "seat": "S",
+          "count": 21,
+          "platform_ms": 119,
+          "server_ms": 58.4,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "H7"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "H7"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H7",
+                  "H7"
+                ]
+              },
+              "q": -0.6811254620552063
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6",
+                  "H7",
+                  "D8",
+                  "D9",
+                  "C10"
+                ]
+              },
+              "q": -0.6946150660514832
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 27,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 74,
+          "server_ms": 15.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.026473045349121
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DJ",
+                  "SJ"
+                ]
+              },
+              "q": -1.0566778182983398
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 29,
+          "seat": "S",
+          "count": 19,
+          "platform_ms": 91,
+          "server_ms": 21.6,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4",
+              "H4",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "C4"
+            }
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4",
+              "H4",
+              "H2"
+            ],
+            "wildcard": {
+              "H2": "C4"
+            }
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C4",
+                  "D4",
+                  "H4",
+                  "H2"
+                ],
+                "wildcard": {
+                  "H2": "C4"
+                }
+              },
+              "q": -1.2153587341308594
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.3809919357299805
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              4
+            ],
+            [
+              "BOMB",
+              4,
+              12
+            ],
+            [
+              "BOMB",
+              4,
+              13
+            ],
+            [
+              "BOMB",
+              5,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 31,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 85,
+          "server_ms": 12.7,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.46947550773620605
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -1.715529203414917
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 33,
+          "seat": "S",
+          "count": 15,
+          "platform_ms": 96,
+          "server_ms": 27.2,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HJ"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "HJ"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HJ"
+                ]
+              },
+              "q": -1.1677465438842773
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "C10"
+                ]
+              },
+              "q": -1.2195496559143066
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 35,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 71,
+          "server_ms": 13.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.21283015608787537
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -1.0541372299194336
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 37,
+          "seat": "S",
+          "count": 14,
+          "platform_ms": 75,
+          "server_ms": 16.5,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.4920172691345215
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -1.8614373207092285
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 39,
+          "seat": "N",
+          "count": 15,
+          "platform_ms": 82,
+          "server_ms": 15,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": -0.46805137395858765
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C6"
+                ]
+              },
+              "q": -0.5974249243736267
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 41,
+          "seat": "S",
+          "count": 14,
+          "platform_ms": 85,
+          "server_ms": 16.6,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "q": -1.3592432737350464
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.6382019519805908
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 43,
+          "seat": "N",
+          "count": 14,
+          "platform_ms": 83,
+          "server_ms": 15,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.5723180174827576
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -1.2284860610961914
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 45,
+          "seat": "S",
+          "count": 13,
+          "platform_ms": 78,
+          "server_ms": 15.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.646852970123291
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -2.1741561889648438
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 47,
+          "seat": "N",
+          "count": 14,
+          "platform_ms": 80,
+          "server_ms": 16.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "DJ",
+              "SJ"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "DJ",
+              "SJ"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DJ",
+                  "SJ"
+                ]
+              },
+              "q": -0.6370626091957092
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.7257198095321655
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 49,
+          "seat": "S",
+          "count": 13,
+          "platform_ms": 88,
+          "server_ms": 17.5,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.7969632148742676
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DK",
+                  "SK"
+                ]
+              },
+              "q": -1.9238635301589966
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 51,
+          "seat": "N",
+          "count": 12,
+          "platform_ms": 91,
+          "server_ms": 24.6,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H3",
+              "S3"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "H3",
+              "S3"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H3",
+                  "S3"
+                ]
+              },
+              "q": -0.1563376784324646
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S3",
+                  "S3"
+                ]
+              },
+              "q": -0.213752880692482
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 53,
+          "seat": "S",
+          "count": 13,
+          "platform_ms": 86,
+          "server_ms": 19.4,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.182973861694336
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DK",
+                  "SK"
+                ]
+              },
+              "q": -1.3117866516113281
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 55,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 86,
+          "server_ms": 19.8,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.19789214432239532
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "SA"
+                ]
+              },
+              "q": -0.9090055823326111
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 57,
+          "seat": "S",
+          "count": 13,
+          "platform_ms": 92,
+          "server_ms": 23.2,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "DK",
+              "SK"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "DK",
+              "SK"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DK",
+                  "SK"
+                ]
+              },
+              "q": -1.435948371887207
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK",
+                  "SK"
+                ]
+              },
+              "q": -1.4418047666549683
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 59,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 93,
+          "server_ms": 20.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.024790024384856224
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "SA"
+                ]
+              },
+              "q": -1.1642239093780518
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 61,
+          "seat": "S",
+          "count": 11,
+          "platform_ms": 89,
+          "server_ms": 21.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.227271318435669
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -1.4117265939712524
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ],
+          "hypothetical_bomb": {
+            "cards": [
+              "CQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ],
+            "risk": 0.5098547270824692,
+            "similar": 10,
+            "capacity": {
+              "unseen": 38,
+              "east": 17,
+              "west": 11,
+              "layouts": 10151569768420080,
+              "capable": 3920490190696707,
+              "probability": 0.38619546337481014
+            },
+            "legal": {
+              "E": [],
+              "W": [
+                "BOMB/4/13"
+              ]
+            }
+          }
+        },
+        {
+          "seq": 63,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 89,
+          "server_ms": 19.2,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.24060094356536865
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -0.8605101108551025
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ],
+          "hypothetical_bomb": {
+            "cards": [
+              "CA",
+              "DA",
+              "DA",
+              "SA"
+            ],
+            "risk": 0.684582250018704,
+            "similar": 5,
+            "capacity": {
+              "unseen": 39,
+              "east": 17,
+              "west": 11,
+              "layouts": 35991929178943920,
+              "capable": 4362405134976252,
+              "probability": 0.12120509332209833
+            },
+            "legal": {
+              "E": [],
+              "W": []
+            }
+          }
+        },
+        {
+          "seq": 65,
+          "seat": "S",
+          "count": 11,
+          "platform_ms": 92,
+          "server_ms": 24,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D6",
+              "C7",
+              "D8",
+              "D9",
+              "S10"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "D6",
+              "C7",
+              "D8",
+              "D9",
+              "S10"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              },
+              "q": -0.509309709072113
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "C10"
+                ]
+              },
+              "q": -0.5229948163032532
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 67,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 88,
+          "server_ms": 21.7,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.03160642832517624
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -0.58852618932724
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 69,
+          "seat": "S",
+          "count": 6,
+          "platform_ms": 85,
+          "server_ms": 23.6,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.0152424573898315
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -1.1183578968048096
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 71,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 85,
+          "server_ms": 23.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.11511922627687454
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -0.7482670545578003
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 73,
+          "seat": "S",
+          "count": 6,
+          "platform_ms": 95,
+          "server_ms": 25.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.1249489784240723
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -1.264428734779358
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 75,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 84,
+          "server_ms": 22.8,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.2703521251678467
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -0.9201485514640808
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 77,
+          "seat": "S",
+          "count": 6,
+          "platform_ms": 93,
+          "server_ms": 34.4,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.5164586305618286
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": -1.5592173337936401
+            }
+          ],
+          "timing": {
+            "prior_games": 8,
+            "similar": 8,
+            "counter_risk": 0.47482,
+            "owner_left": 10,
+            "single_turn_tail": false,
+            "adjustment": 0.0,
+            "q_bomb": -1.55922,
+            "q_other": -1.51646
+          },
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ],
+          "hypothetical_bomb": {
+            "cards": [
+              "CQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ],
+            "risk": 0.4748155847518286,
+            "similar": 8,
+            "capacity": {
+              "unseen": 26,
+              "east": 10,
+              "west": 6,
+              "layouts": 42536373880,
+              "capable": 1695146398,
+              "probability": 0.03985169029175366
+            },
+            "legal": {
+              "E": [],
+              "W": [
+                "BOMB/4/13"
+              ]
+            }
+          }
+        },
+        {
+          "seq": 79,
+          "seat": "N",
+          "count": 10,
+          "platform_ms": 96,
+          "server_ms": 25.2,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "DA",
+              "SA"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "DA",
+              "SA"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              },
+              "q": -0.17252877354621887
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.22877444326877594
+            }
+          ],
+          "timing": {
+            "prior_games": 8,
+            "similar": 5,
+            "counter_risk": 0.27714,
+            "owner_left": 4,
+            "single_turn_tail": false,
+            "adjustment": 0.0,
+            "q_bomb": -0.17253,
+            "q_other": -0.22877
+          },
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "seq": 81,
+          "seat": "S",
+          "count": 6,
+          "platform_ms": 66,
+          "server_ms": 1.4,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 83,
+          "seat": "N",
+          "count": 6,
+          "platform_ms": 90,
+          "server_ms": 26.5,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "S3",
+              "C4",
+              "C5",
+              "C6"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "S3",
+              "C4",
+              "C5",
+              "C6"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "C5",
+                  "C6"
+                ]
+              },
+              "q": -0.659679114818573
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              },
+              "q": -0.7105458378791809
+            }
+          ],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 85,
+          "seat": "S",
+          "count": 6,
+          "platform_ms": 75,
+          "server_ms": 1.3,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 87,
+          "seat": "N",
+          "count": 1,
+          "platform_ms": 67,
+          "server_ms": 0.9,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 89,
+          "seat": "S",
+          "count": 6,
+          "platform_ms": 92,
+          "server_ms": 33,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": 0.3969166576862335
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.1751561164855957
+            }
+          ],
+          "timing": null,
+          "override": null,
+          "available_bombs": [
+            [
+              "BOMB",
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "seq": 91,
+          "seat": "N",
+          "count": 1,
+          "platform_ms": 73,
+          "server_ms": 1.1,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 93,
+          "seat": "S",
+          "count": 5,
+          "platform_ms": 109,
+          "server_ms": 36.1,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "CQ",
+              "DQ",
+              "HQ",
+              "SQ"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              },
+              "q": 2.312840223312378
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "q": 1.5266945362091064
+            }
+          ],
+          "timing": null,
+          "override": {
+            "reason": "proven_team_first",
+            "model_response": {
+              "action": "play",
+              "cards": [
+                "C10"
+              ]
+            }
+          }
+        },
+        {
+          "seq": 95,
+          "seat": "N",
+          "count": 1,
+          "platform_ms": 67,
+          "server_ms": 0.9,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 97,
+          "seat": "S",
+          "count": 1,
+          "platform_ms": 67,
+          "server_ms": 0.9,
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C10"
+            ]
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "play",
+            "cards": [
+              "C10"
+            ]
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 99,
+          "seat": "N",
+          "count": 1,
+          "platform_ms": 68,
+          "server_ms": 1.7,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        },
+        {
+          "seq": 102,
+          "seat": "N",
+          "count": 1,
+          "platform_ms": 69,
+          "server_ms": 0.9,
+          "actual": {
+            "action": "pass"
+          },
+          "same_as_control": true,
+          "control": {
+            "action": "pass"
+          },
+          "prior_games": 8,
+          "raw": [],
+          "timing": null,
+          "override": null
+        }
+      ]
+    }
+  ],
+  "conditional_line": {
+    "fixed_steps": [
+      48,
+      66
+    ],
+    "first": "N",
+    "seq": 71
+  }
+}

@@ -1,0 +1,57 @@
+2026-12-12T19:24:35+08:00 iZ2zedjggeq9wr6h8r1s9oZ systemd[1]: Started guandan-A.service - GuanDan Agent A.
+2026-12-12T19:24:35+08:00 iZ2zedjggeq9wr6h8r1s9oZ systemd[1]: Started guandan-B.service - GuanDan Agent B.
+2026-12-12T19:24:41+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:24:41,644 INFO instance=A profile=danlm listening on 0.0.0.0:8001
+2026-12-12T19:24:41+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:24:41,645 INFO instance=B profile=danlm listening on 0.0.0.0:8002
+2026-12-12T19:29:59+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:29:59,546 INFO game=1 stage=DEBUG seq=1 seat=S hand=27 action=play ms=42.1
+2026-12-12T19:29:59+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:29:59,727 INFO game=1 stage=DEBUG seq=3 seat=N hand=27 action=pass ms=18.0
+2026-12-12T19:29:59+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:29:59,918 INFO game=1 stage=DEBUG seq=5 seat=S hand=21 action=pass ms=12.6
+2026-12-12T19:30:00+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:00,370 INFO game=1 stage=DEBUG seq=7 seat=N hand=27 action=play ms=20.1
+2026-12-12T19:30:00+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:00,543 INFO game=1 stage=DEBUG seq=9 seat=S hand=21 action=pass ms=12.8
+2026-12-12T19:30:00+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:00,723 INFO game=1 stage=DEBUG seq=11 seat=N hand=21 action=play ms=16.2
+2026-12-12T19:30:00+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:00,913 INFO game=1 stage=DEBUG seq=13 seat=S hand=21 action=play ms=21.2
+2026-12-12T19:30:01+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:01,087 INFO game=1 stage=DEBUG seq=15 seat=N hand=20 action=play ms=10.7
+2026-12-12T19:30:01+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:01,252 INFO game=1 stage=DEBUG seq=17 seat=S hand=20 action=pass ms=13.5
+2026-12-12T19:30:01+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:01,410 INFO game=1 stage=DEBUG seq=19 seat=N hand=19 action=pass ms=1.9
+2026-12-12T19:30:01+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:01,596 INFO game=1 stage=DEBUG seq=21 seat=S hand=20 action=play ms=15.4
+2026-12-12T19:30:01+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:01,776 INFO game=1 stage=DEBUG seq=23 seat=N hand=19 action=play ms=14.4
+2026-12-12T19:30:01+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:01,955 INFO game=1 stage=DEBUG seq=25 seat=S hand=19 action=pass ms=13.7
+2026-12-12T19:30:02+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:02,117 INFO game=1 stage=DEBUG seq=27 seat=N hand=18 action=play ms=12.3
+2026-12-12T19:30:02+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:02,289 INFO game=1 stage=DEBUG seq=29 seat=S hand=19 action=pass ms=15.2
+2026-12-12T19:30:02+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:02,452 INFO game=1 stage=DEBUG seq=31 seat=N hand=17 action=play ms=16.9
+2026-12-12T19:30:02+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:02,619 INFO game=1 stage=DEBUG seq=33 seat=S hand=19 action=play ms=16.1
+2026-12-12T19:30:02+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:02,797 INFO game=1 stage=DEBUG seq=35 seat=N hand=15 action=play ms=17.7
+2026-12-12T19:30:02+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:02,968 INFO game=1 stage=DEBUG seq=37 seat=S hand=17 action=pass ms=19.2
+2026-12-12T19:30:03+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:03,135 INFO game=1 stage=DEBUG seq=39 seat=N hand=13 action=pass ms=1.4
+2026-12-12T19:30:03+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:03,309 INFO game=1 stage=DEBUG seq=41 seat=S hand=17 action=play ms=16.8
+2026-12-12T19:30:03+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:03,469 INFO game=1 stage=DEBUG seq=43 seat=N hand=13 action=pass ms=2.0
+2026-12-12T19:30:03+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:03,650 INFO game=1 stage=DEBUG seq=45 seat=S hand=12 action=play ms=19.9
+2026-12-12T19:30:03+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:03,829 INFO game=1 stage=DEBUG seq=47 seat=N hand=13 action=play ms=18.8
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:04,003 INFO game=1 stage=DEBUG seq=49 seat=S hand=10 action=play ms=20.5
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:04,159 INFO game=1 stage=DEBUG seq=51 seat=N hand=11 action=pass ms=1.3
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:04,308 INFO game=1 stage=DEBUG seq=53 seat=S hand=8 action=pass ms=1.2
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:04,473 INFO game=1 stage=DEBUG seq=55 seat=N hand=11 action=pass ms=1.5
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:04,624 INFO game=1 stage=DEBUG seq=57 seat=S hand=8 action=pass ms=1.2
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:04,776 INFO game=1 stage=DEBUG seq=59 seat=N hand=11 action=pass ms=1.1
+2026-12-12T19:30:04+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:04,958 INFO game=1 stage=DEBUG seq=61 seat=N hand=11 action=pass ms=1.1
+2026-12-12T19:30:05+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:05,143 INFO game=1 stage=DEBUG seq=62 seat=S hand=8 action=play ms=21.7
+2026-12-12T19:30:05+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:05,297 INFO game=1 stage=DEBUG seq=64 seat=N hand=11 action=pass ms=1.3
+2026-12-12T19:30:05+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:05,437 INFO game=1 stage=DEBUG seq=65 seat=S hand=5 action=pass ms=1.4
+2026-12-12T19:30:05+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:05,612 INFO game=1 stage=DEBUG seq=67 seat=N hand=11 action=pass ms=1.3
+2026-12-12T19:30:05+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:05,748 INFO game=1 stage=DEBUG seq=68 seat=S hand=5 action=pass ms=1.0
+2026-12-12T19:30:05+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:05,931 INFO game=1 stage=DEBUG seq=70 seat=N hand=11 action=play ms=27.6
+2026-12-12T19:30:06+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:06,066 INFO game=1 stage=DEBUG seq=71 seat=S hand=5 action=pass ms=1.0
+2026-12-12T19:30:06+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:06,238 INFO game=1 stage=DEBUG seq=73 seat=N hand=9 action=play ms=30.1
+2026-12-12T19:30:06+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:06,387 INFO game=1 stage=DEBUG seq=74 seat=S hand=5 action=pass ms=25.9
+2026-12-12T19:30:06+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:06,576 INFO game=1 stage=DEBUG seq=76 seat=N hand=7 action=play ms=30.4
+2026-12-12T19:30:06+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:06,853 INFO game=1 stage=DEBUG seq=77 seat=S hand=5 action=pass ms=0.9
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:07,042 INFO game=1 stage=DEBUG seq=79 seat=N hand=6 action=play ms=29.7
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:07,179 INFO game=1 stage=DEBUG seq=80 seat=S hand=5 action=pass ms=1.0
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:07,369 INFO game=1 stage=DEBUG seq=82 seat=N hand=4 action=play ms=34.8
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:07,497 INFO game=1 stage=DEBUG seq=83 seat=S hand=5 action=pass ms=1.0
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:07,673 INFO game=1 stage=DEBUG seq=85 seat=N hand=2 action=play ms=28.9
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:07,797 INFO game=1 stage=DEBUG seq=86 seat=S hand=5 action=pass ms=1.2
+2026-12-12T19:30:07+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685396]: 2026-12-12 19:30:07,953 INFO game=1 stage=DEBUG seq=88 seat=N hand=1 action=play ms=0.8
+2026-12-12T19:30:08+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:08,122 INFO game=1 stage=DEBUG seq=89 seat=S hand=5 action=play ms=34.3
+2026-12-12T19:30:08+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:08,318 INFO game=1 stage=DEBUG seq=91 seat=S hand=4 action=play ms=37.1
+2026-12-12T19:30:08+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:08,522 INFO game=1 stage=DEBUG seq=93 seat=S hand=3 action=play ms=37.8
+2026-12-12T19:30:08+08:00 iZ2zedjggeq9wr6h8r1s9oZ python[685395]: 2026-12-12 19:30:08,680 INFO game=1 stage=DEBUG seq=95 seat=S hand=1 action=play ms=0.9

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "arena-match-export/1.0",
+  "generatedAt": "2026-12-13T06:07:56Z",
+  "generator": {
+    "name": "guandan-arena-platform",
+    "api": "v1"
+  },
+  "event": {
+    "eventId": "EVT-DEFAULT",
+    "name": "不完全信息博弈 AI 对抗赛",
+    "status": "REGISTRATION",
+    "ruleSet": {
+      "gameDeadlineMs": 900000,
+      "actTimeoutMs": 2000,
+      "seatOrder": [
+        "S",
+        "E",
+        "N",
+        "W"
+      ],
+      "firstSeat": "S"
+    }
+  },
+  "team": {
+    "teamId": "TEAM-2ec89dd62cfb4d22",
+    "name": "chenlu",
+    "seatsBySide": {
+      "SN": [
+        "S",
+        "N"
+      ],
+      "WE": [
+        "W",
+        "E"
+      ]
+    }
+  },
+  "selection": {
+    "mode": "ALL",
+    "matchIds": [
+      "MATCH-fb1bcd0406664ab2",
+      "MATCH-8c4eb98a193948f3",
+      "MATCH-535c7c26cd4847c0",
+      "MATCH-4295c965b1074712",
+      "MATCH-426baf5c1948475e"
+    ],
+    "includeSteps": true,
+    "includeDebug": true
+  },
+  "counts": {
+    "matches": 5,
+    "debugMatches": 5,
+    "games": 5,
+    "scores": 20,
+    "steps": 420
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4242,
+      "sha256": "17413a195b83488bb00247ca58f1d7eb519553feeb6160b1b1bd67ed058924a4"
+    },
+    {
+      "path": "games.csv",
+      "bytes": 902,
+      "sha256": "0b117dfec3e01b0aeb4d37b1182d7e8a525aba82ce8a8c38b8baaac8d858e3a8"
+    },
+    {
+      "path": "matches.csv",
+      "bytes": 832,
+      "sha256": "06772f494722053acb21c0f4776abc35fc3f7b9c23aa4f0e3c0956e808882b47"
+    },
+    {
+      "path": "matches.json",
+      "bytes": 451249,
+      "sha256": "5f582945d332239f3bc2e958d6e2fdb51b9f643460f6310891d59ec363de3ff2"
+    },
+    {
+      "path": "steps.csv",
+      "bytes": 89625,
+      "sha256": "25ef5f316f8567f2d87c7083ac36f90f4a634dce01c981b440cdc57cdd159355"
+    }
+  ],
+  "notes": [
+    "座位组 SN = S/N，WE = W/E；系列赛后半程换座，逐局看 game.mySide / game.mySeats。",
+    "复现一局的最小信息：seed + initialHands + firstSeat。",
+    "scores 里同队两行是同一条「本队本局得分」，不要相加。",
+    "kind=MATCH 是正式对阵、kind=DEBUG 是调试对局（对手为内置基线 AI，不计入赛果）。",
+    "只含本队参与的场次，不含其他队伍的数据。"
+  ]
+}

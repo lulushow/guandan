@@ -1,0 +1,180 @@
+{
+  "deals": 512,
+  "seed": 7341,
+  "samples": 10000,
+  "measures": {
+    "first": [
+      "wins",
+      "games"
+    ],
+    "points": [
+      "points",
+      "games"
+    ],
+    "ordinary_control": [
+      "answer_control",
+      "plain_answer"
+    ],
+    "chain_given_lead": [
+      "answer_chain",
+      "answer_lead"
+    ],
+    "chain_per_answer": [
+      "answer_chain",
+      "plain_answer"
+    ],
+    "chain_without_bomb": [
+      "plain_chain",
+      "plain_retake_lead"
+    ],
+    "partner_answer_control": [
+      "partner_answer_control",
+      "partner_answer"
+    ],
+    "yield_lead": [
+      "yield_lead",
+      "yield_pass"
+    ],
+    "short_yield_lead": [
+      "short_yield_lead",
+      "short_yields"
+    ],
+    "cover_control": [
+      "cover_control",
+      "cover"
+    ],
+    "receive_wind": [
+      "receive_wind",
+      "wind_chances"
+    ],
+    "feed_exit": [
+      "feed_exit",
+      "feed_chances"
+    ]
+  },
+  "results": {
+    "first": {
+      "baseline": 0.4921875,
+      "candidate": 0.5078125,
+      "difference": 0.015625,
+      "interval95": [
+        -0.005859375,
+        0.037109375
+      ],
+      "valid_samples": 10000
+    },
+    "points": {
+      "baseline": 1.0703125,
+      "candidate": 1.0849609375,
+      "difference": 0.0146484375,
+      "interval95": [
+        -0.0341796875,
+        0.064453125
+      ],
+      "valid_samples": 10000
+    },
+    "ordinary_control": {
+      "baseline": 0.5582576162479957,
+      "candidate": 0.5591054313099042,
+      "difference": 0.0008478150619084523,
+      "interval95": [
+        -0.006513980415579171,
+        0.0081532298859172
+      ],
+      "valid_samples": 10000
+    },
+    "chain_given_lead": {
+      "baseline": 0.5720653789004457,
+      "candidate": 0.577755905511811,
+      "difference": 0.005690526611365265,
+      "interval95": [
+        -0.0028182891488429448,
+        0.01457108430775246
+      ],
+      "valid_samples": 10000
+    },
+    "chain_per_answer": {
+      "baseline": 0.30865847140566544,
+      "candidate": 0.312566560170394,
+      "difference": 0.00390808876472859,
+      "interval95": [
+        -0.0029574067137643585,
+        0.011031138301024828
+      ],
+      "valid_samples": 10000
+    },
+    "chain_without_bomb": {
+      "baseline": 0.6116427432216905,
+      "candidate": 0.6220657276995305,
+      "difference": 0.010422984477839958,
+      "interval95": [
+        -0.0009664657487843508,
+        0.02219352425846169
+      ],
+      "valid_samples": 10000
+    },
+    "partner_answer_control": {
+      "baseline": 0.5626003210272873,
+      "candidate": 0.5622761639474732,
+      "difference": -0.0003241570798141469,
+      "interval95": [
+        -0.008925220457827598,
+        0.008032595936435691
+      ],
+      "valid_samples": 10000
+    },
+    "yield_lead": {
+      "baseline": 0.5396323384067998,
+      "candidate": 0.5403020200039224,
+      "difference": 0.0006696815971225512,
+      "interval95": [
+        -0.003919601746327661,
+        0.005188815950569505
+      ],
+      "valid_samples": 10000
+    },
+    "short_yield_lead": {
+      "baseline": 0.4548022598870056,
+      "candidate": 0.4813753581661891,
+      "difference": 0.02657309827918347,
+      "interval95": [
+        -0.006195126768815206,
+        0.05974332147132976
+      ],
+      "valid_samples": 10000
+    },
+    "cover_control": {
+      "baseline": 0.7297297297297297,
+      "candidate": 0.7359454855195912,
+      "difference": 0.0062157557898614435,
+      "interval95": [
+        -0.019987745971602418,
+        0.03405265448181027
+      ],
+      "valid_samples": 10000
+    },
+    "receive_wind": {
+      "baseline": 0.5083440308087291,
+      "candidate": 0.4718670076726343,
+      "difference": -0.036477023136094855,
+      "interval95": [
+        -0.06468337991580582,
+        -0.00864533327025671
+      ],
+      "valid_samples": 10000
+    },
+    "feed_exit": {
+      "baseline": 0.2727272727272727,
+      "candidate": 0.3611111111111111,
+      "difference": 0.0883838383838384,
+      "interval95": [
+        -0.10270690547006336,
+        0.3031044486681639
+      ],
+      "valid_samples": 10000
+    }
+  },
+  "note": "Paired percentile bootstrap of candidate minus baseline. Rates are fractions. Intervals describe deal variation only, without adjustment for multiple comparisons. Conditional events and the number of opportunities can change between policies.",
+  "input_sha256": "e2b6b7f71b256585cd6bc58223f1695012478106d1162e6e09f692ffb2a40e12",
+  "script_sha256": "fc6ec78e0cb6318b6feb8b1a36353f29e0efa9d34e664fbf9999ead35b6a911f"
+}

@@ -1,0 +1,120 @@
+{
+  "deals": 1024,
+  "seed": 7341,
+  "samples": 10000,
+  "measures": {
+    "first": [
+      "wins",
+      "games"
+    ],
+    "ordinary_control": [
+      "answer_control",
+      "plain_answer"
+    ],
+    "chain_given_lead": [
+      "answer_chain",
+      "answer_lead"
+    ],
+    "chain_per_answer": [
+      "answer_chain",
+      "plain_answer"
+    ],
+    "chain_without_bomb": [
+      "plain_chain",
+      "plain_retake_lead"
+    ],
+    "partner_answer_control": [
+      "partner_answer_control",
+      "partner_answer"
+    ],
+    "cover_control": [
+      "cover_control",
+      "cover"
+    ]
+  },
+  "results": {
+    "first": {
+      "baseline": 0.49560546875,
+      "candidate": 0.50439453125,
+      "difference": 0.0087890625,
+      "interval95": [
+        -0.0078125,
+        0.025390625
+      ],
+      "valid_samples": 10000
+    },
+    "ordinary_control": {
+      "baseline": 0.5602798708288482,
+      "candidate": 0.5615281501340482,
+      "difference": 0.0012482793051999952,
+      "interval95": [
+        -0.003957211582725548,
+        0.00647177776764497
+      ],
+      "valid_samples": 10000
+    },
+    "chain_given_lead": {
+      "baseline": 0.5760139338143817,
+      "candidate": 0.5787781350482315,
+      "difference": 0.0027642012338497945,
+      "interval95": [
+        -0.00391063288658236,
+        0.009524834716576969
+      ],
+      "valid_samples": 10000
+    },
+    "chain_per_answer": {
+      "baseline": 0.3114908503767492,
+      "candidate": 0.3136729222520107,
+      "difference": 0.0021820718752615376,
+      "interval95": [
+        -0.002930230792332926,
+        0.0073063406459004
+      ],
+      "valid_samples": 10000
+    },
+    "chain_without_bomb": {
+      "baseline": 0.6065312624452409,
+      "candidate": 0.609479044261653,
+      "difference": 0.0029477818164120873,
+      "interval95": [
+        -0.006062227042000109,
+        0.012095830041488098
+      ],
+      "valid_samples": 10000
+    },
+    "partner_answer_control": {
+      "baseline": 0.5634465820712239,
+      "candidate": 0.5658240647118301,
+      "difference": 0.002377482640606221,
+      "interval95": [
+        -0.0029407049480414337,
+        0.0078088580436734695
+      ],
+      "valid_samples": 10000
+    },
+    "cover_control": {
+      "baseline": 0.7159090909090909,
+      "candidate": 0.7228127555192151,
+      "difference": 0.0069036646101241494,
+      "interval95": [
+        -0.014289180096330342,
+        0.02794366259516745
+      ],
+      "valid_samples": 10000
+    }
+  },
+  "note": "Paired percentile bootstrap of candidate minus baseline. Rates are fractions. Intervals describe deal variation only, without adjustment for multiple comparisons. Conditional events and the number of opportunities can change between policies.",
+  "paired_firsts": {
+    "gain": 41,
+    "tie": 951,
+    "loss": 32,
+    "delta": 18,
+    "sign_flip_p": 0.3491818381705883
+  },
+  "scope": "Pre-first events only. Verified that the only code difference is preservation of a pass when the partner has already finished. Exploratory combined estimate, not a new holdout.",
+  "sources": {
+    "review/team_validation.json": "e2b6b7f71b256585cd6bc58223f1695012478106d1162e6e09f692ffb2a40e12",
+    "review/team_wind.json": "9a1492f6e7564a3a7275d636e1ffac2f1aa50a1103adc1c2fe37fddc60e1c50b"
+  }
+}

@@ -1,0 +1,3035 @@
+{
+  "passed": true,
+  "host": "127.0.0.1",
+  "budget_s": 0.85,
+  "python": "3.12.9",
+  "hash_seed": 0,
+  "matches_sha256": "4d2c14856a61d9e635c57e5162794ed5bb8d8b2c1ccd5339416ef17c0874319f",
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "7a875d278466dc7a02e2397cf8b107a3cf02763712725f29b45b08994a766ff3",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "mc_rollout.py": "afa5d1b36975224667d396009be4df9e6947bb441df3b85eb6f28dcc0583a13d",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_team.py": "f8d53f9a462423af553aa03d89fb2475600213847aad51665ffbaaf580614cc9",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/http_mc.py": "a2728f345cab7df7ff85c21a7999a6c676e154dc11a37f669bf99509c2186051",
+    "review/http_support.py": "03145fd891e83a7d57e1603ce6f5905a99af13db206c34f221dd962f74e43492",
+    "review/replay_export.py": "eb342ccbdb86cf21b3699d383cb609951a205a906fc105f9df05935070428895",
+    "review/replay_mc.py": "5301022f8d1d1bb37448eba2706d9f7bb03e684f6b2efe9f428a86b8c42bf3d7",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+  },
+  "instances": [
+    {
+      "status": "ok",
+      "instance": "A",
+      "profile": "danlm",
+      "pid": 28540,
+      "port": 64269,
+      "ready_ms": 1563.73
+    },
+    {
+      "status": "ok",
+      "instance": "B",
+      "profile": "danlm",
+      "pid": 40664,
+      "port": 64270,
+      "ready_ms": 1568.93
+    }
+  ],
+  "checks": [
+    {
+      "instance": "A",
+      "seq": 0,
+      "http_ms": 19.789,
+      "callback_ms": 11.011,
+      "server_ms": 16.0,
+      "fallback": null,
+      "history_events": 0,
+      "truncated": false,
+      "mc": {},
+      "game": 0,
+      "seat": "S",
+      "response": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "D3",
+          "D3"
+        ]
+      },
+      "reason": "model"
+    },
+    {
+      "instance": "B",
+      "seq": 0,
+      "http_ms": 32.395,
+      "callback_ms": 13.688,
+      "server_ms": 31.0,
+      "fallback": null,
+      "history_events": 0,
+      "truncated": false,
+      "mc": {},
+      "game": 0,
+      "seat": "N",
+      "response": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "D3",
+          "D3"
+        ]
+      },
+      "reason": "model"
+    }
+  ],
+  "games": [
+    {
+      "game_no": 12,
+      "steps": 87,
+      "recorded_points": [
+        3,
+        0
+      ],
+      "summary": {
+        "requests": 43,
+        "checked_traces": 86,
+        "http_ms": {
+          "n": 43,
+          "mean": 39.391,
+          "p95": 118.628,
+          "maximum": 180.582,
+          "p99": 180.582
+        },
+        "server_ms": {
+          "n": 43,
+          "mean": 21.116,
+          "p95": 94.0,
+          "maximum": 172.0
+        },
+        "callback_ms": {
+          "n": 43,
+          "mean": 18.459,
+          "p95": 25.663,
+          "maximum": 26.328
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 7
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 7,
+          "mean": 46.906,
+          "p95": 58.54,
+          "maximum": 58.54
+        },
+        "mc_modes": {
+          "post_bomb": 2,
+          "return_lead": 5
+        },
+        "mc_changed": 0,
+        "support_count": 7,
+        "support_modes": {
+          "post_bomb": 2,
+          "return_lead": 5
+        },
+        "support_reasons": {
+          "head_or_points": 2,
+          "break_chain": 3,
+          "keep_reserve": 1,
+          "weak_retake": 1
+        },
+        "support_changed": 0,
+        "support_applied": 0,
+        "different_from_record": 0,
+        "prefix_mismatches": 0
+      },
+      "different_steps": [],
+      "incomplete_history": [],
+      "support_steps": [
+        7,
+        49,
+        53,
+        57,
+        67,
+        69,
+        73
+      ],
+      "support_applied_steps": [],
+      "decisions": [
+        {
+          "instance": "A",
+          "seq": 1,
+          "http_ms": 14.355,
+          "callback_ms": 16.755,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 0,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H6",
+              "H6",
+              "C7",
+              "S7",
+              "D8",
+              "D8"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H6",
+              "H6",
+              "C7",
+              "S7",
+              "D8",
+              "D8"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 3,
+          "http_ms": 8.831,
+          "callback_ms": 21.956,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 2,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H2",
+              "D5",
+              "D6",
+              "D7"
+            ],
+            "wildcard": {
+              "H2": "D4"
+            }
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H2",
+              "D5",
+              "D6",
+              "D7"
+            ],
+            "wildcard": {
+              "H2": "D4"
+            }
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 5,
+          "http_ms": 17.325,
+          "callback_ms": 13.944,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 4,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 7,
+          "http_ms": 90.543,
+          "callback_ms": 18.39,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 6,
+          "truncated": false,
+          "mc": {
+            "mode": "post_bomb",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 58.54,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "S3"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "S3"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": true,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "head_or_points",
+              "head_or_points"
+            ]
+          },
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "post_bomb",
+            "reason": "head_or_points",
+            "changed": false,
+            "applied": false,
+            "partner_left": 21,
+            "elapsed_ms": 58.54
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 9,
+          "http_ms": 21.602,
+          "callback_ms": 10.369,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 8,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 11,
+          "http_ms": 22.252,
+          "callback_ms": 24.134,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 10,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "DK"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "DK"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 13,
+          "http_ms": 21.387,
+          "callback_ms": 0.997,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 12,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 15,
+          "http_ms": 13.218,
+          "callback_ms": 11.088,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 14,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 17,
+          "http_ms": 21.895,
+          "callback_ms": 0.999,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 16,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 19,
+          "http_ms": 138.763,
+          "callback_ms": 26.328,
+          "server_ms": 110.0,
+          "fallback": null,
+          "history_events": 18,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 21,
+          "http_ms": 21.46,
+          "callback_ms": 25.663,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 20,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 23,
+          "http_ms": 20.525,
+          "callback_ms": 25.521,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 22,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 25,
+          "http_ms": 84.992,
+          "callback_ms": 24.357,
+          "server_ms": 63.0,
+          "fallback": null,
+          "history_events": 24,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H3"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H3"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 27,
+          "http_ms": 22.41,
+          "callback_ms": 23.907,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 26,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 29,
+          "http_ms": 27.325,
+          "callback_ms": 19.531,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 28,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "S5"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "S5"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 31,
+          "http_ms": 22.675,
+          "callback_ms": 24.225,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 30,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 33,
+          "http_ms": 31.703,
+          "callback_ms": 14.53,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 32,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "HQ"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "HQ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 35,
+          "http_ms": 23.416,
+          "callback_ms": 24.578,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 34,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 37,
+          "http_ms": 25.009,
+          "callback_ms": 21.153,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 36,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 39,
+          "http_ms": 22.439,
+          "callback_ms": 24.024,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 38,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 41,
+          "http_ms": 118.628,
+          "callback_ms": 1.392,
+          "server_ms": 94.0,
+          "fallback": null,
+          "history_events": 40,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H9"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H9"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 43,
+          "http_ms": 12.535,
+          "callback_ms": 23.314,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 42,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 45,
+          "http_ms": 24.949,
+          "callback_ms": 20.814,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 44,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 47,
+          "http_ms": 23.39,
+          "callback_ms": 23.925,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 46,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 49,
+          "http_ms": 117.181,
+          "callback_ms": 24.635,
+          "server_ms": 94.0,
+          "fallback": null,
+          "history_events": 48,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 43.63,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "S8"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "S8"
+              ]
+            },
+            "after_retake": true,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "break_chain",
+              "break_chain"
+            ]
+          },
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "S8"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "return_lead",
+            "reason": "break_chain",
+            "changed": false,
+            "applied": false,
+            "partner_left": 18,
+            "elapsed_ms": 43.63
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "S8"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 51,
+          "http_ms": 24.855,
+          "callback_ms": 22.118,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 50,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 53,
+          "http_ms": 54.86,
+          "callback_ms": 22.138,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 52,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 41.64,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "break_chain",
+              "keep_reserve"
+            ]
+          },
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "return_lead",
+            "reason": "keep_reserve",
+            "changed": false,
+            "applied": false,
+            "partner_left": 18,
+            "elapsed_ms": 41.64
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 55,
+          "http_ms": 23.302,
+          "callback_ms": 23.811,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 54,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 57,
+          "http_ms": 180.582,
+          "callback_ms": 20.444,
+          "server_ms": 172.0,
+          "fallback": null,
+          "history_events": 56,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 49.06,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "SJ"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "SJ"
+              ]
+            },
+            "after_retake": true,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "weak_retake",
+              "weak_retake"
+            ]
+          },
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "SJ"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "return_lead",
+            "reason": "weak_retake",
+            "changed": false,
+            "applied": false,
+            "partner_left": 18,
+            "elapsed_ms": 49.06
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "SJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 59,
+          "http_ms": 23.582,
+          "callback_ms": 22.985,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 58,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 61,
+          "http_ms": 30.577,
+          "callback_ms": 16.038,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 60,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 63,
+          "http_ms": 26.248,
+          "callback_ms": 20.659,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 62,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "D7",
+              "H7",
+              "S7"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "D7",
+              "H7",
+              "S7"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 65,
+          "http_ms": 25.789,
+          "callback_ms": 0.877,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 64,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 67,
+          "http_ms": 62.23,
+          "callback_ms": 1.432,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 66,
+          "truncated": false,
+          "mc": {
+            "mode": "post_bomb",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 33.74,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "H9",
+                "S9",
+                "S9",
+                "H4",
+                "S4"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "H9",
+                "S9",
+                "S9",
+                "H4",
+                "S4"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": true,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "head_or_points",
+              "head_or_points"
+            ]
+          },
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "S9",
+              "S9",
+              "H4",
+              "S4"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "post_bomb",
+            "reason": "head_or_points",
+            "changed": false,
+            "applied": false,
+            "partner_left": 11,
+            "elapsed_ms": 33.74
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "S9",
+              "S9",
+              "H4",
+              "S4"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 69,
+          "http_ms": 69.247,
+          "callback_ms": 26.23,
+          "server_ms": 63.0,
+          "fallback": null,
+          "history_events": 68,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 50.38,
+            "samples": 16,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "CK",
+                "DK",
+                "D4",
+                "S4"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "CK",
+                "DK",
+                "D4",
+                "S4"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 16,
+            "reasons": [
+              "incumbent",
+              "break_chain",
+              "keep_reserve"
+            ]
+          },
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "CK",
+              "DK",
+              "D4",
+              "S4"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "return_lead",
+            "reason": "break_chain",
+            "changed": false,
+            "applied": false,
+            "partner_left": 9,
+            "elapsed_ms": 50.38
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "CK",
+              "DK",
+              "D4",
+              "S4"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 71,
+          "http_ms": 10.562,
+          "callback_ms": 20.582,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 70,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 73,
+          "http_ms": 82.809,
+          "callback_ms": 25.518,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 72,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 51.35,
+            "samples": 16,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "after_retake": true,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 16,
+            "reasons": [
+              "incumbent",
+              "break_chain",
+              "break_chain"
+            ]
+          },
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "return_lead",
+            "reason": "break_chain",
+            "changed": false,
+            "applied": false,
+            "partner_left": 9,
+            "elapsed_ms": 51.35
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 75,
+          "http_ms": 24.818,
+          "callback_ms": 21.61,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 74,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 77,
+          "http_ms": 1.722,
+          "callback_ms": 12.943,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 76,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "D10",
+              "H10",
+              "S10",
+              "S10"
+            ]
+          },
+          "reason": "forced_finish",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "D10",
+              "H10",
+              "S10",
+              "S10"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 79,
+          "http_ms": 15.949,
+          "callback_ms": 14.32,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 78,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 81,
+          "http_ms": 25.216,
+          "callback_ms": 21.534,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 80,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 84,
+          "http_ms": 26.617,
+          "callback_ms": 19.22,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 83,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "DA",
+              "SA"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "DA",
+              "SA"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 87,
+          "http_ms": 16.024,
+          "callback_ms": 14.759,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 86,
+          "truncated": false,
+          "mc": {},
+          "game": 12,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "DJ",
+              "SJ"
+            ]
+          },
+          "reason": "forced_finish",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "CJ",
+              "DJ",
+              "SJ"
+            ]
+          },
+          "same_as_recorded": true
+        }
+      ]
+    },
+    {
+      "game_no": 13,
+      "steps": 71,
+      "recorded_points": [
+        0,
+        3
+      ],
+      "summary": {
+        "requests": 36,
+        "checked_traces": 72,
+        "http_ms": {
+          "n": 36,
+          "mean": 33.747,
+          "p95": 88.394,
+          "maximum": 226.924,
+          "p99": 226.924
+        },
+        "server_ms": {
+          "n": 36,
+          "mean": 16.944,
+          "p95": 78.0,
+          "maximum": 219.0
+        },
+        "callback_ms": {
+          "n": 36,
+          "mean": 17.508,
+          "p95": 25.466,
+          "maximum": 25.536
+        },
+        "act_over_2s": 0,
+        "callbacks_over_2s": 0,
+        "server_over_budget": 0,
+        "fallbacks": {},
+        "truncated": 0,
+        "mc_status": {
+          "complete": 7
+        },
+        "mc_applied": 0,
+        "mc_ms": {
+          "n": 7,
+          "mean": 39.416,
+          "p95": 63.6,
+          "maximum": 63.6
+        },
+        "mc_modes": {
+          "post_bomb": 1,
+          "return_lead": 1,
+          "save_joker": 1,
+          "cover": 3,
+          "placement": 1
+        },
+        "mc_changed": 0,
+        "support_count": 6,
+        "support_modes": {
+          "post_bomb": 1,
+          "return_lead": 1,
+          "save_joker": 1,
+          "cover": 3
+        },
+        "support_reasons": {
+          "bomb_risk": 1,
+          "weak_retake": 1,
+          "weak_votes": 1,
+          "weak_relay": 3
+        },
+        "support_changed": 0,
+        "support_applied": 0,
+        "different_from_record": 0,
+        "prefix_mismatches": 0
+      },
+      "different_steps": [],
+      "incomplete_history": [],
+      "support_steps": [
+        7,
+        37,
+        49,
+        51,
+        55,
+        63
+      ],
+      "support_applied_steps": [],
+      "decisions": [
+        {
+          "instance": "A",
+          "seq": 1,
+          "http_ms": 26.438,
+          "callback_ms": 19.51,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 0,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3",
+              "S3",
+              "C6",
+              "D6"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3",
+              "S3",
+              "C6",
+              "D6"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 3,
+          "http_ms": 9.718,
+          "callback_ms": 21.266,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 2,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H3",
+              "H4",
+              "H5",
+              "H6",
+              "H7"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H3",
+              "H4",
+              "H5",
+              "H6",
+              "H7"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 5,
+          "http_ms": 2.776,
+          "callback_ms": 0.755,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 4,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 7,
+          "http_ms": 88.394,
+          "callback_ms": 16.51,
+          "server_ms": 78.0,
+          "fallback": null,
+          "history_events": 6,
+          "truncated": false,
+          "mc": {
+            "mode": "post_bomb",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 62.53,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": true,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "weak_votes",
+              "bomb_risk"
+            ]
+          },
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H4"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "post_bomb",
+            "reason": "bomb_risk",
+            "changed": false,
+            "applied": false,
+            "partner_left": 22,
+            "elapsed_ms": 62.53
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H4"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 9,
+          "http_ms": 21.797,
+          "callback_ms": 25.466,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 8,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "DK"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "DK"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 11,
+          "http_ms": 21.392,
+          "callback_ms": 23.823,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 10,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 13,
+          "http_ms": 22.454,
+          "callback_ms": 24.727,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 12,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 15,
+          "http_ms": 20.169,
+          "callback_ms": 25.238,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 14,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 17,
+          "http_ms": 7.008,
+          "callback_ms": 23.987,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 16,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 19,
+          "http_ms": 6.685,
+          "callback_ms": 24.596,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 18,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 21,
+          "http_ms": 81.111,
+          "callback_ms": 12.847,
+          "server_ms": 62.0,
+          "fallback": null,
+          "history_events": 20,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 23,
+          "http_ms": 22.255,
+          "callback_ms": 0.948,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 22,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 25,
+          "http_ms": 6.777,
+          "callback_ms": 17.246,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 24,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "SA"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "SA"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 27,
+          "http_ms": 20.442,
+          "callback_ms": 25.536,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 26,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 29,
+          "http_ms": 226.924,
+          "callback_ms": 22.942,
+          "server_ms": 219.0,
+          "fallback": null,
+          "history_events": 28,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "S7",
+              "C8",
+              "C8",
+              "D9",
+              "D9"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "S7",
+              "C8",
+              "C8",
+              "D9",
+              "D9"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 31,
+          "http_ms": 7.088,
+          "callback_ms": 1.19,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 30,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 33,
+          "http_ms": 22.399,
+          "callback_ms": 14.707,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 32,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 35,
+          "http_ms": 24.648,
+          "callback_ms": 22.394,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 34,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 37,
+          "http_ms": 67.156,
+          "callback_ms": 24.188,
+          "server_ms": 47.0,
+          "fallback": null,
+          "history_events": 36,
+          "truncated": false,
+          "mc": {
+            "mode": "return_lead",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 44.85,
+            "samples": 8,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "break_chain",
+              "weak_retake"
+            ]
+          },
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "return_lead",
+            "reason": "weak_retake",
+            "changed": false,
+            "applied": false,
+            "partner_left": 20,
+            "elapsed_ms": 44.85
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 39,
+          "http_ms": 24.687,
+          "callback_ms": 22.694,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 38,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 41,
+          "http_ms": 1.874,
+          "callback_ms": 13.238,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 40,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 43,
+          "http_ms": 23.86,
+          "callback_ms": 23.457,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 42,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 45,
+          "http_ms": 23.762,
+          "callback_ms": 23.345,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 44,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "D7"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "D7"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 47,
+          "http_ms": 28.687,
+          "callback_ms": 1.168,
+          "server_ms": 15.0,
+          "fallback": null,
+          "history_events": 46,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 49,
+          "http_ms": 87.868,
+          "callback_ms": 22.796,
+          "server_ms": 63.0,
+          "fallback": null,
+          "history_events": 48,
+          "truncated": false,
+          "mc": {
+            "mode": "save_joker",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 63.6,
+            "samples": 16,
+            "width": 2,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 16,
+            "reasons": [
+              "incumbent",
+              "weak_votes"
+            ]
+          },
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "reason": "model",
+          "support": {
+            "mode": "save_joker",
+            "reason": "weak_votes",
+            "changed": false,
+            "applied": false,
+            "partner_left": 19,
+            "elapsed_ms": 63.6
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 51,
+          "http_ms": 55.989,
+          "callback_ms": 21.691,
+          "server_ms": 32.0,
+          "fallback": null,
+          "history_events": 50,
+          "truncated": false,
+          "mc": {
+            "mode": "cover",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 31.79,
+            "samples": 16,
+            "width": 2,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 16,
+            "reasons": [
+              "incumbent",
+              "weak_relay"
+            ]
+          },
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "support": {
+            "mode": "cover",
+            "reason": "weak_relay",
+            "changed": false,
+            "applied": false,
+            "partner_left": 6,
+            "elapsed_ms": 31.79
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 53,
+          "http_ms": 16.537,
+          "callback_ms": 14.564,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 52,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 55,
+          "http_ms": 36.63,
+          "callback_ms": 0.966,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 54,
+          "truncated": false,
+          "mc": {
+            "mode": "cover",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 26.01,
+            "samples": 16,
+            "width": 2,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 16,
+            "reasons": [
+              "incumbent",
+              "weak_relay"
+            ]
+          },
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "support": {
+            "mode": "cover",
+            "reason": "weak_relay",
+            "changed": false,
+            "applied": false,
+            "partner_left": 6,
+            "elapsed_ms": 26.01
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 57,
+          "http_ms": 32.543,
+          "callback_ms": 22.199,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 56,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "H10",
+              "SJ",
+              "SQ",
+              "SK"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "H10",
+              "SJ",
+              "SQ",
+              "SK"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 59,
+          "http_ms": 24.977,
+          "callback_ms": 21.797,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 58,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 61,
+          "http_ms": 16.417,
+          "callback_ms": 14.404,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 60,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 63,
+          "http_ms": 57.034,
+          "callback_ms": 19.888,
+          "server_ms": 31.0,
+          "fallback": null,
+          "history_events": 62,
+          "truncated": false,
+          "mc": {
+            "mode": "cover",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 31.02,
+            "samples": 24,
+            "width": 2,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 24,
+            "reasons": [
+              "incumbent",
+              "weak_relay"
+            ]
+          },
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "model",
+          "support": {
+            "mode": "cover",
+            "reason": "weak_relay",
+            "changed": false,
+            "applied": false,
+            "partner_left": 1,
+            "elapsed_ms": 31.02
+          },
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 65,
+          "http_ms": 16.978,
+          "callback_ms": 14.339,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 64,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 67,
+          "http_ms": 29.015,
+          "callback_ms": 17.582,
+          "server_ms": 16.0,
+          "fallback": null,
+          "history_events": 66,
+          "truncated": false,
+          "mc": {
+            "mode": "placement",
+            "status": "complete",
+            "applied": false,
+            "elapsed_ms": 16.11,
+            "samples": 24,
+            "width": 3,
+            "changed": false,
+            "team": true,
+            "original": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "D8",
+                "H8"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "D8",
+                "H8"
+              ]
+            },
+            "after_retake": false,
+            "single_enemy": false,
+            "post_bomb": false,
+            "unique_deals": 8,
+            "reasons": [
+              "incumbent",
+              "weak_votes",
+              "weak_votes"
+            ]
+          },
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "play",
+            "cards": [
+              "D2",
+              "S2",
+              "S2",
+              "D8",
+              "H8"
+            ]
+          },
+          "reason": "model",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "play",
+            "cards": [
+              "D2",
+              "S2",
+              "S2",
+              "D8",
+              "H8"
+            ]
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "A",
+          "seq": 69,
+          "http_ms": 16.171,
+          "callback_ms": 13.98,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 68,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "S",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        },
+        {
+          "instance": "B",
+          "seq": 70,
+          "http_ms": 16.216,
+          "callback_ms": 14.304,
+          "server_ms": 0.0,
+          "fallback": null,
+          "history_events": 69,
+          "truncated": false,
+          "mc": {},
+          "game": 13,
+          "seat": "N",
+          "response": {
+            "action": "pass"
+          },
+          "reason": "no_legal_play",
+          "prefix_matches": true,
+          "recorded": {
+            "action": "pass"
+          },
+          "same_as_recorded": true
+        }
+      ]
+    }
+  ],
+  "game_summary": {
+    "requests": 79,
+    "checked_traces": 158,
+    "http_ms": {
+      "n": 79,
+      "mean": 36.819,
+      "p95": 118.628,
+      "maximum": 226.924,
+      "p99": 226.924
+    },
+    "server_ms": {
+      "n": 79,
+      "mean": 19.215,
+      "p95": 94.0,
+      "maximum": 219.0
+    },
+    "callback_ms": {
+      "n": 79,
+      "mean": 18.026,
+      "p95": 25.536,
+      "maximum": 26.328
+    },
+    "act_over_2s": 0,
+    "callbacks_over_2s": 0,
+    "server_over_budget": 0,
+    "fallbacks": {},
+    "truncated": 0,
+    "mc_status": {
+      "complete": 14
+    },
+    "mc_applied": 0,
+    "mc_ms": {
+      "n": 14,
+      "mean": 43.161,
+      "p95": 63.6,
+      "maximum": 63.6
+    },
+    "mc_modes": {
+      "post_bomb": 3,
+      "return_lead": 6,
+      "save_joker": 1,
+      "cover": 3,
+      "placement": 1
+    },
+    "mc_changed": 0,
+    "support_count": 13,
+    "support_modes": {
+      "post_bomb": 3,
+      "return_lead": 6,
+      "save_joker": 1,
+      "cover": 3
+    },
+    "support_reasons": {
+      "head_or_points": 2,
+      "break_chain": 3,
+      "keep_reserve": 1,
+      "weak_retake": 2,
+      "bomb_risk": 1,
+      "weak_votes": 1,
+      "weak_relay": 3
+    },
+    "support_changed": 0,
+    "support_applied": 0,
+    "different_from_record": 0,
+    "prefix_mismatches": 0
+  },
+  "all_calls": {
+    "requests": 81,
+    "checked_traces": 162,
+    "http_ms": {
+      "n": 81,
+      "mean": 36.554,
+      "p95": 117.181,
+      "maximum": 226.924,
+      "p99": 226.924
+    },
+    "server_ms": {
+      "n": 81,
+      "mean": 19.321,
+      "p95": 94.0,
+      "maximum": 219.0
+    },
+    "callback_ms": {
+      "n": 81,
+      "mean": 17.886,
+      "p95": 25.521,
+      "maximum": 26.328
+    },
+    "act_over_2s": 0,
+    "callbacks_over_2s": 0,
+    "server_over_budget": 0,
+    "fallbacks": {},
+    "truncated": 0,
+    "mc_status": {
+      "complete": 14
+    },
+    "mc_applied": 0,
+    "mc_ms": {
+      "n": 14,
+      "mean": 43.161,
+      "p95": 63.6,
+      "maximum": 63.6
+    },
+    "mc_modes": {
+      "post_bomb": 3,
+      "return_lead": 6,
+      "save_joker": 1,
+      "cover": 3,
+      "placement": 1
+    },
+    "mc_changed": 0,
+    "support_count": 13,
+    "support_modes": {
+      "post_bomb": 3,
+      "return_lead": 6,
+      "save_joker": 1,
+      "cover": 3
+    },
+    "support_reasons": {
+      "head_or_points": 2,
+      "break_chain": 3,
+      "keep_reserve": 1,
+      "weak_retake": 2,
+      "bomb_risk": 1,
+      "weak_votes": 1,
+      "weak_relay": 3
+    },
+    "support_changed": 0,
+    "support_applied": 0,
+    "different_from_record": 0,
+    "prefix_mismatches": 0
+  },
+  "notes": [
+    "Loopback HTTP timings include response decoding. Callback timing is separate.",
+    "S and N use distinct processes throughout DEBUG 12 and 13. Real recorded actions advance every public prefix.",
+    "All responses are validated before synthetic callbacks. Support proposed, applied and divergent actions are separate.",
+    "Recorded points are the original results. This replay does not score alternative games."
+  ]
+}

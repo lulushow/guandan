@@ -1,0 +1,287 @@
+{
+  "replay_sha256": "ce4c8c6fbf495322f7a5243f3bcb7889d5bc74080733d0dceca30fd48741f8ea",
+  "matches_sha256": "94a60a06b914ca5ca7903899a5ac8b70b0b4ecac665109c8eda785e0c3dbb4a6",
+  "rows": [
+    {
+      "game": 14,
+      "seq": 47,
+      "seat": "N",
+      "opponent": "E",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.01589972526411269,
+        "retained": 0.030897389453298663
+      },
+      "claude": {
+        "weighted": 0.8162448922280567,
+        "retained": 0.8162448922280567
+      }
+    },
+    {
+      "game": 13,
+      "seq": 55,
+      "seat": "N",
+      "opponent": "E",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.01830291895109937,
+        "retained": 0.023719798041372427
+      },
+      "claude": {
+        "weighted": 0.782830859041309,
+        "retained": 0.782830859041309
+      }
+    },
+    {
+      "game": 13,
+      "seq": 69,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": false,
+      "whole": true,
+      "original": {
+        "weighted": 0.015494747280671854,
+        "retained": 0.024153826884503907
+      },
+      "claude": {
+        "weighted": 0.7734920588148629,
+        "retained": 0.7417510459005895
+      }
+    },
+    {
+      "game": 10,
+      "seq": 25,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": true,
+      "whole": false,
+      "original": {
+        "weighted": 0.038103088406968445,
+        "retained": 0.30405747238342934
+      },
+      "claude": {
+        "weighted": 0.8102266437921821,
+        "retained": 0.6816361313110193
+      }
+    },
+    {
+      "game": 10,
+      "seq": 55,
+      "seat": "N",
+      "opponent": "E",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.023599429874060992,
+        "retained": 0.021589045212034082
+      },
+      "claude": {
+        "weighted": 0.7656603230021622,
+        "retained": 0.6804791463537284
+      }
+    },
+    {
+      "game": 8,
+      "seq": 83,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": false,
+      "whole": true,
+      "original": {
+        "weighted": 1.0,
+        "retained": 1.0
+      },
+      "claude": {
+        "weighted": 1.0,
+        "retained": 1.0
+      }
+    },
+    {
+      "game": 7,
+      "seq": 69,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.0,
+        "retained": 0.0
+      },
+      "claude": {
+        "weighted": 0.7441346480788847,
+        "retained": 0.7441346480788847
+      }
+    },
+    {
+      "game": 6,
+      "seq": 57,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.0,
+        "retained": 0.0
+      },
+      "claude": {
+        "weighted": 0.782551825226742,
+        "retained": 0.15651036504534835
+      }
+    },
+    {
+      "game": 5,
+      "seq": 77,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.027334710676533387,
+        "retained": 0.2655300184001447
+      },
+      "claude": {
+        "weighted": 0.7560467069725594,
+        "retained": 0.7147454200257718
+      }
+    },
+    {
+      "game": 5,
+      "seq": 87,
+      "seat": "N",
+      "opponent": "E",
+      "before_first": false,
+      "whole": true,
+      "original": {
+        "weighted": 0.1400968704417614,
+        "retained": 0.14283490404085442
+      },
+      "claude": {
+        "weighted": 0.7856618367134935,
+        "retained": 0.5098544356974838
+      }
+    },
+    {
+      "game": 3,
+      "seq": 53,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": true,
+      "whole": false,
+      "original": {
+        "weighted": 0.03913628408682762,
+        "retained": 0.030188448044003682
+      },
+      "claude": {
+        "weighted": 0.7459470881247381,
+        "retained": 0.4910948808248998
+      }
+    },
+    {
+      "game": 3,
+      "seq": 71,
+      "seat": "N",
+      "opponent": "E",
+      "before_first": false,
+      "whole": true,
+      "original": {
+        "weighted": 1.0,
+        "retained": 1.0
+      },
+      "claude": {
+        "weighted": 1.0,
+        "retained": 1.0
+      }
+    },
+    {
+      "game": 2,
+      "seq": 74,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": false,
+      "whole": true,
+      "original": {
+        "weighted": 0.0078125,
+        "retained": 0.003348214285714285
+      },
+      "claude": {
+        "weighted": 0.75,
+        "retained": 0.3214285714285714
+      }
+    },
+    {
+      "game": 1,
+      "seq": 41,
+      "seat": "S",
+      "opponent": "W",
+      "before_first": true,
+      "whole": true,
+      "original": {
+        "weighted": 0.0,
+        "retained": 0.07561505600084137
+      },
+      "claude": {
+        "weighted": 0.7524941798427961,
+        "retained": 0.5469863597685276
+      }
+    }
+  ],
+  "all": {
+    "events": 14,
+    "games": 10,
+    "observed": 12,
+    "original": {
+      "weighted": {
+        "expected": 2.3257802749820358,
+        "brier": 0.6805515615830477
+      },
+      "retained": {
+        "expected": 2.9219341727461967,
+        "brier": 0.6440849574076656
+      }
+    },
+    "claude": {
+      "weighted": {
+        "expected": 11.265291061837788,
+        "brier": 0.1244298253644648
+      },
+      "retained": {
+        "expected": 9.18769675570419,
+        "brier": 0.19426797894335457
+      }
+    }
+  },
+  "before_first": {
+    "events": 9,
+    "games": 8,
+    "observed": 7,
+    "original": {
+      "weighted": {
+        "expected": 0.1623761572596025,
+        "brier": 0.7594002046833797
+      },
+      "retained": {
+        "expected": 0.7515972275351243,
+        "brier": 0.7040963184916704
+      }
+    },
+    "claude": {
+      "weighted": {
+        "expected": 6.95613716630943,
+        "brier": 0.17580787327128272
+      },
+      "retained": {
+        "expected": 5.6146627026775455,
+        "brier": 0.21692859167051368
+      }
+    }
+  },
+  "notes": [
+    "In-sample diagnostic, not a win-rate test. The Claude variant was designed with these same historical observations.",
+    "One event per opponent per game. Use first team decision that observes that opponent with exactly five cards. Use the actual seat's hand, public history, and public remaining counts only for forecasting.",
+    "For each case build chain_risk.make_risk with stage, round and game_no from archive, CounterChoices() and ReserveModel(). Enable tail_belief.ACTIVE for Claude in DEBUG. Call scenarios() once.",
+    "Weighted is the weighted frequency of an entire legal play on that opponent's physical allocation among risk.allocations. Retained repeats on retained_allocations(risk,inf). Each local worker uses imported rules.generate(cards(bits), variants=None), PYTHONHASHSEED=0.",
+    "The true opponent hand is examined by the offline scorer after forecasts. These proposals do not imply the decision engine used a search at every position."
+  ]
+}

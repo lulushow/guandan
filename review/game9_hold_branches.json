@@ -1,0 +1,2078 @@
+{
+  "game_id": "GAME-d765b86b632e4a04",
+  "export": "guandan-export-TEAM-2ec89dd62cfb4d22-20261213-072947",
+  "seed": 901837,
+  "hash_seed": "0",
+  "matches_sha256": "63a8a6dbf8bb9875e3ccdd492e2f1bdc269689f2b0e3896da287f397a83edc3a",
+  "source_sha256": {
+    "agent.py": "108f36d4d06277c1758407920424b962563702f00372d9177d5742083bc1604f",
+    "danlm_policy.py": "1ec29696619903ba4ff962bbbb0ebb892933e3d6321e78a3453b13871bb7d50e",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "bomb_timing.py": "f9749672d5a5438da0dddf3ce5a0d5b00cd1091b15c70295e875729b5b63c6c6",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/game9_hold_branches.py": "a5371c591f3c6892f27f5e00751820350c5af589e38b3d0a351797fbe5ca330f",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+  },
+  "setup": "SN DanLM uses DEBUG 1-7 frequencies and each seat's observed actions, without DEBUG 8 or carry. EW DanLM disables bomb optimization. Fixed-deal sensitivity also uses balanced and greedy EW. Fresh independent seat states, unique game IDs above 1000, 0.85s budget, one torch CPU thread.",
+  "design": "Fix all actions before the decision, preserve acting hand, force pass or the sole legal bomb. Both arms continue independently from the same layout. Opponents are local proxies. Uniform hidden draws ignore past choice likelihoods. Stress draws separately fix West's actual four K cards using hindsight. Neither distribution estimates actual match win probability. Outcomes code the first finisher and SN points. Only fixed-deal plays before first are listed.",
+  "steps": {
+    "61": {
+      "seat": "S",
+      "actions": {
+        "pass": {
+          "action": "pass"
+        },
+        "bomb": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "DQ",
+            "HQ",
+            "SQ"
+          ]
+        }
+      },
+      "original_deal": {
+        "danlm": {
+          "pass": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                64,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                65,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                66,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                76,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                61,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                64,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                68,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                69,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                74,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                75,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          }
+        },
+        "balanced": {
+          "pass": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                64,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                65,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                66,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                76,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                61,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                64,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                68,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                69,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                74,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                75,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          }
+        },
+        "greedy": {
+          "pass": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                64,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                65,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                66,
+                "E",
+                [
+                  "C7",
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                76,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                61,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                64,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                68,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                69,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C7",
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ"
+                ]
+              ],
+              [
+                74,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                75,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "uniform": {
+        "seed": 901898,
+        "samples": 64,
+        "west_holds_original_four_kings": 0,
+        "pass_first": 43,
+        "bomb_first": 27,
+        "pass_only": 19,
+        "bomb_only": 3,
+        "pass_points": 76,
+        "bomb_points": 58,
+        "outcomes_pass_to_bomb": {
+          "W0->S1": 2,
+          "E0->E0": 10,
+          "S1->E0": 5,
+          "S1->S2": 1,
+          "S3->S3": 3,
+          "S1->S3": 5,
+          "S1->S1": 6,
+          "E0->W0": 3,
+          "W0->W0": 4,
+          "S3->W0": 2,
+          "S2->W0": 1,
+          "S1->W0": 4,
+          "S2->E0": 3,
+          "S2->N3": 2,
+          "S1->N3": 1,
+          "S2->S1": 1,
+          "E0->N3": 1,
+          "W0->E0": 1,
+          "S3->S1": 1,
+          "S3->E0": 3,
+          "N3->N1": 1,
+          "S3->N3": 1,
+          "N1->N3": 1,
+          "N3->E0": 1,
+          "N3->N3": 1
+        }
+      },
+      "west_four_kings": {
+        "seed": 902898,
+        "samples": 32,
+        "west_holds_original_four_kings": 32,
+        "pass_first": 11,
+        "bomb_first": 12,
+        "pass_only": 3,
+        "bomb_only": 4,
+        "pass_points": 24,
+        "bomb_points": 25,
+        "outcomes_pass_to_bomb": {
+          "W0->E0": 3,
+          "W0->W0": 8,
+          "E0->W0": 1,
+          "S1->W0": 1,
+          "S3->S2": 1,
+          "E0->E0": 5,
+          "E0->N1": 1,
+          "S3->N1": 1,
+          "S3->N3": 1,
+          "N1->S3": 1,
+          "S1->E0": 2,
+          "S3->S3": 1,
+          "W0->S3": 1,
+          "N3->S1": 1,
+          "E0->S2": 1,
+          "N3->N3": 1,
+          "S2->S2": 1,
+          "W0->N1": 1
+        }
+      }
+    },
+    "63": {
+      "seat": "N",
+      "actions": {
+        "pass": {
+          "action": "pass"
+        },
+        "bomb": {
+          "action": "play",
+          "cards": [
+            "CA",
+            "DA",
+            "DA",
+            "SA"
+          ]
+        }
+      },
+      "original_deal": {
+        "danlm": {
+          "pass": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                64,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                65,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                66,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                76,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "E",
+            "points": 0,
+            "finish": [
+              "E",
+              "S",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                63,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                67,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                68,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                72,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                74,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                78,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                82,
+                "E",
+                [
+                  "SA"
+                ]
+              ],
+              [
+                86,
+                "E",
+                [
+                  "RJ"
+                ]
+              ],
+              [
+                90,
+                "E",
+                [
+                  "D2"
+                ]
+              ],
+              [
+                94,
+                "E",
+                [
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              ]
+            ]
+          }
+        },
+        "balanced": {
+          "pass": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                64,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                65,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                66,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                76,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "S",
+            "points": 3,
+            "finish": [
+              "S",
+              "N"
+            ],
+            "plays_to_first": [
+              [
+                63,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                67,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                68,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                72,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                74,
+                "E",
+                [
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ",
+                  "SQ"
+                ]
+              ],
+              [
+                78,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                82,
+                "E",
+                [
+                  "SA"
+                ]
+              ],
+              [
+                86,
+                "E",
+                [
+                  "D2"
+                ]
+              ],
+              [
+                90,
+                "E",
+                [
+                  "RJ"
+                ]
+              ],
+              [
+                93,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                97,
+                "S",
+                [
+                  "C10"
+                ]
+              ],
+              [
+                100,
+                "W",
+                [
+                  "SJ"
+                ]
+              ],
+              [
+                101,
+                "S",
+                [
+                  "HK"
+                ]
+              ]
+            ]
+          }
+        },
+        "greedy": {
+          "pass": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                64,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                65,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                66,
+                "E",
+                [
+                  "C7",
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ"
+                ]
+              ],
+              [
+                70,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                76,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "S",
+            "points": 1,
+            "finish": [
+              "S",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                63,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                67,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                68,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                72,
+                "W",
+                [
+                  "HA",
+                  "S2",
+                  "D3",
+                  "H4",
+                  "S5"
+                ]
+              ],
+              [
+                73,
+                "S",
+                [
+                  "D6",
+                  "C7",
+                  "D8",
+                  "D9",
+                  "S10"
+                ]
+              ],
+              [
+                74,
+                "E",
+                [
+                  "C7",
+                  "H8",
+                  "H9",
+                  "H10",
+                  "HJ"
+                ]
+              ],
+              [
+                78,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                82,
+                "E",
+                [
+                  "D7",
+                  "S7"
+                ]
+              ],
+              [
+                86,
+                "E",
+                [
+                  "SQ"
+                ]
+              ],
+              [
+                89,
+                "S",
+                [
+                  "HK"
+                ]
+              ],
+              [
+                90,
+                "E",
+                [
+                  "SA"
+                ]
+              ],
+              [
+                93,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                97,
+                "S",
+                [
+                  "C10"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "uniform": {
+        "seed": 901900,
+        "samples": 64,
+        "west_holds_original_four_kings": 0,
+        "pass_first": 37,
+        "bomb_first": 30,
+        "pass_only": 17,
+        "bomb_only": 10,
+        "pass_points": 59,
+        "bomb_points": 57,
+        "outcomes_pass_to_bomb": {
+          "S3->S3": 1,
+          "W0->S3": 1,
+          "N2->E0": 2,
+          "S1->W0": 1,
+          "N1->S1": 3,
+          "N1->W0": 4,
+          "N1->N1": 4,
+          "N1->N3": 2,
+          "N1->E0": 6,
+          "N1->S3": 2,
+          "E0->N1": 4,
+          "N2->W0": 2,
+          "E0->E0": 3,
+          "N3->S3": 4,
+          "E0->S2": 1,
+          "W0->E0": 2,
+          "W0->N2": 1,
+          "E0->S3": 2,
+          "E0->W0": 5,
+          "E0->S1": 1,
+          "W0->W0": 7,
+          "N3->E0": 2,
+          "N1->N2": 1,
+          "S2->S1": 1,
+          "N2->S1": 1,
+          "S3->S1": 1
+        }
+      },
+      "west_four_kings": {
+        "seed": 902900,
+        "samples": 32,
+        "west_holds_original_four_kings": 32,
+        "pass_first": 18,
+        "bomb_first": 12,
+        "pass_only": 8,
+        "bomb_only": 2,
+        "pass_points": 26,
+        "bomb_points": 19,
+        "outcomes_pass_to_bomb": {
+          "N1->E0": 2,
+          "N1->W0": 3,
+          "N1->S1": 2,
+          "W0->W0": 4,
+          "S2->N1": 1,
+          "N1->S2": 3,
+          "E0->W0": 3,
+          "W0->E0": 4,
+          "S1->E0": 1,
+          "N2->E0": 1,
+          "W0->S3": 1,
+          "W0->S1": 1,
+          "S3->S1": 1,
+          "N1->S3": 1,
+          "S3->E0": 1,
+          "N1->N1": 1,
+          "N3->S1": 1,
+          "E0->E0": 1
+        }
+      }
+    },
+    "77": {
+      "seat": "S",
+      "actions": {
+        "pass": {
+          "action": "pass"
+        },
+        "bomb": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "DQ",
+            "HQ",
+            "SQ"
+          ]
+        }
+      },
+      "original_deal": {
+        "danlm": {
+          "pass": {
+            "first": "S",
+            "points": 1,
+            "finish": [
+              "S",
+              "W",
+              "E"
+            ],
+            "plays_to_first": [
+              [
+                78,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "C5",
+                  "C6"
+                ]
+              ],
+              [
+                84,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                88,
+                "W",
+                [
+                  "HQ"
+                ]
+              ],
+              [
+                89,
+                "S",
+                [
+                  "HK"
+                ]
+              ],
+              [
+                90,
+                "E",
+                [
+                  "RJ"
+                ]
+              ],
+              [
+                93,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                97,
+                "S",
+                [
+                  "C10"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                77,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                80,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                91,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          }
+        },
+        "balanced": {
+          "pass": {
+            "first": "S",
+            "points": 1,
+            "finish": [
+              "S",
+              "W",
+              "E"
+            ],
+            "plays_to_first": [
+              [
+                78,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "C5",
+                  "C6"
+                ]
+              ],
+              [
+                84,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                88,
+                "W",
+                [
+                  "HQ"
+                ]
+              ],
+              [
+                89,
+                "S",
+                [
+                  "HK"
+                ]
+              ],
+              [
+                90,
+                "E",
+                [
+                  "RJ"
+                ]
+              ],
+              [
+                93,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                97,
+                "S",
+                [
+                  "C10"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                77,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                80,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                91,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          }
+        },
+        "greedy": {
+          "pass": {
+            "first": "S",
+            "points": 1,
+            "finish": [
+              "S",
+              "W",
+              "E"
+            ],
+            "plays_to_first": [
+              [
+                78,
+                "E",
+                [
+                  "C3",
+                  "D3",
+                  "H3",
+                  "D4",
+                  "S4",
+                  "S4"
+                ]
+              ],
+              [
+                79,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "C5",
+                  "C6"
+                ]
+              ],
+              [
+                84,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                88,
+                "W",
+                [
+                  "SJ"
+                ]
+              ],
+              [
+                89,
+                "S",
+                [
+                  "HK"
+                ]
+              ],
+              [
+                90,
+                "E",
+                [
+                  "RJ"
+                ]
+              ],
+              [
+                93,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                97,
+                "S",
+                [
+                  "C10"
+                ]
+              ]
+            ]
+          },
+          "bomb": {
+            "first": "N",
+            "points": 1,
+            "finish": [
+              "N",
+              "E",
+              "W"
+            ],
+            "plays_to_first": [
+              [
+                77,
+                "S",
+                [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              ],
+              [
+                80,
+                "W",
+                [
+                  "CK",
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              ],
+              [
+                83,
+                "N",
+                [
+                  "CA",
+                  "DA",
+                  "DA",
+                  "SA"
+                ]
+              ],
+              [
+                87,
+                "N",
+                [
+                  "C2",
+                  "S3",
+                  "C4",
+                  "H5",
+                  "C6"
+                ]
+              ],
+              [
+                91,
+                "N",
+                [
+                  "C5"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "uniform": {
+        "seed": 901914,
+        "samples": 64,
+        "west_holds_original_four_kings": 0,
+        "pass_first": 48,
+        "bomb_first": 50,
+        "pass_only": 5,
+        "bomb_only": 7,
+        "pass_points": 115,
+        "bomb_points": 122,
+        "outcomes_pass_to_bomb": {
+          "S3->S1": 3,
+          "E0->S2": 3,
+          "S2->S2": 6,
+          "N3->S3": 3,
+          "N3->N3": 3,
+          "S3->S2": 3,
+          "S1->S1": 1,
+          "E0->S3": 3,
+          "S1->N3": 2,
+          "S3->S3": 9,
+          "W0->W0": 2,
+          "E0->E0": 5,
+          "S1->S3": 3,
+          "E0->W0": 2,
+          "S3->N3": 3,
+          "S2->S3": 3,
+          "S2->E0": 1,
+          "N3->S1": 1,
+          "S3->W0": 2,
+          "S1->E0": 1,
+          "S2->S1": 2,
+          "N2->N3": 1,
+          "E0->S1": 1,
+          "S1->W0": 1
+        }
+      },
+      "west_four_kings": {
+        "seed": 902914,
+        "samples": 32,
+        "west_holds_original_four_kings": 32,
+        "pass_first": 8,
+        "bomb_first": 6,
+        "pass_only": 2,
+        "bomb_only": 0,
+        "pass_points": 16,
+        "bomb_points": 10,
+        "outcomes_pass_to_bomb": {
+          "E0->W0": 4,
+          "W0->W0": 14,
+          "S3->S1": 1,
+          "W0->E0": 1,
+          "N2->N2": 1,
+          "E0->E0": 5,
+          "S3->N3": 1,
+          "S1->S1": 1,
+          "S2->W0": 1,
+          "S1->W0": 1,
+          "S3->S2": 1,
+          "N1->N1": 1
+        }
+      }
+    }
+  }
+}

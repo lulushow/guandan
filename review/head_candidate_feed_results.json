@@ -1,0 +1,988 @@
+{
+  "start": 4050000,
+  "deals": 192,
+  "opponent": "danlm",
+  "totals": {
+    "baseline": 192,
+    "candidate": 192,
+    "changed": 31,
+    "benefit": 4,
+    "harm": 4
+  },
+  "examples": [
+    {
+      "seed": 4050009,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 47,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050011,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "E",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 48,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "CQ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050012,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 83,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H3",
+              "S3"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050016,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "S",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 71,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "H5",
+              "H5",
+              "D6",
+              "H6",
+              "C7",
+              "S7"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "H5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050026,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "E",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 68,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050027,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 83,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "S2"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C8"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050034,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 57,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D9"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050039,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "E",
+      "new": "W",
+      "changes": [
+        {
+          "seq": 33,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D8"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          }
+        },
+        {
+          "seq": 41,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D8"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "H4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050055,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 63,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "S4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050056,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 63,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "S8",
+              "C9",
+              "H9",
+              "H10",
+              "S10"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050078,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 59,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "HA"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050097,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 87,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D7",
+              "H7",
+              "H7"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D7"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050109,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "W",
+      "new": "W",
+      "changes": [
+        {
+          "seq": 58,
+          "seat": "E",
+          "default": {
+            "action": "play",
+            "cards": [
+              "S10"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050115,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "S",
+      "new": "W",
+      "changes": [
+        {
+          "seq": 77,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "DJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C10"
+            ]
+          }
+        },
+        {
+          "seq": 89,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "DJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D10"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050116,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "W",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 76,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "S3",
+              "S3",
+              "C4",
+              "H4",
+              "H4"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C3"
+            ]
+          }
+        },
+        {
+          "seq": 84,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D5",
+              "H6",
+              "C7",
+              "D8",
+              "S9"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050120,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "S",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 47,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C5"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050124,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "S",
+      "new": "W",
+      "changes": [
+        {
+          "seq": 56,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ",
+              "SJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "S5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050126,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "S",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 55,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050135,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "E",
+      "new": "W",
+      "changes": [
+        {
+          "seq": 74,
+          "seat": "E",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "H5",
+              "S5",
+              "C6",
+              "D6",
+              "S6"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050136,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "W",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 47,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "CJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "H3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050138,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "E",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 52,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "S3",
+              "D4",
+              "H5",
+              "D6",
+              "C7"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "seq": 60,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "S10"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050142,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "S",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 73,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "D2"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "CK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050144,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "W",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 59,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "H5"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050145,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 73,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "H3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050159,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "N",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 56,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C3"
+            ]
+          }
+        },
+        {
+          "seq": 64,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "D2"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "H3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050162,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "E",
+      "new": "S",
+      "changes": [
+        {
+          "seq": 69,
+          "seat": "S",
+          "default": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050163,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "N",
+      "new": "N",
+      "changes": [
+        {
+          "seq": 71,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "S4"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C4"
+            ]
+          }
+        },
+        {
+          "seq": 79,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "CJ",
+              "DJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "S4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050167,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "E",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 82,
+          "seat": "E",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "H10",
+              "H10"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C10"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050180,
+      "team": [
+        "S",
+        "N"
+      ],
+      "old": "E",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 79,
+          "seat": "N",
+          "default": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "DA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050181,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "W",
+      "new": "E",
+      "changes": [
+        {
+          "seq": 80,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 4050186,
+      "team": [
+        "E",
+        "W"
+      ],
+      "old": "W",
+      "new": "W",
+      "changes": [
+        {
+          "seq": 60,
+          "seat": "W",
+          "default": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "candidate": {
+            "action": "play",
+            "cards": [
+              "D10"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

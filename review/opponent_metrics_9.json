@@ -1,0 +1,792 @@
+{
+  "export": "guandan-export-TEAM-2ec89dd62cfb4d22-20261213-072947",
+  "matches_sha256": "63a8a6dbf8bb9875e3ccdd492e2f1bdc269689f2b0e3896da287f397a83edc3a",
+  "model_sha256": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+  "bomb_timing_sha256": "f9749672d5a5438da0dddf3ce5a0d5b00cd1091b15c70295e875729b5b63c6c6",
+  "protocol": "Before game k, fit on games 1 through k-1. No updates within game k. Include forced passes.",
+  "comparisons": "cold = empty Frequencies. by_role = Laplace frequencies by lead, ally or rival.",
+  "scoring": "Mean sum of squared probability errors for pass, ordinary and bomb. Bomb-only Brier is binary.",
+  "games": [
+    {
+      "number": 1,
+      "id": "GAME-459b8e6d0ce6498c",
+      "previous_actions": 0,
+      "steps": 95,
+      "n": 42,
+      "observed": {
+        "pass": 22,
+        "ordinary": 18,
+        "bomb": 2
+      },
+      "brier": {
+        "model": 0.388195,
+        "cold": 0.388195,
+        "by_role": 0.642857
+      },
+      "bomb_brier": {
+        "model": 0.056032,
+        "cold": 0.056032,
+        "by_role": 0.146825
+      }
+    },
+    {
+      "number": 2,
+      "id": "GAME-532575453ea84e2f",
+      "previous_actions": 42,
+      "steps": 76,
+      "n": 36,
+      "observed": {
+        "pass": 15,
+        "ordinary": 20,
+        "bomb": 1
+      },
+      "brier": {
+        "model": 0.36327,
+        "cold": 0.407442,
+        "by_role": 0.4098
+      },
+      "bomb_brier": {
+        "model": 0.037112,
+        "cold": 0.048166,
+        "by_role": 0.033147
+      }
+    },
+    {
+      "number": 3,
+      "id": "GAME-573b3d4cce794409",
+      "previous_actions": 78,
+      "steps": 73,
+      "n": 36,
+      "observed": {
+        "pass": 17,
+        "ordinary": 17,
+        "bomb": 2
+      },
+      "brier": {
+        "model": 0.301571,
+        "cold": 0.425144,
+        "by_role": 0.405752
+      },
+      "bomb_brier": {
+        "model": 0.042021,
+        "cold": 0.067888,
+        "by_role": 0.051984
+      }
+    },
+    {
+      "number": 4,
+      "id": "GAME-72f3338c5a7c409e",
+      "previous_actions": 114,
+      "steps": 77,
+      "n": 37,
+      "observed": {
+        "ordinary": 14,
+        "pass": 21,
+        "bomb": 2
+      },
+      "brier": {
+        "model": 0.282057,
+        "cold": 0.422102,
+        "by_role": 0.411907
+      },
+      "bomb_brier": {
+        "model": 0.046905,
+        "cold": 0.0597,
+        "by_role": 0.050415
+      }
+    },
+    {
+      "number": 5,
+      "id": "GAME-41baa7c7f880422d",
+      "previous_actions": 151,
+      "steps": 99,
+      "n": 51,
+      "observed": {
+        "pass": 30,
+        "ordinary": 18,
+        "bomb": 3
+      },
+      "brier": {
+        "model": 0.371919,
+        "cold": 0.448845,
+        "by_role": 0.401313
+      },
+      "bomb_brier": {
+        "model": 0.049237,
+        "cold": 0.063638,
+        "by_role": 0.054263
+      }
+    },
+    {
+      "number": 6,
+      "id": "GAME-a6678f4546bf4645",
+      "previous_actions": 202,
+      "steps": 90,
+      "n": 49,
+      "observed": {
+        "ordinary": 19,
+        "pass": 26,
+        "bomb": 4
+      },
+      "brier": {
+        "model": 0.435223,
+        "cold": 0.445367,
+        "by_role": 0.479012
+      },
+      "bomb_brier": {
+        "model": 0.064371,
+        "cold": 0.083732,
+        "by_role": 0.072454
+      }
+    },
+    {
+      "number": 7,
+      "id": "GAME-7df669ea7b6a4db3",
+      "previous_actions": 251,
+      "steps": 76,
+      "n": 38,
+      "observed": {
+        "ordinary": 8,
+        "pass": 24,
+        "bomb": 6
+      },
+      "brier": {
+        "model": 0.421923,
+        "cold": 0.472827,
+        "by_role": 0.457042
+      },
+      "bomb_brier": {
+        "model": 0.126092,
+        "cold": 0.13924,
+        "by_role": 0.135075
+      }
+    },
+    {
+      "number": 8,
+      "id": "GAME-43c7077483b34868",
+      "previous_actions": 289,
+      "steps": 84,
+      "n": 41,
+      "observed": {
+        "ordinary": 19,
+        "pass": 20,
+        "bomb": 2
+      },
+      "brier": {
+        "model": 0.29532,
+        "cold": 0.431033,
+        "by_role": 0.358764
+      },
+      "bomb_brier": {
+        "model": 0.031229,
+        "cold": 0.064297,
+        "by_role": 0.043862
+      }
+    },
+    {
+      "number": 9,
+      "id": "GAME-d765b86b632e4a04",
+      "previous_actions": 330,
+      "steps": 104,
+      "n": 53,
+      "observed": {
+        "ordinary": 22,
+        "pass": 29,
+        "bomb": 2
+      },
+      "brier": {
+        "model": 0.304054,
+        "cold": 0.346453,
+        "by_role": 0.345018
+      },
+      "bomb_brier": {
+        "model": 0.032759,
+        "cold": 0.052531,
+        "by_role": 0.036376
+      }
+    }
+  ],
+  "all_games": {
+    "all_actions": {
+      "n": 383,
+      "observed": {
+        "pass": 204,
+        "ordinary": 155,
+        "bomb": 24
+      },
+      "brier": {
+        "model": 0.353066,
+        "cold": 0.41935,
+        "by_role": 0.433164
+      },
+      "bomb_brier": {
+        "model": 0.053292,
+        "cold": 0.069974,
+        "by_role": 0.068599
+      }
+    },
+    "leads": {
+      "n": 58,
+      "observed": {
+        "ordinary": 58
+      },
+      "brier": {
+        "model": 0.021069,
+        "cold": 0.155259,
+        "by_role": 0.058074
+      },
+      "bomb_brier": {
+        "model": 0.010534,
+        "cold": 0.077629,
+        "by_role": 0.029037
+      }
+    },
+    "responding_to_partner": {
+      "n": 88,
+      "observed": {
+        "pass": 77,
+        "ordinary": 11
+      },
+      "brier": {
+        "model": 0.226582,
+        "cold": 0.352122,
+        "by_role": 0.263576
+      },
+      "bomb_brier": {
+        "model": 0.002515,
+        "cold": 0.013491,
+        "by_role": 0.010416
+      }
+    },
+    "responding_to_us": {
+      "n": 237,
+      "observed": {
+        "pass": 127,
+        "ordinary": 86,
+        "bomb": 24
+      },
+      "brier": {
+        "model": 0.481279,
+        "cold": 0.508942,
+        "by_role": 0.587928
+      },
+      "bomb_brier": {
+        "model": 0.08261,
+        "cold": 0.089073,
+        "by_role": 0.099885
+      }
+    },
+    "responding_to_us_before_first": {
+      "n": 195,
+      "observed": {
+        "pass": 97,
+        "ordinary": 77,
+        "bomb": 21
+      },
+      "brier": {
+        "model": 0.489583,
+        "cold": 0.519127,
+        "by_role": 0.590844
+      },
+      "bomb_brier": {
+        "model": 0.088874,
+        "cold": 0.094929,
+        "by_role": 0.101549
+      }
+    },
+    "responding_to_our_bombs_before_first": {
+      "n": 45,
+      "observed": {
+        "pass": 38,
+        "bomb": 7
+      },
+      "brier": {
+        "model": 0.249467,
+        "cold": 0.259752,
+        "by_role": 0.538912
+      },
+      "bomb_brier": {
+        "model": 0.124734,
+        "cold": 0.129876,
+        "by_role": 0.141953
+      }
+    }
+  },
+  "after_four_games": {
+    "all_actions": {
+      "n": 232,
+      "observed": {
+        "pass": 129,
+        "ordinary": 86,
+        "bomb": 17
+      },
+      "brier": {
+        "model": 0.364439,
+        "cold": 0.4255,
+        "by_role": 0.406472
+      },
+      "bomb_brier": {
+        "model": 0.058075,
+        "cold": 0.077844,
+        "by_role": 0.065417
+      }
+    },
+    "leads": {
+      "n": 33,
+      "observed": {
+        "ordinary": 33
+      },
+      "brier": {
+        "model": 0.000905,
+        "cold": 0.152197,
+        "by_role": 0.00147
+      },
+      "bomb_brier": {
+        "model": 0.000452,
+        "cold": 0.076098,
+        "by_role": 0.000735
+      }
+    },
+    "responding_to_partner": {
+      "n": 59,
+      "observed": {
+        "pass": 52,
+        "ordinary": 7
+      },
+      "brier": {
+        "model": 0.202489,
+        "cold": 0.337072,
+        "by_role": 0.217055
+      },
+      "bomb_brier": {
+        "model": 0.001313,
+        "cold": 0.014341,
+        "by_role": 0.00044
+      }
+    },
+    "responding_to_us": {
+      "n": 140,
+      "observed": {
+        "pass": 77,
+        "ordinary": 46,
+        "bomb": 17
+      },
+      "brier": {
+        "model": 0.51838,
+        "cold": 0.527187,
+        "by_role": 0.581762
+      },
+      "bomb_brier": {
+        "model": 0.095578,
+        "cold": 0.105018,
+        "by_role": 0.108046
+      }
+    },
+    "responding_to_us_before_first": {
+      "n": 117,
+      "observed": {
+        "pass": 63,
+        "ordinary": 39,
+        "bomb": 15
+      },
+      "brier": {
+        "model": 0.51788,
+        "cold": 0.521645,
+        "by_role": 0.588817
+      },
+      "bomb_brier": {
+        "model": 0.103457,
+        "cold": 0.111293,
+        "by_role": 0.113426
+      }
+    },
+    "responding_to_our_bombs_before_first": {
+      "n": 27,
+      "observed": {
+        "pass": 23,
+        "bomb": 4
+      },
+      "brier": {
+        "model": 0.261066,
+        "cold": 0.247735,
+        "by_role": 0.509218
+      },
+      "bomb_brier": {
+        "model": 0.130533,
+        "cold": 0.123868,
+        "by_role": 0.131687
+      }
+    }
+  },
+  "offline_audit": {
+    "note": "Revealed hands label legal replies only. Score one counter per non-finishing own bomb using the actor's public history and own hand, with the same prior-game split.",
+    "opponent_can_finish": {
+      "possible": 12,
+      "taken": 12
+    },
+    "responses_to_us_before_first": {
+      "ordinary_available": {
+        "pass": 20,
+        "ordinary": 77
+      },
+      "bomb_only": {
+        "pass": 48,
+        "bomb": 21
+      },
+      "bomb_only_owner_13+": {
+        "pass": 39,
+        "bomb": 2
+      },
+      "none": {
+        "pass": 29
+      },
+      "bomb_only_owner_1-12": {
+        "bomb": 19,
+        "pass": 9
+      }
+    },
+    "ordinary_available_by_target_before_first": {
+      "STEEL_PLATE": {
+        "pass": 2,
+        "ordinary": 1
+      },
+      "SINGLE": {
+        "ordinary": 39,
+        "pass": 8
+      },
+      "PAIR": {
+        "ordinary": 22,
+        "pass": 3
+      },
+      "TRIPLE_PAIR": {
+        "pass": 5,
+        "ordinary": 1
+      },
+      "STRAIGHT": {
+        "ordinary": 9,
+        "pass": 2
+      },
+      "TRIPLET": {
+        "ordinary": 1
+      },
+      "TRIPLET_WITH_PAIR": {
+        "ordinary": 4
+      }
+    },
+    "own_bombs_before_first": {
+      "all": {
+        "n": 25,
+        "counter_possible": 16,
+        "counter_played": 7,
+        "counter_brier": {
+          "model": 0.159711,
+          "cold": 0.189586
+        }
+      },
+      "1-12": {
+        "n": 15,
+        "counter_possible": 8,
+        "counter_played": 7,
+        "counter_brier": {
+          "model": 0.249256,
+          "cold": 0.254749
+        }
+      },
+      "13+": {
+        "n": 10,
+        "counter_possible": 8,
+        "counter_played": 0,
+        "counter_brier": {
+          "model": 0.025395,
+          "cold": 0.091842
+        }
+      },
+      "after_four_games": {
+        "n": 15,
+        "counter_possible": 8,
+        "counter_played": 4,
+        "counter_brier": {
+          "model": 0.157013,
+          "cold": 0.175746
+        }
+      }
+    },
+    "own_bomb_events": [
+      {
+        "game": 1,
+        "step": 41,
+        "left": 12,
+        "risks": {
+          "model": 0.302775,
+          "cold": 0.302775
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 2,
+        "step": 11,
+        "left": 22,
+        "risks": {
+          "model": 0.258487654,
+          "cold": 0.305555556
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 2,
+        "step": 27,
+        "left": 12,
+        "risks": {
+          "model": 0.204737542,
+          "cold": 0.305555556
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 2,
+        "step": 53,
+        "left": 1,
+        "risks": {
+          "model": 0.25609375,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 3,
+        "step": 25,
+        "left": 14,
+        "risks": {
+          "model": 0.249374338,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 3,
+        "step": 49,
+        "left": 2,
+        "risks": {
+          "model": 0.509389838,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 4,
+        "step": 9,
+        "left": 22,
+        "risks": {
+          "model": 0.159027634,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 4,
+        "step": 21,
+        "left": 14,
+        "risks": {
+          "model": 0.159027634,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 4,
+        "step": 41,
+        "left": 4,
+        "risks": {
+          "model": 0.304292355,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 4,
+        "step": 43,
+        "left": 14,
+        "risks": {
+          "model": 0.215222269,
+          "cold": 0.302775
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 5,
+        "step": 39,
+        "left": 10,
+        "risks": {
+          "model": 0.142533825,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 5,
+        "step": 59,
+        "left": 4,
+        "risks": {
+          "model": 0.514563402,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 5,
+        "step": 81,
+        "left": 1,
+        "risks": {
+          "model": 0.252100356,
+          "cold": 0.248888889
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 6,
+        "step": 15,
+        "left": 23,
+        "risks": {
+          "model": 0.070434703,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 6,
+        "step": 35,
+        "left": 14,
+        "risks": {
+          "model": 0.070434703,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 6,
+        "step": 59,
+        "left": 1,
+        "risks": {
+          "model": 0.569486051,
+          "cold": 0.302775
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 7,
+        "step": 17,
+        "left": 12,
+        "risks": {
+          "model": 0.372345782,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 7,
+        "step": 21,
+        "left": 8,
+        "risks": {
+          "model": 0.372345782,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": true
+      },
+      {
+        "game": 7,
+        "step": 35,
+        "left": 12,
+        "risks": {
+          "model": 0.313791694,
+          "cold": 0.248888889
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 7,
+        "step": 59,
+        "left": 4,
+        "risks": {
+          "model": 0.0,
+          "cold": 0.0
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 9,
+        "step": 7,
+        "left": 21,
+        "risks": {
+          "model": 0.122359149,
+          "cold": 0.302775
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 9,
+        "step": 21,
+        "left": 21,
+        "risks": {
+          "model": 0.039708962,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 9,
+        "step": 29,
+        "left": 15,
+        "risks": {
+          "model": 0.039708962,
+          "cold": 0.302775
+        },
+        "counter_possible": true,
+        "counter_played": false
+      },
+      {
+        "game": 9,
+        "step": 79,
+        "left": 6,
+        "risks": {
+          "model": 0.286376489,
+          "cold": 0.133333333
+        },
+        "counter_possible": false,
+        "counter_played": false
+      },
+      {
+        "game": 9,
+        "step": 93,
+        "left": 1,
+        "risks": {
+          "model": 0.0,
+          "cold": 0.0
+        },
+        "counter_possible": false,
+        "counter_played": false
+      }
+    ]
+  }
+}

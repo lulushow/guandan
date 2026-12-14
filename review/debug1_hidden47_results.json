@@ -1,0 +1,210 @@
+{
+  "seed": 20261212,
+  "samples": 32,
+  "sequence": 47,
+  "seat": "N",
+  "profile_all_seats": "danlm",
+  "north_hand": [
+    "RJ",
+    "S2",
+    "DA",
+    "HK",
+    "DK",
+    "HQ",
+    "DQ",
+    "HJ",
+    "HJ",
+    "D9",
+    "C9",
+    "H5",
+    "H5"
+  ],
+  "remaining_counts": {
+    "S": 10,
+    "E": 21,
+    "N": 13,
+    "W": 5
+  },
+  "sampling": "Uniform shuffle of remaining physical cards among S,E,W with fixed seat counts and validated real prefix; no weighting by likelihood of past actions.",
+  "summary": {
+    "99": {
+      "SN_first": 28,
+      "sum_net": 54
+    },
+    "KK": {
+      "SN_first": 21,
+      "sum_net": 26
+    },
+    "pass": {
+      "SN_first": 26,
+      "sum_net": 37
+    }
+  },
+  "pass_vs_99": {
+    "better": 4,
+    "equal": 16,
+    "worse": 12
+  },
+  "per_sample_net_SN_minus_EW": [
+    {
+      "99": 3,
+      "KK": -1,
+      "pass": 3
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": -1
+    },
+    {
+      "99": 1,
+      "KK": -2,
+      "pass": 1
+    },
+    {
+      "99": 2,
+      "KK": 1,
+      "pass": 1
+    },
+    {
+      "99": 2,
+      "KK": -2,
+      "pass": 2
+    },
+    {
+      "99": 1,
+      "KK": 1,
+      "pass": 1
+    },
+    {
+      "99": 1,
+      "KK": 1,
+      "pass": 2
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 3
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 2
+    },
+    {
+      "99": -1,
+      "KK": -1,
+      "pass": -1
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 3
+    },
+    {
+      "99": 1,
+      "KK": -2,
+      "pass": 1
+    },
+    {
+      "99": 1,
+      "KK": 1,
+      "pass": 3
+    },
+    {
+      "99": 3,
+      "KK": -1,
+      "pass": -1
+    },
+    {
+      "99": -2,
+      "KK": -2,
+      "pass": 1
+    },
+    {
+      "99": 2,
+      "KK": 1,
+      "pass": 2
+    },
+    {
+      "99": 1,
+      "KK": -1,
+      "pass": 1
+    },
+    {
+      "99": 2,
+      "KK": 1,
+      "pass": -2
+    },
+    {
+      "99": 3,
+      "KK": -1,
+      "pass": 2
+    },
+    {
+      "99": 1,
+      "KK": 1,
+      "pass": 1
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 3
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 3
+    },
+    {
+      "99": -1,
+      "KK": -1,
+      "pass": -2
+    },
+    {
+      "99": 2,
+      "KK": 2,
+      "pass": -3
+    },
+    {
+      "99": 1,
+      "KK": 1,
+      "pass": 1
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 3
+    },
+    {
+      "99": 3,
+      "KK": 1,
+      "pass": 2
+    },
+    {
+      "99": 2,
+      "KK": 2,
+      "pass": 1
+    },
+    {
+      "99": -1,
+      "KK": -1,
+      "pass": 2
+    },
+    {
+      "99": 3,
+      "KK": 3,
+      "pass": 1
+    },
+    {
+      "99": 2,
+      "KK": 3,
+      "pass": 1
+    },
+    {
+      "99": 1,
+      "KK": 1,
+      "pass": 1
+    }
+  ]
+}

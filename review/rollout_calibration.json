@@ -1,0 +1,1094 @@
+{
+  "matches_sha256": "37c74f708984409217205c82c297ffb944e27a15908f91f4723d9f6c539b2d5d",
+  "source_sha256": {
+    "rollout_opponent.py": "aa5d2125a7cdb5cda502726872c3919d98c4f3cb42c96b9e2ad516cbcf325e68",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "review/build_rollout_opponent.py": "d992cc692abb733c4faf581840473c0463fa6dcc0b876d5d596aa5de32ab2bab",
+    "review/evaluate_rollout_opponent.py": "d8812d1fb9d51e7423f5db9f81f35da57cf382dfb5665576bafd38110502071b",
+    "review/build_reserve.py": "47fcb682c9e3620a8c7bdaecd2f6f61996366aad78b6dcc8fccf98ca18eff6b4",
+    "review/build_counter_choices.py": "2871929f9a9b10ea69f03254294fd72458b2250bf60ef0970fd8f28775c1f681",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2"
+  },
+  "protocol": [
+    "Condition on an opponent facing a live rival, with at least one legal play and no direct finish. True hands label availability offline. No hand enters the trained profile.",
+    "Score all eligible responses in each game before adding that game to either model. Model design used earlier replays, so this is retrospective time-ordered validation.",
+    "Old uses the original bomb-first then ordinary draw thresholds. Prior uses the new cold-start rules alone. Learned uses previous DEBUG games. Lower losses are better.",
+    "Unblended is the initial conditional model. Following inspection of this same set, learned averages its bomb-only rate against ordinary plays with an earlier-game Beta(1,1) estimate split by owner holding at most 12 cards. No independent holdout.",
+    "Brier is the mean sum of squared errors over the three classes. Log loss uses natural logs. Lead scores separately compare uniform legal shapes to normalized weights. They do not measure full agent decisions or win rate."
+  ],
+  "all": {
+    "n": 188,
+    "old": {
+      "brier": 0.3797771,
+      "log_loss": 0.6067652
+    },
+    "prior": {
+      "brier": 0.3380715,
+      "log_loss": 0.5406063
+    },
+    "unblended": {
+      "brier": 0.3242144,
+      "log_loss": 0.5089251
+    },
+    "learned": {
+      "brier": 0.3137175,
+      "log_loss": 0.4974392
+    },
+    "pass": {
+      "observed": 75,
+      "old_expected": 80.076,
+      "unblended_expected": 77.02,
+      "expected": 74.402
+    },
+    "plain": {
+      "observed": 87,
+      "old_expected": 71.205,
+      "unblended_expected": 90.649,
+      "expected": 90.649
+    },
+    "bomb": {
+      "observed": 26,
+      "old_expected": 36.719,
+      "unblended_expected": 20.331,
+      "expected": 22.949
+    }
+  },
+  "first_five": {
+    "n": 101,
+    "old": {
+      "brier": 0.4150633,
+      "log_loss": 0.6624466
+    },
+    "prior": {
+      "brier": 0.2979594,
+      "log_loss": 0.4946454
+    },
+    "unblended": {
+      "brier": 0.2786138,
+      "log_loss": 0.4517105
+    },
+    "learned": {
+      "brier": 0.2801825,
+      "log_loss": 0.453537
+    },
+    "pass": {
+      "observed": 42,
+      "old_expected": 40.508,
+      "unblended_expected": 39.805,
+      "expected": 38.111
+    },
+    "plain": {
+      "observed": 50,
+      "old_expected": 36.018,
+      "unblended_expected": 50.845,
+      "expected": 50.845
+    },
+    "bomb": {
+      "observed": 9,
+      "old_expected": 24.474,
+      "unblended_expected": 10.351,
+      "expected": 12.045
+    }
+  },
+  "after_five": {
+    "n": 87,
+    "old": {
+      "brier": 0.3388127,
+      "log_loss": 0.5421235
+    },
+    "prior": {
+      "brier": 0.3846385,
+      "log_loss": 0.5939632
+    },
+    "unblended": {
+      "brier": 0.377153,
+      "log_loss": 0.5753468
+    },
+    "learned": {
+      "brier": 0.3526489,
+      "log_loss": 0.5484061
+    },
+    "pass": {
+      "observed": 33,
+      "old_expected": 39.568,
+      "unblended_expected": 37.215,
+      "expected": 36.291
+    },
+    "plain": {
+      "observed": 37,
+      "old_expected": 35.187,
+      "unblended_expected": 39.805,
+      "expected": 39.805
+    },
+    "bomb": {
+      "observed": 17,
+      "old_expected": 12.245,
+      "unblended_expected": 9.981,
+      "expected": 10.904
+    }
+  },
+  "owner_at_most_six": {
+    "n": 23,
+    "old": {
+      "brier": 0.4950057,
+      "log_loss": 0.7336235
+    },
+    "prior": {
+      "brier": 0.4046391,
+      "log_loss": 0.6283146
+    },
+    "unblended": {
+      "brier": 0.4506866,
+      "log_loss": 0.6867925
+    },
+    "learned": {
+      "brier": 0.451107,
+      "log_loss": 0.6870833
+    },
+    "pass": {
+      "observed": 5,
+      "old_expected": 7.72,
+      "unblended_expected": 6.099,
+      "expected": 5.892
+    },
+    "plain": {
+      "observed": 10,
+      "old_expected": 9.236,
+      "unblended_expected": 11.739,
+      "expected": 11.739
+    },
+    "bomb": {
+      "observed": 8,
+      "old_expected": 6.044,
+      "unblended_expected": 5.162,
+      "expected": 5.369
+    }
+  },
+  "actor_at_most_six": {
+    "n": 12,
+    "old": {
+      "brier": 0.5625358,
+      "log_loss": 0.8227556
+    },
+    "prior": {
+      "brier": 0.5096917,
+      "log_loss": 0.7557999
+    },
+    "unblended": {
+      "brier": 0.5319594,
+      "log_loss": 0.7979603
+    },
+    "learned": {
+      "brier": 0.5333778,
+      "log_loss": 0.7986766
+    },
+    "pass": {
+      "observed": 4,
+      "old_expected": 5.138,
+      "unblended_expected": 4.28,
+      "expected": 4.104
+    },
+    "plain": {
+      "observed": 4,
+      "old_expected": 4.417,
+      "unblended_expected": 5.461,
+      "expected": 5.461
+    },
+    "bomb": {
+      "observed": 4,
+      "old_expected": 2.445,
+      "unblended_expected": 2.259,
+      "expected": 2.436
+    }
+  },
+  "menus": {
+    "bomb_only": {
+      "n": 52,
+      "old": {
+        "brier": 0.2840635,
+        "log_loss": 0.4470266
+      },
+      "prior": {
+        "brier": 0.3712558,
+        "log_loss": 0.5577308
+      },
+      "unblended": {
+        "brier": 0.32981,
+        "log_loss": 0.4968556
+      },
+      "learned": {
+        "brier": 0.2918597,
+        "log_loss": 0.4553294
+      },
+      "pass": {
+        "observed": 35,
+        "old_expected": 34.9,
+        "unblended_expected": 39.91,
+        "expected": 37.292
+      },
+      "plain": {
+        "observed": 0,
+        "old_expected": 0.0,
+        "unblended_expected": 0.0,
+        "expected": 0.0
+      },
+      "bomb": {
+        "observed": 17,
+        "old_expected": 17.1,
+        "unblended_expected": 12.09,
+        "expected": 14.708
+      }
+    },
+    "both": {
+      "n": 92,
+      "old": {
+        "brier": 0.4414308,
+        "log_loss": 0.7233008
+      },
+      "prior": {
+        "brier": 0.3395951,
+        "log_loss": 0.5689064
+      },
+      "unblended": {
+        "brier": 0.3301148,
+        "log_loss": 0.5295657
+      },
+      "learned": {
+        "brier": 0.3301148,
+        "log_loss": 0.5295657
+      },
+      "pass": {
+        "observed": 19,
+        "old_expected": 20.906,
+        "unblended_expected": 15.717,
+        "expected": 15.717
+      },
+      "plain": {
+        "observed": 73,
+        "old_expected": 60.038,
+        "unblended_expected": 75.29,
+        "expected": 75.29
+      },
+      "bomb": {
+        "observed": 0,
+        "old_expected": 11.055,
+        "unblended_expected": 0.994,
+        "expected": 0.994
+      }
+    },
+    "counter": {
+      "n": 27,
+      "old": {
+        "brier": 0.3359526,
+        "log_loss": 0.5206154
+      },
+      "prior": {
+        "brier": 0.2914593,
+        "log_loss": 0.4411034
+      },
+      "unblended": {
+        "brier": 0.3064245,
+        "log_loss": 0.4652704
+      },
+      "learned": {
+        "brier": 0.3064245,
+        "log_loss": 0.4652704
+      },
+      "pass": {
+        "observed": 18,
+        "old_expected": 18.437,
+        "unblended_expected": 19.753,
+        "expected": 19.753
+      },
+      "plain": {
+        "observed": 0,
+        "old_expected": 0.0,
+        "unblended_expected": 0.0,
+        "expected": 0.0
+      },
+      "bomb": {
+        "observed": 9,
+        "old_expected": 8.563,
+        "unblended_expected": 7.247,
+        "expected": 7.247
+      }
+    },
+    "ordinary_only": {
+      "n": 17,
+      "old": {
+        "brier": 0.4084967,
+        "log_loss": 0.60154
+      },
+      "prior": {
+        "brier": 0.3023529,
+        "log_loss": 0.493106
+      },
+      "unblended": {
+        "brier": 0.3034215,
+        "log_loss": 0.5034759
+      },
+      "learned": {
+        "brier": 0.3034215,
+        "log_loss": 0.5034759
+      },
+      "pass": {
+        "observed": 3,
+        "old_expected": 5.833,
+        "unblended_expected": 1.641,
+        "expected": 1.641
+      },
+      "plain": {
+        "observed": 14,
+        "old_expected": 11.167,
+        "unblended_expected": 15.359,
+        "expected": 15.359
+      },
+      "bomb": {
+        "observed": 0,
+        "old_expected": 0.0,
+        "unblended_expected": 0.0,
+        "expected": 0.0
+      }
+    }
+  },
+  "shapes": {
+    "BOMB": {
+      "n": 26,
+      "old": {
+        "brier": 0.3296431,
+        "log_loss": 0.5139796
+      },
+      "prior": {
+        "brier": 0.3015615,
+        "log_loss": 0.4531522
+      },
+      "unblended": {
+        "brier": 0.3171024,
+        "log_loss": 0.4782488
+      },
+      "learned": {
+        "brier": 0.3171024,
+        "log_loss": 0.4782488
+      },
+      "pass": {
+        "observed": 17,
+        "old_expected": 17.937,
+        "unblended_expected": 18.873,
+        "expected": 18.873
+      },
+      "plain": {
+        "observed": 0,
+        "old_expected": 0.0,
+        "unblended_expected": 0.0,
+        "expected": 0.0
+      },
+      "bomb": {
+        "observed": 9,
+        "old_expected": 8.063,
+        "unblended_expected": 7.127,
+        "expected": 7.127
+      }
+    },
+    "PAIR": {
+      "n": 32,
+      "old": {
+        "brier": 0.4232296,
+        "log_loss": 0.6997369
+      },
+      "prior": {
+        "brier": 0.2963531,
+        "log_loss": 0.4826499
+      },
+      "unblended": {
+        "brier": 0.3276736,
+        "log_loss": 0.5166025
+      },
+      "learned": {
+        "brier": 0.2843349,
+        "log_loss": 0.4610072
+      },
+      "pass": {
+        "observed": 5,
+        "old_expected": 9.444,
+        "unblended_expected": 8.456,
+        "expected": 7.853
+      },
+      "plain": {
+        "observed": 22,
+        "old_expected": 15.874,
+        "unblended_expected": 21.18,
+        "expected": 21.18
+      },
+      "bomb": {
+        "observed": 5,
+        "old_expected": 6.682,
+        "unblended_expected": 2.364,
+        "expected": 2.967
+      }
+    },
+    "SINGLE": {
+      "n": 76,
+      "old": {
+        "brier": 0.3509496,
+        "log_loss": 0.5685734
+      },
+      "prior": {
+        "brier": 0.2839855,
+        "log_loss": 0.4794711
+      },
+      "unblended": {
+        "brier": 0.2687457,
+        "log_loss": 0.4481829
+      },
+      "learned": {
+        "brier": 0.2652057,
+        "log_loss": 0.445742
+      },
+      "pass": {
+        "observed": 26,
+        "old_expected": 29.524,
+        "unblended_expected": 26.556,
+        "expected": 25.414
+      },
+      "plain": {
+        "observed": 45,
+        "old_expected": 34.736,
+        "unblended_expected": 44.249,
+        "expected": 44.249
+      },
+      "bomb": {
+        "observed": 5,
+        "old_expected": 11.74,
+        "unblended_expected": 5.195,
+        "expected": 6.336
+      }
+    },
+    "STEEL_PLATE": {
+      "n": 5,
+      "old": {
+        "brier": 0.6648892,
+        "log_loss": 1.046304
+      },
+      "prior": {
+        "brier": 0.79207,
+        "log_loss": 1.1369071
+      },
+      "unblended": {
+        "brier": 0.7349983,
+        "log_loss": 1.0632995
+      },
+      "learned": {
+        "brier": 0.7197817,
+        "log_loss": 1.063775
+      },
+      "pass": {
+        "observed": 3,
+        "old_expected": 1.566,
+        "unblended_expected": 1.787,
+        "expected": 1.473
+      },
+      "plain": {
+        "observed": 1,
+        "old_expected": 0.75,
+        "unblended_expected": 2.565,
+        "expected": 2.565
+      },
+      "bomb": {
+        "observed": 1,
+        "old_expected": 2.684,
+        "unblended_expected": 0.648,
+        "expected": 0.962
+      }
+    },
+    "STRAIGHT": {
+      "n": 20,
+      "old": {
+        "brier": 0.3501396,
+        "log_loss": 0.5625906
+      },
+      "prior": {
+        "brier": 0.3036275,
+        "log_loss": 0.4998902
+      },
+      "unblended": {
+        "brier": 0.2937625,
+        "log_loss": 0.4770291
+      },
+      "learned": {
+        "brier": 0.2995966,
+        "log_loss": 0.4826493
+      },
+      "pass": {
+        "observed": 8,
+        "old_expected": 8.658,
+        "unblended_expected": 8.304,
+        "expected": 8.1
+      },
+      "plain": {
+        "observed": 10,
+        "old_expected": 8.446,
+        "unblended_expected": 9.864,
+        "expected": 9.864
+      },
+      "bomb": {
+        "observed": 2,
+        "old_expected": 2.896,
+        "unblended_expected": 1.832,
+        "expected": 2.035
+      }
+    },
+    "STRAIGHT_FLUSH": {
+      "n": 1,
+      "old": {
+        "brier": 0.5,
+        "log_loss": 0.6931472
+      },
+      "prior": {
+        "brier": 0.0288,
+        "log_loss": 0.1278334
+      },
+      "unblended": {
+        "brier": 0.0288,
+        "log_loss": 0.1278334
+      },
+      "learned": {
+        "brier": 0.0288,
+        "log_loss": 0.1278334
+      },
+      "pass": {
+        "observed": 1,
+        "old_expected": 0.5,
+        "unblended_expected": 0.88,
+        "expected": 0.88
+      },
+      "plain": {
+        "observed": 0,
+        "old_expected": 0.0,
+        "unblended_expected": 0.0,
+        "expected": 0.0
+      },
+      "bomb": {
+        "observed": 0,
+        "old_expected": 0.5,
+        "unblended_expected": 0.12,
+        "expected": 0.12
+      }
+    },
+    "TRIPLET": {
+      "n": 4,
+      "old": {
+        "brier": 0.3289644,
+        "log_loss": 0.5245947
+      },
+      "prior": {
+        "brier": 0.2420625,
+        "log_loss": 0.3873422
+      },
+      "unblended": {
+        "brier": 0.2214566,
+        "log_loss": 0.3644972
+      },
+      "learned": {
+        "brier": 0.1845821,
+        "log_loss": 0.3330426
+      },
+      "pass": {
+        "observed": 1,
+        "old_expected": 1.984,
+        "unblended_expected": 1.738,
+        "expected": 1.596
+      },
+      "plain": {
+        "observed": 2,
+        "old_expected": 1.13,
+        "unblended_expected": 1.669,
+        "expected": 1.669
+      },
+      "bomb": {
+        "observed": 1,
+        "old_expected": 0.887,
+        "unblended_expected": 0.593,
+        "expected": 0.735
+      }
+    },
+    "TRIPLET_WITH_PAIR": {
+      "n": 12,
+      "old": {
+        "brier": 0.2691687,
+        "log_loss": 0.4652308
+      },
+      "prior": {
+        "brier": 0.267975,
+        "log_loss": 0.4619598
+      },
+      "unblended": {
+        "brier": 0.267897,
+        "log_loss": 0.4483075
+      },
+      "learned": {
+        "brier": 0.2572683,
+        "log_loss": 0.4331786
+      },
+      "pass": {
+        "observed": 5,
+        "old_expected": 5.81,
+        "unblended_expected": 5.424,
+        "expected": 5.467
+      },
+      "plain": {
+        "observed": 5,
+        "old_expected": 4.614,
+        "unblended_expected": 5.03,
+        "expected": 5.03
+      },
+      "bomb": {
+        "observed": 2,
+        "old_expected": 1.576,
+        "unblended_expected": 1.546,
+        "expected": 1.503
+      }
+    },
+    "TRIPLE_PAIR": {
+      "n": 12,
+      "old": {
+        "brier": 0.6032281,
+        "log_loss": 0.8539666
+      },
+      "prior": {
+        "brier": 0.8670833,
+        "log_loss": 1.2553642
+      },
+      "unblended": {
+        "brier": 0.6764822,
+        "log_loss": 0.9023072
+      },
+      "learned": {
+        "brier": 0.6695572,
+        "log_loss": 0.9021227
+      },
+      "pass": {
+        "observed": 9,
+        "old_expected": 4.654,
+        "unblended_expected": 5.002,
+        "expected": 4.745
+      },
+      "plain": {
+        "observed": 2,
+        "old_expected": 5.655,
+        "unblended_expected": 6.092,
+        "expected": 6.092
+      },
+      "bomb": {
+        "observed": 1,
+        "old_expected": 1.691,
+        "unblended_expected": 0.906,
+        "expected": 1.163
+      }
+    }
+  },
+  "games": [
+    {
+      "game": 1,
+      "previous_games": 0,
+      "n": 18,
+      "old": {
+        "brier": 0.7291667,
+        "log_loss": 1.1167371
+      },
+      "prior": {
+        "brier": 0.3129417,
+        "log_loss": 0.5047482
+      },
+      "unblended": {
+        "brier": 0.3332972,
+        "log_loss": 0.5329188
+      },
+      "learned": {
+        "brier": 0.3129417,
+        "log_loss": 0.5047482
+      },
+      "pass": {
+        "observed": 5,
+        "old_expected": 6.25,
+        "unblended_expected": 5.74,
+        "expected": 4.88
+      },
+      "plain": {
+        "observed": 11,
+        "old_expected": 3.75,
+        "unblended_expected": 11.185,
+        "expected": 11.185
+      },
+      "bomb": {
+        "observed": 2,
+        "old_expected": 8.0,
+        "unblended_expected": 1.075,
+        "expected": 1.935
+      }
+    },
+    {
+      "game": 2,
+      "previous_games": 1,
+      "n": 19,
+      "old": {
+        "brier": 0.5309353,
+        "log_loss": 0.8156408
+      },
+      "prior": {
+        "brier": 0.3295553,
+        "log_loss": 0.5510624
+      },
+      "unblended": {
+        "brier": 0.3016483,
+        "log_loss": 0.4860179
+      },
+      "learned": {
+        "brier": 0.3146646,
+        "log_loss": 0.4995966
+      },
+      "pass": {
+        "observed": 8,
+        "old_expected": 5.931,
+        "unblended_expected": 5.67,
+        "expected": 5.534
+      },
+      "plain": {
+        "observed": 10,
+        "old_expected": 7.236,
+        "unblended_expected": 10.949,
+        "expected": 10.949
+      },
+      "bomb": {
+        "observed": 1,
+        "old_expected": 5.833,
+        "unblended_expected": 2.38,
+        "expected": 2.516
+      }
+    },
+    {
+      "game": 3,
+      "previous_games": 2,
+      "n": 19,
+      "old": {
+        "brier": 0.3232304,
+        "log_loss": 0.5466867
+      },
+      "prior": {
+        "brier": 0.2958184,
+        "log_loss": 0.5035624
+      },
+      "unblended": {
+        "brier": 0.2486412,
+        "log_loss": 0.4342048
+      },
+      "learned": {
+        "brier": 0.2689054,
+        "log_loss": 0.4596726
+      },
+      "pass": {
+        "observed": 10,
+        "old_expected": 7.251,
+        "unblended_expected": 7.915,
+        "expected": 7.574
+      },
+      "plain": {
+        "observed": 8,
+        "old_expected": 7.559,
+        "unblended_expected": 8.371,
+        "expected": 8.371
+      },
+      "bomb": {
+        "observed": 1,
+        "old_expected": 4.19,
+        "unblended_expected": 2.714,
+        "expected": 3.055
+      }
+    },
+    {
+      "game": 4,
+      "previous_games": 3,
+      "n": 18,
+      "old": {
+        "brier": 0.2707402,
+        "log_loss": 0.4620301
+      },
+      "prior": {
+        "brier": 0.19035,
+        "log_loss": 0.3439908
+      },
+      "unblended": {
+        "brier": 0.2297852,
+        "log_loss": 0.383606
+      },
+      "learned": {
+        "brier": 0.2229524,
+        "log_loss": 0.3750291
+      },
+      "pass": {
+        "observed": 6,
+        "old_expected": 8.456,
+        "unblended_expected": 7.782,
+        "expected": 7.725
+      },
+      "plain": {
+        "observed": 10,
+        "old_expected": 7.295,
+        "unblended_expected": 8.789,
+        "expected": 8.789
+      },
+      "bomb": {
+        "observed": 2,
+        "old_expected": 2.249,
+        "unblended_expected": 1.43,
+        "expected": 1.487
+      }
+    },
+    {
+      "game": 5,
+      "previous_games": 4,
+      "n": 27,
+      "old": {
+        "brier": 0.28496,
+        "log_loss": 0.4668547
+      },
+      "prior": {
+        "brier": 0.3389833,
+        "log_loss": 0.5423709
+      },
+      "unblended": {
+        "brier": 0.279593,
+        "log_loss": 0.4311512
+      },
+      "learned": {
+        "brier": 0.2801671,
+        "log_loss": 0.4350048
+      },
+      "pass": {
+        "observed": 13,
+        "old_expected": 12.621,
+        "unblended_expected": 12.697,
+        "expected": 12.398
+      },
+      "plain": {
+        "observed": 11,
+        "old_expected": 10.178,
+        "unblended_expected": 11.551,
+        "expected": 11.551
+      },
+      "bomb": {
+        "observed": 3,
+        "old_expected": 4.201,
+        "unblended_expected": 2.752,
+        "expected": 3.051
+      }
+    },
+    {
+      "game": 6,
+      "previous_games": 5,
+      "n": 22,
+      "old": {
+        "brier": 0.2808615,
+        "log_loss": 0.4647406
+      },
+      "prior": {
+        "brier": 0.2874614,
+        "log_loss": 0.4733152
+      },
+      "unblended": {
+        "brier": 0.3207893,
+        "log_loss": 0.4985497
+      },
+      "learned": {
+        "brier": 0.3002048,
+        "log_loss": 0.4755914
+      },
+      "pass": {
+        "observed": 9,
+        "old_expected": 10.805,
+        "unblended_expected": 10.583,
+        "expected": 10.404
+      },
+      "plain": {
+        "observed": 9,
+        "old_expected": 8.198,
+        "unblended_expected": 8.916,
+        "expected": 8.916
+      },
+      "bomb": {
+        "observed": 4,
+        "old_expected": 2.997,
+        "unblended_expected": 2.501,
+        "expected": 2.681
+      }
+    },
+    {
+      "game": 7,
+      "previous_games": 6,
+      "n": 18,
+      "old": {
+        "brier": 0.3486289,
+        "log_loss": 0.5416989
+      },
+      "prior": {
+        "brier": 0.4365694,
+        "log_loss": 0.6371291
+      },
+      "unblended": {
+        "brier": 0.4346871,
+        "log_loss": 0.6652104
+      },
+      "learned": {
+        "brier": 0.4122422,
+        "log_loss": 0.6390477
+      },
+      "pass": {
+        "observed": 7,
+        "old_expected": 9.334,
+        "unblended_expected": 9.813,
+        "expected": 9.539
+      },
+      "plain": {
+        "observed": 5,
+        "old_expected": 4.708,
+        "unblended_expected": 5.115,
+        "expected": 5.115
+      },
+      "bomb": {
+        "observed": 6,
+        "old_expected": 3.958,
+        "unblended_expected": 3.072,
+        "expected": 3.346
+      }
+    },
+    {
+      "game": 8,
+      "previous_games": 7,
+      "n": 16,
+      "old": {
+        "brier": 0.3133698,
+        "log_loss": 0.4950844
+      },
+      "prior": {
+        "brier": 0.4259187,
+        "log_loss": 0.6582606
+      },
+      "unblended": {
+        "brier": 0.3632656,
+        "log_loss": 0.5406364
+      },
+      "learned": {
+        "brier": 0.3367583,
+        "log_loss": 0.5116928
+      },
+      "pass": {
+        "observed": 6,
+        "old_expected": 5.924,
+        "unblended_expected": 5.609,
+        "expected": 5.482
+      },
+      "plain": {
+        "observed": 8,
+        "old_expected": 8.315,
+        "unblended_expected": 9.044,
+        "expected": 9.044
+      },
+      "bomb": {
+        "observed": 2,
+        "old_expected": 1.761,
+        "unblended_expected": 1.348,
+        "expected": 1.474
+      }
+    },
+    {
+      "game": 9,
+      "previous_games": 8,
+      "n": 18,
+      "old": {
+        "brier": 0.4506093,
+        "log_loss": 0.6993731
+      },
+      "prior": {
+        "brier": 0.4172417,
+        "log_loss": 0.6525798
+      },
+      "unblended": {
+        "brier": 0.4335593,
+        "log_loss": 0.6627972
+      },
+      "learned": {
+        "brier": 0.4167721,
+        "log_loss": 0.6458369
+      },
+      "pass": {
+        "observed": 6,
+        "old_expected": 6.975,
+        "unblended_expected": 4.621,
+        "expected": 4.457
+      },
+      "plain": {
+        "observed": 10,
+        "old_expected": 9.418,
+        "unblended_expected": 12.015,
+        "expected": 12.015
+      },
+      "bomb": {
+        "observed": 2,
+        "old_expected": 1.607,
+        "unblended_expected": 1.364,
+        "expected": 1.528
+      }
+    },
+    {
+      "game": 10,
+      "previous_games": 9,
+      "n": 13,
+      "old": {
+        "brier": 0.2998116,
+        "log_loss": 0.5138312
+      },
+      "prior": {
+        "brier": 0.3812385,
+        "log_loss": 0.578072
+      },
+      "unblended": {
+        "brier": 0.3318664,
+        "log_loss": 0.5025196
+      },
+      "learned": {
+        "brier": 0.2896584,
+        "log_loss": 0.4564089
+      },
+      "pass": {
+        "observed": 5,
+        "old_expected": 6.53,
+        "unblended_expected": 6.588,
+        "expected": 6.409
+      },
+      "plain": {
+        "observed": 5,
+        "old_expected": 4.548,
+        "unblended_expected": 4.716,
+        "expected": 4.716
+      },
+      "bomb": {
+        "observed": 3,
+        "old_expected": 1.923,
+        "unblended_expected": 1.697,
+        "expected": 1.876
+      }
+    }
+  ],
+  "leads": {
+    "n": 50,
+    "uniform": {
+      "brier": 0.7999206,
+      "log_loss": 1.6897146
+    },
+    "weighted": {
+      "brier": 0.7630119,
+      "log_loss": 1.5924192
+    }
+  }
+}

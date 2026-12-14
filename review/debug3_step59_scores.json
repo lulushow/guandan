@@ -1,0 +1,566 @@
+{
+  "game_id": "GAME-573b3d4cce794409",
+  "step": 59,
+  "public_remaining": {
+    "S": 2,
+    "E": 16,
+    "N": 6,
+    "W": 2
+  },
+  "seed": 20261214,
+  "python_hash_seed": "0",
+  "samples": 96,
+  "continuation": "DanLM (pre-game-3 revision), complete public prefix; uniform physical cards retaining seat counts",
+  "scores": {
+    "pass": {
+      "net": -28,
+      "sn_first": 46
+    },
+    "bomb": {
+      "net": -8,
+      "sn_first": 50
+    },
+    "three": {
+      "net": -123,
+      "sn_first": 24
+    }
+  },
+  "paired_better_equal_worse": {
+    "bomb": [
+      27,
+      45,
+      24
+    ],
+    "three": [
+      12,
+      29,
+      55
+    ]
+  },
+  "fixed_deal": {
+    "danlm": {
+      "pass": [
+        0,
+        1
+      ],
+      "bomb": [
+        0,
+        2
+      ],
+      "three": [
+        0,
+        2
+      ]
+    },
+    "greedy": {
+      "pass": [
+        0,
+        1
+      ],
+      "bomb": [
+        0,
+        2
+      ],
+      "three": [
+        0,
+        1
+      ]
+    },
+    "balanced": {
+      "pass": [
+        1,
+        0
+      ],
+      "bomb": [
+        0,
+        2
+      ],
+      "three": [
+        0,
+        2
+      ]
+    }
+  },
+  "per_sample_net": [
+    {
+      "pass": 2,
+      "bomb": 1,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": -1,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": -1,
+      "three": -1
+    },
+    {
+      "pass": 2,
+      "bomb": -2,
+      "three": 1
+    },
+    {
+      "pass": -3,
+      "bomb": 1,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 3,
+      "three": 1
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -2
+    },
+    {
+      "pass": 3,
+      "bomb": -1,
+      "three": 2
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": -2
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": -3,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -3,
+      "bomb": 1,
+      "three": -2
+    },
+    {
+      "pass": 2,
+      "bomb": 2,
+      "three": 2
+    },
+    {
+      "pass": 1,
+      "bomb": 2,
+      "three": -1
+    },
+    {
+      "pass": -3,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": -2
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": -3,
+      "bomb": -1,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": -3,
+      "bomb": -1,
+      "three": -3
+    },
+    {
+      "pass": 2,
+      "bomb": -3,
+      "three": 2
+    },
+    {
+      "pass": 2,
+      "bomb": -3,
+      "three": 2
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": 2
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -2
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -1,
+      "three": -2
+    },
+    {
+      "pass": 3,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -1,
+      "bomb": 1,
+      "three": -2
+    },
+    {
+      "pass": -1,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": -3,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -2,
+      "bomb": -1,
+      "three": -3
+    },
+    {
+      "pass": -1,
+      "bomb": 3,
+      "three": 1
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": 3
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": 3,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -2,
+      "bomb": 3,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": -1,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": 3,
+      "three": -1
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": 3
+    },
+    {
+      "pass": -2,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -1,
+      "bomb": -1,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -1,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": 2,
+      "bomb": 3,
+      "three": 1
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": -2,
+      "bomb": 2,
+      "three": -1
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": 3,
+      "three": -2
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -3,
+      "bomb": 1,
+      "three": -2
+    },
+    {
+      "pass": 3,
+      "bomb": 1,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": 3,
+      "three": 2
+    },
+    {
+      "pass": 3,
+      "bomb": 2,
+      "three": 3
+    },
+    {
+      "pass": -1,
+      "bomb": -1,
+      "three": -2
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": -2,
+      "three": -2
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -3,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -2
+    },
+    {
+      "pass": -2,
+      "bomb": 2,
+      "three": -2
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -3
+    },
+    {
+      "pass": -1,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": -3,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": -1,
+      "bomb": 2,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -1,
+      "three": 1
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -3
+    },
+    {
+      "pass": -3,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": 1,
+      "bomb": 2,
+      "three": -1
+    },
+    {
+      "pass": 2,
+      "bomb": -1,
+      "three": -1
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": 1
+    },
+    {
+      "pass": 1,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -3
+    },
+    {
+      "pass": -2,
+      "bomb": -3,
+      "three": -2
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -2
+    },
+    {
+      "pass": -3,
+      "bomb": 1,
+      "three": -2
+    },
+    {
+      "pass": -3,
+      "bomb": 1,
+      "three": -1
+    },
+    {
+      "pass": -3,
+      "bomb": -1,
+      "three": 2
+    },
+    {
+      "pass": -2,
+      "bomb": -2,
+      "three": -3
+    },
+    {
+      "pass": 3,
+      "bomb": 3,
+      "three": 1
+    }
+  ]
+}

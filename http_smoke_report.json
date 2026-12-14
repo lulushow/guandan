@@ -1,0 +1,18 @@
+[
+  {
+    "instance": "agent-1",
+    "pid": 560,
+    "port": 40485,
+    "check_ms": 27.45,
+    "valid": true,
+    "callback": 200
+  },
+  {
+    "instance": "agent-2",
+    "pid": 561,
+    "port": 45173,
+    "check_ms": 27.33,
+    "valid": true,
+    "callback": 200
+  }
+]

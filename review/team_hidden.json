@@ -1,0 +1,3594 @@
+{
+  "matches_sha256": "37c74f708984409217205c82c297ffb944e27a15908f91f4723d9f6c539b2d5d",
+  "source_sha256": {
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "hold_belief.py": "c6bbf0a320529d89077ff21a58e6969f5145add23a771854000360923c1fdb42",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "aa5d2125a7cdb5cda502726872c3919d98c4f3cb42c96b9e2ad516cbcf325e68",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "mc_rollout.py": "0bcc1d2ec1c32c331eecef777c774e62965e5f30286ada4c5836241aef799246",
+    "review/team_hidden.py": "18c039b7550105b3ff99b59753c2682df64fd642674c41d3d582273de507cb73",
+    "review/audit_team_choices.py": "087024ea9e9836111d14ac613b0da806c11d264940640cca63a56254e66a64f6",
+    "review/evaluate_rollout_opponent.py": "d8812d1fb9d51e7423f5db9f81f35da57cf382dfb5665576bafd38110502071b",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725"
+  },
+  "protocol": [
+    "Each non-finishing play by either team member before first place forecasts only the adjacent enemy turn, including passes. No later reply belongs to that trial.",
+    "Both models use strictly earlier DEBUG profiles and the same 128 weighted allocations from the acting seat's own remaining cards and confirmed public prefix. Real hidden hands are used by the offline export validator only.",
+    "Use the rollout menu with its long-hand approximation. Forced passes and legal finishes override learned choices. Brier is the mean sum of squared errors across classes.",
+    "Retrospective calibration on shared games. Neither an independent holdout nor win rate."
+  ],
+  "labels": [
+    "pass",
+    "ordinary",
+    "bomb"
+  ],
+  "draws_per_forecast": 128,
+  "all": {
+    "n": 152,
+    "observed": {
+      "pass": 67,
+      "ordinary": 67,
+      "bomb": 18
+    },
+    "old": {
+      "brier": 0.4743394,
+      "expected": {
+        "pass": 75.922,
+        "ordinary": 58.7332,
+        "bomb": 17.3448
+      },
+      "by_class": {
+        "pass": 0.2108896,
+        "ordinary": 0.1668665,
+        "bomb": 0.0965833
+      }
+    },
+    "new": {
+      "brier": 0.4427103,
+      "expected": {
+        "pass": 69.6718,
+        "ordinary": 72.9134,
+        "bomb": 9.4149
+      },
+      "by_class": {
+        "pass": 0.2119631,
+        "ordinary": 0.1427862,
+        "bomb": 0.087961
+      }
+    }
+  },
+  "first_five": {
+    "n": 80,
+    "observed": {
+      "pass": 33,
+      "ordinary": 41,
+      "bomb": 6
+    },
+    "old": {
+      "brier": 0.4742688,
+      "expected": {
+        "pass": 37.3247,
+        "ordinary": 29.8129,
+        "bomb": 12.8624
+      },
+      "by_class": {
+        "pass": 0.2045924,
+        "ordinary": 0.18643,
+        "bomb": 0.0832464
+      }
+    },
+    "new": {
+      "brier": 0.3810786,
+      "expected": {
+        "pass": 33.8319,
+        "ordinary": 40.4648,
+        "bomb": 5.7033
+      },
+      "by_class": {
+        "pass": 0.1915427,
+        "ordinary": 0.1311579,
+        "bomb": 0.058378
+      }
+    }
+  },
+  "after_five": {
+    "n": 72,
+    "observed": {
+      "ordinary": 26,
+      "pass": 34,
+      "bomb": 12
+    },
+    "old": {
+      "brier": 0.4744178,
+      "expected": {
+        "pass": 38.5973,
+        "ordinary": 28.9203,
+        "bomb": 4.4824
+      },
+      "by_class": {
+        "pass": 0.2178866,
+        "ordinary": 0.1451292,
+        "bomb": 0.111402
+      }
+    },
+    "new": {
+      "brier": 0.51119,
+      "expected": {
+        "pass": 35.8399,
+        "ordinary": 32.4486,
+        "bomb": 3.7115
+      },
+      "by_class": {
+        "pass": 0.2346525,
+        "ordinary": 0.1557066,
+        "bomb": 0.1208309
+      }
+    }
+  },
+  "ordinary": {
+    "n": 125,
+    "observed": {
+      "pass": 46,
+      "ordinary": 67,
+      "bomb": 12
+    },
+    "old": {
+      "brier": 0.5031092,
+      "expected": {
+        "pass": 52.7671,
+        "ordinary": 58.7332,
+        "bomb": 13.4997
+      },
+      "by_class": {
+        "pass": 0.2195981,
+        "ordinary": 0.2029097,
+        "bomb": 0.0806015
+      }
+    },
+    "new": {
+      "brier": 0.462489,
+      "expected": {
+        "pass": 45.6707,
+        "ordinary": 72.9134,
+        "bomb": 6.4159
+      },
+      "by_class": {
+        "pass": 0.2198238,
+        "ordinary": 0.1736281,
+        "bomb": 0.0690371
+      }
+    }
+  },
+  "bombs": {
+    "n": 27,
+    "observed": {
+      "pass": 21,
+      "bomb": 6
+    },
+    "old": {
+      "brier": 0.3411455,
+      "expected": {
+        "pass": 23.1548,
+        "ordinary": 0.0,
+        "bomb": 3.8452
+      },
+      "by_class": {
+        "pass": 0.1705727,
+        "ordinary": 0.0,
+        "bomb": 0.1705727
+      }
+    },
+    "new": {
+      "brier": 0.3511426,
+      "expected": {
+        "pass": 24.001,
+        "ordinary": 0.0,
+        "bomb": 2.999
+      },
+      "by_class": {
+        "pass": 0.1755713,
+        "ordinary": 0.0,
+        "bomb": 0.1755713
+      }
+    }
+  },
+  "games": [
+    {
+      "game": 1,
+      "n": 15,
+      "observed": {
+        "pass": 4,
+        "ordinary": 9,
+        "bomb": 2
+      },
+      "old": {
+        "brier": 0.7514825,
+        "expected": {
+          "pass": 7.5452,
+          "ordinary": 2.8205,
+          "bomb": 4.6343
+        },
+        "by_class": {
+          "pass": 0.2462576,
+          "ordinary": 0.3274022,
+          "bomb": 0.1778227
+        }
+      },
+      "new": {
+        "brier": 0.432458,
+        "expected": {
+          "pass": 6.2063,
+          "ordinary": 7.6502,
+          "bomb": 1.1435
+        },
+        "by_class": {
+          "pass": 0.2135608,
+          "ordinary": 0.1272662,
+          "bomb": 0.091631
+        }
+      }
+    },
+    {
+      "game": 2,
+      "n": 15,
+      "observed": {
+        "pass": 5,
+        "ordinary": 9,
+        "bomb": 1
+      },
+      "old": {
+        "brier": 0.5570523,
+        "expected": {
+          "pass": 6.6062,
+          "ordinary": 5.575,
+          "bomb": 2.8189
+        },
+        "by_class": {
+          "pass": 0.2268436,
+          "ordinary": 0.222658,
+          "bomb": 0.1075507
+        }
+      },
+      "new": {
+        "brier": 0.4205213,
+        "expected": {
+          "pass": 5.8786,
+          "ordinary": 7.9874,
+          "bomb": 1.134
+        },
+        "by_class": {
+          "pass": 0.2027847,
+          "ordinary": 0.1470888,
+          "bomb": 0.0706479
+        }
+      }
+    },
+    {
+      "game": 3,
+      "n": 15,
+      "observed": {
+        "pass": 7,
+        "ordinary": 8
+      },
+      "old": {
+        "brier": 0.422752,
+        "expected": {
+          "pass": 5.4395,
+          "ordinary": 7.7147,
+          "bomb": 1.8459
+        },
+        "by_class": {
+          "pass": 0.2157847,
+          "ordinary": 0.1809524,
+          "bomb": 0.026015
+        }
+      },
+      "new": {
+        "brier": 0.4222889,
+        "expected": {
+          "pass": 5.1393,
+          "ordinary": 8.8264,
+          "bomb": 1.0343
+        },
+        "by_class": {
+          "pass": 0.2163828,
+          "ordinary": 0.1909774,
+          "bomb": 0.0149287
+        }
+      }
+    },
+    {
+      "game": 4,
+      "n": 14,
+      "observed": {
+        "ordinary": 7,
+        "pass": 5,
+        "bomb": 2
+      },
+      "old": {
+        "brier": 0.3814861,
+        "expected": {
+          "pass": 7.9041,
+          "ordinary": 4.5923,
+          "bomb": 1.5036
+        },
+        "by_class": {
+          "pass": 0.1825866,
+          "ordinary": 0.1009987,
+          "bomb": 0.0979007
+        }
+      },
+      "new": {
+        "brier": 0.3227268,
+        "expected": {
+          "pass": 7.2822,
+          "ordinary": 5.7031,
+          "bomb": 1.0148
+        },
+        "by_class": {
+          "pass": 0.1605956,
+          "ordinary": 0.0635976,
+          "bomb": 0.0985337
+        }
+      }
+    },
+    {
+      "game": 5,
+      "n": 21,
+      "observed": {
+        "pass": 12,
+        "ordinary": 8,
+        "bomb": 1
+      },
+      "old": {
+        "brier": 0.3157808,
+        "expected": {
+          "pass": 9.8297,
+          "ordinary": 9.1104,
+          "bomb": 2.0599
+        },
+        "by_class": {
+          "pass": 0.1656137,
+          "ordinary": 0.1207253,
+          "bomb": 0.0294418
+        }
+      },
+      "new": {
+        "brier": 0.325671,
+        "expected": {
+          "pass": 9.3255,
+          "ordinary": 10.2976,
+          "bomb": 1.3768
+        },
+        "by_class": {
+          "pass": 0.1706742,
+          "ordinary": 0.1248704,
+          "bomb": 0.0301265
+        }
+      }
+    },
+    {
+      "game": 6,
+      "n": 12,
+      "observed": {
+        "ordinary": 4,
+        "pass": 6,
+        "bomb": 2
+      },
+      "old": {
+        "brier": 0.4232829,
+        "expected": {
+          "pass": 6.4297,
+          "ordinary": 4.8883,
+          "bomb": 0.682
+        },
+        "by_class": {
+          "pass": 0.1895312,
+          "ordinary": 0.1136438,
+          "bomb": 0.120108
+        }
+      },
+      "new": {
+        "brier": 0.4693788,
+        "expected": {
+          "pass": 5.8326,
+          "ordinary": 5.617,
+          "bomb": 0.5504
+        },
+        "by_class": {
+          "pass": 0.2101209,
+          "ordinary": 0.1313868,
+          "bomb": 0.1278711
+        }
+      }
+    },
+    {
+      "game": 7,
+      "n": 17,
+      "observed": {
+        "ordinary": 4,
+        "pass": 8,
+        "bomb": 5
+      },
+      "old": {
+        "brier": 0.616045,
+        "expected": {
+          "pass": 9.0798,
+          "ordinary": 6.6356,
+          "bomb": 1.2846
+        },
+        "by_class": {
+          "pass": 0.2669932,
+          "ordinary": 0.1440009,
+          "bomb": 0.2050509
+        }
+      },
+      "new": {
+        "brier": 0.695641,
+        "expected": {
+          "pass": 8.8182,
+          "ordinary": 7.3001,
+          "bomb": 0.8817
+        },
+        "by_class": {
+          "pass": 0.3019488,
+          "ordinary": 0.1682365,
+          "bomb": 0.2254557
+        }
+      }
+    },
+    {
+      "game": 8,
+      "n": 13,
+      "observed": {
+        "ordinary": 7,
+        "pass": 4,
+        "bomb": 2
+      },
+      "old": {
+        "brier": 0.3816602,
+        "expected": {
+          "pass": 5.4883,
+          "ordinary": 6.5595,
+          "bomb": 0.9522
+        },
+        "by_class": {
+          "pass": 0.1748131,
+          "ordinary": 0.1326633,
+          "bomb": 0.0741838
+        }
+      },
+      "new": {
+        "brier": 0.408585,
+        "expected": {
+          "pass": 4.7598,
+          "ordinary": 7.4855,
+          "bomb": 0.7546
+        },
+        "by_class": {
+          "pass": 0.1875241,
+          "ordinary": 0.1385658,
+          "bomb": 0.0824952
+        }
+      }
+    },
+    {
+      "game": 9,
+      "n": 19,
+      "observed": {
+        "ordinary": 8,
+        "pass": 10,
+        "bomb": 1
+      },
+      "old": {
+        "brier": 0.4853177,
+        "expected": {
+          "pass": 10.1168,
+          "ordinary": 7.9806,
+          "bomb": 0.9026
+        },
+        "by_class": {
+          "pass": 0.2345093,
+          "ordinary": 0.2079918,
+          "bomb": 0.0428166
+        }
+      },
+      "new": {
+        "brier": 0.5050372,
+        "expected": {
+          "pass": 9.0809,
+          "ordinary": 9.0114,
+          "bomb": 0.9077
+        },
+        "by_class": {
+          "pass": 0.2449957,
+          "ordinary": 0.2153956,
+          "bomb": 0.0446459
+        }
+      }
+    },
+    {
+      "game": 10,
+      "n": 11,
+      "observed": {
+        "ordinary": 3,
+        "pass": 6,
+        "bomb": 2
+      },
+      "old": {
+        "brier": 0.4021183,
+        "expected": {
+          "pass": 7.4828,
+          "ordinary": 2.8562,
+          "bomb": 0.6609
+        },
+        "by_class": {
+          "pass": 0.1951206,
+          "ordinary": 0.0873723,
+          "bomb": 0.1196253
+        }
+      },
+      "new": {
+        "brier": 0.4036298,
+        "expected": {
+          "pass": 7.3483,
+          "ordinary": 3.0346,
+          "bomb": 0.617
+        },
+        "by_class": {
+          "pass": 0.1952424,
+          "ordinary": 0.0800313,
+          "bomb": 0.1283561
+        }
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "game": 1,
+      "step": 1,
+      "seat": "S",
+      "kind": "STEEL_PLATE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.318359375,
+        0.220703125,
+        0.4609375
+      ],
+      "new": [
+        0.22226562500000036,
+        0.7168359375000003,
+        0.060898437500000145
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 1,
+      "step": 7,
+      "seat": "N",
+      "kind": "STEEL_PLATE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.51171875,
+        0.1484375,
+        0.33984375
+      ],
+      "new": [
+        0.4883593749999998,
+        0.3810937499999997,
+        0.1305468750000001
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 1,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.330078125,
+        0.330078125,
+        0.33984375
+      ],
+      "new": [
+        0.11359374999999974,
+        0.8694140625000013,
+        0.01699218749999997
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 13,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.26936642298319863,
+        0.26936642298319863,
+        0.46126715403360263
+      ],
+      "new": [
+        0.11845068616134374,
+        0.8584859561369748,
+        0.0230633577016801
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 15,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.568209955562156,
+        0.12526785137540153,
+        0.30652219306244316
+      ],
+      "new": [
+        0.5697499381406843,
+        0.2751762051621896,
+        0.15507385669712695
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.26765613593611476,
+        0.26765613593611476,
+        0.46468772812777037
+      ],
+      "new": [
+        0.11858750912511068,
+        0.8581781044684991,
+        0.02323438640638849
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 23,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.38568272861134156,
+        0.38568272861134156,
+        0.22863454277731635
+      ],
+      "new": [
+        0.10914538171109264,
+        0.8794228911500416,
+        0.011431727138865824
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 27,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.8021483516181305,
+        0.0,
+        0.19785164838186978
+      ],
+      "new": [
+        0.8773319780032411,
+        0.0,
+        0.12266802199675934
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 1,
+      "step": 31,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 15,
+      "old": [
+        0.4009773620067819,
+        0.4009773620067819,
+        0.1980452759864357
+      ],
+      "new": [
+        0.1079218110394575,
+        0.8821759251612216,
+        0.009902263799321789
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 33,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.27135361893856946,
+        0.27135361893856946,
+        0.457292762122861
+      ],
+      "new": [
+        0.11829171048491442,
+        0.8588436514089433,
+        0.02286463810614305
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 35,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.8995931467390482,
+        0.0,
+        0.10040685326095193
+      ],
+      "new": [
+        0.93774775097821,
+        0.0,
+        0.06225224902179018
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 1,
+      "step": 41,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 12,
+      "old": [
+        0.8147026525449924,
+        0.0,
+        0.18529734745500737
+      ],
+      "new": [
+        0.8888215915269956,
+        0.0,
+        0.11117840847300443
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 1,
+      "step": 45,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.2735463094672234,
+        0.2735463094672234,
+        0.4529073810655529
+      ],
+      "new": [
+        0.11811629524262199,
+        0.8411220404614775,
+        0.04076166429589973
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 47,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.8725311657218783,
+        0.1274688342781219,
+        0.0
+      ],
+      "new": [
+        0.7705560982993808,
+        0.2294439017006194,
+        0.0
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 1,
+      "step": 49,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 8,
+      "old": [
+        0.5592369099632888,
+        0.0,
+        0.44076309003671144
+      ],
+      "new": [
+        0.6473895279706313,
+        0.0,
+        0.3526104720293693
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 2,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.25941742046356964,
+        0.6512467893835638,
+        0.08933579015286874
+      ],
+      "new": [
+        0.19432415131108652,
+        0.7866089078137065,
+        0.019066940875208285
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 2,
+      "step": 5,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.26628563861797694,
+        0.6423882216907407,
+        0.09132613969128446
+      ],
+      "new": [
+        0.1944015878874799,
+        0.7840661348342782,
+        0.021532277278243448
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 9,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.39960240517528683,
+        0.2341806038200483,
+        0.36621699100466504
+      ],
+      "new": [
+        0.39238119845413405,
+        0.3993284903834886,
+        0.20829031116237828
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 11,
+      "seat": "N",
+      "kind": "STRAIGHT_FLUSH",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 22,
+      "old": [
+        0.7317495108304048,
+        0.0,
+        0.26825048916959493
+      ],
+      "new": [
+        0.9356198825992965,
+        0.0,
+        0.0643801174007028
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 2,
+      "step": 15,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.24241917444166983,
+        0.6783251869249971,
+        0.0792556386333322
+      ],
+      "new": [
+        0.15765205405600902,
+        0.8337409987620904,
+        0.00860694718190033
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 19,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.5469419779483093,
+        0.24398665252171223,
+        0.20907136952997663
+      ],
+      "new": [
+        0.5316868140882748,
+        0.3047873538587361,
+        0.16352583205298712
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 2,
+      "step": 23,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.2620247701773868,
+        0.6647520821848852,
+        0.07322314763772712
+      ],
+      "new": [
+        0.14262274175259035,
+        0.8490485589900375,
+        0.008328699257371808
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 25,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.5660628542161571,
+        0.23180423195752176,
+        0.20213291382632204
+      ],
+      "new": [
+        0.5091461207414867,
+        0.3709373680067771,
+        0.11991651125173702
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 27,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 12,
+      "old": [
+        0.6301791342667383,
+        0.0,
+        0.36982086573326145
+      ],
+      "new": [
+        0.778107480560043,
+        0.0,
+        0.22189251943995664
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 2,
+      "step": 31,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.24347302596265363,
+        0.4869460519253071,
+        0.2695809221120396
+      ],
+      "new": [
+        0.12328304161083752,
+        0.8567753559315594,
+        0.019941602457602934
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 33,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 7,
+      "old": [
+        0.5523004419875848,
+        0.3135391856751819,
+        0.1341603723372342
+      ],
+      "new": [
+        0.4525123103355796,
+        0.48480073343825364,
+        0.06268695622616756
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.2350413052275671,
+        0.4700826104551342,
+        0.29487608431729884
+      ],
+      "new": [
+        0.12434111455903965,
+        0.8545684105361474,
+        0.021090474904813417
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 6,
+      "old": [
+        0.4206121712274248,
+        0.3786630951141312,
+        0.20072473365844476
+      ],
+      "new": [
+        0.3067005750651534,
+        0.5682289082194688,
+        0.1250705167153785
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 2,
+      "step": 49,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 5,
+      "old": [
+        0.2895179641345951,
+        0.5790359282691901,
+        0.1314461075962149
+      ],
+      "new": [
+        0.08706172895735528,
+        0.8945358159791752,
+        0.01840245506347009
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 2,
+      "step": 53,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 1,
+      "old": [
+        0.9605692270607598,
+        0.0,
+        0.039430772939240015
+      ],
+      "new": [
+        0.9487399951789878,
+        0.0,
+        0.05126000482101202
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 3,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.35951827990666635,
+        0.573946752732914,
+        0.06653496736042018
+      ],
+      "new": [
+        0.3109780017266731,
+        0.6690095160470988,
+        0.02001248222623012
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 3,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.3515678615480212,
+        0.575283814269021,
+        0.07314832418295816
+      ],
+      "new": [
+        0.3235970501843013,
+        0.6528361877670518,
+        0.023566762048649856
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 7,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.316981009021226,
+        0.6281132936851421,
+        0.0549056972936323
+      ],
+      "new": [
+        0.23636245330298405,
+        0.7571568742295728,
+        0.006480672467445136
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 11,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.6036065566629496,
+        0.0,
+        0.3963934433370502
+      ],
+      "new": [
+        0.6674326195731536,
+        0.0,
+        0.33256738042684797
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 15,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.14042185757596917,
+        0.7802994537566206,
+        0.07927868866741002
+      ],
+      "new": [
+        0.12261594103625069,
+        0.8668912913460041,
+        0.010492767617745478
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 21,
+      "seat": "S",
+      "kind": "TRIPLET",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.44915572664401665,
+        0.4306019148064211,
+        0.12024235854956229
+      ],
+      "new": [
+        0.4077678004220099,
+        0.5206843697533563,
+        0.07154782982463301
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 25,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.6737053611204972,
+        0.0,
+        0.3262946388795038
+      ],
+      "new": [
+        0.8723954894381953,
+        0.0,
+        0.12760451056180602
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 29,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.10929066785646412,
+        0.7799358498115108,
+        0.11077348233202529
+      ],
+      "new": [
+        0.15200779721258795,
+        0.8198356729822587,
+        0.02815652980515343
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 35,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 7,
+      "old": [
+        0.19942153224141965,
+        0.7455462207345062,
+        0.05503224702407411
+      ],
+      "new": [
+        0.09508056974284457,
+        0.8967328149973754,
+        0.008186615259779621
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 37,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 7,
+      "old": [
+        0.11217755405697187,
+        0.7969365092541132,
+        0.09088593668891602
+      ],
+      "new": [
+        0.10776034464877353,
+        0.8795578967434715,
+        0.012681758607755712
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 43,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 6,
+      "old": [
+        0.19480044369384622,
+        0.742568124154957,
+        0.06263143215119686
+      ],
+      "new": [
+        0.08045205331917799,
+        0.8992012785493811,
+        0.020346668131440496
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 45,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 6,
+      "old": [
+        0.16248476564497868,
+        0.7347960004013474,
+        0.10271923395367387
+      ],
+      "new": [
+        0.11350694211531295,
+        0.8432057809240336,
+        0.04328727696065375
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 3,
+      "step": 49,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 2,
+      "old": [
+        0.7835292575977257,
+        0.0,
+        0.2164707424022748
+      ],
+      "new": [
+        0.706338140151953,
+        0.0,
+        0.29366185984804755
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 61,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 1,
+      "old": [
+        0.11298767958762383,
+        0.7964593120237276,
+        0.09055300838864762
+      ],
+      "new": [
+        0.07316678707127983,
+        0.891147298292799,
+        0.035685914635920205
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 3,
+      "step": 63,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 5,
+      "old": [
+        0.869811428081275,
+        0.1301885719187244,
+        0.0
+      ],
+      "new": [
+        0.869811428081275,
+        0.1301885719187244,
+        0.0
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.33134130359139247,
+        0.6246607756063595,
+        0.043997920802245204
+      ],
+      "new": [
+        0.21291902050916114,
+        0.7825406535112437,
+        0.004540325979592862
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 3,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.4638499235014332,
+        0.44603769699701046,
+        0.0901123795015563
+      ],
+      "new": [
+        0.3935099870554728,
+        0.5565748257352572,
+        0.04991518720927011
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 4,
+      "step": 9,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 22,
+      "old": [
+        0.8364113491608416,
+        0.0,
+        0.16358865083915722
+      ],
+      "new": [
+        0.8762598666729451,
+        0.0,
+        0.12374013332705482
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 4,
+      "step": 13,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.3322015252325224,
+        0.6240249596107432,
+        0.04377351515673311
+      ],
+      "new": [
+        0.21668750851472213,
+        0.7788392855568521,
+        0.004473205928425288
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 15,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 24,
+      "old": [
+        0.32186477189488,
+        0.6316651685994373,
+        0.04647005950568357
+      ],
+      "new": [
+        0.21474970334054572,
+        0.7802840307580843,
+        0.004966265901370766
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 17,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.7930043683419851,
+        0.03325508312535534,
+        0.17374054853265972
+      ],
+      "new": [
+        0.7943510210258383,
+        0.04407627486796956,
+        0.1615727041061928
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 4,
+      "step": 21,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.8236464778548008,
+        0.0,
+        0.17635352214519878
+      ],
+      "new": [
+        0.8919834676860655,
+        0.0,
+        0.10801653231393434
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 4,
+      "step": 25,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.3409130487743097,
+        0.6175860074276838,
+        0.04150094379800613
+      ],
+      "new": [
+        0.20624037390765176,
+        0.7894769734154033,
+        0.004282652676944118
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 31,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.4021279259229695,
+        0.527477469246465,
+        0.07039460483056624
+      ],
+      "new": [
+        0.3224593925130993,
+        0.6475524274554911,
+        0.029988180031409933
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 37,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 8,
+      "old": [
+        0.4420634275213519,
+        0.47216727577000916,
+        0.0857692967086383
+      ],
+      "new": [
+        0.4103886504689888,
+        0.5259255253952446,
+        0.0636858241357663
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 41,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 4,
+      "old": [
+        0.8415440741581931,
+        0.0,
+        0.1584559258418068
+      ],
+      "new": [
+        0.8512378484449858,
+        0.0,
+        0.14876215155501385
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 4,
+      "step": 43,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.9001906278927483,
+        0.0,
+        0.09980937210725149
+      ],
+      "new": [
+        0.9263905880709019,
+        0.0,
+        0.07360941192909799
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 4,
+      "step": 47,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.34383031900577943,
+        0.6154297642131198,
+        0.04073991678110105
+      ],
+      "new": [
+        0.19764195005907081,
+        0.7977951792614462,
+        0.00456287067948332
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 4,
+      "step": 51,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 12,
+      "old": [
+        0.7311486781023581,
+        0.0,
+        0.2688513218976421
+      ],
+      "new": [
+        0.7673402022039635,
+        0.0,
+        0.2326597977960363
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 5,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.2781703227684059,
+        0.6855511194867568,
+        0.03627855774484048
+      ],
+      "new": [
+        0.26555044957021684,
+        0.7268996609175702,
+        0.007549889512212588
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 3,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.3121385594569974,
+        0.6434230530424006,
+        0.04443838750060487
+      ],
+      "new": [
+        0.2941823973479593,
+        0.6900436980468488,
+        0.01577390460519144
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 7,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.26597102662468275,
+        0.7018231513511939,
+        0.032205822024126377
+      ],
+      "new": [
+        0.19451231963312185,
+        0.8019614954737271,
+        0.003526184893152519
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.26727026621958777,
+        0.6987782332461887,
+        0.03395150053422566
+      ],
+      "new": [
+        0.19710145688394992,
+        0.7978452359823385,
+        0.005053307133711085
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.48590733992339624,
+        0.4249379063393402,
+        0.08915475373726182
+      ],
+      "new": [
+        0.4426590815065409,
+        0.492674336475294,
+        0.06466658201816353
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 15,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.2671168130116407,
+        0.7008350419899609,
+        0.032048144998398094
+      ],
+      "new": [
+        0.18657379103964883,
+        0.8097843743014422,
+        0.003641834658908873
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 17,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.615668381602782,
+        0.25925473818101574,
+        0.12507688021620253
+      ],
+      "new": [
+        0.6008301914350939,
+        0.29678559544142297,
+        0.10238421312348349
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.8234772745686129,
+        0.0,
+        0.17652272543138814
+      ],
+      "new": [
+        0.8423295919556932,
+        0.0,
+        0.1576704080443078
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 25,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.26483510719877196,
+        0.7028027515900495,
+        0.03236214121117814
+      ],
+      "new": [
+        0.19502014224927205,
+        0.8014365576181173,
+        0.003543300132610745
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 27,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.28034033393941643,
+        0.689431271648577,
+        0.030228394412006934
+      ],
+      "new": [
+        0.1809716043255753,
+        0.8155933508548784,
+        0.0034350448195462424
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 31,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.6331863071143858,
+        0.2545254865085848,
+        0.11228820637702926
+      ],
+      "new": [
+        0.5949106620525226,
+        0.3128080021012217,
+        0.09228133584625484
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 35,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 14,
+      "old": [
+        0.39075044460125635,
+        0.5554373790302726,
+        0.053812176368470806
+      ],
+      "new": [
+        0.2971239419011226,
+        0.670662072477518,
+        0.03221398562135919
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 39,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 10,
+      "old": [
+        0.699990504102042,
+        0.0,
+        0.30000949589795856
+      ],
+      "new": [
+        0.8147406799524126,
+        0.0,
+        0.18525932004758744
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 47,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.1260335682809261,
+        0.8264899259543211,
+        0.04747650576475164
+      ],
+      "new": [
+        0.1263965428161624,
+        0.866364686422529,
+        0.007238770761308012
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 49,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.2875910972766768,
+        0.6831783197797467,
+        0.029230582943576625
+      ],
+      "new": [
+        0.17789979536813127,
+        0.8187785474791905,
+        0.003321657152679159
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 51,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 8,
+      "old": [
+        0.4944356534361776,
+        0.25398909909152234,
+        0.25157524747230103
+      ],
+      "new": [
+        0.5146679933614415,
+        0.2790473484441812,
+        0.2062846581943783
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 59,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 4,
+      "old": [
+        0.6055551725907197,
+        0.0,
+        0.39444482740928055
+      ],
+      "new": [
+        0.7045249656497755,
+        0.0,
+        0.29547503435022465
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 5,
+      "step": 65,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 15,
+      "old": [
+        0.9366883426369288,
+        0.0,
+        0.06331165736307078
+      ],
+      "new": [
+        0.9418213204651962,
+        0.0,
+        0.058178679534803115
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 69,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.6492945575954681,
+        0.2653174646651018,
+        0.08538797773943012
+      ],
+      "new": [
+        0.632999344967219,
+        0.30132647371058235,
+        0.06567418132219838
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 5,
+      "step": 77,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 5,
+      "old": [
+        0.16692033887628865,
+        0.7646519520798754,
+        0.06842770904383512
+      ],
+      "new": [
+        0.14303625899000869,
+        0.8156384617729956,
+        0.04132527923699463
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 5,
+      "step": 81,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 1,
+      "old": [
+        0.9783592638762068,
+        0.0,
+        0.021640736123793292
+      ],
+      "new": [
+        0.9776741337403275,
+        0.0,
+        0.02232586625967259
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 6,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.2721915145063499,
+        0.7032469237153551,
+        0.024561561778290945
+      ],
+      "new": [
+        0.2084800369706403,
+        0.7888059783024758,
+        0.002713984726882974
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 6,
+      "step": 5,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 25,
+      "old": [
+        0.27265043970680936,
+        0.7028374783208788,
+        0.024512081972311712
+      ],
+      "new": [
+        0.20129978850298233,
+        0.7958988307001829,
+        0.00280138079683562
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 6,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 24,
+      "old": [
+        0.5158410059233401,
+        0.43117990124396127,
+        0.05297909283269797
+      ],
+      "new": [
+        0.4639802672299251,
+        0.4961166167939306,
+        0.039903115976144
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 6,
+      "step": 15,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 23,
+      "old": [
+        0.9317530069960416,
+        0.0,
+        0.06824699300395963
+      ],
+      "new": [
+        0.895441438962637,
+        0.0,
+        0.10455856103736413
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 6,
+      "step": 19,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.4040340761805905,
+        0.5632984427195663,
+        0.032667481099843916
+      ],
+      "new": [
+        0.30422949602093297,
+        0.6791756585838287,
+        0.016594845395238807
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 6,
+      "step": 29,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 23,
+      "old": [
+        0.2986852751858904,
+        0.6796096331899466,
+        0.021705091624162755
+      ],
+      "new": [
+        0.18740919626585684,
+        0.8101102218342383,
+        0.0024805818999043146
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 6,
+      "step": 35,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.9331946125667252,
+        0.0,
+        0.06680538743327497
+      ],
+      "new": [
+        0.9037098287897836,
+        0.0,
+        0.0962901712102166
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 6,
+      "step": 39,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 12,
+      "old": [
+        0.11937989926360942,
+        0.8434429180884697,
+        0.03717718264792091
+      ],
+      "new": [
+        0.11118945642706414,
+        0.8835017350278043,
+        0.005308808545131085
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 6,
+      "step": 43,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.596012887580475,
+        0.09470553264476053,
+        0.3092815797747645
+      ],
+      "new": [
+        0.6448822169120658,
+        0.10050165394703799,
+        0.2546161291408965
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 6,
+      "step": 49,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.34762650749512647,
+        0.6347185872753249,
+        0.017654905229549718
+      ],
+      "new": [
+        0.1900772083260193,
+        0.8066538300872584,
+        0.003268961586722414
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 6,
+      "step": 51,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 5,
+      "old": [
+        0.7382902330261377,
+        0.23528058739613036,
+        0.026429179577731974
+      ],
+      "new": [
+        0.7219262885619678,
+        0.2561961971152896,
+        0.021877514322742528
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 6,
+      "step": 59,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 1,
+      "old": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 22,
+      "old": [
+        0.266641337079169,
+        0.7113790110129482,
+        0.02197965190787871
+      ],
+      "new": [
+        0.22593705304760794,
+        0.7696738301829904,
+        0.0043891167693999745
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 7,
+      "step": 5,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.6938499038297378,
+        0.24360374259492143,
+        0.06254635357534027
+      ],
+      "new": [
+        0.6654526174216133,
+        0.2697359365751669,
+        0.06481144600321873
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.27362159921248386,
+        0.7071208716707479,
+        0.01925752911676603
+      ],
+      "new": [
+        0.18539145401041776,
+        0.8124612058508196,
+        0.002147340138761579
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 7,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.36042143846184704,
+        0.606023899537151,
+        0.033554662001003335
+      ],
+      "new": [
+        0.30923587921989426,
+        0.6712488196457299,
+        0.019515301134377164
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 17,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 12,
+      "old": [
+        0.5425504661638948,
+        0.0,
+        0.45744953383610454
+      ],
+      "new": [
+        0.7047716663768024,
+        0.0,
+        0.29522833362319717
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 7,
+      "step": 21,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 8,
+      "old": [
+        0.8474917012339913,
+        0.0,
+        0.15250829876600874
+      ],
+      "new": [
+        0.8950344322446575,
+        0.0,
+        0.1049655677553427
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 7,
+      "step": 27,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.36285020271751034,
+        0.6040884137955809,
+        0.03306138348690782
+      ],
+      "new": [
+        0.3181160856453836,
+        0.6638823240914286,
+        0.01800159026318609
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 31,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.2994543339782088,
+        0.6746435182962484,
+        0.025902147725543476
+      ],
+      "new": [
+        0.251464098173688,
+        0.7397965200092528,
+        0.008739381817060455
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 7,
+      "step": 35,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 12,
+      "old": [
+        0.8653879859940228,
+        0.0,
+        0.13461201400597703
+      ],
+      "new": [
+        0.910033553626997,
+        0.0,
+        0.08996644637300252
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.10305275631110257,
+        0.8525654457664087,
+        0.044381797922486435
+      ],
+      "new": [
+        0.14014038157555664,
+        0.8545426642640112,
+        0.005316954160430996
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 7,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 7,
+      "old": [
+        0.99729619319455,
+        0.0,
+        0.002703806805450063
+      ],
+      "new": [
+        0.997621792294715,
+        0.0,
+        0.0023782077052849995
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 51,
+      "seat": "N",
+      "kind": "TRIPLET",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 8,
+      "old": [
+        0.6022496698798129,
+        0.10295216057330005,
+        0.2947981695468868
+      ],
+      "new": [
+        0.6249436781014955,
+        0.10942846371926757,
+        0.26562785817923656
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 7,
+      "step": 57,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 2,
+      "old": [
+        0.9937152479788,
+        0.006284752021200106,
+        0.0
+      ],
+      "new": [
+        0.9929224023392023,
+        0.0070775976607976585,
+        0.0
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 7,
+      "step": 59,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 4,
+      "old": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 63,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 3,
+      "old": [
+        0.16401874949847225,
+        0.8341338664306935,
+        0.001847384070833304
+      ],
+      "new": [
+        0.05939908099089246,
+        0.9399569507055506,
+        0.0006439683035584503
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 65,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 1,
+      "old": [
+        0.49218749999999994,
+        0.5078125,
+        0.0
+      ],
+      "new": [
+        0.42471590909090845,
+        0.5752840909090917,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 7,
+      "step": 67,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 2,
+      "old": [
+        0.2150170280506947,
+        0.784982971949305,
+        0.0
+      ],
+      "new": [
+        0.11302653972443473,
+        0.8869734602755648,
+        0.0
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 1,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 22,
+      "old": [
+        0.28093981472865814,
+        0.6943767981762359,
+        0.02468338709510658
+      ],
+      "new": [
+        0.23222612459316602,
+        0.7585162617746847,
+        0.00925761363214744
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 3,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 22,
+      "old": [
+        0.27133779336313846,
+        0.7048410770963445,
+        0.023821129540516166
+      ],
+      "new": [
+        0.2274231862453095,
+        0.764482579294598,
+        0.008094234460091691
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 8,
+      "step": 7,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.23953109450189372,
+        0.7407960274393363,
+        0.019672878058769275
+      ],
+      "new": [
+        0.18809720210876377,
+        0.8094770422736294,
+        0.002425755617604107
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 13,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.5056545638951205,
+        0.4520608612571043,
+        0.04228457484777453
+      ],
+      "new": [
+        0.44090527843689126,
+        0.5196903139755727,
+        0.03940440758753533
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 19,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.24580773542827788,
+        0.734993453048178,
+        0.01919881152354397
+      ],
+      "new": [
+        0.1815598343802299,
+        0.8163045914792209,
+        0.0021355741405499405
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.3354753473704357,
+        0.6504927556671771,
+        0.014031896962386645
+      ],
+      "new": [
+        0.16359812000573726,
+        0.8333993363449504,
+        0.003002543649312233
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 33,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.3529995335629477,
+        0.635897712174434,
+        0.011102754262617216
+      ],
+      "new": [
+        0.1586045201229423,
+        0.8400752950658059,
+        0.0013201848112505612
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 8,
+      "step": 35,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.2607730195910259,
+        0.7211584773569376,
+        0.018068503052037357
+      ],
+      "new": [
+        0.1801701142891514,
+        0.8178807483805324,
+        0.0019491373303168662
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 43,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.8117938764539268,
+        0.13767884535105693,
+        0.05052727819501636
+      ],
+      "new": [
+        0.787067096315837,
+        0.15687691990767957,
+        0.05605598377648336
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 8,
+      "step": 47,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 7,
+      "old": [
+        0.6085617759010354,
+        0.06423753149663777,
+        0.3272006926023271
+      ],
+      "new": [
+        0.6472445325408196,
+        0.06566960434861084,
+        0.28708586311056983
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 8,
+      "step": 53,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.9248320703243986,
+        0.0,
+        0.07516792967560193
+      ],
+      "new": [
+        0.917826758382075,
+        0.0,
+        0.08217324161792593
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 8,
+      "step": 57,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.14221539602011402,
+        0.8255642953168604,
+        0.03222030866302642
+      ],
+      "new": [
+        0.11215383762264207,
+        0.8828029836301037,
+        0.005043178747256321
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 8,
+      "step": 61,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.5083414566788921,
+        0.19743598769516305,
+        0.2942225556259455
+      ],
+      "new": [
+        0.5229704102481207,
+        0.2203608484919825,
+        0.25666874125989625
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 9,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.25554633786097286,
+        0.7278852921606204,
+        0.016568369978406224
+      ],
+      "new": [
+        0.19783424458751786,
+        0.8003230903253443,
+        0.0018426650871366012
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 3,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.3657804130003999,
+        0.6037236195175384,
+        0.030495967482064127
+      ],
+      "new": [
+        0.3083966582476882,
+        0.6701202751031065,
+        0.02148306664920672
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 7,
+      "seat": "N",
+      "kind": "STRAIGHT_FLUSH",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 21,
+      "old": [
+        0.9649066992488212,
+        0.0,
+        0.035093300751178357
+      ],
+      "new": [
+        0.9381905089995373,
+        0.0,
+        0.06180949100046252
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 11,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 15,
+      "old": [
+        0.3841775320017676,
+        0.5830048343729268,
+        0.03281763362530564
+      ],
+      "new": [
+        0.3783769831537062,
+        0.5975388106767482,
+        0.02408420616954605
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 17,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 25,
+      "old": [
+        0.25218594489240354,
+        0.7310179273059334,
+        0.016796127801663632
+      ],
+      "new": [
+        0.19403096711717757,
+        0.8040354298773624,
+        0.0019336030054598128
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 21,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 21,
+      "old": [
+        0.9275309977579245,
+        0.0,
+        0.07246900224207486
+      ],
+      "new": [
+        0.8392432770209035,
+        0.0,
+        0.16075672297909577
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 25,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.26196795165422926,
+        0.721898916981727,
+        0.0161331313640442
+      ],
+      "new": [
+        0.1952072815343636,
+        0.8027566655234349,
+        0.0020360529422002293
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 29,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 15,
+      "old": [
+        0.9357601089367089,
+        0.0,
+        0.06423989106329141
+      ],
+      "new": [
+        0.8574977707382727,
+        0.0,
+        0.1425022292617278
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 33,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 14,
+      "old": [
+        0.264369089813905,
+        0.719660521098238,
+        0.015970389087857115
+      ],
+      "new": [
+        0.19651518533856904,
+        0.8016534192169538,
+        0.0018313954444772963
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 14,
+      "old": [
+        0.43468950632807224,
+        0.5527606342383944,
+        0.012549859433533372
+      ],
+      "new": [
+        0.1965477485218222,
+        0.7951095169975191,
+        0.008342734480658753
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.5041532467643849,
+        0.45072252315397954,
+        0.04512423008163618
+      ],
+      "new": [
+        0.4446569083141781,
+        0.5124167204348945,
+        0.04292637125092795
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 47,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 12,
+      "old": [
+        0.28313034609295146,
+        0.6843615875998081,
+        0.03250806630723974
+      ],
+      "new": [
+        0.21180716876065758,
+        0.7703694246262641,
+        0.017823406613077783
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 51,
+      "seat": "N",
+      "kind": "PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.18744539311969513,
+        0.7951343366098405,
+        0.017420270270464656
+      ],
+      "new": [
+        0.10677163889460929,
+        0.8906349674861788,
+        0.0025933936192120317
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 57,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.20269139257139301,
+        0.7324509935500942,
+        0.06485761387851254
+      ],
+      "new": [
+        0.1635817556624823,
+        0.7976963121412889,
+        0.03872193219622889
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 65,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 6,
+      "old": [
+        0.4926705002495843,
+        0.26196961756556625,
+        0.24535988218484983
+      ],
+      "new": [
+        0.508935738053063,
+        0.2811833360205119,
+        0.2098809259264253
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 9,
+      "step": 79,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 6,
+      "old": [
+        0.9611543209343681,
+        0.0,
+        0.03884567906563181
+      ],
+      "new": [
+        0.9658112400102732,
+        0.0,
+        0.034188759989726786
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 83,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 1,
+      "old": [
+        0.8546081181084614,
+        0.0,
+        0.14539188189153726
+      ],
+      "new": [
+        0.8650380369084895,
+        0.0,
+        0.13496196309150912
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 9,
+      "step": 89,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 5,
+      "old": [
+        0.583984375,
+        0.416015625,
+        0.0
+      ],
+      "new": [
+        0.5124588815789477,
+        0.48754111842105236,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 9,
+      "step": 93,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 1,
+      "old": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 10,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.23556431363040034,
+        0.7489481949907569,
+        0.015487491378847177
+      ],
+      "new": [
+        0.19078523309198112,
+        0.8074847811688942,
+        0.0017299857391265478
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 10,
+      "step": 3,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 26,
+      "old": [
+        0.23981301389390897,
+        0.7460115933380329,
+        0.014175392768057274
+      ],
+      "new": [
+        0.19017931075361755,
+        0.8081940048303732,
+        0.0016266844160065723
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 10,
+      "step": 5,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 25,
+      "old": [
+        0.9054555864316695,
+        0.0,
+        0.09454441356833099
+      ],
+      "new": [
+        0.8854497937422041,
+        0.0,
+        0.11455020625779655
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 10,
+      "step": 9,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.2830995748208336,
+        0.6960898153501109,
+        0.020810609829056848
+      ],
+      "new": [
+        0.2794436164614276,
+        0.7108339162328052,
+        0.009722467305767457
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 10,
+      "step": 19,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.5418492630269887,
+        0.4260936059965342,
+        0.03205713097647732
+      ],
+      "new": [
+        0.49755438921207445,
+        0.4693242975938445,
+        0.03312131319408121
+      ],
+      "actual": "ordinary"
+    },
+    {
+      "game": 10,
+      "step": 27,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 17,
+      "old": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 10,
+      "step": 29,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.9649611756536262,
+        0.0,
+        0.035038824346373204
+      ],
+      "new": [
+        0.9184486808663744,
+        0.0,
+        0.08155131913362426
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 10,
+      "step": 33,
+      "seat": "S",
+      "kind": "STEEL_PLATE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 8,
+      "old": [
+        0.4533601565575688,
+        0.09783017716901866,
+        0.4488096662734127
+      ],
+      "new": [
+        0.5277187296268111,
+        0.09753892151996718,
+        0.37474234885322183
+      ],
+      "actual": "bomb"
+    },
+    {
+      "game": 10,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.9223283913253397,
+        0.07767160867466051,
+        0.0
+      ],
+      "new": [
+        0.9223283913253397,
+        0.07767160867466051,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 10,
+      "step": 43,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual": "pass"
+    },
+    {
+      "game": 10,
+      "step": 51,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.936401971477134,
+        0.06359802852286581,
+        0.0
+      ],
+      "new": [
+        0.936401971477134,
+        0.06359802852286581,
+        0.0
+      ],
+      "actual": "pass"
+    }
+  ]
+}

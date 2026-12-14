@@ -1,0 +1,739 @@
+{
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "256963226edbc1b8fab94607b301cb5eeba07674980cdfa178ee5de89598062e",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "mc_rollout.py": "a7ea0e137b5a6ad4dfddc8b1ae374c76e21172263cfe4ec947b3e97fbccbef02",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/http_mc.py": "a2728f345cab7df7ff85c21a7999a6c676e154dc11a37f669bf99509c2186051",
+    "review/http_support.py": "03145fd891e83a7d57e1603ce6f5905a99af13db206c34f221dd962f74e43492",
+    "review/replay_export.py": "dfa6a8b9e6c7d2b9196c63cd651bc59f1b74e42648633fcf43f3983642e30c59",
+    "review/replay_mc.py": "5301022f8d1d1bb37448eba2706d9f7bb03e684f6b2efe9f428a86b8c42bf3d7",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+  },
+  "fixture_sha256": "d538191af88164fb40eb88a7466141ba8460094b7202adc64a41369fb39a4f3e",
+  "summary": {
+    "requests": 32,
+    "checked_traces": 64,
+    "http_ms": {
+      "n": 32,
+      "mean": 38.334,
+      "p95": 109.731,
+      "maximum": 114.212,
+      "p99": 114.212
+    },
+    "server_ms": {
+      "n": 32,
+      "mean": 23.938,
+      "p95": 94.0,
+      "maximum": 94.0
+    },
+    "callback_ms": {
+      "n": 32,
+      "mean": 17.25,
+      "p95": 23.191,
+      "maximum": 25.697
+    },
+    "act_over_2s": 0,
+    "callbacks_over_2s": 0,
+    "server_over_budget": 0,
+    "fallbacks": {},
+    "truncated": 0,
+    "mc_status": {
+      "complete": 7
+    },
+    "mc_applied": 0,
+    "mc_ms": {
+      "n": 7,
+      "mean": 30.18,
+      "p95": 54.2,
+      "maximum": 54.2
+    }
+  },
+  "probes": [
+    {
+      "seed": 6550141,
+      "step": 48,
+      "seat": "W",
+      "response": {
+        "action": "play",
+        "cards": [
+          "D9",
+          "H9",
+          "H9",
+          "C4",
+          "S4"
+        ]
+      },
+      "delivery": {
+        "mode": "offer",
+        "original": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D9",
+            "H9",
+            "H9",
+            "C4",
+            "S4"
+          ]
+        },
+        "reason": "supported",
+        "changed": true,
+        "applied": true,
+        "partner_left": 1,
+        "last_rank": {
+          "4": 0.11811,
+          "8": 0.03937,
+          "9": 0.07874,
+          "10": 0.15748,
+          "J": 0.19685,
+          "Q": 0.07874,
+          "A": 0.094488,
+          "2": 0.23622
+        },
+        "samples": 28,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "CA"
+              ]
+            },
+            "q": 2.13059,
+            "reason": "incumbent",
+            "head": 23,
+            "points": 60,
+            "against": 13,
+            "swept": 4,
+            "control": 5,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 4,
+            "partner_first": 9,
+            "bomb_cut": 5,
+            "reachable": 7,
+            "can_block": 6,
+            "answered": 25,
+            "blocked": 6,
+            "delivered": 1,
+            "reclaimed": 1,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.25,
+            "capacity_given_reach": 0.85714,
+            "block_given_capacity": 1.0,
+            "block_given_reach": 0.85714,
+            "delivery_rate": 0.03571,
+            "regain_given_block": 0.16667
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2"
+              ]
+            },
+            "q": 1.96912,
+            "reason": "head_or_points",
+            "head": 22,
+            "points": 50,
+            "against": 9,
+            "swept": 1,
+            "control": 19,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 10,
+            "partner_first": 9,
+            "bomb_cut": 17,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 9,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D9",
+                "H9",
+                "H9",
+                "C4",
+                "S4"
+              ]
+            },
+            "q": 1.96744,
+            "reason": "supported",
+            "head": 25,
+            "points": 61,
+            "against": 3,
+            "swept": 0,
+            "control": 26,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 2,
+            "bomb_cut": 3,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          }
+        ],
+        "posterior": {
+          "Q": 0.112001,
+          "9": 0.086465,
+          "A": 0.074606,
+          "10": 0.122359,
+          "2": 0.256496,
+          "J": 0.115102,
+          "4": 0.194113,
+          "8": 0.038858
+        },
+        "verification": {
+          "samples": 16,
+          "candidates": [
+            {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "CA"
+                ]
+              },
+              "q": 2.13059,
+              "reason": "incumbent",
+              "head": 12,
+              "points": 29,
+              "against": 6,
+              "swept": 0,
+              "control": 0,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 0,
+              "partner_first": 6,
+              "bomb_cut": 0,
+              "reachable": 0,
+              "can_block": 0,
+              "answered": 14,
+              "blocked": 0,
+              "delivered": 0,
+              "reclaimed": 0,
+              "plain_reclaimed": 0,
+              "reach_rate": 0.0,
+              "capacity_given_reach": null,
+              "block_given_capacity": null,
+              "block_given_reach": null,
+              "delivery_rate": 0.0,
+              "regain_given_block": null
+            },
+            {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "H9",
+                  "H9",
+                  "C4",
+                  "S4"
+                ]
+              },
+              "q": 1.96744,
+              "reason": "supported",
+              "head": 15,
+              "points": 40,
+              "against": 1,
+              "swept": 0,
+              "control": 16,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 12,
+              "partner_first": 0,
+              "bomb_cut": 0,
+              "reachable": 0,
+              "can_block": 0,
+              "answered": 0,
+              "blocked": 0,
+              "delivered": 0,
+              "reclaimed": 0,
+              "plain_reclaimed": 0
+            }
+          ]
+        },
+        "saved_bomb": false,
+        "elapsed_ms": 44.36
+      }
+    },
+    {
+      "seed": 6550146,
+      "step": 76,
+      "seat": "W",
+      "response": {
+        "action": "play",
+        "cards": [
+          "SQ"
+        ]
+      },
+      "delivery": {
+        "mode": "offer",
+        "original": {
+          "action": "play",
+          "cards": [
+            "S3",
+            "S3"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "SQ"
+          ]
+        },
+        "reason": "supported",
+        "changed": true,
+        "applied": true,
+        "partner_left": 1,
+        "last_rank": {
+          "4": 0.144928,
+          "9": 0.144928,
+          "10": 0.072464,
+          "J": 0.072464,
+          "Q": 0.217391,
+          "K": 0.086957,
+          "A": 0.26087
+        },
+        "samples": 28,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "S3",
+                "S3"
+              ]
+            },
+            "q": 2.05076,
+            "reason": "incumbent",
+            "head": 26,
+            "points": 73,
+            "against": 2,
+            "swept": 0,
+            "control": 28,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 27,
+            "partner_first": 3,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "SQ"
+              ]
+            },
+            "q": 1.78173,
+            "reason": "supported",
+            "head": 28,
+            "points": 82,
+            "against": 0,
+            "swept": 0,
+            "control": 28,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 23,
+            "partner_first": 5,
+            "bomb_cut": 0,
+            "reachable": 14,
+            "can_block": 10,
+            "answered": 26,
+            "blocked": 9,
+            "delivered": 5,
+            "reclaimed": 9,
+            "plain_reclaimed": 9,
+            "reach_rate": 0.5,
+            "capacity_given_reach": 0.71429,
+            "block_given_capacity": 0.9,
+            "block_given_reach": 0.64286,
+            "delivery_rate": 0.17857,
+            "regain_given_block": 1.0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "DA"
+              ]
+            },
+            "q": 1.65895,
+            "reason": "no_delivery",
+            "head": 26,
+            "points": 75,
+            "against": 2,
+            "swept": 0,
+            "control": 28,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 28,
+            "partner_first": 2,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          }
+        ],
+        "posterior": {
+          "A": 0.318622,
+          "4": 0.125381,
+          "Q": 0.243712,
+          "J": 0.073139,
+          "9": 0.143581,
+          "K": 0.068434,
+          "10": 0.027131
+        },
+        "verification": {
+          "samples": 16,
+          "candidates": [
+            {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S3",
+                  "S3"
+                ]
+              },
+              "q": 2.05076,
+              "reason": "incumbent",
+              "head": 13,
+              "points": 34,
+              "against": 7,
+              "swept": 2,
+              "control": 16,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 16,
+              "partner_first": 1,
+              "bomb_cut": 0,
+              "reachable": 0,
+              "can_block": 0,
+              "answered": 0,
+              "blocked": 0,
+              "delivered": 0,
+              "reclaimed": 0,
+              "plain_reclaimed": 0
+            },
+            {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "SQ"
+                ]
+              },
+              "q": 1.78173,
+              "reason": "supported",
+              "head": 14,
+              "points": 39,
+              "against": 2,
+              "swept": 0,
+              "control": 16,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 11,
+              "partner_first": 3,
+              "bomb_cut": 0,
+              "reachable": 5,
+              "can_block": 5,
+              "answered": 15,
+              "blocked": 2,
+              "delivered": 3,
+              "reclaimed": 2,
+              "plain_reclaimed": 2,
+              "reach_rate": 0.3125,
+              "capacity_given_reach": 1.0,
+              "block_given_capacity": 0.4,
+              "block_given_reach": 0.4,
+              "delivery_rate": 0.1875,
+              "regain_given_block": 1.0
+            }
+          ]
+        },
+        "saved_bomb": false,
+        "elapsed_ms": 17.12
+      }
+    },
+    {
+      "seed": 6550146,
+      "step": 80,
+      "seat": "W",
+      "response": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "H5",
+          "S5",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C5"
+        }
+      },
+      "delivery": {
+        "mode": "recover",
+        "original": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H5",
+            "S5",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C5"
+          }
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "H5",
+            "S5",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C5"
+          }
+        },
+        "reason": "sensitive",
+        "changed": false,
+        "applied": false,
+        "partner_left": 1,
+        "cut_by": "S",
+        "middle_played": true,
+        "last_rank": {
+          "4": 0.15873,
+          "9": 0.15873,
+          "10": 0.079365,
+          "J": 0.079365,
+          "Q": 0.238095,
+          "K": 0.095238,
+          "A": 0.190476
+        },
+        "samples": 40,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "H5",
+                "S5",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "C5"
+              }
+            },
+            "q": 1.91737,
+            "reason": "incumbent",
+            "head": 40,
+            "points": 111,
+            "against": 0,
+            "swept": 0,
+            "control": 40,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 40,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2"
+              ]
+            },
+            "q": 1.88102,
+            "reason": "supported",
+            "head": 40,
+            "points": 118,
+            "against": 0,
+            "swept": 0,
+            "control": 40,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 40,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          }
+        ],
+        "posterior": {
+          "4": 0.146884,
+          "Q": 0.185022,
+          "10": 0.101567,
+          "9": 0.160184,
+          "K": 0.075619,
+          "J": 0.117444,
+          "A": 0.21328
+        },
+        "verification": {
+          "samples": 16,
+          "candidates": [
+            {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C5",
+                  "H5",
+                  "S5",
+                  "H2"
+                ],
+                "wildcard": {
+                  "H2": "C5"
+                }
+              },
+              "q": 1.91737,
+              "reason": "incumbent",
+              "head": 16,
+              "points": 45,
+              "against": 0,
+              "swept": 0,
+              "control": 16,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 16,
+              "partner_first": 0,
+              "bomb_cut": 0,
+              "reachable": 0,
+              "can_block": 0,
+              "answered": 0,
+              "blocked": 0,
+              "delivered": 0,
+              "reclaimed": 0,
+              "plain_reclaimed": 0
+            },
+            {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "D2"
+                ]
+              },
+              "q": 1.88102,
+              "reason": "head_or_points",
+              "head": 15,
+              "points": 45,
+              "against": 1,
+              "swept": 0,
+              "control": 16,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 15,
+              "partner_first": 0,
+              "bomb_cut": 0,
+              "reachable": 0,
+              "can_block": 0,
+              "answered": 0,
+              "blocked": 0,
+              "delivered": 0,
+              "reclaimed": 0,
+              "plain_reclaimed": 0,
+              "reach_rate": 0.0,
+              "capacity_given_reach": null,
+              "block_given_capacity": null,
+              "block_given_reach": null,
+              "delivery_rate": 0.0,
+              "regain_given_block": null
+            }
+          ]
+        },
+        "elapsed_ms": 61.61
+      }
+    }
+  ]
+}

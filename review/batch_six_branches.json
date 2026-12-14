@@ -1,0 +1,882 @@
+{
+  "game": "GAME-a6678f4546bf4645",
+  "policy_sha256": {
+    "agent.py": "108f36d4d06277c1758407920424b962563702f00372d9177d5742083bc1604f",
+    "danlm_policy.py": "1eef8a14329bc8d4a52b5068d8bcb5f54aab01ead5462c8d4b0c4e9660f0e0d1",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "headrace.py": "423d40b6dae6c57d8d1911023a0b3ed832ba71812a0f28f00c6bc89af7d89d21",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "endgame.py": "ebcb8edae622513bd68acb9cc92ef3c82799b061b8706e85780a35b617ef8979"
+  },
+  "seed": 170652,
+  "samples": 48,
+  "python_hash_seed": "0",
+  "design": "North took first at step 63. Keep recorded prefix and force one South decision. Each score is SN points at the normal end of play. Hidden alternatives use the same uniform physical draw of unseen cards conditional on public seat counts.",
+  "optimize_points": false,
+  "fixed_deal": {
+    "danlm": {
+      "65": {
+        "CA": 2,
+        "pass": 2,
+        "BJ": 2,
+        "C9 C9 H9 S9": 2
+      },
+      "68": {
+        "BJ": 2,
+        "pass": 1,
+        "C9 C9 H9 S9": 2
+      },
+      "71": {
+        "C10 C10 D10 D8 H8": 1,
+        "H6": 1,
+        "C10 C10 D10 C5 H5": 3,
+        "CK SK SK D8 H8": 2,
+        "CK SK SK C5 H5": 2
+      },
+      "74": {
+        "H6": 1,
+        "CK SK SK C5 H5": 3,
+        "BJ": 1,
+        "CK SK SK": 2,
+        "C5 H5": 1,
+        "C9 C9 H9 S9": 1
+      },
+      "77": {
+        "BJ": 1,
+        "CK": 3,
+        "pass": 1,
+        "C9 C9 H9 S9": 1
+      },
+      "80": {
+        "C9 C9 H9 S9": 1,
+        "pass": 1
+      },
+      "86": {
+        "CK": 1,
+        "C5": 1,
+        "pass": 1
+      }
+    },
+    "balanced": {
+      "65": {
+        "CA": 3,
+        "pass": 3,
+        "BJ": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "68": {
+        "BJ": 3,
+        "pass": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "71": {
+        "C10 C10 D10 D8 H8": 3,
+        "H6": 3,
+        "C10 C10 D10 C5 H5": 3,
+        "CK SK SK D8 H8": 3,
+        "CK SK SK C5 H5": 3
+      },
+      "74": {
+        "H6": 3,
+        "CK SK SK C5 H5": 3,
+        "BJ": 3,
+        "CK SK SK": 3,
+        "C5 H5": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "77": {
+        "BJ": 2,
+        "CK": 3,
+        "pass": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "80": {
+        "C9 C9 H9 S9": 2,
+        "pass": 3
+      },
+      "86": {
+        "CK": 1,
+        "C5": 1,
+        "pass": 1
+      }
+    },
+    "greedy": {
+      "65": {
+        "CA": 3,
+        "pass": 2,
+        "BJ": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "68": {
+        "BJ": 3,
+        "pass": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "71": {
+        "C10 C10 D10 D8 H8": 3,
+        "H6": 3,
+        "C10 C10 D10 C5 H5": 3,
+        "CK SK SK D8 H8": 3,
+        "CK SK SK C5 H5": 3
+      },
+      "74": {
+        "H6": 1,
+        "CK SK SK C5 H5": 3,
+        "BJ": 1,
+        "CK SK SK": 3,
+        "C5 H5": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "77": {
+        "BJ": 1,
+        "CK": 2,
+        "pass": 3,
+        "C9 C9 H9 S9": 3
+      },
+      "80": {
+        "C9 C9 H9 S9": 1,
+        "pass": 3
+      },
+      "86": {
+        "CK": 1,
+        "C5": 1,
+        "pass": 1
+      }
+    }
+  },
+  "hidden": {
+    "danlm": [
+      {
+        "step": 74,
+        "original": "H6",
+        "alternative": "CK SK SK C5 H5",
+        "samples": 128,
+        "original_points": 384,
+        "alternative_points": 384,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 128
+        }
+      },
+      {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 48,
+        "original_points": 144,
+        "alternative_points": 144,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 48
+        }
+      },
+      {
+        "step": 71,
+        "original": "C10 C10 D10 D8 H8",
+        "alternative": "C10 C10 D10 C5 H5",
+        "samples": 48,
+        "original_points": 139,
+        "alternative_points": 139,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 44,
+          "2->2": 3,
+          "1->1": 1
+        }
+      },
+      {
+        "step": 65,
+        "original": "CA",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 139,
+        "alternative_points": 138,
+        "better": 0,
+        "worse": 1,
+        "joint_points": {
+          "3->3": 42,
+          "3->2": 1,
+          "2->2": 5
+        }
+      },
+      {
+        "step": 86,
+        "original": "CK",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 124,
+        "alternative_points": 86,
+        "better": 0,
+        "worse": 38,
+        "joint_points": {
+          "3->2": 38,
+          "1->1": 10
+        }
+      },
+      {
+        "step": 80,
+        "original": "C9 C9 H9 S9",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 137,
+        "alternative_points": 132,
+        "better": 1,
+        "worse": 6,
+        "joint_points": {
+          "2->2": 3,
+          "3->3": 38,
+          "3->2": 4,
+          "1->2": 1,
+          "2->1": 2
+        }
+      }
+    ],
+    "balanced": [
+      {
+        "step": 74,
+        "original": "H6",
+        "alternative": "CK SK SK C5 H5",
+        "samples": 128,
+        "original_points": 384,
+        "alternative_points": 384,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 128
+        }
+      },
+      {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 48,
+        "original_points": 144,
+        "alternative_points": 144,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 48
+        }
+      },
+      {
+        "step": 71,
+        "original": "C10 C10 D10 D8 H8",
+        "alternative": "C10 C10 D10 C5 H5",
+        "samples": 48,
+        "original_points": 143,
+        "alternative_points": 143,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 47,
+          "2->2": 1
+        }
+      },
+      {
+        "step": 65,
+        "original": "CA",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 144,
+        "alternative_points": 142,
+        "better": 0,
+        "worse": 2,
+        "joint_points": {
+          "3->3": 46,
+          "3->2": 2
+        }
+      },
+      {
+        "step": 86,
+        "original": "CK",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 111,
+        "alternative_points": 73,
+        "better": 0,
+        "worse": 38,
+        "joint_points": {
+          "3->2": 25,
+          "2->1": 13,
+          "1->1": 10
+        }
+      },
+      {
+        "step": 80,
+        "original": "C9 C9 H9 S9",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 137,
+        "alternative_points": 141,
+        "better": 4,
+        "worse": 0,
+        "joint_points": {
+          "2->3": 3,
+          "3->3": 42,
+          "1->2": 1,
+          "2->2": 2
+        }
+      }
+    ],
+    "greedy": [
+      {
+        "step": 74,
+        "original": "H6",
+        "alternative": "CK SK SK C5 H5",
+        "samples": 128,
+        "original_points": 384,
+        "alternative_points": 384,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 128
+        }
+      },
+      {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 48,
+        "original_points": 144,
+        "alternative_points": 144,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 48
+        }
+      },
+      {
+        "step": 71,
+        "original": "C10 C10 D10 D8 H8",
+        "alternative": "C10 C10 D10 C5 H5",
+        "samples": 48,
+        "original_points": 142,
+        "alternative_points": 142,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 46,
+          "2->2": 2
+        }
+      },
+      {
+        "step": 65,
+        "original": "CA",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 144,
+        "alternative_points": 139,
+        "better": 0,
+        "worse": 5,
+        "joint_points": {
+          "3->3": 43,
+          "3->2": 5
+        }
+      },
+      {
+        "step": 86,
+        "original": "CK",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 111,
+        "alternative_points": 73,
+        "better": 0,
+        "worse": 38,
+        "joint_points": {
+          "3->2": 25,
+          "2->1": 13,
+          "1->1": 10
+        }
+      },
+      {
+        "step": 80,
+        "original": "C9 C9 H9 S9",
+        "alternative": "pass",
+        "samples": 48,
+        "original_points": 137,
+        "alternative_points": 141,
+        "better": 4,
+        "worse": 0,
+        "joint_points": {
+          "2->3": 3,
+          "3->3": 42,
+          "1->2": 1,
+          "2->2": 2
+        }
+      }
+    ]
+  },
+  "stress_test": {
+    "assumption": "Both fours (8, K) at steps 74 and 77 or four Ks at step 80 remain intact. Enumerate every physical holding under this assumption, not a live inference.",
+    "74": {
+      "allocation_counts_by_intact_bombs": {
+        "2": 72,
+        "1": 1464,
+        "0": 2832
+      },
+      "danlm": {
+        "all_east": {
+          "step": 74,
+          "original": "H6",
+          "alternative": "CK SK SK C5 H5",
+          "samples": 56,
+          "original_points": 130,
+          "alternative_points": 136,
+          "better": 15,
+          "worse": 12,
+          "joint_points": {
+            "2->2": 17,
+            "1->3": 3,
+            "1->2": 3,
+            "2->3": 9,
+            "3->2": 12,
+            "3->3": 12
+          }
+        },
+        "west_bomb": {
+          "step": 74,
+          "original": "H6",
+          "alternative": "CK SK SK C5 H5",
+          "samples": 16,
+          "original_points": 34,
+          "alternative_points": 37,
+          "better": 4,
+          "worse": 1,
+          "joint_points": {
+            "3->3": 3,
+            "2->2": 8,
+            "1->2": 1,
+            "2->3": 3,
+            "2->1": 1
+          }
+        }
+      },
+      "balanced": {
+        "all_east": {
+          "step": 74,
+          "original": "H6",
+          "alternative": "CK SK SK C5 H5",
+          "samples": 56,
+          "original_points": 157,
+          "alternative_points": 136,
+          "better": 0,
+          "worse": 21,
+          "joint_points": {
+            "3->2": 21,
+            "2->2": 11,
+            "3->3": 24
+          }
+        },
+        "west_bomb": {
+          "step": 74,
+          "original": "H6",
+          "alternative": "CK SK SK C5 H5",
+          "samples": 16,
+          "original_points": 40,
+          "alternative_points": 40,
+          "better": 0,
+          "worse": 0,
+          "joint_points": {
+            "3->3": 8,
+            "2->2": 8
+          }
+        }
+      },
+      "greedy": {
+        "all_east": {
+          "step": 74,
+          "original": "H6",
+          "alternative": "CK SK SK C5 H5",
+          "samples": 56,
+          "original_points": 137,
+          "alternative_points": 136,
+          "better": 12,
+          "worse": 16,
+          "joint_points": {
+            "2->2": 16,
+            "1->3": 3,
+            "2->3": 9,
+            "3->2": 16,
+            "3->3": 12
+          }
+        },
+        "west_bomb": {
+          "step": 74,
+          "original": "H6",
+          "alternative": "CK SK SK C5 H5",
+          "samples": 16,
+          "original_points": 39,
+          "alternative_points": 40,
+          "better": 1,
+          "worse": 0,
+          "joint_points": {
+            "3->3": 8,
+            "2->2": 7,
+            "1->2": 1
+          }
+        }
+      }
+    },
+    "77": {
+      "allocation_counts_by_intact_bombs": {
+        "2": 35,
+        "1": 876,
+        "0": 2092
+      },
+      "danlm": {
+        "all_east": {
+          "step": 77,
+          "original": "BJ",
+          "alternative": "CK",
+          "samples": 21,
+          "original_points": 48,
+          "alternative_points": 55,
+          "better": 6,
+          "worse": 0,
+          "joint_points": {
+            "2->2": 6,
+            "1->3": 1,
+            "1->2": 2,
+            "2->3": 3,
+            "3->3": 9
+          }
+        },
+        "west_bomb": {
+          "step": 77,
+          "original": "BJ",
+          "alternative": "CK",
+          "samples": 14,
+          "original_points": 29,
+          "alternative_points": 28,
+          "better": 3,
+          "worse": 3,
+          "joint_points": {
+            "3->3": 3,
+            "2->2": 5,
+            "2->1": 2,
+            "1->2": 3,
+            "3->1": 1
+          }
+        }
+      },
+      "balanced": {
+        "all_east": {
+          "step": 77,
+          "original": "BJ",
+          "alternative": "CK",
+          "samples": 21,
+          "original_points": 51,
+          "alternative_points": 59,
+          "better": 8,
+          "worse": 0,
+          "joint_points": {
+            "2->3": 8,
+            "2->2": 4,
+            "3->3": 9
+          }
+        },
+        "west_bomb": {
+          "step": 77,
+          "original": "BJ",
+          "alternative": "CK",
+          "samples": 14,
+          "original_points": 34,
+          "alternative_points": 29,
+          "better": 1,
+          "worse": 4,
+          "joint_points": {
+            "3->3": 3,
+            "2->2": 6,
+            "3->1": 2,
+            "1->2": 1,
+            "3->2": 2
+          }
+        }
+      },
+      "greedy": {
+        "all_east": {
+          "step": 77,
+          "original": "BJ",
+          "alternative": "CK",
+          "samples": 21,
+          "original_points": 50,
+          "alternative_points": 53,
+          "better": 3,
+          "worse": 0,
+          "joint_points": {
+            "2->2": 9,
+            "1->2": 1,
+            "2->3": 2,
+            "3->3": 9
+          }
+        },
+        "west_bomb": {
+          "step": 77,
+          "original": "BJ",
+          "alternative": "CK",
+          "samples": 14,
+          "original_points": 34,
+          "alternative_points": 32,
+          "better": 1,
+          "worse": 2,
+          "joint_points": {
+            "3->3": 5,
+            "2->2": 6,
+            "3->2": 1,
+            "1->2": 1,
+            "3->1": 1
+          }
+        }
+      }
+    },
+    "80": {
+      "allocation_counts_by_intact_bombs": {
+        "1": 28,
+        "0": 434
+      },
+      "danlm": {
+        "all_east": {
+          "step": 80,
+          "original": "C9 C9 H9 S9",
+          "alternative": "pass",
+          "samples": 21,
+          "original_points": 48,
+          "alternative_points": 34,
+          "better": 0,
+          "worse": 14,
+          "joint_points": {
+            "2->2": 4,
+            "2->1": 5,
+            "1->1": 3,
+            "3->2": 9
+          }
+        },
+        "west_bomb": {
+          "step": 80,
+          "original": "C9 C9 H9 S9",
+          "alternative": "pass",
+          "samples": 7,
+          "original_points": 13,
+          "alternative_points": 14,
+          "better": 1,
+          "worse": 0,
+          "joint_points": {
+            "2->2": 6,
+            "1->2": 1
+          }
+        }
+      },
+      "balanced": {
+        "all_east": {
+          "step": 80,
+          "original": "C9 C9 H9 S9",
+          "alternative": "pass",
+          "samples": 21,
+          "original_points": 51,
+          "alternative_points": 63,
+          "better": 12,
+          "worse": 0,
+          "joint_points": {
+            "2->3": 12,
+            "3->3": 9
+          }
+        },
+        "west_bomb": {
+          "step": 80,
+          "original": "C9 C9 H9 S9",
+          "alternative": "pass",
+          "samples": 7,
+          "original_points": 13,
+          "alternative_points": 14,
+          "better": 1,
+          "worse": 0,
+          "joint_points": {
+            "2->2": 6,
+            "1->2": 1
+          }
+        }
+      },
+      "greedy": {
+        "all_east": {
+          "step": 80,
+          "original": "C9 C9 H9 S9",
+          "alternative": "pass",
+          "samples": 21,
+          "original_points": 50,
+          "alternative_points": 63,
+          "better": 12,
+          "worse": 0,
+          "joint_points": {
+            "2->3": 11,
+            "1->3": 1,
+            "3->3": 9
+          }
+        },
+        "west_bomb": {
+          "step": 80,
+          "original": "C9 C9 H9 S9",
+          "alternative": "pass",
+          "samples": 7,
+          "original_points": 13,
+          "alternative_points": 14,
+          "better": 1,
+          "worse": 0,
+          "joint_points": {
+            "2->2": 6,
+            "1->2": 1
+          }
+        }
+      }
+    }
+  },
+  "stratified_77": {
+    "draws_per_stratum": 80,
+    "seed": 171422,
+    "physical_counts": {
+      "no_bomb": 2092,
+      "8_only": 438,
+      "K_only": 438
+    },
+    "greedy": {
+      "no_bomb": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 240,
+        "alternative_points": 240,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 80
+        }
+      },
+      "8_only": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 240,
+        "alternative_points": 239,
+        "better": 0,
+        "worse": 1,
+        "joint_points": {
+          "3->3": 79,
+          "3->2": 1
+        }
+      },
+      "K_only": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 239,
+        "alternative_points": 236,
+        "better": 0,
+        "worse": 3,
+        "joint_points": {
+          "3->3": 76,
+          "3->2": 3,
+          "2->2": 1
+        }
+      }
+    },
+    "balanced": {
+      "no_bomb": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 240,
+        "alternative_points": 240,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 80
+        }
+      },
+      "8_only": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 240,
+        "alternative_points": 239,
+        "better": 0,
+        "worse": 1,
+        "joint_points": {
+          "3->3": 79,
+          "3->2": 1
+        }
+      },
+      "K_only": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 239,
+        "alternative_points": 239,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 79,
+          "2->2": 1
+        }
+      }
+    },
+    "danlm": {
+      "no_bomb": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 240,
+        "alternative_points": 240,
+        "better": 0,
+        "worse": 0,
+        "joint_points": {
+          "3->3": 80
+        }
+      },
+      "8_only": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 240,
+        "alternative_points": 233,
+        "better": 0,
+        "worse": 5,
+        "joint_points": {
+          "3->3": 75,
+          "3->2": 3,
+          "3->1": 2
+        }
+      },
+      "K_only": {
+        "step": 77,
+        "original": "BJ",
+        "alternative": "CK",
+        "samples": 80,
+        "original_points": 239,
+        "alternative_points": 236,
+        "better": 0,
+        "worse": 3,
+        "joint_points": {
+          "3->3": 76,
+          "3->2": 3,
+          "2->2": 1
+        }
+      }
+    },
+    "code_changes_since_fixed_deal": {
+      "danlm_policy.py": "45813dd16b90891907dac3ba7391eeeee4ae653d0c1241e8be70292e72b58b54",
+      "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+      "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d"
+    }
+  }
+}

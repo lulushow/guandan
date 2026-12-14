@@ -1,0 +1,557 @@
+{
+  "input": "team_validation.json",
+  "input_sha256": "e2b6b7f71b256585cd6bc58223f1695012478106d1162e6e09f692ffb2a40e12",
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "danlm_policy.py": "bb598dd47c0f5858a6025e98815e8b9f1053065ca54e32ce02f088285363733e",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/compare_rival.py": "bd7e5e85a809b17dc52ea308bf965e0d3640983f3235879dd6f7c8100fc6290e",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "review/compare_p0.py": "401e568dfb3b47589aa0654698a968ad80cb254cb249b781a9c9720d7b1ea929",
+    "hold_belief.py": "c6bbf0a320529d89077ff21a58e6969f5145add23a771854000360923c1fdb42",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "review/compare_control.py": "4d579ad61b273d039ad9957572f941a17af55a0058d84d3492e66d43fc2cca8e",
+    "review/compare_chain.py": "61e864768431b1c13db7d1b1d702add1195d171c97a3d07c152a733909c4f419",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "review/compare_pressure.py": "b89124b7cb357239092fb627d776b9aadd58aab92ce1406a311c06a0b35b0359",
+    "mc_search.py": "3e318feada7dcc9b765e8ab6ecc01f89922697c15b5507c1d1cfb964ce1043a6",
+    "mc_rollout.py": "0bcc1d2ec1c32c331eecef777c774e62965e5f30286ada4c5836241aef799246",
+    "review/compare_mc.py": "7d480b8b2f43ef5ff3caed54a0b159d0f7301a08d381fe265c1ad3d1e29f048d",
+    "mc_team.py": "5dfd7bd4816e9d25a70667fa3da1605dc32e5dccd7bceffef612af433f084b00",
+    "rollout_opponent.py": "aa5d2125a7cdb5cda502726872c3919d98c4f3cb42c96b9e2ad516cbcf325e68",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "review/compare_team.py": "fcc61ec393d97f3e740699a6e8f21d26a9e43be65be1241d0adb8991a2c898f6"
+  },
+  "changed_files": [
+    "mc_search.py"
+  ],
+  "hash_seed": 0,
+  "budget_seconds": 0.85,
+  "validation_pairs": 512,
+  "protocol": [
+    "Selected from v5 first divergences where a teammate had gone out and baseline passed but v5 overcalled. These targeted regressions are not an independent test.",
+    "Both v6 side assignments are replayed. Compare every earlier action between them, and compare both available v5 search prefixes and saved turn context. The archive does not contain every earlier v5 action.",
+    "All scores use the selected actor's team perspective. Reverse places the baseline on that team. Wind requires the very next non-pass action to be that actor's free lead."
+  ],
+  "summary": {
+    "cases": 6,
+    "verified": 6,
+    "passes": 6,
+    "received": 5,
+    "v5": {
+      "points": 11,
+      "against": 0
+    },
+    "v6": {
+      "points": 13,
+      "against": 0
+    },
+    "saved_reverse": {
+      "points": 17,
+      "against": 0
+    },
+    "reverse": {
+      "points": 17,
+      "against": 0
+    }
+  },
+  "cases": [
+    {
+      "seed": 3928187,
+      "side": "EW",
+      "step": 60,
+      "seat": "W",
+      "partner": "E",
+      "checks": {
+        "no_earlier_difference": true,
+        "saved_context": true,
+        "first_wind_opportunity": true,
+        "previous_action": true,
+        "search_prefix": true,
+        "reverse_search_prefix": true,
+        "clean": true
+      },
+      "v6_first_divergence": 71,
+      "v5": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "points": 2,
+        "against": 0,
+        "finishers": [
+          "E",
+          "S",
+          "W"
+        ],
+        "received": false
+      },
+      "saved_reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      },
+      "v6": {
+        "action": {
+          "action": "pass"
+        },
+        "reason": "model",
+        "points": 3,
+        "against": 0,
+        "finishers": [
+          "E",
+          "W"
+        ],
+        "received": true,
+        "next_play": {
+          "step": 62,
+          "seat": "W",
+          "free": true,
+          "action": {
+            "action": "play",
+            "cards": [
+              "C6",
+              "D6",
+              "S6",
+              "D5",
+              "H5"
+            ]
+          }
+        }
+      },
+      "reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      }
+    },
+    {
+      "seed": 3928246,
+      "side": "SN",
+      "step": 41,
+      "seat": "S",
+      "partner": "N",
+      "checks": {
+        "no_earlier_difference": true,
+        "saved_context": true,
+        "first_wind_opportunity": true,
+        "previous_action": true,
+        "search_prefix": true,
+        "reverse_search_prefix": true,
+        "clean": true
+      },
+      "v6_first_divergence": 53,
+      "v5": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C7",
+            "C7",
+            "H7",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C7"
+          }
+        },
+        "points": 2,
+        "against": 0,
+        "finishers": [
+          "N",
+          "E",
+          "S"
+        ],
+        "received": false
+      },
+      "saved_reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      },
+      "v6": {
+        "action": {
+          "action": "pass"
+        },
+        "reason": "model",
+        "points": 2,
+        "against": 0,
+        "finishers": [
+          "N",
+          "E",
+          "S"
+        ],
+        "received": true,
+        "next_play": {
+          "step": 43,
+          "seat": "S",
+          "free": true,
+          "action": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "H7",
+              "C5",
+              "H5"
+            ]
+          }
+        }
+      },
+      "reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      }
+    },
+    {
+      "seed": 3928291,
+      "side": "SN",
+      "step": 55,
+      "seat": "N",
+      "partner": "S",
+      "checks": {
+        "no_earlier_difference": true,
+        "saved_context": true,
+        "first_wind_opportunity": true,
+        "previous_action": true,
+        "search_prefix": true,
+        "reverse_search_prefix": true,
+        "clean": true
+      },
+      "v6_first_divergence": null,
+      "v5": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C3",
+            "H3",
+            "S3",
+            "S3"
+          ]
+        },
+        "points": 3,
+        "against": 0,
+        "finishers": [
+          "S",
+          "N"
+        ],
+        "received": false
+      },
+      "saved_reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      },
+      "v6": {
+        "action": {
+          "action": "pass"
+        },
+        "reason": "model",
+        "points": 3,
+        "against": 0,
+        "finishers": [
+          "S",
+          "N"
+        ],
+        "received": true,
+        "next_play": {
+          "step": 57,
+          "seat": "N",
+          "free": true,
+          "action": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "S10"
+            ]
+          }
+        }
+      },
+      "reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      }
+    },
+    {
+      "seed": 3928320,
+      "side": "SN",
+      "step": 51,
+      "seat": "N",
+      "partner": "S",
+      "checks": {
+        "no_earlier_difference": true,
+        "saved_context": true,
+        "first_wind_opportunity": true,
+        "previous_action": true,
+        "search_prefix": true,
+        "reverse_search_prefix": true,
+        "clean": true
+      },
+      "v6_first_divergence": 67,
+      "v5": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "D8",
+            "D8",
+            "S8",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C8"
+          }
+        },
+        "points": 1,
+        "against": 0,
+        "finishers": [
+          "S",
+          "E",
+          "W"
+        ],
+        "received": false
+      },
+      "saved_reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      },
+      "v6": {
+        "action": {
+          "action": "pass"
+        },
+        "reason": "model",
+        "points": 1,
+        "against": 0,
+        "finishers": [
+          "S",
+          "E",
+          "W"
+        ],
+        "received": false,
+        "next_play": {
+          "step": 52,
+          "seat": "W",
+          "free": false,
+          "action": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "C4",
+              "H4",
+              "S4"
+            ]
+          }
+        }
+      },
+      "reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      }
+    },
+    {
+      "seed": 3928484,
+      "side": "EW",
+      "step": 40,
+      "seat": "W",
+      "partner": "E",
+      "checks": {
+        "no_earlier_difference": true,
+        "saved_context": true,
+        "first_wind_opportunity": true,
+        "previous_action": true,
+        "search_prefix": true,
+        "reverse_search_prefix": true,
+        "clean": true
+      },
+      "v6_first_divergence": 56,
+      "v5": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "H3",
+            "H3",
+            "S3",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C3"
+          }
+        },
+        "points": 2,
+        "against": 0,
+        "finishers": [
+          "E",
+          "S",
+          "W"
+        ],
+        "received": false
+      },
+      "saved_reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      },
+      "v6": {
+        "action": {
+          "action": "pass"
+        },
+        "reason": "model",
+        "points": 3,
+        "against": 0,
+        "finishers": [
+          "E",
+          "W"
+        ],
+        "received": true,
+        "next_play": {
+          "step": 42,
+          "seat": "W",
+          "free": true,
+          "action": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "S8",
+              "D9",
+              "H9",
+              "D10",
+              "H10"
+            ]
+          }
+        }
+      },
+      "reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 3,
+        "against": 0
+      }
+    },
+    {
+      "seed": 3928489,
+      "side": "SN",
+      "step": 59,
+      "seat": "N",
+      "partner": "S",
+      "checks": {
+        "no_earlier_difference": true,
+        "saved_context": true,
+        "first_wind_opportunity": true,
+        "previous_action": true,
+        "search_prefix": true,
+        "reverse_search_prefix": true,
+        "clean": true
+      },
+      "v6_first_divergence": 85,
+      "v5": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C10",
+            "H10",
+            "S10",
+            "H2"
+          ],
+          "wildcard": {
+            "H2": "C10"
+          }
+        },
+        "points": 1,
+        "against": 0,
+        "finishers": [
+          "S",
+          "E",
+          "W"
+        ],
+        "received": false
+      },
+      "saved_reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 2,
+        "against": 0
+      },
+      "v6": {
+        "action": {
+          "action": "pass"
+        },
+        "reason": "model",
+        "points": 1,
+        "against": 0,
+        "finishers": [
+          "S",
+          "E",
+          "W"
+        ],
+        "received": true,
+        "next_play": {
+          "step": 61,
+          "seat": "N",
+          "free": true,
+          "action": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3",
+              "D4",
+              "S4",
+              "D5",
+              "S5"
+            ]
+          }
+        }
+      },
+      "reverse": {
+        "action": {
+          "action": "pass"
+        },
+        "points": 2,
+        "against": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "summary": {
+    "deals": 2,
+    "games": 4,
+    "by_version": {
+      "A": {
+        "heads": 2,
+        "points": 5,
+        "doubles": 1,
+        "calls": {
+          "decisions": 145,
+          "over2s": 0,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 0,
+          "internal_limits": 0
+        },
+        "p95_ms": 133.7538,
+        "peak_ms": 259.0031,
+        "mean_ms": 31.756955862068967
+      },
+      "B": {
+        "heads": 2,
+        "points": 5,
+        "doubles": 1,
+        "calls": {
+          "decisions": 145,
+          "over2s": 0,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 5,
+          "internal_limits": 0
+        },
+        "p95_ms": 153.9038,
+        "peak_ms": 271.5413,
+        "mean_ms": 31.34479379310345
+      }
+    },
+    "points": {
+      "gained": 0,
+      "lost": 0,
+      "tie": 2,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.0,
+      "sign_test_p": 1.0
+    },
+    "head": {
+      "gained": 0,
+      "lost": 0,
+      "tie": 2,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.0,
+      "sign_test_p": 1.0
+    },
+    "doubles": {
+      "gained": 0,
+      "lost": 0,
+      "tie": 2,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.0,
+      "sign_test_p": 1.0
+    },
+    "changed_deals": 0,
+    "changed_before_head": 0,
+    "tail_active_at_first_diff": 0
+  },
+  "results": [
+    {
+      "seed": 9200000,
+      "games": [
+        {
+          "south": "A",
+          "steps": 66,
+          "first": "N",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 3,
+              "internal_limits": 0
+            }
+          },
+          "path_sha256": "eb3bdae8911a06c224289090293a2800febdc8f1c0f3c0d1078f0a1bac84c733"
+        },
+        {
+          "south": "B",
+          "steps": 66,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0
+            },
+            "B": {
+              "decisions": 31,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0
+            }
+          },
+          "path_sha256": "eb3bdae8911a06c224289090293a2800febdc8f1c0f3c0d1078f0a1bac84c733"
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9200001,
+      "games": [
+        {
+          "south": "B",
+          "steps": 79,
+          "first": "N",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0
+            },
+            "B": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0
+            }
+          },
+          "path_sha256": "d2a599ad791d7ddf3e13de24e439dc67e04af3fd444b6b482fedd729f8ad354e"
+        },
+        {
+          "south": "A",
+          "steps": 79,
+          "first": "N",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 37,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0
+            }
+          },
+          "path_sha256": "d2a599ad791d7ddf3e13de24e439dc67e04af3fd444b6b482fedd729f8ad354e"
+        }
+      ],
+      "first_difference": null
+    }
+  ],
+  "stage": "R1",
+  "budget": 0.85,
+  "workers": 1,
+  "elapsed": 14.92,
+  "python": "3.12.9",
+  "trees": [
+    {
+      "root": "C:\\Users\\chenlu\\Downloads\\guandan_agents_v1\\guandan_agents",
+      "tail": false,
+      "torch": "2.12.0+cpu"
+    },
+    {
+      "root": "D:\\code\\guandan_agents",
+      "tail": true,
+      "torch": "2.12.0+cpu"
+    }
+  ],
+  "hashes": {
+    "A": {
+      "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+      "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+      "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+      "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+      "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+      "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+      "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+      "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+      "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+      "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+      "danlm_policy.py": "bd21554f8ee48fb767aed274c46acef9f09267af63d2aea91779c5b28e86e7e4",
+      "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+      "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+      "handoff.py": "d36ac761432aa6fc46b90c6a02a9a22020b929930dddc341f24425191ceba4b4",
+      "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+      "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+      "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+      "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+      "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+      "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+      "mc_rollout.py": "a3d099dd970e5cf803976a0d2ca5a0403973fb4e97e0b397cef1a12b0c708d39",
+      "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+      "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+      "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+      "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+      "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+      "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+      "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+      "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+      "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+      "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+      "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+      "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+      "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+      "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+      "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+      "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+      "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+      "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+      "review/arena.py": "ef5f5bdcd219d3cf241d95170de92b89059385edceef73a5723810434c837a22",
+      "不完全信息协作博弈赛-比赛规则与接口手册.pdf": "2a6ca00e0b60bf26b8e4b9d9e240cd24d1fa5765fe1bf71f463b84eb4c0bc6de"
+    },
+    "B": {
+      "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+      "analyze_game.py": "8c398e4078b88398cc84c58d1f80cd5dae5fccba40f02615ff399eb5549dce1b",
+      "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+      "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+      "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+      "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+      "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+      "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+      "counter_model.py": "8cd1021d3b2ca90b84cc289df615d4f44f00d87e508594cca8d2ae74696c7eb3",
+      "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+      "danlm_policy.py": "d99785e3223140c67d54bf0412f16abb4f03db8667fbc4d9b86dbb64117dd939",
+      "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+      "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+      "handoff.py": "d36ac761432aa6fc46b90c6a02a9a22020b929930dddc341f24425191ceba4b4",
+      "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+      "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+      "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+      "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+      "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+      "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+      "mc_rollout.py": "a3d099dd970e5cf803976a0d2ca5a0403973fb4e97e0b397cef1a12b0c708d39",
+      "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+      "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+      "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+      "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+      "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+      "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+      "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+      "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+      "server.py": "1272291c55aa9bb10510fb420d0656cd5a9ee345988bec6f4536f6f3821be1ce",
+      "simulate.py": "bff251a173a7f24c66ac93f0925a06b8c5739a862ed661fd1b2059d51591a61c",
+      "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+      "tail_belief.py": "65ff5d4bee60b9a16b8b8a2326752b2cb2e13406994e42704cd239eff351f08b",
+      "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+      "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+      "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+      "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+      "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+      "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+      "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+      "review/arena.py": "9f99847f777fdfd6186128861e7607ff2cc31b87f838ef837460a72d5e42c412",
+      "不完全信息协作博弈赛-比赛规则与接口手册.pdf": "2a6ca00e0b60bf26b8e4b9d9e240cd24d1fa5765fe1bf71f463b84eb4c0bc6de"
+    },
+    "script": "80e3a03dc0482963eaf85ea16e5153bd272bec0af38dec0f417b67541d6441b0",
+    "referee": {
+      "debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+      "evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114"
+    }
+  }
+}

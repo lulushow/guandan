@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "arena-match-export/1.0",
+  "generatedAt": "2026-12-12T15:47:28Z",
+  "generator": {
+    "name": "guandan-arena-platform",
+    "api": "v1"
+  },
+  "event": {
+    "eventId": "EVT-DEFAULT",
+    "name": "不完全信息博弈 AI 对抗赛",
+    "status": "REGISTRATION",
+    "ruleSet": {
+      "gameDeadlineMs": 900000,
+      "actTimeoutMs": 2000,
+      "seatOrder": [
+        "S",
+        "E",
+        "N",
+        "W"
+      ],
+      "firstSeat": "S"
+    }
+  },
+  "team": {
+    "teamId": "TEAM-2ec89dd62cfb4d22",
+    "name": "chenlu",
+    "seatsBySide": {
+      "SN": [
+        "S",
+        "N"
+      ],
+      "WE": [
+        "W",
+        "E"
+      ]
+    }
+  },
+  "selection": {
+    "mode": "ALL",
+    "matchIds": [
+      "MATCH-535c7c26cd4847c0",
+      "MATCH-4295c965b1074712",
+      "MATCH-426baf5c1948475e"
+    ],
+    "includeSteps": true,
+    "includeDebug": true
+  },
+  "counts": {
+    "matches": 3,
+    "debugMatches": 3,
+    "games": 3,
+    "scores": 12,
+    "steps": 244
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4242,
+      "sha256": "ed023c69dfba0262dff69a7dd501b63f29681307d7782b641c2be84cfef0c5bb"
+    },
+    {
+      "path": "games.csv",
+      "bytes": 622,
+      "sha256": "7de326f763f5fe00454002d05b303154dcb0a80545f0f1cc2ebfa5bbd68d9d98"
+    },
+    {
+      "path": "matches.csv",
+      "bytes": 575,
+      "sha256": "3b0d7df5c7d0b3afe6c1b658e3a087472e7dbf1f9e857a18cd9cead57ee1e163"
+    },
+    {
+      "path": "matches.json",
+      "bytes": 262975,
+      "sha256": "4f8470f9e133f29a0f4ec18d9aa17c1fe7965b262026f2e97b6854b71d3c0ddc"
+    },
+    {
+      "path": "steps.csv",
+      "bytes": 52122,
+      "sha256": "35684fac75fd63608bb37b917a483c510dc6af3808471200fe1e30c5a16f3f53"
+    }
+  ],
+  "notes": [
+    "座位组 SN = S/N，WE = W/E；系列赛后半程换座，逐局看 game.mySide / game.mySeats。",
+    "复现一局的最小信息：seed + initialHands + firstSeat。",
+    "scores 里同队两行是同一条「本队本局得分」，不要相加。",
+    "kind=MATCH 是正式对阵、kind=DEBUG 是调试对局（对手为内置基线 AI，不计入赛果）。",
+    "只含本队参与的场次，不含其他队伍的数据。"
+  ]
+}

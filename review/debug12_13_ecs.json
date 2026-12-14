@@ -1,0 +1,2942 @@
+{
+  "services": [
+    "active",
+    "active"
+  ],
+  "verified": 30,
+  "release": ".release-bomb-f66af967f9f0",
+  "acts": [
+    {
+      "game_no": 12,
+      "seq": 1,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 149.14,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H6",
+          "H6",
+          "C7",
+          "S7",
+          "D8",
+          "D8"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 3,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 24.52,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "D3",
+          "H2",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "wildcard": {
+          "H2": "D4"
+        }
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 5,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 2.99,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 7,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 267.98,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "S3"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "timeout",
+        "changed": false,
+        "applied": false,
+        "samples": 0,
+        "elapsed_ms": 229.62,
+        "original": {
+          "action": "play",
+          "cards": [
+            "S3"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S3"
+          ]
+        },
+        "candidates": []
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 9,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 13.59,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 11,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 16.25,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 13,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 17.83,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 15,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 23.07,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 17,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 12.76,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 19,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 45.86,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "SQ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 21,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 14.58,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 23,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 13.3,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 25,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 35.69,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H3"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 27,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 15.49,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 29,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 27.05,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "S5"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 31,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 16.0,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 33,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 41.01,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "HQ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 35,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 15.06,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 37,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 35.25,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 39,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 16.05,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 41,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 49.21,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H9"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 43,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 28.67,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 45,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 26.84,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 47,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 16.56,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 49,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 199.29,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "S8"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 158.07,
+        "original": {
+          "action": "play",
+          "cards": [
+            "S8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "S8"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "S8"
+              ]
+            },
+            "q": 2.671211,
+            "kind": "SINGLE",
+            "main": 8,
+            "next_exit": null,
+            "head": 0.916667,
+            "sweep": 0.583333,
+            "swept": 0.083333,
+            "points": 2.166667,
+            "against": 0.25,
+            "bomb_cut": 0.0,
+            "plain_cut": 1.0,
+            "enemy_exit": 0.0,
+            "control": 0.083333,
+            "plain_retake": 0.083333,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.083333,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 1.431667,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "CK",
+                "DK",
+                "D4",
+                "S4"
+              ]
+            },
+            "q": 2.400181,
+            "kind": "TRIPLET_WITH_PAIR",
+            "main": 13,
+            "next_exit": null,
+            "head": 0.916667,
+            "sweep": 0.416667,
+            "swept": 0.0,
+            "points": 2.0,
+            "against": 0.083333,
+            "bomb_cut": 0.583333,
+            "plain_cut": 0.416667,
+            "enemy_exit": 0.0,
+            "control": 0.0,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.083333,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 1,
+            "guard": "break_chain",
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 3,
+            "points_worse": 5,
+            "value": 1.269489,
+            "reason": "break_chain"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D4",
+                "S4"
+              ]
+            },
+            "q": 2.427745,
+            "kind": "PAIR",
+            "main": 4,
+            "next_exit": null,
+            "head": 0.833333,
+            "sweep": 0.25,
+            "swept": 0.166667,
+            "points": 1.666667,
+            "against": 0.5,
+            "bomb_cut": 0.0,
+            "plain_cut": 1.0,
+            "enemy_exit": 0.0,
+            "control": 0.166667,
+            "plain_retake": 0.166667,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.166667,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 2,
+            "control_lost": 1,
+            "guard": "weak_retake",
+            "head_gained": 1,
+            "head_lost": 2,
+            "points_better": 3,
+            "points_worse": 6,
+            "value": 1.104386,
+            "reason": "weak_retake"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 51,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 17.83,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 53,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 164.37,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 139.42,
+        "original": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            },
+            "q": 2.620912,
+            "kind": "SINGLE",
+            "main": 17,
+            "next_exit": null,
+            "head": 1.0,
+            "sweep": 0.583333,
+            "swept": 0.0,
+            "points": 2.333333,
+            "against": 0.0,
+            "bomb_cut": 0.916667,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.083333,
+            "plain_retake": 0.083333,
+            "continuation": 0.083333,
+            "plain_chain": 0.083333,
+            "partner_control": 0.0,
+            "partner_first": 0.083333,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 1.599583,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "pass"
+            },
+            "q": 2.589077,
+            "kind": "PASS",
+            "main": null,
+            "next_exit": null,
+            "head": 0.916667,
+            "sweep": 0.333333,
+            "swept": 0.0,
+            "points": 2.166667,
+            "against": 0.083333,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.5,
+            "plain_retake": 0.5,
+            "continuation": 0.083333,
+            "plain_chain": 0.083333,
+            "partner_control": 0.5,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 5,
+            "control_lost": 0,
+            "guard": "break_chain",
+            "head_gained": 0,
+            "head_lost": 1,
+            "points_better": 3,
+            "points_worse": 3,
+            "value": 1.468053,
+            "reason": "break_chain"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "D10",
+                "H10",
+                "S10",
+                "S10"
+              ]
+            },
+            "q": 2.22234,
+            "kind": "BOMB",
+            "main": 10,
+            "next_exit": null,
+            "head": 0.75,
+            "sweep": 0.416667,
+            "swept": 0.0,
+            "points": 1.75,
+            "against": 0.416667,
+            "bomb_cut": 0.75,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.25,
+            "plain_retake": 0.0,
+            "continuation": 0.083333,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 2,
+            "control_lost": 0,
+            "guard": "keep_reserve",
+            "head_gained": 0,
+            "head_lost": 3,
+            "points_better": 2,
+            "points_worse": 7,
+            "value": 0.946602,
+            "reason": "keep_reserve"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 55,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 19.55,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 57,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 287.03,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "SJ"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "timeout",
+        "changed": false,
+        "applied": false,
+        "samples": 0,
+        "elapsed_ms": 227.14,
+        "original": {
+          "action": "play",
+          "cards": [
+            "SJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "SJ"
+          ]
+        },
+        "candidates": []
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 59,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 19.77,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 61,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 33.38,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 63,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 29.09,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C7",
+          "D7",
+          "H7",
+          "S7"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 65,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 24.06,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 67,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 230.68,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H9",
+          "S9",
+          "S9",
+          "H4",
+          "S4"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 163.9,
+        "original": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9",
+            "S9",
+            "H4",
+            "S4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H9",
+            "S9",
+            "S9",
+            "H4",
+            "S4"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H9",
+                "S9",
+                "S9",
+                "H4",
+                "S4"
+              ]
+            },
+            "q": 2.76722,
+            "kind": "TRIPLET_WITH_PAIR",
+            "main": 9,
+            "next_exit": null,
+            "head": 0.833333,
+            "sweep": 0.25,
+            "swept": 0.0,
+            "points": 1.416667,
+            "against": 0.166667,
+            "bomb_cut": 0.083333,
+            "plain_cut": 0.833333,
+            "enemy_exit": 0.0,
+            "control": 0.083333,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 1.189166,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "S9"
+              ]
+            },
+            "q": 2.647939,
+            "kind": "SINGLE",
+            "main": 9,
+            "next_exit": null,
+            "head": 0.75,
+            "sweep": 0.25,
+            "swept": 0.0,
+            "points": 1.416667,
+            "against": 0.333333,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.916667,
+            "enemy_exit": 0.0,
+            "control": 0.25,
+            "plain_retake": 0.166667,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.083333,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 2,
+            "control_lost": 0,
+            "guard": null,
+            "head_gained": 2,
+            "head_lost": 3,
+            "points_better": 5,
+            "points_worse": 4,
+            "value": 1.031495,
+            "reason": "head_or_points"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H9",
+                "S9",
+                "S9"
+              ]
+            },
+            "q": 2.640712,
+            "kind": "TRIPLET",
+            "main": 9,
+            "next_exit": null,
+            "head": 0.666667,
+            "sweep": 0.0,
+            "swept": 0.166667,
+            "points": 0.916667,
+            "against": 0.75,
+            "bomb_cut": 0.083333,
+            "plain_cut": 0.833333,
+            "enemy_exit": 0.0,
+            "control": 0.166667,
+            "plain_retake": 0.083333,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.083333,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 1,
+            "control_lost": 0,
+            "guard": null,
+            "head_gained": 1,
+            "head_lost": 3,
+            "points_better": 2,
+            "points_worse": 7,
+            "value": 0.753027,
+            "reason": "head_or_points"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H4",
+                "S4"
+              ]
+            },
+            "q": 2.632514,
+            "kind": "PAIR",
+            "main": 4,
+            "next_exit": null,
+            "head": 0.75,
+            "sweep": 0.416667,
+            "swept": 0.166667,
+            "points": 1.583333,
+            "against": 0.666667,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.916667,
+            "enemy_exit": 0.0,
+            "control": 0.083333,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.083333,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "guard": null,
+            "head_gained": 2,
+            "head_lost": 3,
+            "points_better": 4,
+            "points_worse": 4,
+            "value": 0.985758,
+            "reason": "head_or_points"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "q": 2.630048,
+            "kind": "SINGLE",
+            "main": 15,
+            "next_exit": null,
+            "head": 0.916667,
+            "sweep": 0.333333,
+            "swept": 0.083333,
+            "points": 1.833333,
+            "against": 0.25,
+            "bomb_cut": 0.166667,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.833333,
+            "plain_retake": 0.0,
+            "continuation": 0.666667,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 9,
+            "control_lost": 0,
+            "guard": null,
+            "head_gained": 1,
+            "head_lost": 0,
+            "points_better": 5,
+            "points_worse": 4,
+            "value": 1.372074,
+            "reason": "bomb_risk"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 69,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 185.42,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "CK",
+          "DK",
+          "D4",
+          "S4"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 16,
+        "elapsed_ms": 140.68,
+        "original": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "CK",
+            "DK",
+            "D4",
+            "S4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CK",
+            "CK",
+            "DK",
+            "D4",
+            "S4"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "CK",
+                "DK",
+                "D4",
+                "S4"
+              ]
+            },
+            "q": 2.775786,
+            "kind": "TRIPLET_WITH_PAIR",
+            "main": 13,
+            "next_exit": null,
+            "head": 0.875,
+            "sweep": 0.3125,
+            "swept": 0.0,
+            "points": 1.5625,
+            "against": 0.1875,
+            "bomb_cut": 0.5,
+            "plain_cut": 0.4375,
+            "enemy_exit": 0.0,
+            "control": 0.5625,
+            "plain_retake": 0.0625,
+            "continuation": 0.25,
+            "plain_chain": 0.0625,
+            "partner_control": 0.0,
+            "partner_first": 0.0625,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 1.330313,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "pass"
+            },
+            "q": 2.595003,
+            "kind": "PASS",
+            "main": null,
+            "next_exit": null,
+            "head": 0.75,
+            "sweep": 0.3125,
+            "swept": 0.125,
+            "points": 1.5625,
+            "against": 0.5625,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.0,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0625,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 9,
+            "guard": "break_chain",
+            "head_gained": 1,
+            "head_lost": 3,
+            "points_better": 4,
+            "points_worse": 6,
+            "value": 0.967287,
+            "reason": "break_chain"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "D10",
+                "H10",
+                "S10",
+                "S10"
+              ]
+            },
+            "q": 1.997847,
+            "kind": "BOMB",
+            "main": 10,
+            "next_exit": null,
+            "head": 0.8125,
+            "sweep": 0.3125,
+            "swept": 0.0625,
+            "points": 1.625,
+            "against": 0.375,
+            "bomb_cut": 0.4375,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.5625,
+            "plain_retake": 0.0,
+            "continuation": 0.0625,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 3,
+            "control_lost": 3,
+            "guard": "keep_reserve",
+            "head_gained": 1,
+            "head_lost": 2,
+            "points_better": 5,
+            "points_worse": 5,
+            "value": 0.825339,
+            "reason": "keep_reserve"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 71,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 32.64,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 73,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 169.48,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "HA"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 16,
+        "elapsed_ms": 127.68,
+        "original": {
+          "action": "play",
+          "cards": [
+            "HA"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "HA"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "q": 2.905473,
+            "kind": "SINGLE",
+            "main": 14,
+            "next_exit": null,
+            "head": 1.0,
+            "sweep": 0.375,
+            "swept": 0.0,
+            "points": 2.0,
+            "against": 0.0,
+            "bomb_cut": 0.3125,
+            "plain_cut": 0.6875,
+            "enemy_exit": 0.0,
+            "control": 1.0,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 1.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 1.768125,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "D10",
+                "H10",
+                "S10",
+                "S10"
+              ]
+            },
+            "q": 2.48818,
+            "kind": "BOMB",
+            "main": 10,
+            "next_exit": null,
+            "head": 1.0,
+            "sweep": 0.1875,
+            "swept": 0.0,
+            "points": 1.5625,
+            "against": 0.0,
+            "bomb_cut": 0.375,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.625,
+            "plain_retake": 0.0,
+            "continuation": 0.625,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 6,
+            "guard": "break_chain",
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 2,
+            "points_worse": 7,
+            "value": 1.470012,
+            "reason": "break_chain"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "D10",
+                "H10"
+              ]
+            },
+            "q": 1.434841,
+            "kind": "TRIPLET",
+            "main": 10,
+            "next_exit": null,
+            "head": 0.5625,
+            "sweep": 0.125,
+            "swept": 0.1875,
+            "points": 0.875,
+            "against": 1.0,
+            "bomb_cut": 0.1875,
+            "plain_cut": 0.75,
+            "enemy_exit": 0.0,
+            "control": 0.0625,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0625,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 15,
+            "guard": "break_chain",
+            "head_gained": 0,
+            "head_lost": 7,
+            "points_better": 0,
+            "points_worse": 11,
+            "value": -0.036841,
+            "reason": "break_chain"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 12,
+      "seq": 75,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 21.43,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 77,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 1.63,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "D10",
+          "H10",
+          "S10",
+          "S10"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 79,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 2.37,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 81,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 28.03,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C2"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 84,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 32.66,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA",
+          "DA",
+          "SA"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 12,
+      "seq": 87,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 1.5,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "CJ",
+          "DJ",
+          "SJ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 1,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 33.32,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3",
+          "S3",
+          "C6",
+          "D6"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 3,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 24.08,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 5,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 3.51,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 7,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 261.15,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H4"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "timeout",
+        "changed": false,
+        "applied": false,
+        "samples": 0,
+        "elapsed_ms": 228.1,
+        "original": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "H4"
+          ]
+        },
+        "candidates": []
+      }
+    },
+    {
+      "game_no": 13,
+      "seq": 9,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 15.44,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 11,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 11.92,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 13,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 12.92,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C2"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 15,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 14.18,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 17,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 16.69,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 19,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 17.5,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 21,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 38.7,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C4",
+          "D4"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 23,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 12.79,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 25,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 12.94,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "SA"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 27,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 13.69,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 29,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 212.37,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H7",
+          "S7",
+          "C8",
+          "C8",
+          "D9",
+          "D9"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 31,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 17.22,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 33,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 1.62,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 35,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 21.69,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "S7"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 37,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 263.14,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "C2"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "timeout",
+        "changed": false,
+        "applied": false,
+        "samples": 0,
+        "elapsed_ms": 237.83,
+        "original": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "C2"
+          ]
+        },
+        "candidates": []
+      }
+    },
+    {
+      "game_no": 13,
+      "seq": 39,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 19.14,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 41,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 1.77,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 43,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 21.76,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 45,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 22.4,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "D7"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 47,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 31.06,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "HK"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 49,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 172.3,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 16,
+        "elapsed_ms": 155.51,
+        "original": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "q": -0.162557,
+            "kind": "SINGLE",
+            "main": 16,
+            "next_exit": null,
+            "head": 0.625,
+            "sweep": 0.5,
+            "swept": 0.125,
+            "points": 1.6875,
+            "against": 0.6875,
+            "bomb_cut": 0.75,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.25,
+            "plain_retake": 0.25,
+            "continuation": 0.0625,
+            "plain_chain": 0.0625,
+            "partner_control": 0.0,
+            "partner_first": 0.125,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": 0.956875,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "pass"
+            },
+            "q": -0.503272,
+            "kind": "PASS",
+            "main": null,
+            "next_exit": null,
+            "head": 0.75,
+            "sweep": 0.375,
+            "swept": 0.1875,
+            "points": 1.75,
+            "against": 0.625,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.0,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.25,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 4,
+            "guard": "break_chain",
+            "head_gained": 4,
+            "head_lost": 2,
+            "points_better": 6,
+            "points_worse": 7,
+            "value": 0.908019,
+            "reason": "break_chain"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 13,
+      "seq": 51,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 21.16,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 53,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 2.15,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 55,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 20.17,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 57,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 19.17,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "H9",
+          "H10",
+          "SJ",
+          "SQ",
+          "SK"
+        ]
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 59,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 17.99,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 61,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 1.52,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 63,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 21.16,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 65,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 1.6,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 67,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 64.08,
+      "fallback_reason": null,
+      "action": {
+        "action": "play",
+        "cards": [
+          "D2",
+          "S2",
+          "S2",
+          "D8",
+          "H8"
+        ]
+      },
+      "reason": null,
+      "mc": {
+        "mode": "placement",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 24,
+        "elapsed_ms": 40.28,
+        "original": {
+          "action": "play",
+          "cards": [
+            "D2",
+            "S2",
+            "S2",
+            "D8",
+            "H8"
+          ]
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "D2",
+            "S2",
+            "S2",
+            "D8",
+            "H8"
+          ]
+        },
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "D8",
+                "H8"
+              ]
+            },
+            "q": -1.621808,
+            "kind": "TRIPLET_WITH_PAIR",
+            "main": 15,
+            "next_exit": null,
+            "head": 0.0,
+            "sweep": 0.0,
+            "swept": 0.125,
+            "points": 0.0,
+            "against": 1.375,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 1.0,
+            "plain_retake": 1.0,
+            "continuation": 1.0,
+            "plain_chain": 1.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 0,
+            "points_worse": 0,
+            "value": -0.325,
+            "reason": "incumbent"
+          },
+          {
+            "action": {
+              "action": "pass"
+            },
+            "q": -1.790413,
+            "kind": "PASS",
+            "main": null,
+            "next_exit": null,
+            "head": 0.0,
+            "sweep": 0.0,
+            "swept": 0.375,
+            "points": 0.0,
+            "against": 1.958333,
+            "bomb_cut": 0.0,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.0,
+            "plain_retake": 0.0,
+            "continuation": 0.0,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 24,
+            "guard": null,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 5,
+            "points_worse": 13,
+            "value": -1.06593,
+            "reason": "weak_votes"
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "CJ",
+                "DJ",
+                "HJ"
+              ]
+            },
+            "q": -2.039514,
+            "kind": "BOMB",
+            "main": 11,
+            "next_exit": null,
+            "head": 0.0,
+            "sweep": 0.0,
+            "swept": 0.0,
+            "points": 0.0,
+            "against": 1.166667,
+            "bomb_cut": 0.041667,
+            "plain_cut": 0.0,
+            "enemy_exit": 0.0,
+            "control": 0.958333,
+            "plain_retake": 0.0,
+            "continuation": 0.958333,
+            "plain_chain": 0.0,
+            "partner_control": 0.0,
+            "partner_first": 0.0,
+            "early_win": 0.0,
+            "single_exit": 0.0,
+            "control_gained": 0,
+            "control_lost": 1,
+            "guard": null,
+            "head_gained": 0,
+            "head_lost": 0,
+            "points_better": 5,
+            "points_worse": 3,
+            "value": -0.607166,
+            "reason": "weak_votes"
+          }
+        ]
+      }
+    },
+    {
+      "game_no": 13,
+      "seq": 69,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 1.69,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    },
+    {
+      "game_no": 13,
+      "seq": 70,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 2.03,
+      "fallback_reason": null,
+      "action": {
+        "action": "pass"
+      },
+      "reason": null
+    }
+  ],
+  "callbacks": [
+    {
+      "game_no": 12,
+      "seq": 1,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 3,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 5,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 7,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 9,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 11,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 13,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 15,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 17,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 19,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 21,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 23,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 25,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 27,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 29,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 31,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 33,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 35,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 37,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 39,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 41,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 43,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 45,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 47,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 49,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 51,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 53,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 55,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 57,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 59,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 61,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 63,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 65,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 67,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 69,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 71,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 73,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 75,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 77,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 79,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 81,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 84,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 12,
+      "seq": 87,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 1,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 3,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 5,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 7,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 9,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 11,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 13,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 15,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 17,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 19,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 21,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 23,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 25,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 27,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 29,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 31,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 33,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 35,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 37,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 39,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 41,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 43,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 45,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 47,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 49,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 51,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 53,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 55,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 57,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 59,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 61,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 63,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 65,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 67,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 69,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "game_no": 13,
+      "seq": 70,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    }
+  ],
+  "log_act_lines": 79
+}

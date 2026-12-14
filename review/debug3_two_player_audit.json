@@ -1,0 +1,420 @@
+{
+  "seed_start": 20261220,
+  "games": 192,
+  "two_active_decisions": 750,
+  "profile": "All 4 seats use DanLM before this update. No wildcards, max 12 per active player for independent enumeration. Strong = opponent cannot respond; certificate additionally permits all replies to be beaten by a single finishing hand.",
+  "source_danlm_policy": "fd2dc3137c6e0bc2ee9a2f6320761d63616c4c2f5b0ece5cea26240fb70565d8",
+  "statistics": {
+    "eligible": 570,
+    "cert": 69,
+    "strong": 69,
+    "selected": 62,
+    "selected_strong": 60,
+    "immediate": 107,
+    "old_winning": 6,
+    "old_losing": 1
+  },
+  "examples": [
+    {
+      "game": 51,
+      "deal_seed": 20261271,
+      "table_owner": "S",
+      "finished": [
+        "E",
+        "S"
+      ],
+      "seq": 74,
+      "seat": "N",
+      "certificate": true,
+      "selected": false,
+      "old_wins": true,
+      "strong": true,
+      "hands": [
+        [
+          "DA",
+          "CA",
+          "S10",
+          "D10",
+          "C10"
+        ],
+        [
+          "D9",
+          "D9",
+          "H8",
+          "D8",
+          "C7",
+          "C7",
+          "D6",
+          "C6",
+          "C6"
+        ]
+      ],
+      "target": {
+        "action": "play",
+        "cards": [
+          "DJ",
+          "HJ"
+        ]
+      },
+      "old": {
+        "action": "pass"
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA"
+        ]
+      }
+    },
+    {
+      "game": 81,
+      "deal_seed": 20261301,
+      "table_owner": null,
+      "finished": [
+        "N",
+        "W"
+      ],
+      "seq": 87,
+      "seat": "E",
+      "certificate": true,
+      "selected": false,
+      "old_wins": false,
+      "strong": true,
+      "hands": [
+        [
+          "CA",
+          "S8",
+          "C8",
+          "C8",
+          "S4",
+          "D4"
+        ],
+        [
+          "HJ",
+          "DJ",
+          "S9",
+          "D9",
+          "C9"
+        ]
+      ],
+      "target": null,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "C8",
+          "S8",
+          "D4",
+          "S4"
+        ]
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "CA"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "CA"
+        ]
+      }
+    },
+    {
+      "game": 122,
+      "deal_seed": 20261342,
+      "table_owner": "W",
+      "finished": [
+        "N",
+        "E"
+      ],
+      "seq": 79,
+      "seat": "S",
+      "certificate": true,
+      "selected": false,
+      "old_wins": true,
+      "strong": true,
+      "hands": [
+        [
+          "S2",
+          "D2",
+          "S6",
+          "H6",
+          "D6",
+          "C6"
+        ],
+        [
+          "DA",
+          "HQ",
+          "DQ",
+          "D8",
+          "C7",
+          "S6",
+          "S5",
+          "D4",
+          "H3",
+          "H3"
+        ]
+      ],
+      "target": {
+        "action": "play",
+        "cards": [
+          "CA"
+        ]
+      },
+      "old": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D6",
+          "H6",
+          "S6"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "C6",
+          "D6",
+          "H6",
+          "S6"
+        ]
+      }
+    },
+    {
+      "game": 135,
+      "deal_seed": 20261355,
+      "table_owner": "S",
+      "finished": [
+        "W",
+        "S"
+      ],
+      "seq": 100,
+      "seat": "N",
+      "certificate": true,
+      "selected": false,
+      "old_wins": true,
+      "strong": true,
+      "hands": [
+        [
+          "S2",
+          "C2"
+        ],
+        [
+          "C6",
+          "C4",
+          "D3"
+        ]
+      ],
+      "target": {
+        "action": "play",
+        "cards": [
+          "C10"
+        ]
+      },
+      "old": {
+        "action": "pass"
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      }
+    },
+    {
+      "game": 145,
+      "deal_seed": 20261365,
+      "table_owner": null,
+      "finished": [
+        "S",
+        "W"
+      ],
+      "seq": 86,
+      "seat": "E",
+      "certificate": true,
+      "selected": false,
+      "old_wins": true,
+      "strong": true,
+      "hands": [
+        [
+          "SA",
+          "HA",
+          "S5",
+          "S5",
+          "H5",
+          "H3",
+          "C3"
+        ],
+        [
+          "S8",
+          "S8",
+          "H8",
+          "C5",
+          "C5"
+        ]
+      ],
+      "target": null,
+      "old": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3"
+        ]
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "HA",
+          "SA"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "HA",
+          "SA"
+        ]
+      }
+    },
+    {
+      "game": 172,
+      "deal_seed": 20261392,
+      "table_owner": null,
+      "finished": [
+        "W",
+        "S"
+      ],
+      "seq": 85,
+      "seat": "N",
+      "certificate": true,
+      "selected": false,
+      "old_wins": true,
+      "strong": true,
+      "hands": [
+        [
+          "RJ",
+          "SJ",
+          "HJ"
+        ],
+        [
+          "S3",
+          "D3",
+          "C3"
+        ]
+      ],
+      "target": null,
+      "old": {
+        "action": "play",
+        "cards": [
+          "HJ"
+        ]
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      }
+    },
+    {
+      "game": 187,
+      "deal_seed": 20261407,
+      "table_owner": "W",
+      "finished": [
+        "E",
+        "N"
+      ],
+      "seq": 82,
+      "seat": "S",
+      "certificate": true,
+      "selected": false,
+      "old_wins": true,
+      "strong": true,
+      "hands": [
+        [
+          "S2",
+          "C2",
+          "SK",
+          "HK",
+          "HK",
+          "CK",
+          "CK",
+          "S10",
+          "H10",
+          "C10"
+        ],
+        [
+          "SA",
+          "HA",
+          "DA",
+          "CA",
+          "DQ",
+          "DJ",
+          "H10",
+          "S9",
+          "H8"
+        ]
+      ],
+      "target": {
+        "action": "play",
+        "cards": [
+          "C7"
+        ]
+      },
+      "old": {
+        "action": "play",
+        "cards": [
+          "C2"
+        ]
+      },
+      "proof": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "CK",
+          "HK",
+          "HK",
+          "SK"
+        ]
+      },
+      "strong_example": {
+        "action": "play",
+        "cards": [
+          "CK",
+          "CK",
+          "HK",
+          "HK",
+          "SK"
+        ]
+      }
+    }
+  ]
+}

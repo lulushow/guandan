@@ -1,0 +1,6909 @@
+{
+  "matches_sha256": "37c74f708984409217205c82c297ffb944e27a15908f91f4723d9f6c539b2d5d",
+  "menu_order": [
+    "none",
+    "plain_only",
+    "bomb_only",
+    "both"
+  ],
+  "source_sha256": {
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "mc_rollout.py": "58fdcea714c9de87eeb2d987f9ffaa47f57768ae6768ab334e8b645d43f42d1c",
+    "review/team_hidden.py": "a56e8d88885034bf903d31bb94d027be98ef5741e03da131a1a8056fba97ed3e",
+    "review/audit_team_choices.py": "087024ea9e9836111d14ac613b0da806c11d264940640cca63a56254e66a64f6",
+    "review/evaluate_rollout_opponent.py": "955c9d510ba9daa256f64bdda6fb2f50927ae3200d09834541e745fa9be52abf",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "review/bomb_decomposition.py": "748dd11d643499c78ea4591d678e5743b57b395a96b5f35f1224b230f09187b9",
+    "review/team_hidden.json": "80506d25d8c04b0cb87ea8dafc69b95545ebb34228087516226d8e4a73a5b7ea"
+  },
+  "protocol": [
+    "Every probability is frozen before attaching action and full-menu labels. Each forecast matches the public-information team_hidden audit using 128 weighted allocations.",
+    "Predicted menu counts and their bomb contributions sum over all forecasts. Oracle applies the same frozen probabilities to the actual legal menu and direct exits offline.",
+    "The difference observed minus expected equals menu_gap plus response_gap. This is a descriptive count decomposition on the same deals, not a causal attribution."
+  ],
+  "all": {
+    "n": 152,
+    "observed_bombs": 18,
+    "uniform_bombs": 8.55634,
+    "expected_bombs": 9.41487,
+    "oracle_bombs": 15.15513,
+    "menu_gap": 5.74026,
+    "response_gap": 2.84487,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 1,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.27146,
+      "bomb": 0.00739
+    },
+    "none": {
+      "n": 19,
+      "predicted_n": 31.48002,
+      "observed": {
+        "pass": 19
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 12,
+      "predicted_n": 17.35437,
+      "observed": {
+        "ordinary": 9,
+        "pass": 3
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "bomb_only": {
+      "n": 49,
+      "predicted_n": 32.93904,
+      "observed": {
+        "pass": 31,
+        "bomb": 18
+      },
+      "predicted_bombs": 8.76875,
+      "oracle_bombs": 14.33788
+    },
+    "both": {
+      "n": 72,
+      "predicted_n": 70.22657,
+      "observed": {
+        "pass": 14,
+        "ordinary": 58
+      },
+      "predicted_bombs": 0.64612,
+      "oracle_bombs": 0.81725
+    }
+  },
+  "first_five": {
+    "n": 80,
+    "observed_bombs": 6,
+    "uniform_bombs": 5.36751,
+    "expected_bombs": 5.70335,
+    "oracle_bombs": 8.11925,
+    "menu_gap": 2.4159,
+    "response_gap": -2.11925,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 1,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.13019,
+      "bomb": 0.00739
+    },
+    "none": {
+      "n": 6,
+      "predicted_n": 12.64512,
+      "observed": {
+        "pass": 6
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 3,
+      "predicted_n": 8.27315,
+      "observed": {
+        "ordinary": 3
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "bomb_only": {
+      "n": 25,
+      "predicted_n": 18.84499,
+      "observed": {
+        "pass": 19,
+        "bomb": 6
+      },
+      "predicted_bombs": 5.15411,
+      "oracle_bombs": 7.38915
+    },
+    "both": {
+      "n": 46,
+      "predicted_n": 40.23674,
+      "observed": {
+        "pass": 8,
+        "ordinary": 38
+      },
+      "predicted_bombs": 0.54924,
+      "oracle_bombs": 0.7301
+    }
+  },
+  "after_five": {
+    "n": 72,
+    "observed_bombs": 12,
+    "uniform_bombs": 3.18883,
+    "expected_bombs": 3.71153,
+    "oracle_bombs": 7.03588,
+    "menu_gap": 3.32436,
+    "response_gap": 4.96412,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 0,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.14127,
+      "bomb": 0.0
+    },
+    "none": {
+      "n": 13,
+      "predicted_n": 18.8349,
+      "observed": {
+        "pass": 13
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 9,
+      "predicted_n": 9.08122,
+      "observed": {
+        "pass": 3,
+        "ordinary": 6
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "bomb_only": {
+      "n": 24,
+      "predicted_n": 14.09404,
+      "observed": {
+        "pass": 12,
+        "bomb": 12
+      },
+      "predicted_bombs": 3.61464,
+      "oracle_bombs": 6.94873
+    },
+    "both": {
+      "n": 26,
+      "predicted_n": 29.98984,
+      "observed": {
+        "ordinary": 20,
+        "pass": 6
+      },
+      "predicted_bombs": 0.09688,
+      "oracle_bombs": 0.08716
+    }
+  },
+  "ordinary": {
+    "n": 125,
+    "observed_bombs": 12,
+    "uniform_bombs": 5.82142,
+    "expected_bombs": 6.41589,
+    "oracle_bombs": 10.76903,
+    "menu_gap": 4.35314,
+    "response_gap": 1.23097,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 1,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.27146,
+      "bomb": 0.0
+    },
+    "none": {
+      "n": 7,
+      "predicted_n": 17.12162,
+      "observed": {
+        "pass": 7
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 12,
+      "predicted_n": 17.35437,
+      "observed": {
+        "ordinary": 9,
+        "pass": 3
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "bomb_only": {
+      "n": 34,
+      "predicted_n": 20.29744,
+      "observed": {
+        "pass": 22,
+        "bomb": 12
+      },
+      "predicted_bombs": 5.76977,
+      "oracle_bombs": 9.95178
+    },
+    "both": {
+      "n": 72,
+      "predicted_n": 70.22657,
+      "observed": {
+        "pass": 14,
+        "ordinary": 58
+      },
+      "predicted_bombs": 0.64612,
+      "oracle_bombs": 0.81725
+    }
+  },
+  "counter": {
+    "n": 27,
+    "observed_bombs": 6,
+    "uniform_bombs": 2.73492,
+    "expected_bombs": 2.99898,
+    "oracle_bombs": 4.3861,
+    "menu_gap": 1.38711,
+    "response_gap": 1.6139,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 0,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.0,
+      "bomb": 0.00739
+    },
+    "none": {
+      "n": 12,
+      "predicted_n": 14.3584,
+      "observed": {
+        "pass": 12
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 0,
+      "predicted_n": 0.0,
+      "observed": {},
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0
+    },
+    "bomb_only": {
+      "n": 15,
+      "predicted_n": 12.6416,
+      "observed": {
+        "pass": 9,
+        "bomb": 6
+      },
+      "predicted_bombs": 2.99898,
+      "oracle_bombs": 4.3861
+    },
+    "both": {
+      "n": 0,
+      "predicted_n": 0.0,
+      "observed": {},
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0
+    }
+  },
+  "short_responder": {
+    "n": 18,
+    "observed_bombs": 3,
+    "uniform_bombs": 0.0932,
+    "expected_bombs": 0.1945,
+    "oracle_bombs": 1.83253,
+    "menu_gap": 1.63803,
+    "response_gap": 1.16747,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 1,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.27146,
+      "bomb": 0.00739
+    },
+    "none": {
+      "n": 9,
+      "predicted_n": 14.03135,
+      "observed": {
+        "pass": 9
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 5,
+      "predicted_n": 3.60303,
+      "observed": {
+        "ordinary": 3,
+        "pass": 2
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "bomb_only": {
+      "n": 4,
+      "predicted_n": 0.32867,
+      "observed": {
+        "pass": 1,
+        "bomb": 3
+      },
+      "predicted_bombs": 0.19385,
+      "oracle_bombs": 1.83253
+    },
+    "both": {
+      "n": 0,
+      "predicted_n": 0.03695,
+      "observed": {},
+      "predicted_bombs": 0.00064,
+      "oracle_bombs": 0
+    }
+  },
+  "short_owner": {
+    "n": 24,
+    "observed_bombs": 6,
+    "uniform_bombs": 1.18562,
+    "expected_bombs": 1.49716,
+    "oracle_bombs": 4.26356,
+    "menu_gap": 2.7664,
+    "response_gap": 1.73644,
+    "exact_vs_shortcut_misses": 0,
+    "observed_exits": {
+      "plain": 1,
+      "bomb": 0
+    },
+    "estimated_exits": {
+      "plain": 0.13019,
+      "bomb": 0.00739
+    },
+    "none": {
+      "n": 6,
+      "predicted_n": 11.83508,
+      "observed": {
+        "pass": 6
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "plain_only": {
+      "n": 6,
+      "predicted_n": 5.35554,
+      "observed": {
+        "ordinary": 4,
+        "pass": 2
+      },
+      "predicted_bombs": 0.0,
+      "oracle_bombs": 0.0
+    },
+    "bomb_only": {
+      "n": 8,
+      "predicted_n": 2.83656,
+      "observed": {
+        "pass": 2,
+        "bomb": 6
+      },
+      "predicted_bombs": 1.37428,
+      "oracle_bombs": 4.12361
+    },
+    "both": {
+      "n": 4,
+      "predicted_n": 3.97282,
+      "observed": {
+        "ordinary": 3,
+        "pass": 1
+      },
+      "predicted_bombs": 0.12288,
+      "oracle_bombs": 0.13995
+    }
+  },
+  "games": [
+    {
+      "game": 1,
+      "n": 15,
+      "observed_bombs": 2,
+      "uniform_bombs": 1.14512,
+      "expected_bombs": 1.14348,
+      "oracle_bombs": 1.575,
+      "menu_gap": 0.43152,
+      "response_gap": 0.425,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 1,
+        "predicted_n": 3.28951,
+        "observed": {
+          "pass": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 1,
+        "predicted_n": 2.44189,
+        "observed": {
+          "ordinary": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "bomb_only": {
+        "n": 4,
+        "predicted_n": 2.87023,
+        "observed": {
+          "pass": 2,
+          "bomb": 2
+        },
+        "predicted_bombs": 0.9654,
+        "oracle_bombs": 1.33
+      },
+      "both": {
+        "n": 9,
+        "predicted_n": 6.39837,
+        "observed": {
+          "pass": 1,
+          "ordinary": 8
+        },
+        "predicted_bombs": 0.17808,
+        "oracle_bombs": 0.245
+      }
+    },
+    {
+      "game": 2,
+      "n": 15,
+      "observed_bombs": 1,
+      "uniform_bombs": 1.06909,
+      "expected_bombs": 1.13399,
+      "oracle_bombs": 1.74851,
+      "menu_gap": 0.61452,
+      "response_gap": -0.74851,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 1,
+        "predicted_n": 2.80954,
+        "observed": {
+          "pass": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 0,
+        "predicted_n": 2.31695,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "bomb_only": {
+        "n": 3,
+        "predicted_n": 2.88043,
+        "observed": {
+          "pass": 2,
+          "bomb": 1
+        },
+        "predicted_bombs": 1.00554,
+        "oracle_bombs": 1.51635
+      },
+      "both": {
+        "n": 11,
+        "predicted_n": 6.99308,
+        "observed": {
+          "pass": 2,
+          "ordinary": 9
+        },
+        "predicted_bombs": 0.12845,
+        "oracle_bombs": 0.23216
+      }
+    },
+    {
+      "game": 3,
+      "n": 15,
+      "observed_bombs": 0,
+      "uniform_bombs": 1.01264,
+      "expected_bombs": 1.03428,
+      "oracle_bombs": 1.7102,
+      "menu_gap": 0.67592,
+      "response_gap": -1.7102,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 1,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.13019,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 0,
+        "predicted_n": 1.61091,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "plain_only": {
+        "n": 1,
+        "predicted_n": 1.66379,
+        "observed": {
+          "ordinary": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "bomb_only": {
+        "n": 5,
+        "predicted_n": 2.84071,
+        "observed": {
+          "pass": 5
+        },
+        "predicted_bombs": 0.89396,
+        "oracle_bombs": 1.54647
+      },
+      "both": {
+        "n": 9,
+        "predicted_n": 8.8846,
+        "observed": {
+          "pass": 2,
+          "ordinary": 7
+        },
+        "predicted_bombs": 0.14032,
+        "oracle_bombs": 0.16372
+      }
+    },
+    {
+      "game": 4,
+      "n": 14,
+      "observed_bombs": 2,
+      "uniform_bombs": 0.91944,
+      "expected_bombs": 1.01478,
+      "oracle_bombs": 1.20283,
+      "menu_gap": 0.18806,
+      "response_gap": 0.79717,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 1,
+        "predicted_n": 1.94722,
+        "observed": {
+          "pass": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 0,
+        "predicted_n": 0.70666,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "bomb_only": {
+        "n": 5,
+        "predicted_n": 4.86758,
+        "observed": {
+          "pass": 3,
+          "bomb": 2
+        },
+        "predicted_bombs": 0.978,
+        "oracle_bombs": 1.15258
+      },
+      "both": {
+        "n": 8,
+        "predicted_n": 6.47854,
+        "observed": {
+          "ordinary": 7,
+          "pass": 1
+        },
+        "predicted_bombs": 0.03677,
+        "oracle_bombs": 0.05026
+      }
+    },
+    {
+      "game": 5,
+      "n": 21,
+      "observed_bombs": 1,
+      "uniform_bombs": 1.22122,
+      "expected_bombs": 1.37682,
+      "oracle_bombs": 1.88271,
+      "menu_gap": 0.50589,
+      "response_gap": -0.88271,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.00739
+      },
+      "none": {
+        "n": 3,
+        "predicted_n": 2.98794,
+        "observed": {
+          "pass": 3
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 1,
+        "predicted_n": 1.14386,
+        "observed": {
+          "ordinary": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "bomb_only": {
+        "n": 8,
+        "predicted_n": 5.38604,
+        "observed": {
+          "pass": 7,
+          "bomb": 1
+        },
+        "predicted_bombs": 1.3112,
+        "oracle_bombs": 1.84375
+      },
+      "both": {
+        "n": 9,
+        "predicted_n": 11.48215,
+        "observed": {
+          "pass": 2,
+          "ordinary": 7
+        },
+        "predicted_bombs": 0.06562,
+        "oracle_bombs": 0.03896
+      }
+    },
+    {
+      "game": 6,
+      "n": 12,
+      "observed_bombs": 2,
+      "uniform_bombs": 0.4633,
+      "expected_bombs": 0.55041,
+      "oracle_bombs": 1.34696,
+      "menu_gap": 0.79654,
+      "response_gap": 0.65304,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 1,
+        "predicted_n": 2.6855,
+        "observed": {
+          "pass": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 0,
+        "predicted_n": 1.17296,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "bomb_only": {
+        "n": 6,
+        "predicted_n": 2.46772,
+        "observed": {
+          "pass": 4,
+          "bomb": 2
+        },
+        "predicted_bombs": 0.52757,
+        "oracle_bombs": 1.32708
+      },
+      "both": {
+        "n": 5,
+        "predicted_n": 5.67382,
+        "observed": {
+          "ordinary": 4,
+          "pass": 1
+        },
+        "predicted_bombs": 0.02284,
+        "oracle_bombs": 0.01988
+      }
+    },
+    {
+      "game": 7,
+      "n": 17,
+      "observed_bombs": 5,
+      "uniform_bombs": 0.7735,
+      "expected_bombs": 0.88173,
+      "oracle_bombs": 2.67498,
+      "menu_gap": 1.79325,
+      "response_gap": 2.32502,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 3,
+        "predicted_n": 5.48923,
+        "observed": {
+          "pass": 3
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 2,
+        "predicted_n": 2.87291,
+        "observed": {
+          "pass": 1,
+          "ordinary": 1
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "bomb_only": {
+        "n": 9,
+        "predicted_n": 2.90637,
+        "observed": {
+          "pass": 4,
+          "bomb": 5
+        },
+        "predicted_bombs": 0.8623,
+        "oracle_bombs": 2.66373
+      },
+      "both": {
+        "n": 3,
+        "predicted_n": 5.7315,
+        "observed": {
+          "ordinary": 3
+        },
+        "predicted_bombs": 0.01943,
+        "oracle_bombs": 0.01126
+      }
+    },
+    {
+      "game": 8,
+      "n": 13,
+      "observed_bombs": 2,
+      "uniform_bombs": 0.63082,
+      "expected_bombs": 0.75462,
+      "oracle_bombs": 1.34081,
+      "menu_gap": 0.5862,
+      "response_gap": 0.65919,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 0,
+        "predicted_n": 1.45491,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "plain_only": {
+        "n": 0,
+        "predicted_n": 1.55972,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "bomb_only": {
+        "n": 4,
+        "predicted_n": 2.51771,
+        "observed": {
+          "pass": 2,
+          "bomb": 2
+        },
+        "predicted_bombs": 0.73173,
+        "oracle_bombs": 1.31368
+      },
+      "both": {
+        "n": 9,
+        "predicted_n": 7.46766,
+        "observed": {
+          "ordinary": 7,
+          "pass": 2
+        },
+        "predicted_bombs": 0.02289,
+        "oracle_bombs": 0.02713
+      }
+    },
+    {
+      "game": 9,
+      "n": 19,
+      "observed_bombs": 1,
+      "uniform_bombs": 0.70126,
+      "expected_bombs": 0.90772,
+      "oracle_bombs": 0.62113,
+      "menu_gap": -0.28659,
+      "response_gap": 0.37887,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 6,
+        "predicted_n": 4.4246,
+        "observed": {
+          "pass": 6
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 7,
+        "predicted_n": 2.95986,
+        "observed": {
+          "ordinary": 5,
+          "pass": 2
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "bomb_only": {
+        "n": 1,
+        "predicted_n": 3.75482,
+        "observed": {
+          "bomb": 1
+        },
+        "predicted_bombs": 0.88313,
+        "oracle_bombs": 0.60064
+      },
+      "both": {
+        "n": 5,
+        "predicted_n": 7.86072,
+        "observed": {
+          "ordinary": 3,
+          "pass": 2
+        },
+        "predicted_bombs": 0.02459,
+        "oracle_bombs": 0.02049
+      }
+    },
+    {
+      "game": 10,
+      "n": 11,
+      "observed_bombs": 2,
+      "uniform_bombs": 0.61994,
+      "expected_bombs": 0.61704,
+      "oracle_bombs": 1.052,
+      "menu_gap": 0.43495,
+      "response_gap": 0.948,
+      "exact_vs_shortcut_misses": 0,
+      "observed_exits": {
+        "plain": 0,
+        "bomb": 0
+      },
+      "estimated_exits": {
+        "plain": 0.14127,
+        "bomb": 0.0
+      },
+      "none": {
+        "n": 3,
+        "predicted_n": 4.78066,
+        "observed": {
+          "pass": 3
+        },
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0.0
+      },
+      "plain_only": {
+        "n": 0,
+        "predicted_n": 0.51577,
+        "observed": {},
+        "predicted_bombs": 0.0,
+        "oracle_bombs": 0
+      },
+      "bomb_only": {
+        "n": 4,
+        "predicted_n": 2.44742,
+        "observed": {
+          "pass": 2,
+          "bomb": 2
+        },
+        "predicted_bombs": 0.60992,
+        "oracle_bombs": 1.04359
+      },
+      "both": {
+        "n": 4,
+        "predicted_n": 3.25615,
+        "observed": {
+          "ordinary": 3,
+          "pass": 1
+        },
+        "predicted_bombs": 0.00713,
+        "oracle_bombs": 0.0084
+      }
+    }
+  ],
+  "rows": [
+    {
+      "game": 1,
+      "step": 1,
+      "seat": "S",
+      "kind": "STEEL_PLATE",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.03125,
+        0.046875,
+        0.1328125,
+        0.7890625
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.04117187499999999,
+        0.01972656249999996
+      ],
+      "expected": 0.06089843749999995,
+      "unweighted": 0.060898437500000145,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 7,
+      "seat": "N",
+      "kind": "STEEL_PLATE",
+      "counter": false,
+      "left": 21,
+      "responder": 21,
+      "next_seat": "W",
+      "menus": [
+        0.1640625,
+        0.15625,
+        0.3984375,
+        0.28125
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.12351562500000006,
+        0.007031250000000004
+      ],
+      "expected": 0.13054687500000006,
+      "unweighted": 0.1305468750000001,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.31
+    },
+    {
+      "game": 1,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 20,
+      "responder": 21,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.3203125,
+        0.0,
+        0.6796875
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.01699218749999997
+      ],
+      "expected": 0.01699218749999997,
+      "unweighted": 0.01699218749999997,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 13,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 20,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.0774656919327946,
+        0.0,
+        0.9225343080672053
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0230633577016801
+      ],
+      "expected": 0.0230633577016801,
+      "unweighted": 0.02304687499999995,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 15,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 19,
+      "responder": 20,
+      "next_seat": "W",
+      "menus": [
+        0.1977706181446414,
+        0.18918499573047345,
+        0.4903429720842272,
+        0.12270141404065925
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.15200632134611047,
+        0.003067535351016481
+      ],
+      "expected": 0.15507385669712698,
+      "unweighted": 0.15570312499999991,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 19,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.07062454374445895,
+        0.0,
+        0.9293754562555407
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.02323438640638849
+      ],
+      "expected": 0.02323438640638849,
+      "unweighted": 0.02324218749999995,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 23,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 18,
+      "responder": 18,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.5427309144453667,
+        0.0,
+        0.4572690855546327
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.011431727138865824
+      ],
+      "expected": 0.011431727138865824,
+      "unweighted": 0.011328124999999991,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 27,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 17,
+      "responder": 17,
+      "next_seat": "W",
+      "menus": [
+        0.6042967032362615,
+        0.0,
+        0.39570329676373955,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.12266802199675934,
+        0.0
+      ],
+      "expected": 0.12266802199675934,
+      "unweighted": 0.12351562500000006,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.31
+    },
+    {
+      "game": 1,
+      "step": 31,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 15,
+      "responder": 17,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.6039094480271286,
+        0.0,
+        0.3960905519728714
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.009902263799321789
+      ],
+      "expected": 0.009902263799321789,
+      "unweighted": 0.009960937499999996,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 33,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 17,
+      "responder": 25,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.0854144757542781,
+        0.0,
+        0.914585524245722
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.02286463810614305
+      ],
+      "expected": 0.02286463810614305,
+      "unweighted": 0.02285156249999995,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.025
+    },
+    {
+      "game": 1,
+      "step": 35,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 13,
+      "responder": 15,
+      "next_seat": "W",
+      "menus": [
+        0.7991862934780958,
+        0.0,
+        0.20081370652190386,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.31,
+        0.025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.06225224902179018,
+        0.0
+      ],
+      "expected": 0.06225224902179018,
+      "unweighted": 0.06296874999999996,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.31
+    },
+    {
+      "game": 1,
+      "step": 41,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 12,
+      "responder": 23,
+      "next_seat": "E",
+      "menus": [
+        0.6294053050899854,
+        0.0,
+        0.37059469491001473,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3,
+        0.3
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.11117840847300443,
+        0.0
+      ],
+      "expected": 0.11117840847300443,
+      "unweighted": 0.1101562500000001,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 1,
+      "step": 45,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 10,
+      "responder": 23,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.09418523786889384,
+        0.0,
+        0.9058147621311058
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4,
+        0.045
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.04076166429589973
+      ],
+      "expected": 0.04076166429589973,
+      "unweighted": 0.040781249999999956,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.045
+    },
+    {
+      "game": 1,
+      "step": 47,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 11,
+      "responder": 5,
+      "next_seat": "W",
+      "menus": [
+        0.7450623314437566,
+        0.2549376685562438,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.45,
+        0.045
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 1,
+      "step": 49,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 8,
+      "responder": 21,
+      "next_seat": "E",
+      "menus": [
+        0.11847381992657754,
+        0.0,
+        0.8815261800734229,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4,
+        0.045
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.3526104720293693,
+        0.0
+      ],
+      "expected": 0.3526104720293693,
+      "unweighted": 0.35312499999999925,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.4
+    },
+    {
+      "game": 2,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.04739149047051827,
+        0.039806990768314524,
+        0.9128015187611673
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.25306666666666666,
+        0.009852216748768475
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.010073822463768128,
+        0.008993118411440074
+      ],
+      "expected": 0.019066940875208202,
+      "unweighted": 0.018813988095238158,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.009852216748768475
+    },
+    {
+      "game": 2,
+      "step": 5,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 16,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.006770212924359753,
+        0.04062127754615852,
+        0.04776838892197743,
+        0.9048401206075044
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.25447154471544714,
+        0.010362694300518135
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.01215569571754385,
+        0.009376581560699537
+      ],
+      "expected": 0.021532277278243386,
+      "unweighted": 0.02123858681915837,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.010362694300518135
+    },
+    {
+      "game": 2,
+      "step": 9,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 11,
+      "responder": 22,
+      "next_seat": "E",
+      "menus": [
+        0.15546920471843545,
+        0.12700851790805262,
+        0.3811286956404837,
+        0.3363935817330298
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5202492211838006,
+        0.029752066115702476
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.19828190707775914,
+        0.010008404084619059
+      ],
+      "expected": 0.20829031116237817,
+      "unweighted": 0.196726960557143,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.029752066115702476
+    },
+    {
+      "game": 2,
+      "step": 11,
+      "seat": "N",
+      "kind": "STRAIGHT_FLUSH",
+      "counter": true,
+      "left": 22,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.4634990216608096,
+        0.0,
+        0.5365009783391899,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12,
+        0.12
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0643801174007028,
+        0.0
+      ],
+      "expected": 0.0643801174007028,
+      "unweighted": 0.06375000000000004,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 2,
+      "step": 15,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 20,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.048932336400012315,
+        0.0,
+        0.9510676635999873
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.28651960784313724,
+        0.00904977375565611
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.00860694718190033
+      ],
+      "expected": 0.00860694718190033,
+      "unweighted": 0.008554864253393654,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.00904977375565611
+    },
+    {
+      "game": 2,
+      "step": 19,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 18,
+      "responder": 25,
+      "next_seat": "W",
+      "menus": [
+        0.09675774454474963,
+        0.02169395705159139,
+        0.5424360453186873,
+        0.3391122530849698
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.2955399061032864,
+        0.009478672985781991
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.1603114979005229,
+        0.0032143341524641694
+      ],
+      "expected": 0.1635258320529871,
+      "unweighted": 0.16018981682353212,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.009478672985781991
+    },
+    {
+      "game": 2,
+      "step": 23,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 16,
+      "responder": 25,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.12132222834727427,
+        0.0,
+        0.8786777716527261
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.28830845771144276,
+        0.009478672985781991
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.008328699257371808
+      ],
+      "expected": 0.008328699257371808,
+      "unweighted": 0.008219786729857815,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.009478672985781991
+    },
+    {
+      "game": 2,
+      "step": 25,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 9,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.38133959212297125,
+        0.2187251047413385,
+        0.20646343834327488,
+        0.1934718647924162
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5531609195402298,
+        0.029508196721311466
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.11420750540540346,
+        0.0057090058463335905
+      ],
+      "expected": 0.11991651125173705,
+      "unweighted": 0.12676727082155634,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.029508196721311466
+    },
+    {
+      "game": 2,
+      "step": 27,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 12,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.2603582685334774,
+        0.0,
+        0.7396417314665229,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3,
+        0.3
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.22189251943995664,
+        0.0
+      ],
+      "expected": 0.22189251943995664,
+      "unweighted": 0.21328125000000034,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.3
+    },
+    {
+      "game": 2,
+      "step": 31,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 10,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.19125723366388134,
+        0.0,
+        0.8087427663361186
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5431547619047619,
+        0.02465753424657534
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.019941602457602934
+      ],
+      "expected": 0.019941602457602934,
+      "unweighted": 0.01945633561643836,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.02465753424657534
+    },
+    {
+      "game": 2,
+      "step": 33,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 7,
+      "responder": 15,
+      "next_seat": "E",
+      "menus": [
+        0.36125581315999195,
+        0.3390881777983103,
+        0.10282510797000434,
+        0.196830901071694
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5531609195402298,
+        0.029508196721311466
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.056878831276511034,
+        0.005808124949656543
+      ],
+      "expected": 0.06268695622616757,
+      "unweighted": 0.06695689360749948,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.029508196721311466
+    },
+    {
+      "game": 2,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 9,
+      "responder": 21,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.11537174704810417,
+        0.0,
+        0.8846282529518957
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4984709480122324,
+        0.023841059602649005
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.021090474904813417
+      ],
+      "expected": 0.021090474904813417,
+      "unweighted": 0.0210471854304636,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.023841059602649005
+    },
+    {
+      "game": 2,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 6,
+      "responder": 12,
+      "next_seat": "E",
+      "menus": [
+        0.16294715920859346,
+        0.43987903320137,
+        0.2050003933852971,
+        0.19217341420474013
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5663522012578616,
+        0.04666666666666666
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.11610242405249062,
+        0.008968092662887868
+      ],
+      "expected": 0.1250705167153785,
+      "unweighted": 0.0950550314465409,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.5663522012578616
+    },
+    {
+      "game": 2,
+      "step": 49,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 5,
+      "responder": 12,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.6056616772113558,
+        0.0,
+        0.3943383227886448
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5649659863945578,
+        0.04666666666666666
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.01840245506347009
+      ],
+      "expected": 0.01840245506347009,
+      "unweighted": 0.013489583333333326,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.04666666666666666
+    },
+    {
+      "game": 2,
+      "step": 53,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 1,
+      "responder": 11,
+      "next_seat": "E",
+      "menus": [
+        0.9211384541215198,
+        0.0,
+        0.07886154587848003,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.65,
+        0.65
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.05126000482101202,
+        0.0
+      ],
+      "expected": 0.05126000482101202,
+      "unweighted": 0.035546875,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.65
+    },
+    {
+      "game": 3,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.011913705992014363,
+        0.05800727644896064,
+        0.06458112981033663,
+        0.8654978877486884
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.22285714285714286,
+        0.006493506493506494
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.014392366072017874,
+        0.005620116154212263
+      ],
+      "expected": 0.020012482226230137,
+      "unweighted": 0.019407467532467554,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.22285714285714286
+    },
+    {
+      "game": 3,
+      "step": 3,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.005848724357309798,
+        0.005848724357309798,
+        0.07926106855362255,
+        0.909041482731758
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.22285714285714286,
+        0.006493506493506494
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.017663895277664453,
+        0.00590286677098544
+      ],
+      "expected": 0.02356676204864989,
+      "unweighted": 0.023295454545454584,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.006493506493506494
+    },
+    {
+      "game": 3,
+      "step": 7,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 16,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.011697448714619595,
+        0.0,
+        0.9883025512853804
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.22285714285714286,
+        0.006557377049180328
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.006480672467445136
+      ],
+      "expected": 0.006480672467445136,
+      "unweighted": 0.006454918032786889,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.006557377049180328
+    },
+    {
+      "game": 3,
+      "step": 11,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 11,
+      "responder": 22,
+      "next_seat": "W",
+      "menus": [
+        0.2072131133258991,
+        0.0,
+        0.7927868866741004,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4194915254237288,
+        0.016
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.33256738042684797,
+        0.0
+      ],
+      "expected": 0.33256738042684797,
+      "unweighted": 0.3113413665254242,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.4194915254237288
+    },
+    {
+      "game": 3,
+      "step": 15,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 9,
+      "responder": 22,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.2072131133258991,
+        0.0,
+        0.7927868866741004
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4410569105691057,
+        0.013235294117647059
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.010492767617745478
+      ],
+      "expected": 0.010492767617745478,
+      "unweighted": 0.009823069852941157,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.013235294117647059
+    },
+    {
+      "game": 3,
+      "step": 21,
+      "seat": "S",
+      "kind": "TRIPLET",
+      "counter": false,
+      "left": 18,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.025890687060194074,
+        0.006505524773564048,
+        0.2888727813821087,
+        0.6787310067841332
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.2311330049261084,
+        0.007042253521126762
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.06676803400220957,
+        0.004779795822423472
+      ],
+      "expected": 0.07154782982463305,
+      "unweighted": 0.07154339832096028,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.2311330049261084
+    },
+    {
+      "game": 3,
+      "step": 25,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 14,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.021116083361489343,
+        0.0,
+        0.9788839166385105,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.13035714285714287,
+        0.13035714285714287
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.12760451056180602,
+        0.0
+      ],
+      "expected": 0.12760451056180602,
+      "unweighted": 0.1262834821428573,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.13035714285714287
+    },
+    {
+      "game": 3,
+      "step": 29,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 9,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.023849200384014425,
+        0.03289600592606659,
+        0.943254793689919
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.41666666666666663,
+        0.015319148936170212
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.013706669135861077,
+        0.014449860669292377
+      ],
+      "expected": 0.028156529805153454,
+      "unweighted": 0.027382535460992962,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.015319148936170212
+    },
+    {
+      "game": 3,
+      "step": 35,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 7,
+      "responder": 14,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.4496775297592586,
+        0.0,
+        0.550322470240741
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4410569105691057,
+        0.01487603305785124
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.008186615259779621
+      ],
+      "expected": 0.008186615259779621,
+      "unweighted": 0.00790289256198347,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.01487603305785124
+    },
+    {
+      "game": 3,
+      "step": 37,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 7,
+      "responder": 20,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.09114063311084242,
+        0.0,
+        0.9088593668891578
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.44421487603305787,
+        0.013953488372093025
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.012681758607755712
+      ],
+      "expected": 0.012681758607755712,
+      "unweighted": 0.012645348837209318,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.013953488372093025
+    },
+    {
+      "game": 3,
+      "step": 43,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 6,
+      "responder": 12,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.41379245996781516,
+        0.010026695369945915,
+        0.5761808446622393
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.444017094017094,
+        0.02758620689655173
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.004452024140758036,
+        0.015894643990682456
+      ],
+      "expected": 0.020346668131440496,
+      "unweighted": 0.01532233182287063,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.02758620689655173
+    },
+    {
+      "game": 3,
+      "step": 45,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 6,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.010294184962457629,
+        0.17139668983510759,
+        0.05222080358357591,
+        0.7660883216188588
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4432330827067669,
+        0.026291079812206578
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.023145987753772933,
+        0.020141289206880828
+      ],
+      "expected": 0.04328727696065376,
+      "unweighted": 0.04090565873310037,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.026291079812206578
+    },
+    {
+      "game": 3,
+      "step": 49,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 2,
+      "responder": 16,
+      "next_seat": "E",
+      "menus": [
+        0.45882314399431307,
+        0.0,
+        0.5411768560056874,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5426356589147288,
+        0.5426356589147288
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.29366185984804755,
+        0.0
+      ],
+      "expected": 0.29366185984804755,
+      "unweighted": 0.3052325581395349,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.5426356589147288
+    },
+    {
+      "game": 3,
+      "step": 61,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 1,
+      "responder": 16,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.09446991611352286,
+        0.0,
+        0.9055300838864769
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5084745762711864,
+        0.03940886699507389
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.035685914635920205
+      ],
+      "expected": 0.035685914635920205,
+      "unweighted": 0.03509852216748765,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.03940886699507389
+    },
+    {
+      "game": 3,
+      "step": 63,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 5,
+      "responder": 1,
+      "next_seat": "W",
+      "menus": [
+        0.869811428081275,
+        0.1301885719187244,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.47598425196850397,
+        0.027317073170731714
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.1301885719187244,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": "plain",
+      "oracle": 0.0
+    },
+    {
+      "game": 4,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.07604366315285103,
+        0.0,
+        0.9239563368471478
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15510204081632653,
+        0.004914004914004914
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.004540325979592862
+      ],
+      "expected": 0.004540325979592862,
+      "unweighted": 0.004376535626535627,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.004914004914004914
+    },
+    {
+      "game": 4,
+      "step": 3,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.005688716709596137,
+        0.02126037346552455,
+        0.2872840811586884,
+        0.6857668286661915
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16153846153846155,
+        0.005115089514066497
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.04640742849486507,
+        0.0035077587144050743
+      ],
+      "expected": 0.04991518720927015,
+      "unweighted": 0.04768729711784378,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.005115089514066497
+    },
+    {
+      "game": 4,
+      "step": 9,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 22,
+      "responder": 25,
+      "next_seat": "E",
+      "menus": [
+        0.18205674580421302,
+        0.0,
+        0.8179432541957867,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.1512820512820513,
+        0.1512820512820513
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.12374013332705482,
+        0.0
+      ],
+      "expected": 0.12374013332705482,
+      "unweighted": 0.11937099358974344,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.1512820512820513
+    },
+    {
+      "game": 4,
+      "step": 13,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 20,
+      "responder": 25,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.08075618170860344,
+        0.0,
+        0.9192438182913963
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.18316326530612242,
+        0.004866180048661801
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.004473205928425288
+      ],
+      "expected": 0.004473205928425288,
+      "unweighted": 0.004333941605839412,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.004866180048661801
+    },
+    {
+      "game": 4,
+      "step": 15,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 24,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.024128750380644916,
+        0.0,
+        0.975871249619355
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.18578947368421053,
+        0.005089058524173028
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.004966265901370766
+      ],
+      "expected": 0.004966265901370766,
+      "unweighted": 0.004930025445292625,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.005089058524173028
+    },
+    {
+      "game": 4,
+      "step": 17,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 18,
+      "responder": 23,
+      "next_seat": "E",
+      "menus": [
+        0.08688252337484809,
+        0.011271585528567928,
+        0.8583455087778966,
+        0.04350038231868743
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.18798076923076926,
+        0.005063291139240506
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.16135244900584503,
+        0.0002202551003477844
+      ],
+      "expected": 0.16157270410619282,
+      "unweighted": 0.1500345172529212,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.18798076923076926
+    },
+    {
+      "game": 4,
+      "step": 21,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 14,
+      "responder": 23,
+      "next_seat": "E",
+      "menus": [
+        0.11823238927400578,
+        0.0,
+        0.8817676107259943,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.1225,
+        0.1225
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.10801653231393434,
+        0.0
+      ],
+      "expected": 0.10801653231393434,
+      "unweighted": 0.10144531250000006,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.1225
+    },
+    {
+      "game": 4,
+      "step": 25,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 13,
+      "responder": 23,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.12848018024187136,
+        0.0,
+        0.8715198197581284
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15510204081632653,
+        0.004914004914004914
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.004282652676944118
+      ],
+      "expected": 0.004282652676944118,
+      "unweighted": 0.0040694103194103175,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.004914004914004914
+    },
+    {
+      "game": 4,
+      "step": 31,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 19,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.005638819735148559,
+        0.023537982540657316,
+        0.15858234491178025,
+        0.812240852812414
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16,
+        0.005681818181818182
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.025373175185884833,
+        0.004615004845525079
+      ],
+      "expected": 0.02998818003140991,
+      "unweighted": 0.02836647727272735,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.005681818181818182
+    },
+    {
+      "game": 4,
+      "step": 37,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 8,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.22404930722689356,
+        0.19672294312298533,
+        0.18832506308501368,
+        0.3909026865651068
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3083989501312336,
+        0.014342629482071712
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.05807925173881656,
+        0.005606572396949737
+      ],
+      "expected": 0.0636858241357663,
+      "unweighted": 0.055751085226025086,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.014342629482071712
+    },
+    {
+      "game": 4,
+      "step": 41,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 4,
+      "responder": 12,
+      "next_seat": "E",
+      "menus": [
+        0.6302695063691174,
+        0.0,
+        0.36973049363088256,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4023529411764706,
+        0.4023529411764706
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.14876215155501385,
+        0.0
+      ],
+      "expected": 0.14876215155501385,
+      "unweighted": 0.09430147058823529,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.4023529411764706
+    },
+    {
+      "game": 4,
+      "step": 43,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 14,
+      "responder": 13,
+      "next_seat": "W",
+      "menus": [
+        0.5009531394637426,
+        0.0,
+        0.4990468605362574,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.14750000000000002,
+        0.14750000000000002
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.07360941192909799,
+        0.0
+      ],
+      "expected": 0.07360941192909799,
+      "unweighted": 0.07720703125000007,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 4,
+      "step": 47,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 13,
+      "responder": 13,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.14446174759687772,
+        0.0,
+        0.8555382524031223
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15806451612903227,
+        0.005333333333333334
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.00456287067948332
+      ],
+      "expected": 0.00456287067948332,
+      "unweighted": 0.004458333333333338,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.005333333333333334
+    },
+    {
+      "game": 4,
+      "step": 51,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 12,
+      "responder": 12,
+      "next_seat": "W",
+      "menus": [
+        0.19344603430707352,
+        0.0,
+        0.8065539656929266,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.28846153846153844,
+        0.011881188118811881
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.2326597977960363,
+        0.0
+      ],
+      "expected": 0.2326597977960363,
+      "unweighted": 0.22310697115384667,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.28846153846153844
+    },
+    {
+      "game": 5,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.004704013832763443,
+        0.01411204149829033,
+        0.02405919723344734,
+        0.957124747435499
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.146301247771836,
+        0.004210526315789474
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.003519890575642051,
+        0.004029998936570522
+      ],
+      "expected": 0.007549889512212573,
+      "unweighted": 0.00740919865254714,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.004210526315789474
+    },
+    {
+      "game": 5,
+      "step": 3,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.03382533927621074,
+        0.08238258382118159,
+        0.8837920769026083
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.146301247771836,
+        0.004210526315789474
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.012052674807706732,
+        0.0037212297974846646
+      ],
+      "expected": 0.0157739046051914,
+      "unweighted": 0.015081100771648348,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.146301247771836
+    },
+    {
+      "game": 5,
+      "step": 7,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 20,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.03382533927621074,
+        0.0,
+        0.9661746607237895
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15364493996569467,
+        0.00364963503649635
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.003526184893152519
+      ],
+      "expected": 0.003526184893152519,
+      "unweighted": 0.003450045620437953,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.00364963503649635
+    },
+    {
+      "game": 5,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 20,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.019453542290038425,
+        0.008530288601731769,
+        0.97201616910823
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16240031897926632,
+        0.0037735849056603765
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0013853215899064391,
+        0.0036679855438046453
+      ],
+      "expected": 0.005053307133711085,
+      "unweighted": 0.004894931737308536,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0037735849056603765
+    },
+    {
+      "game": 5,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 19,
+      "responder": 26,
+      "next_seat": "W",
+      "menus": [
+        0.005798296770353254,
+        0.03374230919425738,
+        0.384816640794023,
+        0.5756427532413649
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16240031897926632,
+        0.0037735849056603765
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.06249434521347914,
+        0.0021722368046843935
+      ],
+      "expected": 0.06466658201816353,
+      "unweighted": 0.06426203248660892,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.16240031897926632
+    },
+    {
+      "game": 5,
+      "step": 15,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 18,
+      "responder": 26,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.03855565004805748,
+        0.0,
+        0.9614443499519427
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15547219770520743,
+        0.003787878787878787
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.003641834658908873
+      ],
+      "expected": 0.003641834658908873,
+      "unweighted": 0.003551136363636361,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.003787878787878787
+    },
+    {
+      "game": 5,
+      "step": 17,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 19,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.009383796514140742,
+        0.009486626921543425,
+        0.6221009210028433,
+        0.35902865556147284
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16240031897926632,
+        0.0037735849056603765
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.10102938800815715,
+        0.0013548251153263123
+      ],
+      "expected": 0.10238421312348348,
+      "unweighted": 0.10031882645346206,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.16240031897926632
+    },
+    {
+      "game": 5,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 18,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.029125010127366416,
+        0.0,
+        0.9708749898726338,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16240031897926632,
+        0.0037735849056603765
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.1576704080443078,
+        0.0
+      ],
+      "expected": 0.1576704080443078,
+      "unweighted": 0.15478780402711298,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.16240031897926632
+    },
+    {
+      "game": 5,
+      "step": 25,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 17,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.02913576366465498,
+        0.0,
+        0.9708642363353451
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15364493996569467,
+        0.00364963503649635
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.003543300132610745
+      ],
+      "expected": 0.003543300132610745,
+      "unweighted": 0.0034785583941605806,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.00364963503649635
+    },
+    {
+      "game": 5,
+      "step": 27,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 17,
+      "responder": 24,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.0931481676397918,
+        0.0,
+        0.9068518323602083
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15547219770520743,
+        0.003787878787878787
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0034350448195462424
+      ],
+      "expected": 0.0034350448195462424,
+      "unweighted": 0.003225615530303028,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.003787878787878787
+    },
+    {
+      "game": 5,
+      "step": 31,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 16,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.05866209343063524,
+        0.07200752543604125,
+        0.5610708961623078,
+        0.30825948497101546
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16240031897926632,
+        0.0037735849056603765
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.09111809250674159,
+        0.0011632433395132658
+      ],
+      "expected": 0.09228133584625485,
+      "unweighted": 0.08479898522840112,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.16240031897926632
+    },
+    {
+      "game": 5,
+      "step": 35,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 14,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.015754900663896006,
+        0.11414038045182912,
+        0.16707890395649666,
+        0.7030258149277778
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.17662337662337663,
+        0.003846153846153846
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.02951004017932927,
+        0.002703945442029915
+      ],
+      "expected": 0.03221398562135919,
+      "unweighted": 0.030061344905094902,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.003846153846153846
+    },
+    {
+      "game": 5,
+      "step": 39,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 10,
+      "responder": 21,
+      "next_seat": "W",
+      "menus": [
+        0.3999810082040832,
+        0.0,
+        0.6000189917959171,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.30875576036866365,
+        0.30875576036866365
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.18525932004758744,
+        0.0
+      ],
+      "expected": 0.18525932004758744,
+      "unweighted": 0.16161434331797217,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.30875576036866365
+    },
+    {
+      "game": 5,
+      "step": 47,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 9,
+      "responder": 21,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.14542289623447,
+        0.0,
+        0.85457710376553
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3611783696529459,
+        0.008470588235294117
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.007238770761308012
+      ],
+      "expected": 0.007238770761308012,
+      "unweighted": 0.006683823529411765,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.008470588235294117
+    },
+    {
+      "game": 5,
+      "step": 49,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 16,
+      "responder": 20,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.12308251169270172,
+        0.0,
+        0.8769174883072987
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15547219770520743,
+        0.003787878787878787
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.003321657152679159
+      ],
+      "expected": 0.003321657152679159,
+      "unweighted": 0.003077651515151513,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.003787878787878787
+    },
+    {
+      "game": 5,
+      "step": 51,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 8,
+      "responder": 20,
+      "next_seat": "W",
+      "menus": [
+        0.12429043067091378,
+        0.11407691214240198,
+        0.561001118749003,
+        0.2006315384376822
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.36454478164322723,
+        0.008845208845208844
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.20451003033596146,
+        0.0017746278584168445
+      ],
+      "expected": 0.2062846581943783,
+      "unweighted": 0.17545595235443046,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.36454478164322723
+    },
+    {
+      "game": 5,
+      "step": 59,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 4,
+      "responder": 20,
+      "next_seat": "W",
+      "menus": [
+        0.2111103451814394,
+        0.0,
+        0.7888896548185611,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.37454545454545457,
+        0.37454545454545457
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.29547503435022465,
+        0.0
+      ],
+      "expected": 0.29547503435022465,
+      "unweighted": 0.26335227272727296,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.37454545454545457
+    },
+    {
+      "game": 5,
+      "step": 65,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 15,
+      "responder": 11,
+      "next_seat": "E",
+      "menus": [
+        0.6517858845031097,
+        0.0,
+        0.3482141154968892,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.16707731520815633,
+        0.00425531914893617
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.058178679534803115,
+        0.0
+      ],
+      "expected": 0.058178679534803115,
+      "unweighted": 0.03524287117672048,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 5,
+      "step": 69,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 10,
+      "responder": 11,
+      "next_seat": "E",
+      "menus": [
+        0.4893368331556383,
+        0.16343724199695778,
+        0.17719795151566745,
+        0.17002797333173625
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.35944700460829493,
+        0.011650485436893204
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.06369327289503253,
+        0.0019809084271658595
+      ],
+      "expected": 0.06567418132219839,
+      "unweighted": 0.04049776855621673,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 5,
+      "step": 77,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 5,
+      "responder": 11,
+      "next_seat": "E",
+      "menus": [
+        0.023903671416782818,
+        0.10640603110120003,
+        0.053916154407427856,
+        0.8157741430745894
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4261904761904762,
+        0.022489959839357435
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.02297855152126092,
+        0.01834672771573372
+      ],
+      "expected": 0.041325279236994646,
+      "unweighted": 0.035790931583476814,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 5,
+      "step": 81,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 1,
+      "responder": 6,
+      "next_seat": "E",
+      "menus": [
+        0.9641085570499175,
+        0.0,
+        0.03589144295008266,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5240384615384616,
+        0.5240384615384616
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.02232586625967259,
+        0.0
+      ],
+      "expected": 0.02232586625967259,
+      "unweighted": 0.024188701923076924,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.007390029297503921
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 6,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.01753752886836024,
+        0.0,
+        0.9824624711316399
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09865897620764237,
+        0.0027624309392265192
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.002713984726882974
+      ],
+      "expected": 0.002713984726882974,
+      "unweighted": 0.002676104972375685,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0027624309392265192
+    },
+    {
+      "game": 6,
+      "step": 5,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 25,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.019516721107533077,
+        0.0,
+        0.9804832788924669
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09969040247678017,
+        0.002857142857142857
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.00280138079683562
+      ],
+      "expected": 0.00280138079683562,
+      "unweighted": 0.0027455357142857116,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002857142857142857
+    },
+    {
+      "game": 6,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 24,
+      "responder": 25,
+      "next_seat": "E",
+      "menus": [
+        0.016224819415411533,
+        0.033351989985821326,
+        0.3640339333028507,
+        0.586389257295916
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.10502452605064297,
+        0.002849002849002849
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.03823249131148328,
+        0.0016706246646607298
+      ],
+      "expected": 0.03990311597614401,
+      "unweighted": 0.03770474493247261,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.10502452605064297
+    },
+    {
+      "game": 6,
+      "step": 15,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 23,
+      "responder": 24,
+      "next_seat": "W",
+      "menus": [
+        0.385777062964364,
+        0.0,
+        0.6142229370356364,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.17022900763358775,
+        0.17022900763358775
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.10455856103736413,
+        0.0
+      ],
+      "expected": 0.10455856103736413,
+      "unweighted": 0.09043416030534343,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.17022900763358775
+    },
+    {
+      "game": 6,
+      "step": 19,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 18,
+      "responder": 24,
+      "next_seat": "W",
+      "menus": [
+        0.0046880227583726095,
+        0.16790402200602184,
+        0.14928745059680099,
+        0.6781205046388051
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.0961689939133548,
+        0.0033003300330033004
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.014356823927784009,
+        0.0022380214674548034
+      ],
+      "expected": 0.016594845395238814,
+      "unweighted": 0.014783583117978807,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0961689939133548
+    },
+    {
+      "game": 6,
+      "step": 29,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 23,
+      "responder": 19,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.1317963350334897,
+        0.0,
+        0.86820366496651
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09969040247678017,
+        0.002857142857142857
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0024805818999043146
+      ],
+      "expected": 0.0024805818999043146,
+      "unweighted": 0.0022544642857142867,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002857142857142857
+    },
+    {
+      "game": 6,
+      "step": 35,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 14,
+      "responder": 22,
+      "next_seat": "W",
+      "menus": [
+        0.39875151310052565,
+        0.0,
+        0.6012484868994745,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.1601503759398496,
+        0.1601503759398496
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0962901712102166,
+        0.0
+      ],
+      "expected": 0.0962901712102166,
+      "unweighted": 0.07882401315789477,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.1601503759398496
+    },
+    {
+      "game": 6,
+      "step": 39,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 12,
+      "responder": 22,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.2936335296895027,
+        0.0,
+        0.706366470310497
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.37312312312312307,
+        0.0075156576200417526
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.005308808545131085
+      ],
+      "expected": 0.005308808545131085,
+      "unweighted": 0.004462421711899793,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0075156576200417526
+    },
+    {
+      "game": 6,
+      "step": 43,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 10,
+      "responder": 20,
+      "next_seat": "W",
+      "menus": [
+        0.2009008495119517,
+        0.03539783314130734,
+        0.6867737057517023,
+        0.07692761159503897
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3698600174978127,
+        0.007877461706783368
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.25401013482636225,
+        0.0006059943145342236
+      ],
+      "expected": 0.2546161291408965,
+      "unweighted": 0.2114281325858955,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.3698600174978127
+    },
+    {
+      "game": 6,
+      "step": 49,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 18,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.005303546575634986,
+        0.30892875836499983,
+        0.006362979808685704,
+        0.6794047152506801
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09908827186075425,
+        0.0038834951456310687
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0006304966731275391,
+        0.0026384649135948748
+      ],
+      "expected": 0.003268961586722414,
+      "unweighted": 0.003231651395756806,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0038834951456310687
+    },
+    {
+      "game": 6,
+      "step": 51,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 5,
+      "responder": 11,
+      "next_seat": "W",
+      "menus": [
+        0.6738531410327002,
+        0.16489646821426038,
+        0.04579307747783307,
+        0.11545731327520606
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.42564687975646875,
+        0.020664206642066425
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.01949168054288587,
+        0.002385833779856658
+      ],
+      "expected": 0.021877514322742528,
+      "unweighted": 0.014754417021909943,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.42564687975646875
+    },
+    {
+      "game": 6,
+      "step": 59,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 1,
+      "responder": 5,
+      "next_seat": "W",
+      "menus": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5527426160337554,
+        0.5527426160337554
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 7,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 22,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.024012351086194695,
+        0.016413367203924275,
+        0.9595742817098807
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09819844789356985,
+        0.002894356005788712
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0016117671841325862,
+        0.002777349585267383
+      ],
+      "expected": 0.004389116769399968,
+      "unweighted": 0.004247809503763937,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002894356005788712
+    },
+    {
+      "game": 7,
+      "step": 5,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 17,
+      "responder": 22,
+      "next_seat": "E",
+      "menus": [
+        0.07443310973824008,
+        0.0198263419191989,
+        0.5851054721050283,
+        0.3206350762375316
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.10911574764033781,
+        0.0030165912518853697
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.06384422103719302,
+        0.0009672249660257373
+      ],
+      "expected": 0.06481144600321875,
+      "unweighted": 0.05966862400196243,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.10911574764033781
+    },
+    {
+      "game": 7,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 16,
+      "responder": 22,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.09489613151199473,
+        0.0,
+        0.9051038684880046
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09944970283953336,
+        0.0023724792408066427
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.002147340138761579
+      ],
+      "expected": 0.002147340138761579,
+      "unweighted": 0.0019461743772241974,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0023724792408066427
+    },
+    {
+      "game": 7,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.00415345858033704,
+        0.1672010140435251,
+        0.8286455273761386
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.10493166963755199,
+        0.0023781212841854932
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.01754468156867887,
+        0.00197061956569831
+      ],
+      "expected": 0.019515301134377182,
+      "unweighted": 0.01998593333488769,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.10493166963755199
+    },
+    {
+      "game": 7,
+      "step": 17,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 12,
+      "responder": 20,
+      "next_seat": "E",
+      "menus": [
+        0.16134252130047477,
+        0.0,
+        0.838657478699525,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.35202492211838005,
+        0.35202492211838005
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.29522833362319717,
+        0.0
+      ],
+      "expected": 0.29522833362319717,
+      "unweighted": 0.258518302180686,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.35202492211838005
+    },
+    {
+      "game": 7,
+      "step": 21,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 8,
+      "responder": 16,
+      "next_seat": "E",
+      "menus": [
+        0.7204014522623176,
+        0.0,
+        0.2795985477376827,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3754152823920266,
+        0.3754152823920266
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.1049655677553427,
+        0.0
+      ],
+      "expected": 0.1049655677553427,
+      "unweighted": 0.08798795681063122,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.3754152823920266
+    },
+    {
+      "game": 7,
+      "step": 27,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 21,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.019652560036561812,
+        0.1649902638677511,
+        0.8153571760956864
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09469925844548202,
+        0.0029154518950437317
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.015624455639000435,
+        0.002377134624185673
+      ],
+      "expected": 0.018001590263186106,
+      "unweighted": 0.017859847817574905,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.09469925844548202
+    },
+    {
+      "game": 7,
+      "step": 31,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 16,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.01963873321698236,
+        0.06818949592695914,
+        0.9121717708560584
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.09058728881737732,
+        0.0028089887640449433
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.006177101561846821,
+        0.0025622802552136515
+      ],
+      "expected": 0.008739381817060472,
+      "unweighted": 0.00887117436294938,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.09058728881737732
+    },
+    {
+      "game": 7,
+      "step": 35,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 12,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.7532113076557084,
+        0.0,
+        0.2467886923442911,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.3645484949832776,
+        0.3645484949832776
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.08996644637300252,
+        0.0
+      ],
+      "expected": 0.08996644637300252,
+      "unweighted": 0.07974498327759202,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 7,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 11,
+      "responder": 23,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.11236404155026951,
+        0.0,
+        0.8876359584497306
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.45412723449001047,
+        0.005990016638935107
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.005316954160430996
+      ],
+      "expected": 0.005316954160430996,
+      "unweighted": 0.00477329450915141,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.005990016638935107
+    },
+    {
+      "game": 7,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 7,
+      "responder": 6,
+      "next_seat": "E",
+      "menus": [
+        0.995043020856675,
+        0.0,
+        0.004956979143325115,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.4797695605573419,
+        0.0076109936575052845
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0023782077052849995,
+        0.0
+      ],
+      "expected": 0.0023782077052849995,
+      "unweighted": 0.0037481996918542334,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.4797695605573419
+    },
+    {
+      "game": 7,
+      "step": 51,
+      "seat": "N",
+      "kind": "TRIPLET",
+      "counter": false,
+      "left": 8,
+      "responder": 15,
+      "next_seat": "W",
+      "menus": [
+        0.34369239028243975,
+        0.05641696000815296,
+        0.5344660564542352,
+        0.06542459325517261
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.49574829931972786,
+        0.010198300283286119
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.2649606385313085,
+        0.0006672196479281057
+      ],
+      "expected": 0.2656278581792366,
+      "unweighted": 0.22519366767599397,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.49574829931972786
+    },
+    {
+      "game": 7,
+      "step": 57,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 2,
+      "responder": 6,
+      "next_seat": "E",
+      "menus": [
+        0.9924582975745598,
+        0.0075417024254401275,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5614341085271317,
+        0.026578073089700997
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.5614341085271317
+    },
+    {
+      "game": 7,
+      "step": 59,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 4,
+      "responder": 6,
+      "next_seat": "W",
+      "menus": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.49779411764705883,
+        0.49779411764705883
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 7,
+      "step": 63,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 3,
+      "responder": 6,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.963052318583334,
+        0.0,
+        0.03694768141666608
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5286144578313253,
+        0.017429193899782137
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0006439683035584503
+      ],
+      "expected": 0.0006439683035584503,
+      "unweighted": 0.0009531590413943355,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 7,
+      "step": 65,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 1,
+      "responder": 2,
+      "next_seat": "E",
+      "menus": [
+        0.390625,
+        0.609375,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5406293222683264,
+        0.01847575057736721
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 7,
+      "step": 67,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 2,
+      "responder": 6,
+      "next_seat": "W",
+      "menus": [
+        0.05802043366083375,
+        0.9419795663391664,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5181475029036005,
+        0.018561484918793503
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 8,
+      "step": 1,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 22,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.029729226760956556,
+        0.057928956918209706,
+        0.9123418163208344
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11792328042328043,
+        0.0026595744680851063
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0068311726312941775,
+        0.0024264410008532846
+      ],
+      "expected": 0.00925761363214746,
+      "unweighted": 0.008796834983254504,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0026595744680851063
+    },
+    {
+      "game": 8,
+      "step": 3,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 22,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.00408902426538343,
+        0.012267072796150288,
+        0.04552958943380765,
+        0.938114313504659
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.1208611481975968,
+        0.0027624309392265192
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.005502758455935165,
+        0.0025914760041565103
+      ],
+      "expected": 0.008094234460091674,
+      "unweighted": 0.007289336115280803,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0027624309392265192
+    },
+    {
+      "game": 8,
+      "step": 7,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 20,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.01635609706153372,
+        0.0,
+        0.9836439029384664
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12839495798319328,
+        0.002466091245376079
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.002425755617604107
+      ],
+      "expected": 0.002425755617604107,
+      "unweighted": 0.0023890258939580754,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002466091245376079
+    },
+    {
+      "game": 8,
+      "step": 13,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 20,
+      "responder": 20,
+      "next_seat": "E",
+      "menus": [
+        0.08923736017703215,
+        0.07229434226319696,
+        0.28004497569416104,
+        0.5584233218656096
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.13560102688009665,
+        0.002560819462227913
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.03797438627673993,
+        0.001430021310795415
+      ],
+      "expected": 0.03940440758753534,
+      "unweighted": 0.033001881199990604,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002560819462227913
+    },
+    {
+      "game": 8,
+      "step": 19,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 19,
+      "responder": 25,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.04005942382280174,
+        0.0,
+        0.9599405761771983
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11964285714285713,
+        0.002224694104560623
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0021355741405499405
+      ],
+      "expected": 0.0021355741405499405,
+      "unweighted": 0.002050889877641818,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002224694104560623
+    },
+    {
+      "game": 8,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 19,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.35046991826357304,
+        0.011428851157223143,
+        0.6381012305792036
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.1250281214848144,
+        0.0024660912453760794
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0014289277909171566,
+        0.001573615858395077
+      ],
+      "expected": 0.0030025436493122336,
+      "unweighted": 0.0023254258489151533,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0024660912453760794
+    },
+    {
+      "game": 8,
+      "step": 33,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 18,
+      "responder": 15,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.44486228686913815,
+        0.0,
+        0.5551377131308607
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11726708074534162,
+        0.0023781212841854937
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0013201848112505612
+      ],
+      "expected": 0.0013201848112505612,
+      "unweighted": 0.0010590071343638521,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0023781212841854937
+    },
+    {
+      "game": 8,
+      "step": 35,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 18,
+      "responder": 22,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.09657484739813355,
+        0.0,
+        0.9034251526018666
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.1171541057367829,
+        0.0021574973031283713
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0019491373303168662
+      ],
+      "expected": 0.0019491373303168662,
+      "unweighted": 0.0018035329018338715,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0021574973031283713
+    },
+    {
+      "game": 8,
+      "step": 43,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 13,
+      "responder": 16,
+      "next_seat": "W",
+      "menus": [
+        0.3833205367331581,
+        0.023033930276115708,
+        0.42425525343514237,
+        0.16939027955558417
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.13084415584415585,
+        0.003215434083601286
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.055511320498169585,
+        0.0005446632783137754
+      ],
+      "expected": 0.05605598377648336,
+      "unweighted": 0.04548009014699131,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.13084415584415585
+    },
+    {
+      "game": 8,
+      "step": 47,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 7,
+      "responder": 16,
+      "next_seat": "W",
+      "menus": [
+        0.3811892942391502,
+        0.024377815717627264,
+        0.541101866776349,
+        0.0533310232668738
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5296314741035857,
+        0.009399477806788513
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.2865845793409596,
+        0.0005012837696103021
+      ],
+      "expected": 0.2870858631105699,
+      "unweighted": 0.24042986222538026,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.5296314741035857
+    },
+    {
+      "game": 8,
+      "step": 53,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 13,
+      "responder": 15,
+      "next_seat": "E",
+      "menus": [
+        0.3234886329195826,
+        0.0,
+        0.6765113670804179,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12146616541353383,
+        0.0031347962382445144
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.08217324161792593,
+        0.0
+      ],
+      "expected": 0.08217324161792593,
+      "unweighted": 0.06927367246240587,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.12146616541353383
+    },
+    {
+      "game": 8,
+      "step": 57,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 11,
+      "responder": 15,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.32337351807644465,
+        0.0,
+        0.6766264819235562
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5448420074349443,
+        0.007453416149068323
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.005043178747256321
+      ],
+      "expected": 0.005043178747256321,
+      "unweighted": 0.004250776397515525,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.007453416149068323
+    },
+    {
+      "game": 8,
+      "step": 61,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 9,
+      "responder": 13,
+      "next_seat": "E",
+      "menus": [
+        0.2735864086404155,
+        0.12632055385395877,
+        0.4809121233309681,
+        0.11918091417465794
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5317429022082019,
+        0.007947019867549669
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.25572160816711753,
+        0.0009471330927787385
+      ],
+      "expected": 0.2566687412598963,
+      "unweighted": 0.2126734318038783,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.5317429022082019
+    },
+    {
+      "game": 9,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.022466171274032373,
+        0.0,
+        0.9775338287259678
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11039826995855109,
+        0.001885014137606032
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0018426650871366012
+      ],
+      "expected": 0.0018426650871366012,
+      "unweighted": 0.0017819274269557,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 3,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.02564656650024811,
+        0.16834870366163912,
+        0.8060047298381137
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11826865345778069,
+        0.0019512195121951222
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.01991037449342501,
+        0.001572692155781686
+      ],
+      "expected": 0.021483066649206694,
+      "unweighted": 0.020927841201819584,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0019512195121951222
+    },
+    {
+      "game": 9,
+      "step": 7,
+      "seat": "N",
+      "kind": "STRAIGHT_FLUSH",
+      "counter": true,
+      "left": 21,
+      "responder": 26,
+      "next_seat": "W",
+      "menus": [
+        0.5437870902346809,
+        0.0,
+        0.4562129097653185,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.13548387096774195,
+        0.13548387096774195
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.06180949100046252,
+        0.0
+      ],
+      "expected": 0.06180949100046252,
+      "unweighted": 0.05927419354838717,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 11,
+      "seat": "N",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 15,
+      "responder": 26,
+      "next_seat": "W",
+      "menus": [
+        0.0035522013357692154,
+        0.018040484320998956,
+        0.19547613664281654,
+        0.7829311777004155
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11349820788530465,
+        0.0024242424242424242
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.022186191193302614,
+        0.0018980149762434309
+      ],
+      "expected": 0.024084206169546044,
+      "unweighted": 0.023136974584555246,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0024242424242424242
+    },
+    {
+      "game": 9,
+      "step": 17,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 25,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.009028459701845692,
+        0.0,
+        0.9909715402981543
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11826865345778069,
+        0.0019512195121951222
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0019336030054598128
+      ],
+      "expected": 0.0019336030054598128,
+      "unweighted": 0.0018902439024390259,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 21,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 21,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.05790297085302602,
+        0.0,
+        0.9420970291469737,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.17063711911357343,
+        0.17063711911357343
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.16075672297909577,
+        0.0
+      ],
+      "expected": 0.16075672297909577,
+      "unweighted": 0.1519736842105266,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 25,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 19,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.04814524952139156,
+        0.0,
+        0.951854750478608
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12436962952528526,
+        0.00213903743315508
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0020360529422002293
+      ],
+      "expected": 0.0020360529422002293,
+      "unweighted": 0.0019385026737967896,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 29,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 15,
+      "responder": 24,
+      "next_seat": "E",
+      "menus": [
+        0.16488141617721203,
+        0.0,
+        0.8351185838227879,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.17063711911357343,
+        0.17063711911357343
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.1425022292617278,
+        0.0
+      ],
+      "expected": 0.1425022292617278,
+      "unweighted": 0.13730955678670373,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 33,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 14,
+      "responder": 24,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.057747043816430504,
+        0.0,
+        0.9422529561835696
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11412266474439837,
+        0.0019436345966958209
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0018313954444772963
+      ],
+      "expected": 0.0018313954444772963,
+      "unweighted": 0.001715864917395532,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 14,
+      "responder": 16,
+      "next_seat": "W",
+      "menus": [
+        0.006474761730547628,
+        0.5577704489260482,
+        0.06218100351736011,
+        0.3735737858260442
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12126232281397654,
+        0.0021482277121374865
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.007540212921419133,
+        0.0008025215592396223
+      ],
+      "expected": 0.008342734480658755,
+      "unweighted": 0.006305143454944892,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0021482277121374865
+    },
+    {
+      "game": 9,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 13,
+      "responder": 22,
+      "next_seat": "E",
+      "menus": [
+        0.014168948804767949,
+        0.05533816224918512,
+        0.3534360583409157,
+        0.5770568306051318
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11826865345778069,
+        0.0019512195121951222
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.04180040670340573,
+        0.001125964547522208
+      ],
+      "expected": 0.042926371250927936,
+      "unweighted": 0.04072172942950981,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 47,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 12,
+      "responder": 15,
+      "next_seat": "W",
+      "menus": [
+        0.11582174237033052,
+        0.5126237996653742,
+        0.025962626726731823,
+        0.34559183123756254
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5906623235613464,
+        0.0072
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.01533514542816733,
+        0.0024882611849104505
+      ],
+      "expected": 0.01782340661307778,
+      "unweighted": 0.015643648208469058,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0072
+    },
+    {
+      "game": 9,
+      "step": 51,
+      "seat": "N",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 10,
+      "responder": 15,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.6167540540497779,
+        0.0,
+        0.3832459459502225
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5841476655808904,
+        0.006766917293233083
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0025933936192120317
+      ],
+      "expected": 0.0025933936192120317,
+      "unweighted": 0.001850328947368422,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.006766917293233083
+    },
+    {
+      "game": 9,
+      "step": 57,
+      "seat": "S",
+      "kind": "PAIR",
+      "counter": false,
+      "left": 11,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.05029404264148852,
+        0.3293947568383204,
+        0.060939809696535306,
+        0.5593713908236557
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5687903970452447,
+        0.007258064516129032
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.03466197855315396,
+        0.004059953643074921
+      ],
+      "expected": 0.03872193219622888,
+      "unweighted": 0.025166963594257304,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 65,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 6,
+      "responder": 17,
+      "next_seat": "E",
+      "menus": [
+        0.3102262557308821,
+        0.15221546311178596,
+        0.367227134033152,
+        0.17033114712418027
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5649696969696969,
+        0.014141414141414144
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.20747220263376007,
+        0.0024087232926651753
+      ],
+      "expected": 0.20988092592642524,
+      "unweighted": 0.14731344696969698,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 79,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 6,
+      "responder": 6,
+      "next_seat": "W",
+      "menus": [
+        0.9368757715183483,
+        0.0,
+        0.0631242284816517,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5416107382550335,
+        0.5416107382550335
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.034188759989726786,
+        0.0
+      ],
+      "expected": 0.034188759989726786,
+      "unweighted": 0.012694001677852347,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 83,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 1,
+      "responder": 6,
+      "next_seat": "W",
+      "menus": [
+        0.7753034552585321,
+        0.0,
+        0.2246965447414666,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.6006410256410256,
+        0.02046035805626599
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.13496196309150912,
+        0.0
+      ],
+      "expected": 0.13496196309150912,
+      "unweighted": 0.05161758814102564,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.6006410256410256
+    },
+    {
+      "game": 9,
+      "step": 89,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 5,
+      "responder": 4,
+      "next_seat": "E",
+      "menus": [
+        0.4453125,
+        0.5546875,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5509649122807017,
+        0.011177644710578843
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "plain_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 9,
+      "step": 93,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 1,
+      "responder": 4,
+      "next_seat": "E",
+      "menus": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.56875,
+        0.56875
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 10,
+      "step": 1,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.02428804313262802,
+        0.0,
+        0.9757119568673721
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11363663466698468,
+        0.001773049645390071
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0017299857391265478
+      ],
+      "expected": 0.0017299857391265478,
+      "unweighted": 0.0017314937943262432,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.001773049645390071
+    },
+    {
+      "game": 10,
+      "step": 3,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 26,
+      "responder": 27,
+      "next_seat": "W",
+      "menus": [
+        0.0,
+        0.10695025561239073,
+        0.0,
+        0.8930497443876089
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11573403554970375,
+        0.0018214936247723135
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0016266844160065723
+      ],
+      "expected": 0.0016266844160065723,
+      "unweighted": 0.0016364981785063784,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0018214936247723135
+    },
+    {
+      "game": 10,
+      "step": 5,
+      "seat": "S",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 25,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.054555864316691384,
+        0.0,
+        0.9454441356833087,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12116020601789103,
+        0.0018248175182481751
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.11455020625779655,
+        0.0
+      ],
+      "expected": 0.11455020625779655,
+      "unweighted": 0.11453425725128744,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.12116020601789103
+    },
+    {
+      "game": 10,
+      "step": 9,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "counter": false,
+      "left": 19,
+      "responder": 26,
+      "next_seat": "E",
+      "menus": [
+        0.0,
+        0.05487708635067867,
+        0.06904632180778483,
+        0.8760765918415364
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.11292454170811425,
+        0.002197802197802198
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.007797024246775077,
+        0.0019254430589923889
+      ],
+      "expected": 0.009722467305767467,
+      "unweighted": 0.0098630837619287,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.002197802197802198
+    },
+    {
+      "game": 10,
+      "step": 19,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "counter": false,
+      "left": 21,
+      "responder": 15,
+      "next_seat": "W",
+      "menus": [
+        0.16395100270607899,
+        0.1883841754049339,
+        0.2588555527602046,
+        0.38880926912878266
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12403112487723802,
+        0.0026109660574412533
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.03210614538956741,
+        0.0010151678045137928
+      ],
+      "expected": 0.0331213131940812,
+      "unweighted": 0.02600974913363937,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "ordinary",
+      "true_menu": "both",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0026109660574412533
+    },
+    {
+      "game": 10,
+      "step": 27,
+      "seat": "N",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 17,
+      "responder": 5,
+      "next_seat": "W",
+      "menus": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.19068493150684931,
+        0.19068493150684931
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.19068493150684931
+    },
+    {
+      "game": 10,
+      "step": 29,
+      "seat": "S",
+      "kind": "BOMB",
+      "counter": true,
+      "left": 14,
+      "responder": 21,
+      "next_seat": "E",
+      "menus": [
+        0.4744176348044012,
+        0.0,
+        0.5255823651955975,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.15516372795969774,
+        0.15516372795969774
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.08155131913362426,
+        0.0
+      ],
+      "expected": 0.08155131913362426,
+      "unweighted": 0.08243073047858944,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.15516372795969774
+    },
+    {
+      "game": 10,
+      "step": 33,
+      "seat": "S",
+      "kind": "STEEL_PLATE",
+      "counter": false,
+      "left": 8,
+      "responder": 21,
+      "next_seat": "E",
+      "menus": [
+        0.22900697506987258,
+        0.0,
+        0.6484926291706608,
+        0.12250039575946683
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.5765861027190332,
+        0.006779661016949154
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.3739118376955305,
+        0.0008305111576913007
+      ],
+      "expected": 0.3747423488532218,
+      "unweighted": 0.3837366664639771,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "bomb",
+      "true_menu": "bomb_only",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.5765861027190332
+    },
+    {
+      "game": 10,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 16,
+      "responder": 1,
+      "next_seat": "W",
+      "menus": [
+        0.9223283913253397,
+        0.07767160867466051,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.12937429969923925,
+        0.0020661157024793385
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.07767160867466051,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 10,
+      "step": 43,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "counter": false,
+      "left": 11,
+      "responder": 1,
+      "next_seat": "W",
+      "menus": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.6046875,
+        0.008314087759815245
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.0,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    },
+    {
+      "game": 10,
+      "step": 51,
+      "seat": "N",
+      "kind": "SINGLE",
+      "counter": false,
+      "left": 10,
+      "responder": 1,
+      "next_seat": "W",
+      "menus": [
+        0.936401971477134,
+        0.06359802852286581,
+        0.0,
+        0.0
+      ],
+      "if_menu": [
+        0.0,
+        0.0,
+        0.574537037037037,
+        0.006206896551724138
+      ],
+      "contributions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": 0.0,
+      "unweighted": 0.0,
+      "finishes": {
+        "plain": 0.06359802852286581,
+        "bomb": 0.0
+      },
+      "actual": "pass",
+      "true_menu": "none",
+      "shortcut_mismatch": false,
+      "finish": null,
+      "oracle": 0.0
+    }
+  ]
+}

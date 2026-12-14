@@ -1,0 +1,4665 @@
+{
+  "source": "delivery_natural.json",
+  "sha256": "bc5017e54f22f7c0fa150f941bf82358a38f6067df11e8f564dd3a5ebcd85239",
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "danlm_policy.py": "256963226edbc1b8fab94607b301cb5eeba07674980cdfa178ee5de89598062e",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/compare_rival.py": "bd7e5e85a809b17dc52ea308bf965e0d3640983f3235879dd6f7c8100fc6290e",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "review/compare_p0.py": "401e568dfb3b47589aa0654698a968ad80cb254cb249b781a9c9720d7b1ea929",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "review/compare_control.py": "4d579ad61b273d039ad9957572f941a17af55a0058d84d3492e66d43fc2cca8e",
+    "review/compare_chain.py": "61e864768431b1c13db7d1b1d702add1195d171c97a3d07c152a733909c4f419",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "review/compare_pressure.py": "b89124b7cb357239092fb627d776b9aadd58aab92ce1406a311c06a0b35b0359",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_rollout.py": "a7ea0e137b5a6ad4dfddc8b1ae374c76e21172263cfe4ec947b3e97fbccbef02",
+    "review/compare_mc.py": "7366e61f05c6ad6ee9aae6b438aab3f5f8440e3b1f6a344c4fc4a053ec08eaed",
+    "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "review/compare_team.py": "67ca09212dd73903eacc788415bbff1e8fd65dcc75b95ae912835e9d96cbea7e",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "review/compare_bomb_calibration.py": "b98e17fea0f3931df00e44a2998e4517010c1158a586f4a628b028d2578a8d64",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "review/compare_support.py": "561394a09cf9d9b340aac7b26049816e1dd0d0878e98b6c30b6bc82c3f8a95b8",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "review/compare_continuation.py": "69480a47a8299aeb588ba6946d339fb6286bb23b66f615e4ec76309fd30d4b55",
+    "review/feed_trials.py": "5b33f1b55b4376c40fa3fb6ccb06dd70dc300a2d6fc4b9ed7e31dec8166ebe45",
+    "delivery.py": "8cbb80de0c4634fd3fe04bb9b6d7fd038e8f9496ad8115e36cd25209c9505a8d",
+    "review/delivery_trials.py": "87e201de0f9d5cf8abd9893c5af58131b52d8eff549f434dc0b424ae991a97d2",
+    "review/replay_export.py": "dfa6a8b9e6c7d2b9196c63cd651bc59f1b74e42648633fcf43f3983642e30c59",
+    "review/delivery_calibration.py": "e87fab98e3b5de771015eee627cbe3906c575edbba671507252e9cd355a0958d",
+    "review/live_bomb_audit.py": "13d6bbf9025487817b4b3dd915d564b7f4fc1127f42259329b3a1846137773cf"
+  },
+  "checked_disjoint": {
+    "feed_dev.json": 160,
+    "feed_holdout.json": 320
+  },
+  "deals": 384,
+  "opportunity_deals": 71,
+  "seed_min": 6550000,
+  "seed_max": 6550383,
+  "samples_per_arm": 128,
+  "definitions": [
+    "Control self-play only, not arena results. One first eligible lead per deal for rank, one first observed single per deal for all other metrics. These turns may differ.",
+    "Rank Brier sums squared errors over 15 ranks. First opportunity compares uniform physical copies and last_card_weights. The single compares actual weighted allocation marginals before resampling.",
+    "Old is SupportOpponent and unchanged deals. New is BlockingOpponent with DeliveryBelief. Same public prefix, fixed single, public seed and allocation pool. DEBUG priors capped at 1-9 for reserve and counter, 1-10 for rollout.",
+    "Reachable means partner can beat the lead. Answered means the middle rival immediately played. Can_block requires reachable and a legal denying reply. Blocked requires actual denial, including an immediate rival exit. Delivered is a direct partner exit.",
+    "Binary Brier is mean squared probability error. Conditional rates divide forecasts before scoring on cases meeting the observed condition, excluding zero support in either arm. Bias is predicted minus observed frequency. Deltas are new minus old, SE paired by deal."
+  ],
+  "summary": {
+    "first_opportunity_rank": {
+      "n": 71,
+      "uniform": 0.88920027,
+      "weighted": 0.81567585,
+      "brier_delta": -0.07352442,
+      "paired_se": 0.01831629
+    },
+    "first_single_posterior_rank": {
+      "n": 52,
+      "old": 0.88161633,
+      "new": 0.79354849,
+      "brier_delta": -0.08806784,
+      "paired_se": 0.02033111
+    },
+    "reachable": {
+      "n": 52,
+      "excluded_zero_support": 0,
+      "observed": 37,
+      "old": {
+        "expected": 28.66406,
+        "bias": -0.1603065,
+        "brier": 0.1333583
+      },
+      "new": {
+        "expected": 31.39062,
+        "bias": -0.1078726,
+        "brier": 0.10328322
+      },
+      "brier_delta": -0.03007507,
+      "paired_se": 0.01178958
+    },
+    "answered": {
+      "n": 52,
+      "excluded_zero_support": 0,
+      "observed": 44,
+      "old": {
+        "expected": 35.09375,
+        "bias": -0.171274,
+        "brier": 0.05349731
+      },
+      "new": {
+        "expected": 41.0,
+        "bias": -0.0576923,
+        "brier": 0.02151255
+      },
+      "brier_delta": -0.03198477,
+      "paired_se": 0.00425322
+    },
+    "can_block": {
+      "n": 52,
+      "excluded_zero_support": 0,
+      "observed": 24,
+      "old": {
+        "expected": 24.375,
+        "bias": 0.0072115,
+        "brier": 0.18450928
+      },
+      "new": {
+        "expected": 24.24219,
+        "bias": 0.0046575,
+        "brier": 0.17411569
+      },
+      "brier_delta": -0.01039358,
+      "paired_se": 0.01035483
+    },
+    "blocked": {
+      "n": 52,
+      "excluded_zero_support": 0,
+      "observed": 23,
+      "old": {
+        "expected": 18.79688,
+        "bias": -0.0808293,
+        "brier": 0.1913147
+      },
+      "new": {
+        "expected": 19.3125,
+        "bias": -0.0709135,
+        "brier": 0.1732389
+      },
+      "brier_delta": -0.0180758,
+      "paired_se": 0.00951114
+    },
+    "delivered": {
+      "n": 52,
+      "excluded_zero_support": 0,
+      "observed": 14,
+      "old": {
+        "expected": 9.86719,
+        "bias": -0.0794772,
+        "brier": 0.20907006
+      },
+      "new": {
+        "expected": 12.07812,
+        "bias": -0.0369591,
+        "brier": 0.18141996
+      },
+      "brier_delta": -0.0276501,
+      "paired_se": 0.01386634
+    },
+    "blocked_given_reachable": {
+      "n": 37,
+      "excluded_zero_support": 0,
+      "observed": 23,
+      "old": {
+        "expected": 23.68053,
+        "bias": 0.0183926,
+        "brier": 0.23169809
+      },
+      "new": {
+        "expected": 22.04207,
+        "bias": -0.02589,
+        "brier": 0.20626415
+      },
+      "brier_delta": -0.02543394,
+      "paired_se": 0.01760872
+    },
+    "can_block_given_reachable": {
+      "n": 37,
+      "excluded_zero_support": 0,
+      "observed": 24,
+      "old": {
+        "expected": 30.3608,
+        "bias": 0.1719136,
+        "brier": 0.24876117
+      },
+      "new": {
+        "expected": 27.86113,
+        "bias": 0.1043547,
+        "brier": 0.22334741
+      },
+      "brier_delta": -0.02541375,
+      "paired_se": 0.01731606
+    },
+    "blocked_given_can_block": {
+      "n": 24,
+      "excluded_zero_support": 0,
+      "observed": 23,
+      "old": {
+        "expected": 18.74358,
+        "bias": -0.1773508,
+        "brier": 0.07963148
+      },
+      "new": {
+        "expected": 19.25496,
+        "bias": -0.1560431,
+        "brier": 0.05793185
+      },
+      "brier_delta": -0.02169963,
+      "paired_se": 0.01132025
+    }
+  },
+  "rows": [
+    {
+      "seed": 6550013,
+      "rank": {
+        "step": 92,
+        "seat": "W",
+        "actual": "3",
+        "uniform": {
+          "3": 0.2,
+          "8": 0.6,
+          "K": 0.2
+        },
+        "weighted": {
+          "3": 0.192308,
+          "8": 0.576923,
+          "K": 0.230769
+        }
+      }
+    },
+    {
+      "seed": 6550031,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "A",
+        "uniform": {
+          "4": 0.125,
+          "6": 0.25,
+          "10": 0.125,
+          "A": 0.375,
+          "2": 0.125
+        },
+        "weighted": {
+          "4": 0.104167,
+          "6": 0.208333,
+          "10": 0.104167,
+          "A": 0.375,
+          "2": 0.208333
+        }
+      },
+      "single": {
+        "step": 75,
+        "seat": "N",
+        "offer": 9,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "A": 0.296875,
+            "6": 0.28125,
+            "2": 0.164062,
+            "4": 0.179688,
+            "10": 0.078125
+          },
+          "unique_deals": 75,
+          "reachable": 0.5390625,
+          "answered": 0.8125,
+          "can_block": 0.375,
+          "blocked": 0.296875,
+          "delivered": 0.2421875
+        },
+        "new": {
+          "posterior": {
+            "A": 0.291188,
+            "6": 0.229885,
+            "2": 0.268199,
+            "4": 0.146871,
+            "10": 0.063857
+          },
+          "unique_deals": 71,
+          "reachable": 0.6171875,
+          "answered": 0.984375,
+          "can_block": 0.3671875,
+          "blocked": 0.328125,
+          "delivered": 0.2890625
+        }
+      }
+    },
+    {
+      "seed": 6550032,
+      "rank": {
+        "step": 51,
+        "seat": "N",
+        "actual": "RJ",
+        "uniform": {
+          "4": 0.333333,
+          "9": 0.083333,
+          "10": 0.166667,
+          "K": 0.083333,
+          "2": 0.083333,
+          "BJ": 0.083333,
+          "RJ": 0.166667
+        },
+        "weighted": {
+          "4": 0.193237,
+          "9": 0.048309,
+          "10": 0.096618,
+          "K": 0.057971,
+          "2": 0.096618,
+          "BJ": 0.169082,
+          "RJ": 0.338164
+        }
+      },
+      "single": {
+        "step": 59,
+        "seat": "N",
+        "offer": 6,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "2": 0.09124,
+            "4": 0.080829,
+            "K": 0.14157,
+            "10": 0.251616,
+            "9": 0.13449,
+            "BJ": 0.08651,
+            "RJ": 0.213745
+          },
+          "unique_deals": 68,
+          "reachable": 0.921875,
+          "answered": 0.7578125,
+          "can_block": 0.640625,
+          "blocked": 0.5,
+          "delivered": 0.421875
+        },
+        "new": {
+          "posterior": {
+            "2": 0.097573,
+            "4": 0.04322,
+            "K": 0.090838,
+            "10": 0.13454,
+            "9": 0.071912,
+            "BJ": 0.161901,
+            "RJ": 0.400016
+          },
+          "unique_deals": 64,
+          "reachable": 0.9609375,
+          "answered": 0.9140625,
+          "can_block": 0.5234375,
+          "blocked": 0.4296875,
+          "delivered": 0.53125
+        }
+      }
+    },
+    {
+      "seed": 6550034,
+      "rank": {
+        "step": 74,
+        "seat": "E",
+        "actual": "9",
+        "uniform": {
+          "7": 0.357143,
+          "8": 0.071429,
+          "9": 0.142857,
+          "J": 0.142857,
+          "K": 0.142857,
+          "A": 0.142857
+        },
+        "weighted": {
+          "7": 0.337838,
+          "8": 0.067568,
+          "9": 0.135135,
+          "J": 0.135135,
+          "K": 0.162162,
+          "A": 0.162162
+        }
+      }
+    },
+    {
+      "seed": 6550038,
+      "rank": {
+        "step": 67,
+        "seat": "N",
+        "actual": "2",
+        "uniform": {
+          "3": 0.25,
+          "K": 0.375,
+          "2": 0.125,
+          "BJ": 0.125,
+          "RJ": 0.125
+        },
+        "weighted": {
+          "3": 0.136986,
+          "K": 0.246575,
+          "2": 0.136986,
+          "BJ": 0.239726,
+          "RJ": 0.239726
+        }
+      }
+    },
+    {
+      "seed": 6550039,
+      "rank": {
+        "step": 54,
+        "seat": "E",
+        "actual": "Q",
+        "uniform": {
+          "4": 0.115385,
+          "5": 0.038462,
+          "7": 0.038462,
+          "8": 0.153846,
+          "9": 0.115385,
+          "10": 0.153846,
+          "J": 0.115385,
+          "Q": 0.038462,
+          "K": 0.115385,
+          "A": 0.115385
+        },
+        "weighted": {
+          "4": 0.110294,
+          "5": 0.036765,
+          "7": 0.036765,
+          "8": 0.147059,
+          "9": 0.110294,
+          "10": 0.147059,
+          "J": 0.110294,
+          "Q": 0.036765,
+          "K": 0.132353,
+          "A": 0.132353
+        }
+      },
+      "single": {
+        "step": 54,
+        "seat": "E",
+        "offer": 7,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "10": 0.186153,
+            "8": 0.134233,
+            "A": 0.134073,
+            "K": 0.108976,
+            "5": 0.023252,
+            "7": 0.059589,
+            "4": 0.117378,
+            "Q": 0.042071,
+            "J": 0.08672,
+            "9": 0.107555
+          },
+          "unique_deals": 122,
+          "reachable": 0.796875,
+          "answered": 0.859375,
+          "can_block": 0.796875,
+          "blocked": 0.6875,
+          "delivered": 0.109375
+        },
+        "new": {
+          "posterior": {
+            "10": 0.177524,
+            "8": 0.12801,
+            "A": 0.15343,
+            "K": 0.124709,
+            "5": 0.022174,
+            "7": 0.056827,
+            "4": 0.111936,
+            "Q": 0.040121,
+            "J": 0.0827,
+            "9": 0.102569
+          },
+          "unique_deals": 119,
+          "reachable": 0.8203125,
+          "answered": 0.9765625,
+          "can_block": 0.8203125,
+          "blocked": 0.6953125,
+          "delivered": 0.125
+        }
+      }
+    },
+    {
+      "seed": 6550056,
+      "rank": {
+        "step": 51,
+        "seat": "N",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.052632,
+          "4": 0.105263,
+          "6": 0.105263,
+          "7": 0.210526,
+          "10": 0.052632,
+          "Q": 0.157895,
+          "K": 0.052632,
+          "A": 0.105263,
+          "2": 0.105263,
+          "RJ": 0.052632
+        },
+        "weighted": {
+          "3": 0.04583,
+          "4": 0.091659,
+          "6": 0.091659,
+          "7": 0.183318,
+          "10": 0.04583,
+          "Q": 0.137489,
+          "K": 0.054995,
+          "A": 0.0055,
+          "2": 0.183318,
+          "RJ": 0.160403
+        }
+      },
+      "single": {
+        "step": 51,
+        "seat": "N",
+        "offer": 3,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "4": 0.152201,
+            "7": 0.070824,
+            "6": 0.135765,
+            "K": 0.041498,
+            "10": 0.040212,
+            "A": 0.09559,
+            "3": 0.095661,
+            "RJ": 0.044067,
+            "Q": 0.214004,
+            "2": 0.110178
+          },
+          "unique_deals": 110,
+          "reachable": 0.9140625,
+          "answered": 0.8828125,
+          "can_block": 0.8515625,
+          "blocked": 0.671875,
+          "delivered": 0.2421875
+        },
+        "new": {
+          "posterior": {
+            "4": 0.133651,
+            "7": 0.062192,
+            "6": 0.119218,
+            "K": 0.043729,
+            "10": 0.035312,
+            "A": 0.005036,
+            "3": 0.084002,
+            "RJ": 0.135437,
+            "Q": 0.187922,
+            "2": 0.1935
+          },
+          "unique_deals": 99,
+          "reachable": 0.8984375,
+          "answered": 0.9453125,
+          "can_block": 0.8125,
+          "blocked": 0.609375,
+          "delivered": 0.2890625
+        }
+      }
+    },
+    {
+      "seed": 6550059,
+      "rank": {
+        "step": 77,
+        "seat": "S",
+        "actual": "2",
+        "uniform": {
+          "6": 0.176471,
+          "8": 0.117647,
+          "9": 0.117647,
+          "10": 0.117647,
+          "J": 0.176471,
+          "K": 0.058824,
+          "A": 0.176471,
+          "2": 0.058824
+        },
+        "weighted": {
+          "6": 0.159574,
+          "8": 0.106383,
+          "9": 0.106383,
+          "10": 0.106383,
+          "J": 0.159574,
+          "K": 0.06383,
+          "A": 0.191489,
+          "2": 0.106383
+        }
+      }
+    },
+    {
+      "seed": 6550066,
+      "rank": {
+        "step": 81,
+        "seat": "S",
+        "actual": "RJ",
+        "uniform": {
+          "4": 0.4,
+          "5": 0.1,
+          "6": 0.2,
+          "7": 0.1,
+          "9": 0.1,
+          "RJ": 0.1
+        },
+        "weighted": {
+          "4": 0.32,
+          "5": 0.08,
+          "6": 0.16,
+          "7": 0.08,
+          "9": 0.08,
+          "RJ": 0.28
+        }
+      },
+      "single": {
+        "step": 85,
+        "seat": "S",
+        "offer": 16,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "6": 0.286033,
+            "5": 0.135856,
+            "4": 0.230163,
+            "9": 0.089728,
+            "RJ": 0.113601,
+            "7": 0.144619
+          },
+          "unique_deals": 56,
+          "reachable": 0.09375,
+          "answered": 0.765625,
+          "can_block": 0.078125,
+          "blocked": 0.0703125,
+          "delivered": 0.0234375
+        },
+        "new": {
+          "posterior": {
+            "6": 0.222767,
+            "5": 0.105807,
+            "4": 0.179255,
+            "9": 0.069881,
+            "RJ": 0.309659,
+            "7": 0.112632
+          },
+          "unique_deals": 50,
+          "reachable": 0.3046875,
+          "answered": 0.84375,
+          "can_block": 0.2578125,
+          "blocked": 0.203125,
+          "delivered": 0.1015625
+        }
+      }
+    },
+    {
+      "seed": 6550067,
+      "rank": {
+        "step": 88,
+        "seat": "W",
+        "actual": "8",
+        "uniform": {
+          "3": 0.285714,
+          "4": 0.428571,
+          "8": 0.142857,
+          "RJ": 0.142857
+        },
+        "weighted": {
+          "3": 0.210526,
+          "4": 0.315789,
+          "8": 0.105263,
+          "RJ": 0.368421
+        }
+      }
+    },
+    {
+      "seed": 6550077,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "A",
+        "uniform": {
+          "3": 0.111111,
+          "4": 0.074074,
+          "5": 0.074074,
+          "7": 0.074074,
+          "8": 0.037037,
+          "9": 0.074074,
+          "10": 0.074074,
+          "J": 0.074074,
+          "Q": 0.074074,
+          "K": 0.111111,
+          "A": 0.185185,
+          "BJ": 0.037037
+        },
+        "weighted": {
+          "3": 0.10274,
+          "4": 0.068493,
+          "5": 0.068493,
+          "7": 0.068493,
+          "8": 0.034247,
+          "9": 0.003425,
+          "10": 0.068493,
+          "J": 0.068493,
+          "Q": 0.068493,
+          "K": 0.123288,
+          "A": 0.205479,
+          "BJ": 0.119863
+        }
+      },
+      "single": {
+        "step": 67,
+        "seat": "N",
+        "offer": 10,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "BJ": 0.071711,
+            "3": 0.091314,
+            "K": 0.089293,
+            "Q": 0.058828,
+            "A": 0.152857,
+            "7": 0.089557,
+            "10": 0.121869,
+            "4": 0.115087,
+            "8": 0.037876,
+            "J": 0.070825,
+            "9": 0.049235,
+            "5": 0.051548
+          },
+          "unique_deals": 109,
+          "reachable": 0.4609375,
+          "answered": 0.8515625,
+          "can_block": 0.390625,
+          "blocked": 0.3203125,
+          "delivered": 0.140625
+        },
+        "new": {
+          "posterior": {
+            "BJ": 0.212534,
+            "3": 0.077324,
+            "K": 0.090734,
+            "Q": 0.049815,
+            "A": 0.155325,
+            "7": 0.075836,
+            "10": 0.103197,
+            "4": 0.097454,
+            "8": 0.032073,
+            "J": 0.059974,
+            "9": 0.002085,
+            "5": 0.04365
+          },
+          "unique_deals": 100,
+          "reachable": 0.5859375,
+          "answered": 0.9453125,
+          "can_block": 0.3984375,
+          "blocked": 0.3203125,
+          "delivered": 0.265625
+        }
+      }
+    },
+    {
+      "seed": 6550084,
+      "rank": {
+        "step": 59,
+        "seat": "N",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.045455,
+          "4": 0.045455,
+          "5": 0.045455,
+          "6": 0.090909,
+          "7": 0.045455,
+          "8": 0.045455,
+          "9": 0.045455,
+          "10": 0.045455,
+          "J": 0.136364,
+          "Q": 0.136364,
+          "K": 0.136364,
+          "2": 0.090909,
+          "BJ": 0.045455,
+          "RJ": 0.045455
+        },
+        "weighted": {
+          "3": 0.033784,
+          "4": 0.033784,
+          "5": 0.033784,
+          "6": 0.067568,
+          "7": 0.033784,
+          "8": 0.033784,
+          "9": 0.033784,
+          "10": 0.033784,
+          "J": 0.101351,
+          "Q": 0.101351,
+          "K": 0.121622,
+          "2": 0.135135,
+          "BJ": 0.118243,
+          "RJ": 0.118243
+        }
+      },
+      "single": {
+        "step": 59,
+        "seat": "N",
+        "offer": 8,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "6": 0.107903,
+            "BJ": 0.008001,
+            "8": 0.046596,
+            "J": 0.154926,
+            "7": 0.102032,
+            "K": 0.1458,
+            "9": 0.031519,
+            "Q": 0.093539,
+            "2": 0.132827,
+            "4": 0.043383,
+            "3": 0.048193,
+            "5": 0.03025,
+            "10": 0.046108,
+            "RJ": 0.008923
+          },
+          "unique_deals": 127,
+          "reachable": 0.625,
+          "answered": 0.8203125,
+          "can_block": 0.515625,
+          "blocked": 0.421875,
+          "delivered": 0.203125
+        },
+        "new": {
+          "posterior": {
+            "6": 0.089599,
+            "BJ": 0.023252,
+            "8": 0.038692,
+            "J": 0.128645,
+            "7": 0.084723,
+            "K": 0.14528,
+            "9": 0.026172,
+            "Q": 0.077671,
+            "2": 0.220589,
+            "4": 0.036023,
+            "3": 0.040018,
+            "5": 0.025118,
+            "10": 0.038287,
+            "RJ": 0.025932
+          },
+          "unique_deals": 113,
+          "reachable": 0.6953125,
+          "answered": 0.9921875,
+          "can_block": 0.5,
+          "blocked": 0.4140625,
+          "delivered": 0.28125
+        }
+      }
+    },
+    {
+      "seed": 6550090,
+      "rank": {
+        "step": 66,
+        "seat": "E",
+        "actual": "9",
+        "uniform": {
+          "3": 0.047619,
+          "4": 0.095238,
+          "7": 0.095238,
+          "8": 0.047619,
+          "9": 0.095238,
+          "10": 0.047619,
+          "J": 0.142857,
+          "Q": 0.142857,
+          "A": 0.190476,
+          "BJ": 0.047619,
+          "RJ": 0.047619
+        },
+        "weighted": {
+          "3": 0.037313,
+          "4": 0.074627,
+          "7": 0.074627,
+          "8": 0.037313,
+          "9": 0.074627,
+          "10": 0.037313,
+          "J": 0.11194,
+          "Q": 0.11194,
+          "A": 0.179104,
+          "BJ": 0.130597,
+          "RJ": 0.130597
+        }
+      }
+    },
+    {
+      "seed": 6550099,
+      "rank": {
+        "step": 80,
+        "seat": "W",
+        "actual": "2",
+        "uniform": {
+          "10": 0.333333,
+          "K": 0.166667,
+          "A": 0.333333,
+          "2": 0.083333,
+          "RJ": 0.083333
+        },
+        "weighted": {
+          "10": 0.457404,
+          "K": 0.274443,
+          "A": 0.027444,
+          "2": 0.228702,
+          "RJ": 0.012007
+        }
+      },
+      "single": {
+        "step": 80,
+        "seat": "W",
+        "offer": 6,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "10": 0.262664,
+            "K": 0.192513,
+            "A": 0.308038,
+            "RJ": 0.143632,
+            "2": 0.093152
+          },
+          "unique_deals": 91,
+          "reachable": 1.0,
+          "answered": 0.875,
+          "can_block": 0.984375,
+          "blocked": 0.7421875,
+          "delivered": 0.2578125
+        },
+        "new": {
+          "posterior": {
+            "10": 0.36811,
+            "K": 0.323756,
+            "A": 0.025902,
+            "RJ": 0.021136,
+            "2": 0.261096
+          },
+          "unique_deals": 70,
+          "reachable": 1.0,
+          "answered": 0.96875,
+          "can_block": 0.9921875,
+          "blocked": 0.8125,
+          "delivered": 0.1875
+        }
+      }
+    },
+    {
+      "seed": 6550103,
+      "rank": {
+        "step": 56,
+        "seat": "W",
+        "actual": "Q",
+        "uniform": {
+          "J": 0.5,
+          "Q": 0.125,
+          "K": 0.125,
+          "A": 0.125,
+          "RJ": 0.125
+        },
+        "weighted": {
+          "J": 0.409836,
+          "Q": 0.102459,
+          "K": 0.006148,
+          "A": 0.122951,
+          "RJ": 0.358607
+        }
+      },
+      "single": {
+        "step": 65,
+        "seat": "S",
+        "offer": 14,
+        "last": "K",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "10": 0.251382,
+            "Q": 0.213102,
+            "K": 0.15595,
+            "9": 0.258571,
+            "BJ": 0.120995
+          },
+          "unique_deals": 66,
+          "reachable": 0.1171875,
+          "answered": 0.109375,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.1171875
+        },
+        "new": {
+          "posterior": {
+            "10": 0.188488,
+            "Q": 0.159785,
+            "K": 0.140319,
+            "9": 0.193878,
+            "BJ": 0.31753
+          },
+          "unique_deals": 57,
+          "reachable": 0.3125,
+          "answered": 0.0859375,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.3125
+        }
+      }
+    },
+    {
+      "seed": 6550115,
+      "rank": {
+        "step": 47,
+        "seat": "N",
+        "actual": "RJ",
+        "uniform": {
+          "4": 0.074074,
+          "6": 0.074074,
+          "7": 0.037037,
+          "8": 0.074074,
+          "10": 0.074074,
+          "Q": 0.222222,
+          "K": 0.148148,
+          "A": 0.148148,
+          "BJ": 0.074074,
+          "RJ": 0.074074
+        },
+        "weighted": {
+          "4": 0.002725,
+          "6": 0.054496,
+          "7": 0.027248,
+          "8": 0.054496,
+          "10": 0.054496,
+          "Q": 0.163488,
+          "K": 0.13079,
+          "A": 0.13079,
+          "BJ": 0.190736,
+          "RJ": 0.190736
+        }
+      }
+    },
+    {
+      "seed": 6550121,
+      "rank": {
+        "step": 61,
+        "seat": "S",
+        "actual": "2",
+        "uniform": {
+          "3": 0.1,
+          "7": 0.1,
+          "10": 0.1,
+          "K": 0.1,
+          "A": 0.3,
+          "2": 0.2,
+          "BJ": 0.1
+        },
+        "weighted": {
+          "3": 0.092894,
+          "7": 0.092894,
+          "10": 0.092894,
+          "K": 0.005574,
+          "A": 0.334417,
+          "2": 0.371575,
+          "BJ": 0.009754
+        }
+      },
+      "single": {
+        "step": 70,
+        "seat": "E",
+        "offer": 16,
+        "last": "2",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "Q": 0.119383,
+            "2": 0.274448,
+            "J": 0.21094,
+            "7": 0.158931,
+            "K": 0.166581,
+            "8": 0.069716
+          },
+          "unique_deals": 65,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        },
+        "new": {
+          "posterior": {
+            "Q": 0.091288,
+            "2": 0.419721,
+            "J": 0.161298,
+            "7": 0.121529,
+            "K": 0.152854,
+            "8": 0.053309
+          },
+          "unique_deals": 60,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        }
+      }
+    },
+    {
+      "seed": 6550130,
+      "rank": {
+        "step": 95,
+        "seat": "N",
+        "actual": "9",
+        "uniform": {
+          "9": 0.25,
+          "Q": 0.5,
+          "K": 0.25
+        },
+        "weighted": {
+          "9": 0.238095,
+          "Q": 0.47619,
+          "K": 0.285714
+        }
+      },
+      "single": {
+        "step": 99,
+        "seat": "N",
+        "offer": 15,
+        "last": "9",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "9": 0.28125,
+            "K": 0.257812,
+            "Q": 0.460938
+          },
+          "unique_deals": 12,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        },
+        "new": {
+          "posterior": {
+            "9": 0.267459,
+            "K": 0.294205,
+            "Q": 0.438336
+          },
+          "unique_deals": 12,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        }
+      }
+    },
+    {
+      "seed": 6550134,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "2",
+        "uniform": {
+          "3": 0.066667,
+          "4": 0.2,
+          "5": 0.133333,
+          "7": 0.066667,
+          "8": 0.066667,
+          "J": 0.2,
+          "Q": 0.066667,
+          "K": 0.133333,
+          "2": 0.066667
+        },
+        "weighted": {
+          "3": 0.073801,
+          "4": 0.01107,
+          "5": 0.147601,
+          "7": 0.073801,
+          "8": 0.073801,
+          "J": 0.221402,
+          "Q": 0.073801,
+          "K": 0.177122,
+          "2": 0.147601
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 6,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "4": 0.24085,
+            "J": 0.202992,
+            "2": 0.165754,
+            "7": 0.047024,
+            "K": 0.09368,
+            "5": 0.077103,
+            "3": 0.076336,
+            "8": 0.038644,
+            "Q": 0.057618
+          },
+          "unique_deals": 119,
+          "reachable": 0.6328125,
+          "answered": 0.8359375,
+          "can_block": 0.46875,
+          "blocked": 0.40625,
+          "delivered": 0.2265625
+        },
+        "new": {
+          "posterior": {
+            "4": 0.012601,
+            "J": 0.212405,
+            "2": 0.346881,
+            "7": 0.049205,
+            "K": 0.117629,
+            "5": 0.080678,
+            "3": 0.079876,
+            "8": 0.040436,
+            "Q": 0.060289
+          },
+          "unique_deals": 97,
+          "reachable": 0.8125,
+          "answered": 0.953125,
+          "can_block": 0.4765625,
+          "blocked": 0.3359375,
+          "delivered": 0.4765625
+        }
+      }
+    },
+    {
+      "seed": 6550139,
+      "rank": {
+        "step": 83,
+        "seat": "N",
+        "actual": "A",
+        "uniform": {
+          "5": 0.375,
+          "8": 0.125,
+          "K": 0.25,
+          "A": 0.125,
+          "2": 0.125
+        },
+        "weighted": {
+          "5": 0.3125,
+          "8": 0.104167,
+          "K": 0.25,
+          "A": 0.125,
+          "2": 0.208333
+        }
+      }
+    },
+    {
+      "seed": 6550141,
+      "rank": {
+        "step": 48,
+        "seat": "W",
+        "actual": "9",
+        "uniform": {
+          "4": 0.136364,
+          "8": 0.045455,
+          "9": 0.090909,
+          "10": 0.181818,
+          "J": 0.227273,
+          "Q": 0.090909,
+          "A": 0.090909,
+          "2": 0.136364
+        },
+        "weighted": {
+          "4": 0.11811,
+          "8": 0.03937,
+          "9": 0.07874,
+          "10": 0.15748,
+          "J": 0.19685,
+          "Q": 0.07874,
+          "A": 0.094488,
+          "2": 0.23622
+        }
+      },
+      "single": {
+        "step": 48,
+        "seat": "W",
+        "offer": 14,
+        "last": "9",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "Q": 0.130337,
+            "9": 0.100621,
+            "A": 0.07235,
+            "10": 0.142391,
+            "2": 0.149244,
+            "J": 0.133946,
+            "4": 0.225892,
+            "8": 0.04522
+          },
+          "unique_deals": 95,
+          "reachable": 0.171875,
+          "answered": 0.7578125,
+          "can_block": 0.1640625,
+          "blocked": 0.125,
+          "delivered": 0.046875
+        },
+        "new": {
+          "posterior": {
+            "Q": 0.112001,
+            "9": 0.086465,
+            "A": 0.074606,
+            "10": 0.122359,
+            "2": 0.256496,
+            "J": 0.115102,
+            "4": 0.194113,
+            "8": 0.038858
+          },
+          "unique_deals": 97,
+          "reachable": 0.28125,
+          "answered": 0.8671875,
+          "can_block": 0.2578125,
+          "blocked": 0.2421875,
+          "delivered": 0.0390625
+        }
+      }
+    },
+    {
+      "seed": 6550144,
+      "rank": {
+        "step": 78,
+        "seat": "E",
+        "actual": "3",
+        "uniform": {
+          "3": 0.076923,
+          "4": 0.230769,
+          "6": 0.076923,
+          "8": 0.076923,
+          "K": 0.076923,
+          "A": 0.230769,
+          "2": 0.230769
+        },
+        "weighted": {
+          "3": 0.133547,
+          "4": 0.400641,
+          "6": 0.133547,
+          "8": 0.133547,
+          "K": 0.160256,
+          "A": 0.014423,
+          "2": 0.024038
+        }
+      },
+      "single": {
+        "step": 83,
+        "seat": "N",
+        "offer": 13,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "2": 0.211897,
+            "10": 0.253771,
+            "3": 0.212748,
+            "4": 0.321584
+          },
+          "unique_deals": 29,
+          "reachable": 0.2109375,
+          "answered": 0.140625,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.2109375
+        },
+        "new": {
+          "posterior": {
+            "2": 0.349695,
+            "10": 0.2094,
+            "3": 0.17555,
+            "4": 0.265355
+          },
+          "unique_deals": 29,
+          "reachable": 0.3671875,
+          "answered": 0.1171875,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.3671875
+        }
+      }
+    },
+    {
+      "seed": 6550146,
+      "rank": {
+        "step": 76,
+        "seat": "W",
+        "actual": "Q",
+        "uniform": {
+          "4": 0.153846,
+          "9": 0.153846,
+          "10": 0.076923,
+          "J": 0.076923,
+          "Q": 0.230769,
+          "K": 0.076923,
+          "A": 0.230769
+        },
+        "weighted": {
+          "4": 0.144928,
+          "9": 0.144928,
+          "10": 0.072464,
+          "J": 0.072464,
+          "Q": 0.217391,
+          "K": 0.086957,
+          "A": 0.26087
+        }
+      },
+      "single": {
+        "step": 88,
+        "seat": "W",
+        "offer": 14,
+        "last": "Q",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "10": 0.122993,
+            "J": 0.124054,
+            "9": 0.206326,
+            "Q": 0.325295,
+            "A": 0.137671,
+            "K": 0.083661
+          },
+          "unique_deals": 92,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        },
+        "new": {
+          "posterior": {
+            "10": 0.117779,
+            "J": 0.118795,
+            "9": 0.19758,
+            "Q": 0.311505,
+            "A": 0.158202,
+            "K": 0.096138
+          },
+          "unique_deals": 89,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        }
+      }
+    },
+    {
+      "seed": 6550158,
+      "rank": {
+        "step": 78,
+        "seat": "E",
+        "actual": "2",
+        "uniform": {
+          "3": 0.214286,
+          "4": 0.142857,
+          "5": 0.071429,
+          "6": 0.214286,
+          "7": 0.142857,
+          "9": 0.142857,
+          "2": 0.071429
+        },
+        "weighted": {
+          "3": 0.246914,
+          "4": 0.164609,
+          "5": 0.082305,
+          "6": 0.012346,
+          "7": 0.164609,
+          "9": 0.164609,
+          "2": 0.164609
+        }
+      },
+      "single": {
+        "step": 78,
+        "seat": "E",
+        "offer": 4,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "7": 0.195312,
+            "9": 0.125,
+            "3": 0.1875,
+            "4": 0.101562,
+            "6": 0.273438,
+            "2": 0.03125,
+            "5": 0.085938
+          },
+          "unique_deals": 125,
+          "reachable": 0.7109375,
+          "answered": 0.84375,
+          "can_block": 0.671875,
+          "blocked": 0.5859375,
+          "delivered": 0.125
+        },
+        "new": {
+          "posterior": {
+            "7": 0.253165,
+            "9": 0.162025,
+            "3": 0.243038,
+            "4": 0.131646,
+            "6": 0.017722,
+            "2": 0.081013,
+            "5": 0.111392
+          },
+          "unique_deals": 94,
+          "reachable": 0.609375,
+          "answered": 0.9609375,
+          "can_block": 0.53125,
+          "blocked": 0.3828125,
+          "delivered": 0.2265625
+        }
+      }
+    },
+    {
+      "seed": 6550159,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "7",
+        "uniform": {
+          "7": 0.333333,
+          "9": 0.111111,
+          "10": 0.222222,
+          "K": 0.333333
+        },
+        "weighted": {
+          "7": 0.3125,
+          "9": 0.104167,
+          "10": 0.208333,
+          "K": 0.375
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 4,
+        "last": "7",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "7": 0.328125,
+            "K": 0.304688,
+            "10": 0.265625,
+            "9": 0.101562
+          },
+          "unique_deals": 83,
+          "reachable": 1.0,
+          "answered": 0.7890625,
+          "can_block": 1.0,
+          "blocked": 0.75,
+          "delivered": 0.25
+        },
+        "new": {
+          "posterior": {
+            "7": 0.309278,
+            "K": 0.344624,
+            "10": 0.250368,
+            "9": 0.095729
+          },
+          "unique_deals": 79,
+          "reachable": 1.0,
+          "answered": 0.9453125,
+          "can_block": 1.0,
+          "blocked": 0.84375,
+          "delivered": 0.15625
+        }
+      }
+    },
+    {
+      "seed": 6550160,
+      "rank": {
+        "step": 47,
+        "seat": "N",
+        "actual": "RJ",
+        "uniform": {
+          "4": 0.125,
+          "6": 0.0625,
+          "9": 0.0625,
+          "J": 0.25,
+          "Q": 0.125,
+          "K": 0.0625,
+          "A": 0.1875,
+          "BJ": 0.0625,
+          "RJ": 0.0625
+        },
+        "weighted": {
+          "4": 0.091743,
+          "6": 0.045872,
+          "9": 0.045872,
+          "J": 0.183486,
+          "Q": 0.091743,
+          "K": 0.055046,
+          "A": 0.165138,
+          "BJ": 0.16055,
+          "RJ": 0.16055
+        }
+      },
+      "single": {
+        "step": 47,
+        "seat": "N",
+        "offer": 8,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "A": 0.174582,
+            "Q": 0.158924,
+            "J": 0.179815,
+            "4": 0.097247,
+            "6": 0.097301,
+            "BJ": 0.058674,
+            "K": 0.092074,
+            "9": 0.079736,
+            "RJ": 0.061645
+          },
+          "unique_deals": 99,
+          "reachable": 0.796875,
+          "answered": 0.734375,
+          "can_block": 0.640625,
+          "blocked": 0.4609375,
+          "delivered": 0.3359375
+        },
+        "new": {
+          "posterior": {
+            "A": 0.154711,
+            "Q": 0.117362,
+            "J": 0.13279,
+            "4": 0.071815,
+            "6": 0.071855,
+            "BJ": 0.151654,
+            "K": 0.081594,
+            "9": 0.058884,
+            "RJ": 0.159334
+          },
+          "unique_deals": 89,
+          "reachable": 0.859375,
+          "answered": 0.9765625,
+          "can_block": 0.546875,
+          "blocked": 0.4921875,
+          "delivered": 0.3671875
+        }
+      }
+    },
+    {
+      "seed": 6550166,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "K",
+        "uniform": {
+          "3": 0.05,
+          "4": 0.15,
+          "5": 0.1,
+          "6": 0.2,
+          "7": 0.1,
+          "9": 0.15,
+          "10": 0.05,
+          "K": 0.1,
+          "A": 0.1
+        },
+        "weighted": {
+          "3": 0.048077,
+          "4": 0.144231,
+          "5": 0.096154,
+          "6": 0.192308,
+          "7": 0.096154,
+          "9": 0.144231,
+          "10": 0.048077,
+          "K": 0.115385,
+          "A": 0.115385
+        }
+      },
+      "single": {
+        "step": 71,
+        "seat": "N",
+        "offer": 12,
+        "last": "K",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "K": 0.110612,
+            "3": 0.102948,
+            "10": 0.06094,
+            "5": 0.129726,
+            "7": 0.100915,
+            "6": 0.107242,
+            "4": 0.136912,
+            "9": 0.165859,
+            "A": 0.084845
+          },
+          "unique_deals": 123,
+          "reachable": 0.1875,
+          "answered": 0.8671875,
+          "can_block": 0.125,
+          "blocked": 0.109375,
+          "delivered": 0.078125
+        },
+        "new": {
+          "posterior": {
+            "K": 0.12774,
+            "3": 0.099075,
+            "10": 0.058647,
+            "5": 0.124845,
+            "7": 0.097119,
+            "6": 0.103208,
+            "4": 0.131761,
+            "9": 0.15962,
+            "A": 0.097984
+          },
+          "unique_deals": 122,
+          "reachable": 0.234375,
+          "answered": 0.9140625,
+          "can_block": 0.1484375,
+          "blocked": 0.109375,
+          "delivered": 0.125
+        }
+      }
+    },
+    {
+      "seed": 6550169,
+      "rank": {
+        "step": 52,
+        "seat": "W",
+        "actual": "2",
+        "uniform": {
+          "7": 0.210526,
+          "8": 0.105263,
+          "9": 0.052632,
+          "10": 0.052632,
+          "J": 0.052632,
+          "Q": 0.052632,
+          "K": 0.157895,
+          "A": 0.105263,
+          "2": 0.105263,
+          "BJ": 0.052632,
+          "RJ": 0.052632
+        },
+        "weighted": {
+          "7": 0.153551,
+          "8": 0.076775,
+          "9": 0.038388,
+          "10": 0.038388,
+          "J": 0.001919,
+          "Q": 0.038388,
+          "K": 0.138196,
+          "A": 0.092131,
+          "2": 0.153551,
+          "BJ": 0.134357,
+          "RJ": 0.134357
+        }
+      },
+      "single": {
+        "step": 52,
+        "seat": "W",
+        "offer": 8,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "9": 0.032307,
+            "Q": 0.077903,
+            "2": 0.153098,
+            "7": 0.035562,
+            "A": 0.14047,
+            "8": 0.105183,
+            "K": 0.185955,
+            "BJ": 0.033775,
+            "RJ": 0.099326,
+            "J": 0.062846,
+            "10": 0.073575
+          },
+          "unique_deals": 90,
+          "reachable": 0.890625,
+          "answered": 0.828125,
+          "can_block": 0.8046875,
+          "blocked": 0.609375,
+          "delivered": 0.28125
+        },
+        "new": {
+          "posterior": {
+            "9": 0.021662,
+            "Q": 0.052234,
+            "2": 0.205303,
+            "7": 0.023844,
+            "A": 0.113021,
+            "8": 0.070525,
+            "K": 0.149618,
+            "BJ": 0.079262,
+            "RJ": 0.233093,
+            "J": 0.002107,
+            "10": 0.049332
+          },
+          "unique_deals": 82,
+          "reachable": 0.9140625,
+          "answered": 0.9921875,
+          "can_block": 0.7265625,
+          "blocked": 0.5546875,
+          "delivered": 0.359375
+        }
+      }
+    },
+    {
+      "seed": 6550172,
+      "rank": {
+        "step": 73,
+        "seat": "S",
+        "actual": "A",
+        "uniform": {
+          "4": 0.133333,
+          "7": 0.133333,
+          "J": 0.2,
+          "Q": 0.133333,
+          "A": 0.333333,
+          "2": 0.066667
+        },
+        "weighted": {
+          "4": 0.117647,
+          "7": 0.117647,
+          "J": 0.176471,
+          "Q": 0.117647,
+          "A": 0.352941,
+          "2": 0.117647
+        }
+      },
+      "single": {
+        "step": 73,
+        "seat": "S",
+        "offer": 14,
+        "last": "A",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "J": 0.236759,
+            "A": 0.243951,
+            "4": 0.132511,
+            "2": 0.053567,
+            "7": 0.158085,
+            "Q": 0.175125
+          },
+          "unique_deals": 95,
+          "reachable": 0.078125,
+          "answered": 0.671875,
+          "can_block": 0.015625,
+          "blocked": 0.0078125,
+          "delivered": 0.0703125
+        },
+        "new": {
+          "posterior": {
+            "J": 0.214776,
+            "A": 0.26556,
+            "4": 0.120207,
+            "2": 0.097187,
+            "7": 0.143406,
+            "Q": 0.158864
+          },
+          "unique_deals": 100,
+          "reachable": 0.09375,
+          "answered": 0.71875,
+          "can_block": 0.0234375,
+          "blocked": 0.015625,
+          "delivered": 0.078125
+        }
+      }
+    },
+    {
+      "seed": 6550174,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "RJ",
+        "uniform": {
+          "7": 0.142857,
+          "8": 0.142857,
+          "K": 0.571429,
+          "RJ": 0.142857
+        },
+        "weighted": {
+          "7": 0.097087,
+          "8": 0.097087,
+          "K": 0.466019,
+          "RJ": 0.339806
+        }
+      }
+    },
+    {
+      "seed": 6550184,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.09375,
+          "4": 0.125,
+          "5": 0.09375,
+          "6": 0.15625,
+          "7": 0.03125,
+          "8": 0.125,
+          "9": 0.03125,
+          "10": 0.03125,
+          "J": 0.03125,
+          "Q": 0.09375,
+          "K": 0.09375,
+          "A": 0.03125,
+          "2": 0.03125,
+          "RJ": 0.03125
+        },
+        "weighted": {
+          "3": 0.082645,
+          "4": 0.110193,
+          "5": 0.082645,
+          "6": 0.137741,
+          "7": 0.027548,
+          "8": 0.110193,
+          "9": 0.027548,
+          "10": 0.027548,
+          "J": 0.027548,
+          "Q": 0.082645,
+          "K": 0.099174,
+          "A": 0.033058,
+          "2": 0.055096,
+          "RJ": 0.096419
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 6,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "3": 0.05494,
+            "RJ": 0.016879,
+            "5": 0.071453,
+            "K": 0.130495,
+            "6": 0.147433,
+            "8": 0.085418,
+            "2": 0.010335,
+            "Q": 0.193949,
+            "J": 0.008013,
+            "9": 0.025213,
+            "4": 0.080486,
+            "A": 0.082032,
+            "7": 0.036263,
+            "10": 0.057089
+          },
+          "unique_deals": 98,
+          "reachable": 0.6328125,
+          "answered": 0.875,
+          "can_block": 0.6015625,
+          "blocked": 0.484375,
+          "delivered": 0.1484375
+        },
+        "new": {
+          "posterior": {
+            "3": 0.050172,
+            "RJ": 0.05395,
+            "5": 0.065252,
+            "K": 0.143003,
+            "6": 0.134637,
+            "8": 0.078005,
+            "2": 0.018877,
+            "Q": 0.177117,
+            "J": 0.007318,
+            "9": 0.023025,
+            "4": 0.0735,
+            "A": 0.089895,
+            "7": 0.033116,
+            "10": 0.052135
+          },
+          "unique_deals": 95,
+          "reachable": 0.6640625,
+          "answered": 0.96875,
+          "can_block": 0.5859375,
+          "blocked": 0.3984375,
+          "delivered": 0.265625
+        }
+      }
+    },
+    {
+      "seed": 6550185,
+      "rank": {
+        "step": 76,
+        "seat": "W",
+        "actual": "4",
+        "uniform": {
+          "4": 0.090909,
+          "8": 0.090909,
+          "9": 0.181818,
+          "10": 0.090909,
+          "J": 0.090909,
+          "Q": 0.090909,
+          "K": 0.181818,
+          "2": 0.090909,
+          "RJ": 0.090909
+        },
+        "weighted": {
+          "4": 0.086919,
+          "8": 0.086919,
+          "9": 0.173837,
+          "10": 0.086919,
+          "J": 0.086919,
+          "Q": 0.086919,
+          "K": 0.208605,
+          "2": 0.173837,
+          "RJ": 0.009126
+        }
+      }
+    },
+    {
+      "seed": 6550186,
+      "rank": {
+        "step": 61,
+        "seat": "S",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.1875,
+          "4": 0.0625,
+          "5": 0.25,
+          "6": 0.0625,
+          "7": 0.0625,
+          "8": 0.25,
+          "K": 0.0625,
+          "RJ": 0.0625
+        },
+        "weighted": {
+          "3": 0.160428,
+          "4": 0.053476,
+          "5": 0.213904,
+          "6": 0.053476,
+          "7": 0.053476,
+          "8": 0.213904,
+          "K": 0.064171,
+          "RJ": 0.187166
+        }
+      },
+      "single": {
+        "step": 61,
+        "seat": "S",
+        "offer": 8,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "7": 0.048528,
+            "8": 0.242718,
+            "3": 0.143885,
+            "5": 0.292944,
+            "4": 0.096873,
+            "6": 0.056318,
+            "K": 0.077223,
+            "RJ": 0.041511
+          },
+          "unique_deals": 104,
+          "reachable": 0.109375,
+          "answered": 0.2265625,
+          "can_block": 0.015625,
+          "blocked": 0.015625,
+          "delivered": 0.09375
+        },
+        "new": {
+          "posterior": {
+            "7": 0.043359,
+            "8": 0.216863,
+            "3": 0.128558,
+            "5": 0.261739,
+            "4": 0.086553,
+            "6": 0.050319,
+            "K": 0.082797,
+            "RJ": 0.129812
+          },
+          "unique_deals": 102,
+          "reachable": 0.203125,
+          "answered": 0.28125,
+          "can_block": 0.015625,
+          "blocked": 0.015625,
+          "delivered": 0.1875
+        }
+      }
+    },
+    {
+      "seed": 6550187,
+      "rank": {
+        "step": 85,
+        "seat": "S",
+        "actual": "8",
+        "uniform": {
+          "4": 0.153846,
+          "8": 0.153846,
+          "9": 0.153846,
+          "10": 0.153846,
+          "J": 0.076923,
+          "Q": 0.076923,
+          "K": 0.076923,
+          "2": 0.076923,
+          "BJ": 0.076923
+        },
+        "weighted": {
+          "4": 0.11976,
+          "8": 0.11976,
+          "9": 0.11976,
+          "10": 0.11976,
+          "J": 0.05988,
+          "Q": 0.05988,
+          "K": 0.071856,
+          "2": 0.11976,
+          "BJ": 0.209581
+        }
+      },
+      "single": {
+        "step": 85,
+        "seat": "S",
+        "offer": 17,
+        "last": "8",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "8": 0.154205,
+            "BJ": 0.099098,
+            "9": 0.162656,
+            "10": 0.119767,
+            "2": 0.066665,
+            "4": 0.153602,
+            "Q": 0.103291,
+            "K": 0.079583,
+            "J": 0.061132
+          },
+          "unique_deals": 126,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        },
+        "new": {
+          "posterior": {
+            "8": 0.115915,
+            "BJ": 0.26072,
+            "9": 0.122268,
+            "10": 0.090029,
+            "2": 0.100224,
+            "4": 0.115462,
+            "Q": 0.077644,
+            "K": 0.071786,
+            "J": 0.045953
+          },
+          "unique_deals": 102,
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        }
+      }
+    },
+    {
+      "seed": 6550188,
+      "rank": {
+        "step": 60,
+        "seat": "W",
+        "actual": "2",
+        "uniform": {
+          "5": 0.125,
+          "6": 0.125,
+          "7": 0.1875,
+          "8": 0.125,
+          "9": 0.125,
+          "A": 0.0625,
+          "2": 0.25
+        },
+        "weighted": {
+          "5": 0.09901,
+          "6": 0.09901,
+          "7": 0.148515,
+          "8": 0.09901,
+          "9": 0.09901,
+          "A": 0.059406,
+          "2": 0.39604
+        }
+      },
+      "single": {
+        "step": 60,
+        "seat": "W",
+        "offer": 4,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "5": 0.166952,
+            "2": 0.081361,
+            "8": 0.152443,
+            "6": 0.217584,
+            "9": 0.093294,
+            "7": 0.227045,
+            "A": 0.061321
+          },
+          "unique_deals": 89,
+          "reachable": 1.0,
+          "answered": 0.84375,
+          "can_block": 0.78125,
+          "blocked": 0.6640625,
+          "delivered": 0.3359375
+        },
+        "new": {
+          "posterior": {
+            "5": 0.152659,
+            "2": 0.148791,
+            "8": 0.139392,
+            "6": 0.198957,
+            "9": 0.085307,
+            "7": 0.207608,
+            "A": 0.067285
+          },
+          "unique_deals": 93,
+          "reachable": 1.0,
+          "answered": 0.9609375,
+          "can_block": 0.6953125,
+          "blocked": 0.640625,
+          "delivered": 0.359375
+        }
+      }
+    },
+    {
+      "seed": 6550189,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "2",
+        "uniform": {
+          "3": 0.2,
+          "6": 0.1,
+          "10": 0.2,
+          "K": 0.1,
+          "A": 0.3,
+          "2": 0.1
+        },
+        "weighted": {
+          "3": 0.238663,
+          "6": 0.119332,
+          "10": 0.238663,
+          "K": 0.143198,
+          "A": 0.02148,
+          "2": 0.238663
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 3,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "A": 0.279941,
+            "6": 0.104618,
+            "K": 0.069286,
+            "3": 0.186626,
+            "10": 0.259038,
+            "2": 0.100491
+          },
+          "unique_deals": 118,
+          "reachable": 0.8125,
+          "answered": 0.8515625,
+          "can_block": 0.703125,
+          "blocked": 0.609375,
+          "delivered": 0.203125
+        },
+        "new": {
+          "posterior": {
+            "A": 0.019733,
+            "6": 0.122905,
+            "K": 0.097678,
+            "3": 0.21925,
+            "10": 0.30432,
+            "2": 0.236115
+          },
+          "unique_deals": 86,
+          "reachable": 0.796875,
+          "answered": 0.96875,
+          "can_block": 0.546875,
+          "blocked": 0.46875,
+          "delivered": 0.328125
+        }
+      }
+    },
+    {
+      "seed": 6550193,
+      "rank": {
+        "step": 44,
+        "seat": "W",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.026316,
+          "4": 0.078947,
+          "5": 0.078947,
+          "6": 0.105263,
+          "7": 0.026316,
+          "8": 0.052632,
+          "9": 0.078947,
+          "10": 0.105263,
+          "J": 0.026316,
+          "Q": 0.078947,
+          "K": 0.105263,
+          "A": 0.078947,
+          "2": 0.105263,
+          "BJ": 0.026316,
+          "RJ": 0.026316
+        },
+        "weighted": {
+          "3": 0.02451,
+          "4": 0.073529,
+          "5": 0.073529,
+          "6": 0.098039,
+          "7": 0.02451,
+          "8": 0.04902,
+          "9": 0.073529,
+          "10": 0.098039,
+          "J": 0.02451,
+          "Q": 0.073529,
+          "K": 0.117647,
+          "A": 0.088235,
+          "2": 0.009804,
+          "BJ": 0.085784,
+          "RJ": 0.085784
+        }
+      },
+      "single": {
+        "step": 44,
+        "seat": "W",
+        "offer": 10,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "A": 0.236401,
+            "K": 0.042049,
+            "5": 0.034879,
+            "Q": 0.039894,
+            "8": 0.100735,
+            "6": 0.090686,
+            "3": 0.067204,
+            "9": 0.087356,
+            "4": 0.140436,
+            "10": 0.050434,
+            "BJ": 0.028162,
+            "2": 0.04122,
+            "RJ": 0.008541,
+            "7": 0.005664,
+            "J": 0.026339
+          },
+          "unique_deals": 78,
+          "reachable": 0.4375,
+          "answered": 0.8125,
+          "can_block": 0.4296875,
+          "blocked": 0.3515625,
+          "delivered": 0.0859375
+        },
+        "new": {
+          "posterior": {
+            "A": 0.255489,
+            "K": 0.045445,
+            "5": 0.031413,
+            "Q": 0.035929,
+            "8": 0.090723,
+            "6": 0.081673,
+            "3": 0.060526,
+            "9": 0.078675,
+            "4": 0.126479,
+            "10": 0.045421,
+            "BJ": 0.088771,
+            "2": 0.003712,
+            "RJ": 0.026921,
+            "7": 0.005101,
+            "J": 0.023722
+          },
+          "unique_deals": 78,
+          "reachable": 0.4375,
+          "answered": 0.96875,
+          "can_block": 0.3984375,
+          "blocked": 0.3359375,
+          "delivered": 0.1015625
+        }
+      }
+    },
+    {
+      "seed": 6550194,
+      "rank": {
+        "step": 96,
+        "seat": "W",
+        "actual": "J",
+        "uniform": {
+          "4": 0.111111,
+          "J": 0.111111,
+          "K": 0.444444,
+          "A": 0.222222,
+          "2": 0.111111
+        },
+        "weighted": {
+          "4": 0.089286,
+          "J": 0.089286,
+          "K": 0.428571,
+          "A": 0.214286,
+          "2": 0.178571
+        }
+      },
+      "single": {
+        "step": 96,
+        "seat": "W",
+        "offer": 7,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "2": 0.156993,
+            "A": 0.265957,
+            "4": 0.126993,
+            "K": 0.291264,
+            "J": 0.158794
+          },
+          "unique_deals": 81,
+          "reachable": 0.8671875,
+          "answered": 0.8828125,
+          "can_block": 0.640625,
+          "blocked": 0.5546875,
+          "delivered": 0.3125
+        },
+        "new": {
+          "posterior": {
+            "2": 0.247538,
+            "A": 0.251607,
+            "4": 0.100117,
+            "K": 0.275549,
+            "J": 0.125189
+          },
+          "unique_deals": 82,
+          "reachable": 0.890625,
+          "answered": 0.9375,
+          "can_block": 0.609375,
+          "blocked": 0.5234375,
+          "delivered": 0.3671875
+        }
+      }
+    },
+    {
+      "seed": 6550198,
+      "rank": {
+        "step": 89,
+        "seat": "S",
+        "actual": "Q",
+        "uniform": {
+          "5": 0.375,
+          "Q": 0.375,
+          "2": 0.25
+        },
+        "weighted": {
+          "5": 0.3,
+          "Q": 0.3,
+          "2": 0.4
+        }
+      }
+    },
+    {
+      "seed": 6550208,
+      "rank": {
+        "step": 51,
+        "seat": "N",
+        "actual": "J",
+        "uniform": {
+          "3": 0.142857,
+          "4": 0.142857,
+          "5": 0.238095,
+          "8": 0.095238,
+          "J": 0.047619,
+          "K": 0.238095,
+          "2": 0.095238
+        },
+        "weighted": {
+          "3": 0.125,
+          "4": 0.125,
+          "5": 0.208333,
+          "8": 0.083333,
+          "J": 0.041667,
+          "K": 0.25,
+          "2": 0.166667
+        }
+      },
+      "single": {
+        "step": 51,
+        "seat": "N",
+        "offer": 13,
+        "last": "J",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "K": 0.288589,
+            "8": 0.119477,
+            "2": 0.074912,
+            "3": 0.073115,
+            "5": 0.155788,
+            "J": 0.070104,
+            "4": 0.218014
+          },
+          "unique_deals": 77,
+          "reachable": 0.0625,
+          "answered": 0.703125,
+          "can_block": 0.0625,
+          "blocked": 0.03125,
+          "delivered": 0.03125
+        },
+        "new": {
+          "posterior": {
+            "K": 0.305754,
+            "8": 0.105487,
+            "2": 0.13228,
+            "3": 0.064553,
+            "5": 0.137546,
+            "J": 0.061895,
+            "4": 0.192485
+          },
+          "unique_deals": 76,
+          "reachable": 0.1328125,
+          "answered": 0.8671875,
+          "can_block": 0.1328125,
+          "blocked": 0.125,
+          "delivered": 0.0078125
+        }
+      }
+    },
+    {
+      "seed": 6550213,
+      "rank": {
+        "step": 67,
+        "seat": "N",
+        "actual": "J",
+        "uniform": {
+          "3": 0.125,
+          "7": 0.0625,
+          "8": 0.1875,
+          "9": 0.125,
+          "10": 0.1875,
+          "J": 0.0625,
+          "Q": 0.125,
+          "A": 0.0625,
+          "RJ": 0.0625
+        },
+        "weighted": {
+          "3": 0.106952,
+          "7": 0.053476,
+          "8": 0.160428,
+          "9": 0.106952,
+          "10": 0.160428,
+          "J": 0.053476,
+          "Q": 0.106952,
+          "A": 0.064171,
+          "RJ": 0.187166
+        }
+      }
+    },
+    {
+      "seed": 6550223,
+      "rank": {
+        "step": 55,
+        "seat": "N",
+        "actual": "8",
+        "uniform": {
+          "3": 0.142857,
+          "4": 0.071429,
+          "5": 0.357143,
+          "6": 0.071429,
+          "7": 0.071429,
+          "8": 0.214286,
+          "BJ": 0.071429
+        },
+        "weighted": {
+          "3": 0.121212,
+          "4": 0.060606,
+          "5": 0.30303,
+          "6": 0.060606,
+          "7": 0.060606,
+          "8": 0.181818,
+          "BJ": 0.212121
+        }
+      },
+      "single": {
+        "step": 55,
+        "seat": "N",
+        "offer": 17,
+        "last": "8",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "5": 0.106387,
+            "8": 0.284364,
+            "7": 0.158549,
+            "BJ": 0.125707,
+            "3": 0.147981,
+            "6": 0.10787,
+            "4": 0.069141
+          },
+          "unique_deals": 88,
+          "reachable": 0.0,
+          "answered": 0.1875,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        },
+        "new": {
+          "posterior": {
+            "5": 0.080947,
+            "8": 0.216367,
+            "7": 0.120637,
+            "BJ": 0.334769,
+            "3": 0.112596,
+            "6": 0.082076,
+            "4": 0.052608
+          },
+          "unique_deals": 76,
+          "reachable": 0.0,
+          "answered": 0.2109375,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0
+        }
+      }
+    },
+    {
+      "seed": 6550233,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "Q",
+        "uniform": {
+          "3": 0.05,
+          "4": 0.1,
+          "5": 0.1,
+          "7": 0.05,
+          "Q": 0.25,
+          "K": 0.15,
+          "A": 0.05,
+          "2": 0.15,
+          "BJ": 0.05,
+          "RJ": 0.05
+        },
+        "weighted": {
+          "3": 0.034722,
+          "4": 0.069444,
+          "5": 0.069444,
+          "7": 0.034722,
+          "Q": 0.173611,
+          "K": 0.125,
+          "A": 0.041667,
+          "2": 0.208333,
+          "BJ": 0.121528,
+          "RJ": 0.121528
+        }
+      }
+    },
+    {
+      "seed": 6550236,
+      "rank": {
+        "step": 67,
+        "seat": "N",
+        "actual": "2",
+        "uniform": {
+          "4": 0.166667,
+          "9": 0.277778,
+          "Q": 0.222222,
+          "K": 0.111111,
+          "2": 0.166667,
+          "RJ": 0.055556
+        },
+        "weighted": {
+          "4": 0.125523,
+          "9": 0.209205,
+          "Q": 0.167364,
+          "K": 0.100418,
+          "2": 0.251046,
+          "RJ": 0.146444
+        }
+      },
+      "single": {
+        "step": 67,
+        "seat": "N",
+        "offer": 3,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "2": 0.211174,
+            "K": 0.096486,
+            "Q": 0.203163,
+            "9": 0.185167,
+            "RJ": 0.037239,
+            "4": 0.266772
+          },
+          "unique_deals": 106,
+          "reachable": 1.0,
+          "answered": 0.71875,
+          "can_block": 0.9921875,
+          "blocked": 0.6796875,
+          "delivered": 0.3203125
+        },
+        "new": {
+          "posterior": {
+            "2": 0.319097,
+            "K": 0.087478,
+            "Q": 0.153496,
+            "9": 0.1399,
+            "RJ": 0.098474,
+            "4": 0.201555
+          },
+          "unique_deals": 93,
+          "reachable": 1.0,
+          "answered": 0.953125,
+          "can_block": 0.984375,
+          "blocked": 0.8046875,
+          "delivered": 0.1953125
+        }
+      }
+    },
+    {
+      "seed": 6550238,
+      "rank": {
+        "step": 45,
+        "seat": "S",
+        "actual": "J",
+        "uniform": {
+          "3": 0.058824,
+          "6": 0.176471,
+          "7": 0.117647,
+          "8": 0.117647,
+          "9": 0.117647,
+          "J": 0.117647,
+          "Q": 0.058824,
+          "A": 0.058824,
+          "2": 0.058824,
+          "RJ": 0.117647
+        },
+        "weighted": {
+          "3": 0.002247,
+          "6": 0.134831,
+          "7": 0.089888,
+          "8": 0.089888,
+          "9": 0.089888,
+          "J": 0.089888,
+          "Q": 0.044944,
+          "A": 0.053933,
+          "2": 0.089888,
+          "RJ": 0.314607
+        }
+      },
+      "single": {
+        "step": 45,
+        "seat": "S",
+        "offer": 9,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "9": 0.085607,
+            "J": 0.128526,
+            "Q": 0.054333,
+            "2": 0.039616,
+            "6": 0.12683,
+            "7": 0.124591,
+            "3": 0.093027,
+            "A": 0.10181,
+            "8": 0.109565,
+            "RJ": 0.136095
+          },
+          "unique_deals": 118,
+          "reachable": 0.4609375,
+          "answered": 0.765625,
+          "can_block": 0.2421875,
+          "blocked": 0.203125,
+          "delivered": 0.2578125
+        },
+        "new": {
+          "posterior": {
+            "9": 0.065257,
+            "J": 0.097974,
+            "Q": 0.041417,
+            "2": 0.060397,
+            "6": 0.096681,
+            "7": 0.094974,
+            "3": 0.003546,
+            "A": 0.09313,
+            "8": 0.08352,
+            "RJ": 0.363103
+          },
+          "unique_deals": 93,
+          "reachable": 0.65625,
+          "answered": 0.8984375,
+          "can_block": 0.2421875,
+          "blocked": 0.2109375,
+          "delivered": 0.4453125
+        }
+      }
+    },
+    {
+      "seed": 6550250,
+      "rank": {
+        "step": 116,
+        "seat": "W",
+        "actual": "6",
+        "uniform": {
+          "5": 0.181818,
+          "6": 0.090909,
+          "9": 0.090909,
+          "10": 0.090909,
+          "J": 0.181818,
+          "Q": 0.090909,
+          "K": 0.090909,
+          "2": 0.181818
+        },
+        "weighted": {
+          "5": 0.245218,
+          "6": 0.122609,
+          "9": 0.122609,
+          "10": 0.122609,
+          "J": 0.245218,
+          "Q": 0.122609,
+          "K": 0.004414,
+          "2": 0.014713
+        }
+      },
+      "single": {
+        "step": 116,
+        "seat": "W",
+        "offer": 9,
+        "last": "6",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "9": 0.083369,
+            "10": 0.155692,
+            "J": 0.201122,
+            "2": 0.127174,
+            "6": 0.110559,
+            "K": 0.078321,
+            "Q": 0.093699,
+            "5": 0.150065
+          },
+          "unique_deals": 123,
+          "reachable": 0.65625,
+          "answered": 0.765625,
+          "can_block": 0.46875,
+          "blocked": 0.375,
+          "delivered": 0.28125
+        },
+        "new": {
+          "posterior": {
+            "9": 0.10357,
+            "10": 0.193417,
+            "J": 0.249855,
+            "2": 0.009479,
+            "6": 0.137348,
+            "K": 0.003503,
+            "Q": 0.116402,
+            "5": 0.186426
+          },
+          "unique_deals": 100,
+          "reachable": 0.578125,
+          "answered": 0.90625,
+          "can_block": 0.484375,
+          "blocked": 0.421875,
+          "delivered": 0.15625
+        }
+      }
+    },
+    {
+      "seed": 6550257,
+      "rank": {
+        "step": 80,
+        "seat": "W",
+        "actual": "2",
+        "uniform": {
+          "4": 0.066667,
+          "7": 0.066667,
+          "8": 0.066667,
+          "9": 0.066667,
+          "10": 0.066667,
+          "J": 0.2,
+          "Q": 0.133333,
+          "K": 0.066667,
+          "2": 0.266667
+        },
+        "weighted": {
+          "4": 0.054795,
+          "7": 0.054795,
+          "8": 0.054795,
+          "9": 0.00274,
+          "10": 0.054795,
+          "J": 0.164384,
+          "Q": 0.109589,
+          "K": 0.065753,
+          "2": 0.438356
+        }
+      },
+      "single": {
+        "step": 80,
+        "seat": "W",
+        "offer": 5,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "J": 0.277236,
+            "2": 0.202003,
+            "7": 0.095651,
+            "4": 0.039789,
+            "8": 0.077718,
+            "Q": 0.143009,
+            "9": 0.078613,
+            "K": 0.037127,
+            "10": 0.048854
+          },
+          "unique_deals": 101,
+          "reachable": 0.96875,
+          "answered": 0.796875,
+          "can_block": 0.8046875,
+          "blocked": 0.5859375,
+          "delivered": 0.3828125
+        },
+        "new": {
+          "posterior": {
+            "J": 0.244316,
+            "2": 0.356032,
+            "7": 0.084293,
+            "4": 0.035064,
+            "8": 0.06849,
+            "Q": 0.126028,
+            "9": 0.003464,
+            "K": 0.039262,
+            "10": 0.043053
+          },
+          "unique_deals": 101,
+          "reachable": 0.9609375,
+          "answered": 0.953125,
+          "can_block": 0.7734375,
+          "blocked": 0.59375,
+          "delivered": 0.3671875
+        }
+      }
+    },
+    {
+      "seed": 6550259,
+      "rank": {
+        "step": 54,
+        "seat": "E",
+        "actual": "Q",
+        "uniform": {
+          "4": 0.076923,
+          "6": 0.153846,
+          "8": 0.115385,
+          "9": 0.038462,
+          "10": 0.076923,
+          "J": 0.153846,
+          "Q": 0.076923,
+          "K": 0.192308,
+          "2": 0.038462,
+          "BJ": 0.076923
+        },
+        "weighted": {
+          "4": 0.060606,
+          "6": 0.121212,
+          "8": 0.090909,
+          "9": 0.030303,
+          "10": 0.060606,
+          "J": 0.121212,
+          "Q": 0.060606,
+          "K": 0.181818,
+          "2": 0.060606,
+          "BJ": 0.212121
+        }
+      },
+      "single": {
+        "step": 58,
+        "seat": "E",
+        "offer": 4,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "Q": 0.107738,
+            "2": 0.037115,
+            "4": 0.047124,
+            "8": 0.11152,
+            "K": 0.116216,
+            "BJ": 0.135226,
+            "9": 0.010768,
+            "6": 0.199286,
+            "J": 0.065458,
+            "10": 0.169549
+          },
+          "unique_deals": 73,
+          "reachable": 0.9453125,
+          "answered": 0.75,
+          "can_block": 0.9296875,
+          "blocked": 0.6875,
+          "delivered": 0.2578125
+        },
+        "new": {
+          "posterior": {
+            "Q": 0.077043,
+            "2": 0.053081,
+            "4": 0.033698,
+            "8": 0.079747,
+            "K": 0.099726,
+            "BJ": 0.338447,
+            "9": 0.0077,
+            "6": 0.142508,
+            "J": 0.046809,
+            "10": 0.121243
+          },
+          "unique_deals": 72,
+          "reachable": 0.9765625,
+          "answered": 0.9453125,
+          "can_block": 0.9453125,
+          "blocked": 0.703125,
+          "delivered": 0.2734375
+        }
+      }
+    },
+    {
+      "seed": 6550262,
+      "rank": {
+        "step": 78,
+        "seat": "E",
+        "actual": "J",
+        "uniform": {
+          "6": 0.111111,
+          "10": 0.111111,
+          "J": 0.444444,
+          "K": 0.222222,
+          "BJ": 0.111111
+        },
+        "weighted": {
+          "6": 0.084034,
+          "10": 0.084034,
+          "J": 0.336134,
+          "K": 0.201681,
+          "BJ": 0.294118
+        }
+      }
+    },
+    {
+      "seed": 6550268,
+      "rank": {
+        "step": 77,
+        "seat": "S",
+        "actual": "A",
+        "uniform": {
+          "5": 0.263158,
+          "8": 0.105263,
+          "9": 0.315789,
+          "Q": 0.052632,
+          "K": 0.157895,
+          "A": 0.105263
+        },
+        "weighted": {
+          "5": 0.301568,
+          "8": 0.120627,
+          "9": 0.361882,
+          "Q": 0.060314,
+          "K": 0.010856,
+          "A": 0.144753
+        }
+      },
+      "single": {
+        "step": 77,
+        "seat": "S",
+        "offer": 6,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "A": 0.092791,
+            "9": 0.331336,
+            "K": 0.181565,
+            "Q": 0.046899,
+            "5": 0.255583,
+            "8": 0.091826
+          },
+          "unique_deals": 128,
+          "reachable": 0.71875,
+          "answered": 0.8359375,
+          "can_block": 0.6171875,
+          "blocked": 0.53125,
+          "delivered": 0.1875
+        },
+        "new": {
+          "posterior": {
+            "A": 0.131326,
+            "9": 0.390778,
+            "K": 0.012848,
+            "Q": 0.055313,
+            "5": 0.301435,
+            "8": 0.1083
+          },
+          "unique_deals": 121,
+          "reachable": 0.703125,
+          "answered": 0.953125,
+          "can_block": 0.640625,
+          "blocked": 0.59375,
+          "delivered": 0.109375
+        }
+      }
+    },
+    {
+      "seed": 6550276,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "RJ",
+        "uniform": {
+          "5": 0.1,
+          "6": 0.2,
+          "K": 0.3,
+          "A": 0.2,
+          "2": 0.1,
+          "RJ": 0.1
+        },
+        "weighted": {
+          "5": 0.068966,
+          "6": 0.137931,
+          "K": 0.248276,
+          "A": 0.165517,
+          "2": 0.137931,
+          "RJ": 0.241379
+        }
+      },
+      "single": {
+        "step": 57,
+        "seat": "S",
+        "offer": 8,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "5": 0.097597,
+            "A": 0.167901,
+            "6": 0.233308,
+            "2": 0.096826,
+            "RJ": 0.109736,
+            "K": 0.294631
+          },
+          "unique_deals": 109,
+          "reachable": 0.6640625,
+          "answered": 0.78125,
+          "can_block": 0.3984375,
+          "blocked": 0.3203125,
+          "delivered": 0.34375
+        },
+        "new": {
+          "posterior": {
+            "5": 0.06668,
+            "A": 0.137655,
+            "6": 0.159399,
+            "2": 0.132306,
+            "RJ": 0.262405,
+            "K": 0.241555
+          },
+          "unique_deals": 93,
+          "reachable": 0.765625,
+          "answered": 0.8984375,
+          "can_block": 0.34375,
+          "blocked": 0.3046875,
+          "delivered": 0.4609375
+        }
+      }
+    },
+    {
+      "seed": 6550280,
+      "rank": {
+        "step": 48,
+        "seat": "W",
+        "actual": "2",
+        "uniform": {
+          "5": 0.083333,
+          "7": 0.083333,
+          "J": 0.333333,
+          "K": 0.083333,
+          "2": 0.333333,
+          "BJ": 0.083333
+        },
+        "weighted": {
+          "5": 0.053476,
+          "7": 0.053476,
+          "J": 0.213904,
+          "K": 0.064171,
+          "2": 0.427807,
+          "BJ": 0.187166
+        }
+      },
+      "single": {
+        "step": 48,
+        "seat": "W",
+        "offer": 9,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "J": 0.32576,
+            "2": 0.321405,
+            "BJ": 0.087,
+            "5": 0.053334,
+            "K": 0.072975,
+            "7": 0.139527
+          },
+          "unique_deals": 79,
+          "reachable": 0.8125,
+          "answered": 0.8359375,
+          "can_block": 0.8125,
+          "blocked": 0.6171875,
+          "delivered": 0.1953125
+        },
+        "new": {
+          "posterior": {
+            "J": 0.209694,
+            "2": 0.413782,
+            "BJ": 0.196008,
+            "5": 0.034332,
+            "K": 0.056369,
+            "7": 0.089814
+          },
+          "unique_deals": 74,
+          "reachable": 0.8828125,
+          "answered": 0.9609375,
+          "can_block": 0.8671875,
+          "blocked": 0.6328125,
+          "delivered": 0.25
+        }
+      }
+    },
+    {
+      "seed": 6550281,
+      "rank": {
+        "step": 70,
+        "seat": "E",
+        "actual": "BJ",
+        "uniform": {
+          "3": 0.05,
+          "4": 0.1,
+          "5": 0.15,
+          "9": 0.1,
+          "10": 0.25,
+          "J": 0.1,
+          "A": 0.1,
+          "2": 0.05,
+          "BJ": 0.05,
+          "RJ": 0.05
+        },
+        "weighted": {
+          "3": 0.037879,
+          "4": 0.075758,
+          "5": 0.113636,
+          "9": 0.075758,
+          "10": 0.189394,
+          "J": 0.075758,
+          "A": 0.090909,
+          "2": 0.075758,
+          "BJ": 0.132576,
+          "RJ": 0.132576
+        }
+      },
+      "single": {
+        "step": 74,
+        "seat": "E",
+        "offer": 11,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "J": 0.127795,
+            "A": 0.059446,
+            "RJ": 0.039965,
+            "2": 0.104949,
+            "9": 0.090918,
+            "BJ": 0.067836,
+            "3": 0.045724,
+            "10": 0.116267,
+            "5": 0.219761,
+            "4": 0.12734
+          },
+          "unique_deals": 90,
+          "reachable": 0.2890625,
+          "answered": 0.796875,
+          "can_block": 0.2578125,
+          "blocked": 0.203125,
+          "delivered": 0.0859375
+        },
+        "new": {
+          "posterior": {
+            "J": 0.092181,
+            "A": 0.051455,
+            "RJ": 0.100896,
+            "2": 0.151404,
+            "9": 0.065581,
+            "BJ": 0.171262,
+            "3": 0.032981,
+            "10": 0.083866,
+            "5": 0.158519,
+            "4": 0.091853
+          },
+          "unique_deals": 92,
+          "reachable": 0.4765625,
+          "answered": 0.984375,
+          "can_block": 0.390625,
+          "blocked": 0.3125,
+          "delivered": 0.1640625
+        }
+      }
+    },
+    {
+      "seed": 6550282,
+      "rank": {
+        "step": 78,
+        "seat": "E",
+        "actual": "J",
+        "uniform": {
+          "9": 0.142857,
+          "10": 0.071429,
+          "J": 0.357143,
+          "Q": 0.285714,
+          "2": 0.142857
+        },
+        "weighted": {
+          "9": 0.125,
+          "10": 0.0625,
+          "J": 0.3125,
+          "Q": 0.25,
+          "2": 0.25
+        }
+      },
+      "single": {
+        "step": 78,
+        "seat": "E",
+        "offer": 6,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "Q": 0.221749,
+            "J": 0.265593,
+            "9": 0.197036,
+            "2": 0.149224,
+            "10": 0.166398
+          },
+          "unique_deals": 86,
+          "reachable": 1.0,
+          "answered": 0.8125,
+          "can_block": 0.9609375,
+          "blocked": 0.53125,
+          "delivered": 0.46875
+        },
+        "new": {
+          "posterior": {
+            "Q": 0.192955,
+            "J": 0.231106,
+            "9": 0.171451,
+            "2": 0.259696,
+            "10": 0.144792
+          },
+          "unique_deals": 81,
+          "reachable": 1.0,
+          "answered": 0.96875,
+          "can_block": 0.9140625,
+          "blocked": 0.7109375,
+          "delivered": 0.2890625
+        }
+      }
+    },
+    {
+      "seed": 6550289,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "8",
+        "uniform": {
+          "3": 0.066667,
+          "4": 0.066667,
+          "5": 0.066667,
+          "6": 0.066667,
+          "7": 0.066667,
+          "8": 0.066667,
+          "9": 0.066667,
+          "J": 0.066667,
+          "Q": 0.066667,
+          "K": 0.333333,
+          "BJ": 0.066667
+        },
+        "weighted": {
+          "3": 0.054054,
+          "4": 0.054054,
+          "5": 0.054054,
+          "6": 0.054054,
+          "7": 0.054054,
+          "8": 0.054054,
+          "9": 0.054054,
+          "J": 0.054054,
+          "Q": 0.054054,
+          "K": 0.324324,
+          "BJ": 0.189189
+        }
+      },
+      "single": {
+        "step": 79,
+        "seat": "N",
+        "offer": 3,
+        "last": "8",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "9": 0.045934,
+            "K": 0.321474,
+            "5": 0.069827,
+            "7": 0.083918,
+            "J": 0.097832,
+            "8": 0.080535,
+            "BJ": 0.065418,
+            "4": 0.053118,
+            "6": 0.03959,
+            "Q": 0.097639,
+            "3": 0.044714
+          },
+          "unique_deals": 107,
+          "reachable": 0.953125,
+          "answered": 0.8515625,
+          "can_block": 0.953125,
+          "blocked": 0.7578125,
+          "delivered": 0.1953125
+        },
+        "new": {
+          "posterior": {
+            "9": 0.03741,
+            "K": 0.314185,
+            "5": 0.05687,
+            "7": 0.068346,
+            "J": 0.079678,
+            "8": 0.065591,
+            "BJ": 0.186477,
+            "4": 0.043262,
+            "6": 0.032244,
+            "Q": 0.079521,
+            "3": 0.036417
+          },
+          "unique_deals": 104,
+          "reachable": 0.9609375,
+          "answered": 0.9921875,
+          "can_block": 0.9609375,
+          "blocked": 0.6875,
+          "delivered": 0.2734375
+        }
+      }
+    },
+    {
+      "seed": 6550311,
+      "rank": {
+        "step": 41,
+        "seat": "S",
+        "actual": "A",
+        "uniform": {
+          "3": 0.028571,
+          "4": 0.028571,
+          "5": 0.114286,
+          "6": 0.057143,
+          "7": 0.114286,
+          "8": 0.085714,
+          "9": 0.085714,
+          "10": 0.057143,
+          "J": 0.171429,
+          "Q": 0.028571,
+          "K": 0.057143,
+          "A": 0.085714,
+          "2": 0.028571,
+          "BJ": 0.028571,
+          "RJ": 0.028571
+        },
+        "weighted": {
+          "3": 0.02381,
+          "4": 0.02381,
+          "5": 0.095238,
+          "6": 0.047619,
+          "7": 0.095238,
+          "8": 0.071429,
+          "9": 0.071429,
+          "10": 0.047619,
+          "J": 0.142857,
+          "Q": 0.02381,
+          "K": 0.057143,
+          "A": 0.085714,
+          "2": 0.047619,
+          "BJ": 0.083333,
+          "RJ": 0.083333
+        }
+      },
+      "single": {
+        "step": 49,
+        "seat": "S",
+        "offer": 14,
+        "last": "A",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "4": 0.084075,
+            "A": 0.044973,
+            "Q": 0.024951,
+            "BJ": 0.012381,
+            "7": 0.194221,
+            "8": 0.042581,
+            "10": 0.043316,
+            "K": 0.030518,
+            "J": 0.074925,
+            "3": 0.055001,
+            "6": 0.139689,
+            "5": 0.043824,
+            "9": 0.120595,
+            "2": 0.046098,
+            "RJ": 0.042852
+          },
+          "unique_deals": 73,
+          "reachable": 0.078125,
+          "answered": 0.703125,
+          "can_block": 0.0625,
+          "blocked": 0.0390625,
+          "delivered": 0.0390625
+        },
+        "new": {
+          "posterior": {
+            "4": 0.070105,
+            "A": 0.045,
+            "Q": 0.020805,
+            "BJ": 0.036132,
+            "7": 0.161949,
+            "8": 0.035505,
+            "10": 0.036119,
+            "K": 0.030536,
+            "J": 0.062475,
+            "3": 0.045862,
+            "6": 0.116478,
+            "5": 0.036542,
+            "9": 0.100556,
+            "2": 0.076876,
+            "RJ": 0.12506
+          },
+          "unique_deals": 68,
+          "reachable": 0.234375,
+          "answered": 0.7734375,
+          "can_block": 0.1875,
+          "blocked": 0.1640625,
+          "delivered": 0.0703125
+        }
+      }
+    },
+    {
+      "seed": 6550319,
+      "rank": {
+        "step": 64,
+        "seat": "W",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.041667,
+          "4": 0.041667,
+          "5": 0.041667,
+          "6": 0.125,
+          "9": 0.125,
+          "10": 0.083333,
+          "J": 0.041667,
+          "Q": 0.125,
+          "K": 0.166667,
+          "A": 0.125,
+          "2": 0.041667,
+          "RJ": 0.041667
+        },
+        "weighted": {
+          "3": 0.035778,
+          "4": 0.001789,
+          "5": 0.035778,
+          "6": 0.107335,
+          "9": 0.107335,
+          "10": 0.071556,
+          "J": 0.035778,
+          "Q": 0.107335,
+          "K": 0.171735,
+          "A": 0.128801,
+          "2": 0.071556,
+          "RJ": 0.125224
+        }
+      }
+    },
+    {
+      "seed": 6550320,
+      "rank": {
+        "step": 70,
+        "seat": "E",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.166667,
+          "5": 0.083333,
+          "K": 0.166667,
+          "A": 0.416667,
+          "BJ": 0.083333,
+          "RJ": 0.083333
+        },
+        "weighted": {
+          "3": 0.108696,
+          "5": 0.054348,
+          "K": 0.130435,
+          "A": 0.326087,
+          "BJ": 0.190217,
+          "RJ": 0.190217
+        }
+      },
+      "single": {
+        "step": 70,
+        "seat": "E",
+        "offer": 10,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "A": 0.332009,
+            "3": 0.15939,
+            "BJ": 0.110944,
+            "K": 0.151119,
+            "RJ": 0.094665,
+            "5": 0.151873
+          },
+          "unique_deals": 102,
+          "reachable": 0.671875,
+          "answered": 0.8046875,
+          "can_block": 0.578125,
+          "blocked": 0.4375,
+          "delivered": 0.234375
+        },
+        "new": {
+          "posterior": {
+            "A": 0.24736,
+            "3": 0.09896,
+            "BJ": 0.241086,
+            "K": 0.11259,
+            "RJ": 0.20571,
+            "5": 0.094293
+          },
+          "unique_deals": 96,
+          "reachable": 0.7734375,
+          "answered": 0.9609375,
+          "can_block": 0.5234375,
+          "blocked": 0.375,
+          "delivered": 0.3984375
+        }
+      }
+    },
+    {
+      "seed": 6550331,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "RJ",
+        "uniform": {
+          "3": 0.1,
+          "9": 0.05,
+          "10": 0.1,
+          "J": 0.25,
+          "K": 0.2,
+          "A": 0.1,
+          "2": 0.1,
+          "BJ": 0.05,
+          "RJ": 0.05
+        },
+        "weighted": {
+          "3": 0.070922,
+          "9": 0.035461,
+          "10": 0.070922,
+          "J": 0.177305,
+          "K": 0.170213,
+          "A": 0.085106,
+          "2": 0.141844,
+          "BJ": 0.124113,
+          "RJ": 0.124113
+        }
+      },
+      "single": {
+        "step": 57,
+        "seat": "S",
+        "offer": 12,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "old": {
+          "posterior": {
+            "3": 0.13396,
+            "A": 0.114662,
+            "J": 0.116853,
+            "2": 0.121997,
+            "10": 0.174091,
+            "9": 0.064544,
+            "K": 0.096035,
+            "RJ": 0.064568,
+            "BJ": 0.11329
+          },
+          "unique_deals": 91,
+          "reachable": 0.4609375,
+          "answered": 0.7890625,
+          "can_block": 0.4375,
+          "blocked": 0.265625,
+          "delivered": 0.1953125
+        },
+        "new": {
+          "posterior": {
+            "3": 0.083268,
+            "A": 0.085527,
+            "J": 0.072634,
+            "2": 0.151664,
+            "10": 0.108213,
+            "9": 0.04012,
+            "K": 0.071633,
+            "RJ": 0.140471,
+            "BJ": 0.24647
+          },
+          "unique_deals": 81,
+          "reachable": 0.6796875,
+          "answered": 0.953125,
+          "can_block": 0.6328125,
+          "blocked": 0.3515625,
+          "delivered": 0.328125
+        }
+      }
+    },
+    {
+      "seed": 6550336,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "A",
+        "uniform": {
+          "4": 0.153846,
+          "5": 0.076923,
+          "10": 0.153846,
+          "K": 0.230769,
+          "A": 0.230769,
+          "2": 0.153846
+        },
+        "weighted": {
+          "4": 0.123457,
+          "5": 0.061728,
+          "10": 0.123457,
+          "K": 0.222222,
+          "A": 0.222222,
+          "2": 0.246914
+        }
+      },
+      "single": {
+        "step": 75,
+        "seat": "N",
+        "offer": 8,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "5": 0.129206,
+            "4": 0.16307,
+            "A": 0.201638,
+            "K": 0.25009,
+            "2": 0.147643,
+            "10": 0.108352
+          },
+          "unique_deals": 113,
+          "reachable": 0.7109375,
+          "answered": 0.8203125,
+          "can_block": 0.6640625,
+          "blocked": 0.5390625,
+          "delivered": 0.171875
+        },
+        "new": {
+          "posterior": {
+            "5": 0.104367,
+            "4": 0.131722,
+            "A": 0.195451,
+            "K": 0.242416,
+            "2": 0.238521,
+            "10": 0.087522
+          },
+          "unique_deals": 101,
+          "reachable": 0.7734375,
+          "answered": 0.9609375,
+          "can_block": 0.6875,
+          "blocked": 0.5546875,
+          "delivered": 0.21875
+        }
+      }
+    },
+    {
+      "seed": 6550337,
+      "rank": {
+        "step": 55,
+        "seat": "N",
+        "actual": "2",
+        "uniform": {
+          "4": 0.153846,
+          "5": 0.076923,
+          "6": 0.076923,
+          "7": 0.076923,
+          "8": 0.076923,
+          "9": 0.076923,
+          "10": 0.153846,
+          "Q": 0.153846,
+          "2": 0.076923,
+          "RJ": 0.076923
+        },
+        "weighted": {
+          "4": 0.152614,
+          "5": 0.076307,
+          "6": 0.076307,
+          "7": 0.076307,
+          "8": 0.076307,
+          "9": 0.076307,
+          "10": 0.152614,
+          "Q": 0.152614,
+          "2": 0.152614,
+          "RJ": 0.008012
+        }
+      }
+    },
+    {
+      "seed": 6550342,
+      "rank": {
+        "step": 55,
+        "seat": "N",
+        "actual": "Q",
+        "uniform": {
+          "Q": 0.2,
+          "A": 0.2,
+          "2": 0.4,
+          "BJ": 0.2
+        },
+        "weighted": {
+          "Q": 0.128205,
+          "A": 0.153846,
+          "2": 0.269231,
+          "BJ": 0.448718
+        }
+      }
+    },
+    {
+      "seed": 6550344,
+      "rank": {
+        "step": 83,
+        "seat": "N",
+        "actual": "Q",
+        "uniform": {
+          "Q": 0.5,
+          "2": 0.333333,
+          "BJ": 0.166667
+        },
+        "weighted": {
+          "Q": 0.285714,
+          "2": 0.380952,
+          "BJ": 0.333333
+        }
+      }
+    },
+    {
+      "seed": 6550359,
+      "rank": {
+        "step": 56,
+        "seat": "W",
+        "actual": "BJ",
+        "uniform": {
+          "5": 0.111111,
+          "7": 0.222222,
+          "J": 0.111111,
+          "A": 0.111111,
+          "2": 0.111111,
+          "BJ": 0.222222,
+          "RJ": 0.111111
+        },
+        "weighted": {
+          "5": 0.059701,
+          "7": 0.119403,
+          "J": 0.002985,
+          "A": 0.071642,
+          "2": 0.119403,
+          "BJ": 0.41791,
+          "RJ": 0.208955
+        }
+      },
+      "single": {
+        "step": 56,
+        "seat": "W",
+        "offer": 4,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "5": 0.069795,
+            "2": 0.156508,
+            "BJ": 0.287524,
+            "7": 0.205324,
+            "J": 0.073406,
+            "A": 0.080177,
+            "RJ": 0.127265
+          },
+          "unique_deals": 107,
+          "reachable": 1.0,
+          "answered": 0.796875,
+          "can_block": 0.6953125,
+          "blocked": 0.546875,
+          "delivered": 0.453125
+        },
+        "new": {
+          "posterior": {
+            "5": 0.032618,
+            "2": 0.146284,
+            "BJ": 0.470298,
+            "7": 0.095956,
+            "J": 0.001715,
+            "A": 0.044964,
+            "RJ": 0.208166
+          },
+          "unique_deals": 74,
+          "reachable": 1.0,
+          "answered": 0.953125,
+          "can_block": 0.5390625,
+          "blocked": 0.40625,
+          "delivered": 0.59375
+        }
+      }
+    },
+    {
+      "seed": 6550367,
+      "rank": {
+        "step": 60,
+        "seat": "W",
+        "actual": "RJ",
+        "uniform": {
+          "8": 0.214286,
+          "9": 0.071429,
+          "10": 0.357143,
+          "Q": 0.071429,
+          "K": 0.214286,
+          "RJ": 0.071429
+        },
+        "weighted": {
+          "8": 0.175439,
+          "9": 0.05848,
+          "10": 0.292398,
+          "Q": 0.05848,
+          "K": 0.210526,
+          "RJ": 0.204678
+        }
+      },
+      "single": {
+        "step": 60,
+        "seat": "W",
+        "offer": 3,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "8": 0.267093,
+            "10": 0.247964,
+            "K": 0.275533,
+            "Q": 0.087123,
+            "9": 0.063732,
+            "RJ": 0.058555
+          },
+          "unique_deals": 94,
+          "reachable": 1.0,
+          "answered": 0.7421875,
+          "can_block": 1.0,
+          "blocked": 0.703125,
+          "delivered": 0.296875
+        },
+        "new": {
+          "posterior": {
+            "8": 0.222301,
+            "10": 0.20638,
+            "K": 0.27519,
+            "Q": 0.072512,
+            "9": 0.053044,
+            "RJ": 0.170572
+          },
+          "unique_deals": 94,
+          "reachable": 1.0,
+          "answered": 0.9921875,
+          "can_block": 0.9921875,
+          "blocked": 0.7734375,
+          "delivered": 0.2265625
+        }
+      }
+    },
+    {
+      "seed": 6550368,
+      "rank": {
+        "step": 81,
+        "seat": "S",
+        "actual": "A",
+        "uniform": {
+          "8": 0.2,
+          "9": 0.2,
+          "J": 0.2,
+          "A": 0.2,
+          "RJ": 0.2
+        },
+        "weighted": {
+          "8": 0.232288,
+          "9": 0.232288,
+          "J": 0.232288,
+          "A": 0.278746,
+          "RJ": 0.02439
+        }
+      },
+      "single": {
+        "step": 81,
+        "seat": "S",
+        "offer": 15,
+        "last": "A",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "8": 0.272742,
+            "A": 0.187211,
+            "J": 0.203142,
+            "9": 0.188531,
+            "RJ": 0.148374
+          },
+          "unique_deals": 20,
+          "reachable": 0.1484375,
+          "answered": 0.453125,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.1484375
+        },
+        "new": {
+          "posterior": {
+            "8": 0.301489,
+            "A": 0.248333,
+            "J": 0.224554,
+            "9": 0.208403,
+            "RJ": 0.017221
+          },
+          "unique_deals": 18,
+          "reachable": 0.015625,
+          "answered": 0.6796875,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.015625
+        }
+      }
+    },
+    {
+      "seed": 6550371,
+      "rank": {
+        "step": 78,
+        "seat": "E",
+        "actual": "J",
+        "uniform": {
+          "3": 0.5,
+          "8": 0.25,
+          "J": 0.25
+        },
+        "weighted": {
+          "3": 0.5,
+          "8": 0.25,
+          "J": 0.25
+        }
+      }
+    },
+    {
+      "seed": 6550372,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "K",
+        "uniform": {
+          "3": 0.045455,
+          "7": 0.136364,
+          "9": 0.090909,
+          "10": 0.090909,
+          "J": 0.090909,
+          "Q": 0.181818,
+          "K": 0.045455,
+          "A": 0.272727,
+          "RJ": 0.045455
+        },
+        "weighted": {
+          "3": 0.045249,
+          "7": 0.135747,
+          "9": 0.090498,
+          "10": 0.090498,
+          "J": 0.090498,
+          "Q": 0.00905,
+          "K": 0.054299,
+          "A": 0.325792,
+          "RJ": 0.158371
+        }
+      },
+      "single": {
+        "step": 57,
+        "seat": "S",
+        "offer": 13,
+        "last": "K",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "RJ": 0.049206,
+            "9": 0.082162,
+            "3": 0.035266,
+            "7": 0.202733,
+            "A": 0.152331,
+            "10": 0.203582,
+            "J": 0.072149,
+            "K": 0.044171,
+            "Q": 0.158401
+          },
+          "unique_deals": 65,
+          "reachable": 0.1875,
+          "answered": 0.8046875,
+          "can_block": 0.140625,
+          "blocked": 0.109375,
+          "delivered": 0.078125
+        },
+        "new": {
+          "posterior": {
+            "RJ": 0.170206,
+            "9": 0.081201,
+            "3": 0.034853,
+            "7": 0.200363,
+            "A": 0.180659,
+            "10": 0.201201,
+            "J": 0.071306,
+            "K": 0.052385,
+            "Q": 0.007827
+          },
+          "unique_deals": 64,
+          "reachable": 0.3515625,
+          "answered": 0.9765625,
+          "can_block": 0.21875,
+          "blocked": 0.1953125,
+          "delivered": 0.15625
+        }
+      }
+    },
+    {
+      "seed": 6550379,
+      "rank": {
+        "step": 73,
+        "seat": "S",
+        "actual": "4",
+        "uniform": {
+          "3": 0.0625,
+          "4": 0.1875,
+          "5": 0.125,
+          "8": 0.0625,
+          "J": 0.125,
+          "Q": 0.125,
+          "K": 0.125,
+          "A": 0.0625,
+          "2": 0.125
+        },
+        "weighted": {
+          "3": 0.067935,
+          "4": 0.203804,
+          "5": 0.13587,
+          "8": 0.067935,
+          "J": 0.13587,
+          "Q": 0.13587,
+          "K": 0.163043,
+          "A": 0.081522,
+          "2": 0.008152
+        }
+      },
+      "single": {
+        "step": 73,
+        "seat": "S",
+        "offer": 6,
+        "last": "4",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "K": 0.161276,
+            "5": 0.104626,
+            "4": 0.167205,
+            "2": 0.173381,
+            "Q": 0.116059,
+            "3": 0.038297,
+            "8": 0.038297,
+            "J": 0.128578,
+            "A": 0.07228
+          },
+          "unique_deals": 99,
+          "reachable": 0.6875,
+          "answered": 0.8671875,
+          "can_block": 0.65625,
+          "blocked": 0.5859375,
+          "delivered": 0.1015625
+        },
+        "new": {
+          "posterior": {
+            "K": 0.218993,
+            "5": 0.118391,
+            "4": 0.189203,
+            "2": 0.011772,
+            "Q": 0.131328,
+            "3": 0.043336,
+            "8": 0.043336,
+            "J": 0.145494,
+            "A": 0.098147
+          },
+          "unique_deals": 87,
+          "reachable": 0.6640625,
+          "answered": 0.96875,
+          "can_block": 0.65625,
+          "blocked": 0.5,
+          "delivered": 0.1640625
+        }
+      }
+    },
+    {
+      "seed": 6550380,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "5",
+        "uniform": {
+          "4": 0.142857,
+          "5": 0.142857,
+          "6": 0.142857,
+          "J": 0.285714,
+          "A": 0.142857,
+          "RJ": 0.142857
+        },
+        "weighted": {
+          "4": 0.103093,
+          "5": 0.103093,
+          "6": 0.103093,
+          "J": 0.206186,
+          "A": 0.123711,
+          "RJ": 0.360825
+        }
+      },
+      "single": {
+        "step": 79,
+        "seat": "N",
+        "offer": 16,
+        "last": "5",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "J": 0.257812,
+            "A": 0.109375,
+            "5": 0.171875,
+            "RJ": 0.179688,
+            "6": 0.164062,
+            "4": 0.117188
+          },
+          "unique_deals": 31,
+          "reachable": 0.1796875,
+          "answered": 0.1640625,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.1796875
+        },
+        "new": {
+          "posterior": {
+            "J": 0.175252,
+            "A": 0.089219,
+            "5": 0.116835,
+            "RJ": 0.427509,
+            "6": 0.111524,
+            "4": 0.07966
+          },
+          "unique_deals": 29,
+          "reachable": 0.4453125,
+          "answered": 0.1171875,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.4453125
+        }
+      }
+    },
+    {
+      "seed": 6550382,
+      "rank": {
+        "step": 76,
+        "seat": "W",
+        "actual": "A",
+        "uniform": {
+          "6": 0.1,
+          "10": 0.1,
+          "J": 0.4,
+          "A": 0.4
+        },
+        "weighted": {
+          "6": 0.142857,
+          "10": 0.142857,
+          "J": 0.028571,
+          "A": 0.685714
+        }
+      },
+      "single": {
+        "step": 76,
+        "seat": "W",
+        "offer": 3,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "old": {
+          "posterior": {
+            "J": 0.394106,
+            "A": 0.337072,
+            "10": 0.111441,
+            "6": 0.157381
+          },
+          "unique_deals": 100,
+          "reachable": 1.0,
+          "answered": 0.8515625,
+          "can_block": 0.9453125,
+          "blocked": 0.6015625,
+          "delivered": 0.3984375
+        },
+        "new": {
+          "posterior": {
+            "J": 0.028434,
+            "A": 0.583663,
+            "10": 0.160806,
+            "6": 0.227097
+          },
+          "unique_deals": 85,
+          "reachable": 1.0,
+          "answered": 0.984375,
+          "can_block": 0.890625,
+          "blocked": 0.71875,
+          "delivered": 0.28125
+        }
+      }
+    }
+  ]
+}

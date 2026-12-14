@@ -1,0 +1,1571 @@
+{
+  "matches_sha256": "37c74f708984409217205c82c297ffb944e27a15908f91f4723d9f6c539b2d5d",
+  "source_sha256": {
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "mc_team.py": "5dfd7bd4816e9d25a70667fa3da1605dc32e5dccd7bceffef612af433f084b00",
+    "rollout_opponent.py": "aa5d2125a7cdb5cda502726872c3919d98c4f3cb42c96b9e2ad516cbcf325e68",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "review/audit_team_choices.py": "087024ea9e9836111d14ac613b0da806c11d264940640cca63a56254e66a64f6",
+    "review/evaluate_rollout_opponent.py": "d8812d1fb9d51e7423f5db9f81f35da57cf382dfb5665576bafd38110502071b",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/replay_export.py": "61d0363942bb7e38a28d8d9d826174c4b693e81fe949b193de1e3b2bdd79d022",
+    "review/build_rollout_opponent.py": "d992cc692abb733c4faf581840473c0463fa6dcc0b876d5d596aa5de32ab2bab"
+  },
+  "protocol": [
+    "Retrospective fixed-baseline decisions only. Each policy sees the simulated actor's own real hand, public counts and target, and profiles from strictly earlier games.",
+    "Same full legal candidate menu, sorted by card mask. This isolates the policy rule from the runtime's approximate candidate generation and hidden-hand inference.",
+    "Exclude direct exits, ally and finished-owner replies and observed passes. Lead accuracy is exact top-1 kind among multiple legal kinds, separate from weight calibration.",
+    "Predict each legal response class before reading the actual action. Given an observed ordinary reply, match the main rank only. Ignore suit, kicker and wild realization. Bomb strength uses tier, size, main and suit. Minimum is the weakest legal reply in class.",
+    "Primary comparisons require at least two distinct values. Inclusive diagnostics also count single-value replies. Repeated turns in these ten games share contexts. This audit does not estimate pass or bomb probabilities, game wins or future performance."
+  ],
+  "games": 10,
+  "choices": {
+    "lead": {
+      "n": 50,
+      "disagreements": 20,
+      "old": {
+        "hits": 15,
+        "rate": 0.3
+      },
+      "old_only": 2,
+      "new": {
+        "hits": 18,
+        "rate": 0.36
+      },
+      "new_only": 5
+    },
+    "ordinary": {
+      "n": 67,
+      "disagreements": 25,
+      "old": {
+        "hits": 22,
+        "rate": 0.328358
+      },
+      "old_only": 5,
+      "new": {
+        "hits": 28,
+        "rate": 0.41791
+      },
+      "new_only": 11,
+      "minimum": {
+        "actual": {
+          "hits": 21,
+          "rate": 0.313433
+        },
+        "old": {
+          "hits": 66,
+          "rate": 0.985075
+        },
+        "new": {
+          "hits": 41,
+          "rate": 0.61194
+        }
+      }
+    },
+    "bomb": {
+      "n": 13,
+      "disagreements": 0,
+      "old": {
+        "hits": 7,
+        "rate": 0.538462
+      },
+      "old_only": 0,
+      "new": {
+        "hits": 7,
+        "rate": 0.538462
+      },
+      "new_only": 0,
+      "minimum": {
+        "actual": {
+          "hits": 7,
+          "rate": 0.538462
+        },
+        "old": {
+          "hits": 13,
+          "rate": 1.0
+        },
+        "new": {
+          "hits": 13,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "first_five": {
+    "lead": {
+      "n": 26,
+      "disagreements": 7,
+      "old": {
+        "hits": 8,
+        "rate": 0.307692
+      },
+      "old_only": 1,
+      "new": {
+        "hits": 9,
+        "rate": 0.346154
+      },
+      "new_only": 2
+    },
+    "ordinary": {
+      "n": 36,
+      "disagreements": 15,
+      "old": {
+        "hits": 12,
+        "rate": 0.333333
+      },
+      "old_only": 3,
+      "new": {
+        "hits": 16,
+        "rate": 0.444444
+      },
+      "new_only": 7,
+      "minimum": {
+        "actual": {
+          "hits": 12,
+          "rate": 0.333333
+        },
+        "old": {
+          "hits": 36,
+          "rate": 1.0
+        },
+        "new": {
+          "hits": 21,
+          "rate": 0.583333
+        }
+      }
+    },
+    "bomb": {
+      "n": 3,
+      "disagreements": 0,
+      "old": {
+        "hits": 1,
+        "rate": 0.333333
+      },
+      "old_only": 0,
+      "new": {
+        "hits": 1,
+        "rate": 0.333333
+      },
+      "new_only": 0,
+      "minimum": {
+        "actual": {
+          "hits": 1,
+          "rate": 0.333333
+        },
+        "old": {
+          "hits": 3,
+          "rate": 1.0
+        },
+        "new": {
+          "hits": 3,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "after_five": {
+    "lead": {
+      "n": 24,
+      "disagreements": 13,
+      "old": {
+        "hits": 7,
+        "rate": 0.291667
+      },
+      "old_only": 1,
+      "new": {
+        "hits": 9,
+        "rate": 0.375
+      },
+      "new_only": 3
+    },
+    "ordinary": {
+      "n": 31,
+      "disagreements": 10,
+      "old": {
+        "hits": 10,
+        "rate": 0.322581
+      },
+      "old_only": 2,
+      "new": {
+        "hits": 12,
+        "rate": 0.387097
+      },
+      "new_only": 4,
+      "minimum": {
+        "actual": {
+          "hits": 9,
+          "rate": 0.290323
+        },
+        "old": {
+          "hits": 30,
+          "rate": 0.967742
+        },
+        "new": {
+          "hits": 20,
+          "rate": 0.645161
+        }
+      }
+    },
+    "bomb": {
+      "n": 10,
+      "disagreements": 0,
+      "old": {
+        "hits": 6,
+        "rate": 0.6
+      },
+      "old_only": 0,
+      "new": {
+        "hits": 6,
+        "rate": 0.6
+      },
+      "new_only": 0,
+      "minimum": {
+        "actual": {
+          "hits": 6,
+          "rate": 0.6
+        },
+        "old": {
+          "hits": 10,
+          "rate": 1.0
+        },
+        "new": {
+          "hits": 10,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "inclusive": {
+    "ordinary": {
+      "n": 87,
+      "disagreements": 25,
+      "old": {
+        "hits": 42,
+        "rate": 0.482759
+      },
+      "old_only": 5,
+      "new": {
+        "hits": 48,
+        "rate": 0.551724
+      },
+      "new_only": 11,
+      "minimum": {
+        "actual": {
+          "hits": 41,
+          "rate": 0.471264
+        },
+        "old": {
+          "hits": 86,
+          "rate": 0.988506
+        },
+        "new": {
+          "hits": 61,
+          "rate": 0.701149
+        }
+      }
+    },
+    "bomb": {
+      "n": 26,
+      "disagreements": 0,
+      "old": {
+        "hits": 20,
+        "rate": 0.769231
+      },
+      "old_only": 0,
+      "new": {
+        "hits": 20,
+        "rate": 0.769231
+      },
+      "new_only": 0,
+      "minimum": {
+        "actual": {
+          "hits": 20,
+          "rate": 0.769231
+        },
+        "old": {
+          "hits": 26,
+          "rate": 1.0
+        },
+        "new": {
+          "hits": 26,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "by_game": [
+    {
+      "game": 1,
+      "lead": {
+        "n": 6,
+        "disagreements": 0,
+        "old": {
+          "hits": 2,
+          "rate": 0.333333
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 2,
+          "rate": 0.333333
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 8,
+        "disagreements": 7,
+        "old": {
+          "hits": 3,
+          "rate": 0.375
+        },
+        "old_only": 2,
+        "new": {
+          "hits": 6,
+          "rate": 0.75
+        },
+        "new_only": 5,
+        "minimum": {
+          "actual": {
+            "hits": 3,
+            "rate": 0.375
+          },
+          "old": {
+            "hits": 8,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 1,
+            "rate": 0.125
+          }
+        }
+      },
+      "bomb": {
+        "n": 1,
+        "disagreements": 0,
+        "old": {
+          "hits": 1,
+          "rate": 1.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 1,
+          "rate": 1.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "old": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 1,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 2,
+      "lead": {
+        "n": 6,
+        "disagreements": 3,
+        "old": {
+          "hits": 1,
+          "rate": 0.166667
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.5
+        },
+        "new_only": 2
+      },
+      "ordinary": {
+        "n": 8,
+        "disagreements": 2,
+        "old": {
+          "hits": 3,
+          "rate": 0.375
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.375
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 3,
+            "rate": 0.375
+          },
+          "old": {
+            "hits": 8,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 6,
+            "rate": 0.75
+          }
+        }
+      },
+      "bomb": {
+        "n": 1,
+        "disagreements": 0,
+        "old": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 0,
+            "rate": 0.0
+          },
+          "old": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 1,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 3,
+      "lead": {
+        "n": 6,
+        "disagreements": 2,
+        "old": {
+          "hits": 2,
+          "rate": 0.333333
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 2,
+          "rate": 0.333333
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 6,
+        "disagreements": 1,
+        "old": {
+          "hits": 3,
+          "rate": 0.5
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.5
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 3,
+            "rate": 0.5
+          },
+          "old": {
+            "hits": 6,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 5,
+            "rate": 0.833333
+          }
+        }
+      },
+      "bomb": {
+        "n": 0
+      }
+    },
+    {
+      "game": 4,
+      "lead": {
+        "n": 3,
+        "disagreements": 1,
+        "old": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 6,
+        "disagreements": 1,
+        "old": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 0,
+            "rate": 0.0
+          },
+          "old": {
+            "hits": 6,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 5,
+            "rate": 0.833333
+          }
+        }
+      },
+      "bomb": {
+        "n": 1,
+        "disagreements": 0,
+        "old": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 0,
+            "rate": 0.0
+          },
+          "old": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 1,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 5,
+      "lead": {
+        "n": 5,
+        "disagreements": 1,
+        "old": {
+          "hits": 3,
+          "rate": 0.6
+        },
+        "old_only": 1,
+        "new": {
+          "hits": 2,
+          "rate": 0.4
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 8,
+        "disagreements": 4,
+        "old": {
+          "hits": 3,
+          "rate": 0.375
+        },
+        "old_only": 1,
+        "new": {
+          "hits": 4,
+          "rate": 0.5
+        },
+        "new_only": 2,
+        "minimum": {
+          "actual": {
+            "hits": 3,
+            "rate": 0.375
+          },
+          "old": {
+            "hits": 8,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 4,
+            "rate": 0.5
+          }
+        }
+      },
+      "bomb": {
+        "n": 0
+      }
+    },
+    {
+      "game": 6,
+      "lead": {
+        "n": 3,
+        "disagreements": 1,
+        "old": {
+          "hits": 1,
+          "rate": 0.333333
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 2,
+          "rate": 0.666667
+        },
+        "new_only": 1
+      },
+      "ordinary": {
+        "n": 6,
+        "disagreements": 3,
+        "old": {
+          "hits": 2,
+          "rate": 0.333333
+        },
+        "old_only": 1,
+        "new": {
+          "hits": 2,
+          "rate": 0.333333
+        },
+        "new_only": 1,
+        "minimum": {
+          "actual": {
+            "hits": 2,
+            "rate": 0.333333
+          },
+          "old": {
+            "hits": 6,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 3,
+            "rate": 0.5
+          }
+        }
+      },
+      "bomb": {
+        "n": 2,
+        "disagreements": 0,
+        "old": {
+          "hits": 2,
+          "rate": 1.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 2,
+          "rate": 1.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 2,
+            "rate": 1.0
+          },
+          "old": {
+            "hits": 2,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 2,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 7,
+      "lead": {
+        "n": 3,
+        "disagreements": 2,
+        "old": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 3,
+        "disagreements": 0,
+        "old": {
+          "hits": 1,
+          "rate": 0.333333
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 1,
+          "rate": 0.333333
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 1,
+            "rate": 0.333333
+          },
+          "old": {
+            "hits": 3,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 3,
+            "rate": 1.0
+          }
+        }
+      },
+      "bomb": {
+        "n": 4,
+        "disagreements": 0,
+        "old": {
+          "hits": 2,
+          "rate": 0.5
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 2,
+          "rate": 0.5
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 2,
+            "rate": 0.5
+          },
+          "old": {
+            "hits": 4,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 4,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 8,
+      "lead": {
+        "n": 7,
+        "disagreements": 2,
+        "old": {
+          "hits": 3,
+          "rate": 0.428571
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.428571
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 7,
+        "disagreements": 2,
+        "old": {
+          "hits": 2,
+          "rate": 0.285714
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.428571
+        },
+        "new_only": 1,
+        "minimum": {
+          "actual": {
+            "hits": 1,
+            "rate": 0.142857
+          },
+          "old": {
+            "hits": 6,
+            "rate": 0.857143
+          },
+          "new": {
+            "hits": 4,
+            "rate": 0.571429
+          }
+        }
+      },
+      "bomb": {
+        "n": 1,
+        "disagreements": 0,
+        "old": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 0,
+          "rate": 0.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 0,
+            "rate": 0.0
+          },
+          "old": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 1,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 9,
+      "lead": {
+        "n": 7,
+        "disagreements": 5,
+        "old": {
+          "hits": 2,
+          "rate": 0.285714
+        },
+        "old_only": 1,
+        "new": {
+          "hits": 1,
+          "rate": 0.142857
+        },
+        "new_only": 0
+      },
+      "ordinary": {
+        "n": 10,
+        "disagreements": 2,
+        "old": {
+          "hits": 4,
+          "rate": 0.4
+        },
+        "old_only": 1,
+        "new": {
+          "hits": 3,
+          "rate": 0.3
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 4,
+            "rate": 0.4
+          },
+          "old": {
+            "hits": 10,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 8,
+            "rate": 0.8
+          }
+        }
+      },
+      "bomb": {
+        "n": 1,
+        "disagreements": 0,
+        "old": {
+          "hits": 1,
+          "rate": 1.0
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 1,
+          "rate": 1.0
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "old": {
+            "hits": 1,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 1,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "game": 10,
+      "lead": {
+        "n": 4,
+        "disagreements": 3,
+        "old": {
+          "hits": 1,
+          "rate": 0.25
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.75
+        },
+        "new_only": 2
+      },
+      "ordinary": {
+        "n": 5,
+        "disagreements": 3,
+        "old": {
+          "hits": 1,
+          "rate": 0.2
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 3,
+          "rate": 0.6
+        },
+        "new_only": 2,
+        "minimum": {
+          "actual": {
+            "hits": 1,
+            "rate": 0.2
+          },
+          "old": {
+            "hits": 5,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 2,
+            "rate": 0.4
+          }
+        }
+      },
+      "bomb": {
+        "n": 2,
+        "disagreements": 0,
+        "old": {
+          "hits": 1,
+          "rate": 0.5
+        },
+        "old_only": 0,
+        "new": {
+          "hits": 1,
+          "rate": 0.5
+        },
+        "new_only": 0,
+        "minimum": {
+          "actual": {
+            "hits": 1,
+            "rate": 0.5
+          },
+          "old": {
+            "hits": 2,
+            "rate": 1.0
+          },
+          "new": {
+            "hits": 2,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "disagreements": [
+    {
+      "game": 1,
+      "step": 4,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "STEEL_PLATE",
+      "target": "STEEL_PLATE",
+      "width": 6,
+      "minimum": 6,
+      "actual": 6,
+      "old": 6,
+      "new": 7
+    },
+    {
+      "game": 1,
+      "step": 12,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 9,
+      "minimum": 7,
+      "actual": 10,
+      "old": 7,
+      "new": 10
+    },
+    {
+      "game": 1,
+      "step": 14,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 2,
+      "minimum": 14,
+      "actual": 15,
+      "old": 14,
+      "new": 15
+    },
+    {
+      "game": 1,
+      "step": 22,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 8,
+      "minimum": 7,
+      "actual": 7,
+      "old": 7,
+      "new": 9
+    },
+    {
+      "game": 1,
+      "step": 24,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 4,
+      "minimum": 12,
+      "actual": 15,
+      "old": 12,
+      "new": 15
+    },
+    {
+      "game": 1,
+      "step": 32,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 6,
+      "minimum": 7,
+      "actual": 8,
+      "old": 7,
+      "new": 8
+    },
+    {
+      "game": 1,
+      "step": 34,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 2,
+      "minimum": 12,
+      "actual": 14,
+      "old": 12,
+      "new": 14
+    },
+    {
+      "game": 2,
+      "step": 16,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 6,
+      "minimum": 9,
+      "actual": 14,
+      "old": 9,
+      "new": 11
+    },
+    {
+      "game": 2,
+      "step": 24,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 4,
+      "minimum": 10,
+      "actual": 13,
+      "old": 10,
+      "new": 11
+    },
+    {
+      "game": 2,
+      "step": 38,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 7,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "TRIPLET_WITH_PAIR",
+      "new": "TRIPLET"
+    },
+    {
+      "game": 2,
+      "step": 58,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": null,
+      "width": 4,
+      "minimum": null,
+      "actual": "TRIPLET_WITH_PAIR",
+      "old": "SINGLE",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 2,
+      "step": 70,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "TRIPLET",
+      "target": null,
+      "width": 6,
+      "minimum": null,
+      "actual": "TRIPLET",
+      "old": "TRIPLET_WITH_PAIR",
+      "new": "TRIPLET"
+    },
+    {
+      "game": 3,
+      "step": 38,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 3,
+      "minimum": 10,
+      "actual": 12,
+      "old": 10,
+      "new": 14
+    },
+    {
+      "game": 3,
+      "step": 42,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 6,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "TRIPLET_WITH_PAIR",
+      "new": "TRIPLET"
+    },
+    {
+      "game": 3,
+      "step": 68,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "PAIR",
+      "target": null,
+      "width": 5,
+      "minimum": null,
+      "actual": "PAIR",
+      "old": "TRIPLET_WITH_PAIR",
+      "new": "STRAIGHT"
+    },
+    {
+      "game": 4,
+      "step": 26,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 7,
+      "minimum": 7,
+      "actual": 15,
+      "old": 7,
+      "new": 8
+    },
+    {
+      "game": 4,
+      "step": 36,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": null,
+      "width": 9,
+      "minimum": null,
+      "actual": "TRIPLET_WITH_PAIR",
+      "old": "TRIPLE_PAIR",
+      "new": "TRIPLET"
+    },
+    {
+      "game": 5,
+      "step": 8,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 11,
+      "minimum": 5,
+      "actual": 11,
+      "old": 5,
+      "new": 8
+    },
+    {
+      "game": 5,
+      "step": 26,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 7,
+      "minimum": 8,
+      "actual": 9,
+      "old": 8,
+      "new": 9
+    },
+    {
+      "game": 5,
+      "step": 36,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 2,
+      "minimum": 14,
+      "actual": 15,
+      "old": 14,
+      "new": 15
+    },
+    {
+      "game": 5,
+      "step": 48,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 4,
+      "minimum": 9,
+      "actual": 9,
+      "old": 9,
+      "new": 10
+    },
+    {
+      "game": 5,
+      "step": 58,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": null,
+      "width": 4,
+      "minimum": null,
+      "actual": "TRIPLET_WITH_PAIR",
+      "old": "TRIPLET_WITH_PAIR",
+      "new": "TRIPLET"
+    },
+    {
+      "game": 6,
+      "step": 6,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 3,
+      "minimum": 13,
+      "actual": 13,
+      "old": 13,
+      "new": 14
+    },
+    {
+      "game": 6,
+      "step": 32,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 2,
+      "minimum": 15,
+      "actual": 17,
+      "old": 15,
+      "new": 17
+    },
+    {
+      "game": 6,
+      "step": 40,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 7,
+      "minimum": 4,
+      "actual": 11,
+      "old": 4,
+      "new": 6
+    },
+    {
+      "game": 6,
+      "step": 48,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": null,
+      "width": 6,
+      "minimum": null,
+      "actual": "TRIPLET_WITH_PAIR",
+      "old": "TRIPLE_PAIR",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 7,
+      "step": 26,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "STRAIGHT",
+      "target": null,
+      "width": 6,
+      "minimum": null,
+      "actual": "STRAIGHT",
+      "old": "TRIPLET_WITH_PAIR",
+      "new": "PAIR"
+    },
+    {
+      "game": 7,
+      "step": 48,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "TRIPLET",
+      "target": null,
+      "width": 7,
+      "minimum": null,
+      "actual": "TRIPLET",
+      "old": "TRIPLE_PAIR",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 8,
+      "step": 8,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "PAIR",
+      "target": "PAIR",
+      "width": 9,
+      "minimum": 6,
+      "actual": 11,
+      "old": 6,
+      "new": 9
+    },
+    {
+      "game": 8,
+      "step": 22,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 4,
+      "minimum": 14,
+      "actual": 16,
+      "old": 14,
+      "new": 16
+    },
+    {
+      "game": 8,
+      "step": 32,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 9,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "STEEL_PLATE",
+      "new": "STRAIGHT"
+    },
+    {
+      "game": 8,
+      "step": 40,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": null,
+      "width": 9,
+      "minimum": null,
+      "actual": "TRIPLET_WITH_PAIR",
+      "old": "STEEL_PLATE",
+      "new": "STRAIGHT"
+    },
+    {
+      "game": 9,
+      "step": 2,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 8,
+      "minimum": 9,
+      "actual": 12,
+      "old": 9,
+      "new": 11
+    },
+    {
+      "game": 9,
+      "step": 38,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 6,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "STEEL_PLATE",
+      "new": "STRAIGHT"
+    },
+    {
+      "game": 9,
+      "step": 40,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 2,
+      "minimum": 14,
+      "actual": 14,
+      "old": 14,
+      "new": 15
+    },
+    {
+      "game": 9,
+      "step": 46,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "PAIR",
+      "target": null,
+      "width": 6,
+      "minimum": null,
+      "actual": "PAIR",
+      "old": "STEEL_PLATE",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 9,
+      "step": 70,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 5,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "STEEL_PLATE",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 9,
+      "step": 74,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 5,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "STEEL_PLATE",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 9,
+      "step": 78,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "STEEL_PLATE",
+      "target": null,
+      "width": 5,
+      "minimum": null,
+      "actual": "STEEL_PLATE",
+      "old": "STEEL_PLATE",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 10,
+      "step": 2,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "SINGLE",
+      "target": "SINGLE",
+      "width": 11,
+      "minimum": 4,
+      "actual": 8,
+      "old": 4,
+      "new": 6
+    },
+    {
+      "game": 10,
+      "step": 16,
+      "seat": "W",
+      "mode": "lead",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": null,
+      "width": 7,
+      "minimum": null,
+      "actual": "TRIPLET_WITH_PAIR",
+      "old": "STEEL_PLATE",
+      "new": "TRIPLET_WITH_PAIR"
+    },
+    {
+      "game": 10,
+      "step": 20,
+      "seat": "W",
+      "mode": "ordinary",
+      "kind": "TRIPLET_WITH_PAIR",
+      "target": "TRIPLET_WITH_PAIR",
+      "width": 2,
+      "minimum": 13,
+      "actual": 14,
+      "old": 13,
+      "new": 14
+    },
+    {
+      "game": 10,
+      "step": 38,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 9,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "TRIPLE_PAIR",
+      "new": "SINGLE"
+    },
+    {
+      "game": 10,
+      "step": 46,
+      "seat": "E",
+      "mode": "ordinary",
+      "kind": "STRAIGHT",
+      "target": "STRAIGHT",
+      "width": 5,
+      "minimum": 10,
+      "actual": 11,
+      "old": 10,
+      "new": 11
+    },
+    {
+      "game": 10,
+      "step": 50,
+      "seat": "E",
+      "mode": "lead",
+      "kind": "SINGLE",
+      "target": null,
+      "width": 8,
+      "minimum": null,
+      "actual": "SINGLE",
+      "old": "STEEL_PLATE",
+      "new": "TRIPLET_WITH_PAIR"
+    }
+  ]
+}

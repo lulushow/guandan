@@ -1,0 +1,138 @@
+{
+  "source": "compare_rival_validation.json",
+  "sha256": "d9dc93c38dc796091847f636862f5be8e354385bab4f611c40416557c97c6736",
+  "control_points_per_side": 275,
+  "control_firsts_per_side": 128,
+  "candidate_delta": 0,
+  "opponent_delta": -4,
+  "rechecked_deals": [
+    {
+      "seed": 8529307,
+      "first_difference": 57,
+      "control_first": "W",
+      "control_points": 2,
+      "candidate_delta": 0,
+      "opponent_delta": -1
+    },
+    {
+      "seed": 8529309,
+      "first_difference": null,
+      "control_first": "S",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529320,
+      "first_difference": 17,
+      "control_first": "S",
+      "control_points": 1,
+      "candidate_delta": 1,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529321,
+      "first_difference": 40,
+      "control_first": "W",
+      "control_points": 2,
+      "candidate_delta": -1,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529322,
+      "first_difference": 29,
+      "control_first": "N",
+      "control_points": 3,
+      "candidate_delta": -2,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529335,
+      "first_difference": 12,
+      "control_first": "E",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529347,
+      "first_difference": 53,
+      "control_first": "E",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": -1
+    },
+    {
+      "seed": 8529356,
+      "first_difference": 32,
+      "control_first": "N",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529360,
+      "first_difference": 13,
+      "control_first": "S",
+      "control_points": 2,
+      "candidate_delta": 1,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529377,
+      "first_difference": 20,
+      "control_first": "N",
+      "control_points": 1,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529394,
+      "first_difference": 34,
+      "control_first": "S",
+      "control_points": 2,
+      "candidate_delta": 0,
+      "opponent_delta": -1
+    },
+    {
+      "seed": 8529397,
+      "first_difference": 46,
+      "control_first": "N",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": -1
+    },
+    {
+      "seed": 8529401,
+      "first_difference": 21,
+      "control_first": "E",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529408,
+      "first_difference": 55,
+      "control_first": "N",
+      "control_points": 1,
+      "candidate_delta": 1,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529423,
+      "first_difference": 55,
+      "control_first": "S",
+      "control_points": 3,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    },
+    {
+      "seed": 8529425,
+      "first_difference": 61,
+      "control_first": "S",
+      "control_points": 1,
+      "candidate_delta": 0,
+      "opponent_delta": 0
+    }
+  ]
+}

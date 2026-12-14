@@ -1,0 +1,42 @@
+{
+  "source_sha256": {
+    "feed_dev": "832b6681a078edeb38cf4819465e0c690a2fce5a0bb45b42420b9cde1ba40849",
+    "feed_holdout": "32b8013658f92e17a487c3596ac71ef3a873f893fc7f2eb9fa0b650d20859ae0",
+    "delivery_natural": "bc5017e54f22f7c0fa150f941bf82358a38f6067df11e8f564dd3a5ebcd85239",
+    "delivery_test": "d82dba418d50f38a47f692383db1021b21f4a8f1f1463dbd84eb6c1938c7af03"
+  },
+  "deals": 1248,
+  "first_opportunities": 264,
+  "penalty": 4.0,
+  "leave_one_archive_out": {
+    "feed_dev": {
+      "count": 37,
+      "old": 0.8959305,
+      "new": 0.8639527
+    },
+    "feed_holdout": {
+      "count": 75,
+      "old": 0.858845,
+      "new": 0.8436267
+    },
+    "delivery_natural": {
+      "count": 71,
+      "old": 0.8156758,
+      "new": 0.7595254
+    },
+    "delivery_test": {
+      "count": 81,
+      "old": 0.8215617,
+      "new": 0.7796764
+    }
+  },
+  "coefficients": [
+    0.999468,
+    0.257683,
+    0.491039,
+    0.104547,
+    1.231674,
+    0.577032,
+    0.286356
+  ]
+}

@@ -1,0 +1,851 @@
+{
+  "games": 64,
+  "matched_deals": 32,
+  "score_candidate_baseline": [
+    58,
+    58
+  ],
+  "head_finishes_candidate_baseline": [
+    32,
+    32
+  ],
+  "overrides": 0,
+  "violations": [
+    0,
+    0
+  ],
+  "details": [
+    {
+      "seed": 20261213,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 78
+    },
+    {
+      "seed": 20261213,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 78
+    },
+    {
+      "seed": 20261214,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 88
+    },
+    {
+      "seed": 20261214,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 88
+    },
+    {
+      "seed": 20261215,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 85
+    },
+    {
+      "seed": 20261215,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 85
+    },
+    {
+      "seed": 20261216,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 99
+    },
+    {
+      "seed": 20261216,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 99
+    },
+    {
+      "seed": 20261217,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 87
+    },
+    {
+      "seed": 20261217,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 87
+    },
+    {
+      "seed": 20261218,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 73
+    },
+    {
+      "seed": 20261218,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 73
+    },
+    {
+      "seed": 20261219,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 95
+    },
+    {
+      "seed": 20261219,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 95
+    },
+    {
+      "seed": 20261220,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 74
+    },
+    {
+      "seed": 20261220,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 74
+    },
+    {
+      "seed": 20261221,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 68
+    },
+    {
+      "seed": 20261221,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 68
+    },
+    {
+      "seed": 20261222,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 77
+    },
+    {
+      "seed": 20261222,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 77
+    },
+    {
+      "seed": 20261223,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 85
+    },
+    {
+      "seed": 20261223,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 85
+    },
+    {
+      "seed": 20261224,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 84
+    },
+    {
+      "seed": 20261224,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 84
+    },
+    {
+      "seed": 20261225,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 76
+    },
+    {
+      "seed": 20261225,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 76
+    },
+    {
+      "seed": 20261226,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 94
+    },
+    {
+      "seed": 20261226,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 94
+    },
+    {
+      "seed": 20261227,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 85
+    },
+    {
+      "seed": 20261227,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 85
+    },
+    {
+      "seed": 20261228,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 87
+    },
+    {
+      "seed": 20261228,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 87
+    },
+    {
+      "seed": 20261229,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 98
+    },
+    {
+      "seed": 20261229,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 98
+    },
+    {
+      "seed": 20261230,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 94
+    },
+    {
+      "seed": 20261230,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 94
+    },
+    {
+      "seed": 20261231,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 101
+    },
+    {
+      "seed": 20261231,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 101
+    },
+    {
+      "seed": 20261232,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 67
+    },
+    {
+      "seed": 20261232,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 67
+    },
+    {
+      "seed": 20261233,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 75
+    },
+    {
+      "seed": 20261233,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 75
+    },
+    {
+      "seed": 20261234,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 87
+    },
+    {
+      "seed": 20261234,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 87
+    },
+    {
+      "seed": 20261235,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 90
+    },
+    {
+      "seed": 20261235,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 90
+    },
+    {
+      "seed": 20261236,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 86
+    },
+    {
+      "seed": 20261236,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 86
+    },
+    {
+      "seed": 20261237,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 75
+    },
+    {
+      "seed": 20261237,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 75
+    },
+    {
+      "seed": 20261238,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 90
+    },
+    {
+      "seed": 20261238,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 90
+    },
+    {
+      "seed": 20261239,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 75
+    },
+    {
+      "seed": 20261239,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 75
+    },
+    {
+      "seed": 20261240,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "overrides": 0,
+      "steps": 74
+    },
+    {
+      "seed": 20261240,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        3,
+        0
+      ],
+      "overrides": 0,
+      "steps": 74
+    },
+    {
+      "seed": 20261241,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 91
+    },
+    {
+      "seed": 20261241,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 91
+    },
+    {
+      "seed": 20261242,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        2
+      ],
+      "overrides": 0,
+      "steps": 94
+    },
+    {
+      "seed": 20261242,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "overrides": 0,
+      "steps": 94
+    },
+    {
+      "seed": 20261243,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 93
+    },
+    {
+      "seed": 20261243,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 93
+    },
+    {
+      "seed": 20261244,
+      "candidate_team": [
+        "S",
+        "N"
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "overrides": 0,
+      "steps": 104
+    },
+    {
+      "seed": 20261244,
+      "candidate_team": [
+        "E",
+        "W"
+      ],
+      "result": [
+        1,
+        0
+      ],
+      "overrides": 0,
+      "steps": 104
+    }
+  ]
+}

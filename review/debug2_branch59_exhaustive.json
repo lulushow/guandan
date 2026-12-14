@@ -1,0 +1,2495 @@
+{
+  "game_id": "GAME-532575453ea84e2f",
+  "step": 59,
+  "baseline": {
+    "agent.py": "3d924d9790ddec613c6c8d95178215b4db629157f9d5a6a3f4047029713746bc",
+    "danlm_policy.py": "7013f6035f869eca88ff857296e46c4fc13e058e984c30b7c237c9c97fc68105"
+  },
+  "python_hash_seed": "0",
+  "policy": "All seats use baseline DanLM; enumerate physical allocations consistent with public cards, North's hand and remaining counts, without choice-likelihood weights.",
+  "unique_pairs": 274,
+  "physical_allocations": 342,
+  "summary": {
+    "pass": {
+      "SN_first": 0,
+      "SN_net_sum": -580
+    },
+    "four_eights": {
+      "SN_first": 168,
+      "SN_net_sum": -180
+    }
+  },
+  "bomb_vs_pass": {
+    "better": 168,
+    "equal": 90,
+    "worse": 84
+  },
+  "rows": [
+    {
+      "S_single": "BJ",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "BJ",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "C10",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "BJ",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "C5",
+      "weight": 4,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "D10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "D4",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "D5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "DJ",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "DQ",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "H10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "H4",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "RJ",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "S10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "S2",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "S3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "S8",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C3",
+      "E_single": "S9",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "BJ",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "C10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "C3",
+      "weight": 4,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "D10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "D4",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "D5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "DJ",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "DQ",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "H10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "H4",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "RJ",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S10",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S2",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S8",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "C5",
+      "E_single": "S9",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "D10",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D4",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "D5",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -2
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -2
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -2
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DJ",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -2
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -2
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "DQ",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "H10",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "H4",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 2
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "RJ",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S10",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S2",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S3",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S8",
+      "E_single": "S9",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "BJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "C10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "C3",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "C5",
+      "weight": 2,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "D10",
+      "weight": 1,
+      "net": {
+        "pass": -1,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "D4",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "D5",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "DJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "DQ",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "H10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "H4",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "RJ",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "S10",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "S2",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": -3
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "S3",
+      "weight": 1,
+      "net": {
+        "pass": -2,
+        "four_eights": 1
+      }
+    },
+    {
+      "S_single": "S9",
+      "E_single": "S8",
+      "weight": 1,
+      "net": {
+        "pass": -3,
+        "four_eights": -3
+      }
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+{
+  "fixture": "debug1_replay.json",
+  "steps": 95,
+  "indirectly_reconstructed_steps": [
+    78,
+    79,
+    80,
+    81
+  ],
+  "checkpoint_sha256": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+  "score_SN_EW": [
+    0,
+    1
+  ],
+  "seats_that_finished": [
+    "W",
+    "N",
+    "S"
+  ],
+  "own_decisions": 53,
+  "matched": 53,
+  "checks": [
+    {
+      "seq": 1,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3",
+          "S3",
+          "C4",
+          "H4",
+          "S4"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3",
+          "S3",
+          "C4",
+          "H4",
+          "S4"
+        ]
+      }
+    },
+    {
+      "seq": 3,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 5,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 7,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "H6",
+          "S6",
+          "H2",
+          "C7",
+          "D7"
+        ],
+        "wildcard": {
+          "H2": "C7"
+        }
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "H6",
+          "S6",
+          "C7",
+          "D7",
+          "H2"
+        ],
+        "wildcard": {
+          "H2": "C7"
+        }
+      }
+    },
+    {
+      "seq": 9,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 11,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C4"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C4"
+        ]
+      }
+    },
+    {
+      "seq": 13,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "DK"
+        ]
+      }
+    },
+    {
+      "seq": 15,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      }
+    },
+    {
+      "seq": 17,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 19,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 21,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "H6"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "H6"
+        ]
+      }
+    },
+    {
+      "seq": 23,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "S10"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "S10"
+        ]
+      }
+    },
+    {
+      "seq": 25,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 27,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "BJ"
+        ]
+      }
+    },
+    {
+      "seq": 29,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 31,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "seq": 33,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "CJ",
+          "DJ"
+        ]
+      }
+    },
+    {
+      "seq": 35,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C2",
+          "D2"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C2",
+          "D2"
+        ]
+      }
+    },
+    {
+      "seq": 37,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 39,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 41,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "D10",
+          "D10",
+          "S10"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "D10",
+          "D10",
+          "S10"
+        ]
+      }
+    },
+    {
+      "seq": 43,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 45,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "S5"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "S5"
+        ]
+      }
+    },
+    {
+      "seq": 47,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9"
+        ]
+      }
+    },
+    {
+      "seq": 49,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "CA",
+          "DA"
+        ]
+      }
+    },
+    {
+      "seq": 51,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 53,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 55,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 57,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 59,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 61,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 62,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "H8",
+          "S8"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "H8",
+          "H8",
+          "S8"
+        ]
+      }
+    },
+    {
+      "seq": 64,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 65,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 67,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 68,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 70,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "DK",
+          "HK"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "DK",
+          "HK"
+        ]
+      }
+    },
+    {
+      "seq": 71,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 73,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "H5"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "H5",
+          "H5"
+        ]
+      }
+    },
+    {
+      "seq": 74,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 76,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "RJ"
+        ]
+      }
+    },
+    {
+      "seq": 77,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 79,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "HJ",
+          "HJ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "HJ",
+          "HJ"
+        ]
+      }
+    },
+    {
+      "seq": 80,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 82,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "DQ",
+          "HQ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "DQ",
+          "HQ"
+        ]
+      }
+    },
+    {
+      "seq": 83,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 85,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      }
+    },
+    {
+      "seq": 86,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "pass"
+      },
+      "recomputed": {
+        "action": "pass"
+      }
+    },
+    {
+      "seq": 88,
+      "seat": "N",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "DA"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "DA"
+        ]
+      }
+    },
+    {
+      "seq": 89,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      }
+    },
+    {
+      "seq": 91,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "SA"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "SA"
+        ]
+      }
+    },
+    {
+      "seq": 93,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "S9"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "S9"
+        ]
+      }
+    },
+    {
+      "seq": 95,
+      "seat": "S",
+      "matches_cards": true,
+      "recorded": {
+        "action": "play",
+        "cards": [
+          "SQ"
+        ]
+      },
+      "recomputed": {
+        "action": "play",
+        "cards": [
+          "SQ"
+        ]
+      }
+    }
+  ],
+  "rankings": {
+    "37": {
+      "seat": "S",
+      "hand": [
+        "D2",
+        "SA",
+        "DA",
+        "CA",
+        "SQ",
+        "S10",
+        "D10",
+        "D10",
+        "C10",
+        "C10",
+        "S9",
+        "C9",
+        "S8",
+        "H8",
+        "H8",
+        "S5",
+        "C5"
+      ],
+      "history_events": 36,
+      "history_tokens": 142,
+      "actual": {
+        "action": "pass"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "response": {
+            "action": "pass"
+          },
+          "q": 0.49581390619277954
+        },
+        {
+          "rank": 2,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "D10",
+              "D10",
+              "S10"
+            ]
+          },
+          "q": 0.18902570009231567
+        },
+        {
+          "rank": 3,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "D10",
+              "D10"
+            ]
+          },
+          "q": -0.15261337161064148
+        },
+        {
+          "rank": 4,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "D10",
+              "D10",
+              "S10"
+            ]
+          },
+          "q": -0.1554579734802246
+        },
+        {
+          "rank": 5,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "D10",
+              "S10"
+            ]
+          },
+          "q": -0.16720202565193176
+        }
+      ]
+    },
+    "41": {
+      "seat": "S",
+      "hand": [
+        "D2",
+        "SA",
+        "DA",
+        "CA",
+        "SQ",
+        "S10",
+        "D10",
+        "D10",
+        "C10",
+        "C10",
+        "S9",
+        "C9",
+        "S8",
+        "H8",
+        "H8",
+        "S5",
+        "C5"
+      ],
+      "history_events": 40,
+      "history_tokens": 158,
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C10",
+          "C10",
+          "D10",
+          "D10",
+          "S10"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "D10",
+              "D10",
+              "S10"
+            ]
+          },
+          "q": -0.8551605939865112
+        },
+        {
+          "rank": 2,
+          "response": {
+            "action": "pass"
+          },
+          "q": -0.8855447173118591
+        },
+        {
+          "rank": 3,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "D10",
+              "D10"
+            ]
+          },
+          "q": -1.102109670639038
+        },
+        {
+          "rank": 4,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "D10",
+              "D10",
+              "S10"
+            ]
+          },
+          "q": -1.1054458618164062
+        },
+        {
+          "rank": 5,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "C10",
+              "D10",
+              "S10"
+            ]
+          },
+          "q": -1.1127936840057373
+        }
+      ]
+    },
+    "45": {
+      "seat": "S",
+      "hand": [
+        "D2",
+        "SA",
+        "DA",
+        "CA",
+        "SQ",
+        "S9",
+        "C9",
+        "S8",
+        "H8",
+        "H8",
+        "S5",
+        "C5"
+      ],
+      "history_events": 44,
+      "history_tokens": 173,
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "S5"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C5",
+              "S5"
+            ]
+          },
+          "q": -0.9823132157325745
+        },
+        {
+          "rank": 2,
+          "response": {
+            "action": "play",
+            "cards": [
+              "SQ"
+            ]
+          },
+          "q": -1.0190584659576416
+        },
+        {
+          "rank": 3,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8",
+              "S8",
+              "C5",
+              "S5"
+            ]
+          },
+          "q": -1.129533052444458
+        },
+        {
+          "rank": 4,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "S9"
+            ]
+          },
+          "q": -1.1701698303222656
+        },
+        {
+          "rank": 5,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "S8"
+            ]
+          },
+          "q": -1.2286405563354492
+        },
+        {
+          "rank": 6,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8"
+            ]
+          },
+          "q": -1.2463964223861694
+        },
+        {
+          "rank": 7,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8",
+              "S8"
+            ]
+          },
+          "q": -1.265848994255066
+        },
+        {
+          "rank": 8,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8",
+              "S8",
+              "C9",
+              "S9"
+            ]
+          },
+          "q": -1.286435842514038
+        },
+        {
+          "rank": 9,
+          "response": {
+            "action": "play",
+            "cards": [
+              "D2"
+            ]
+          },
+          "q": -1.291456937789917
+        },
+        {
+          "rank": 10,
+          "response": {
+            "action": "play",
+            "cards": [
+              "S8"
+            ]
+          },
+          "q": -1.3681495189666748
+        },
+        {
+          "rank": 11,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA",
+              "C5",
+              "S5"
+            ]
+          },
+          "q": -1.4128800630569458
+        },
+        {
+          "rank": 12,
+          "response": {
+            "action": "play",
+            "cards": [
+              "S9"
+            ]
+          },
+          "q": -1.4167349338531494
+        },
+        {
+          "rank": 13,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8"
+            ]
+          },
+          "q": -1.4213156700134277
+        },
+        {
+          "rank": 14,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C9"
+            ]
+          },
+          "q": -1.431505799293518
+        },
+        {
+          "rank": 15,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "q": -1.4750871658325195
+        },
+        {
+          "rank": 16,
+          "response": {
+            "action": "play",
+            "cards": [
+              "DA"
+            ]
+          },
+          "q": -1.477995753288269
+        },
+        {
+          "rank": 17,
+          "response": {
+            "action": "play",
+            "cards": [
+              "SA"
+            ]
+          },
+          "q": -1.4809755086898804
+        },
+        {
+          "rank": 18,
+          "response": {
+            "action": "play",
+            "cards": [
+              "S5"
+            ]
+          },
+          "q": -1.4903244972229004
+        },
+        {
+          "rank": 19,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C5"
+            ]
+          },
+          "q": -1.5078550577163696
+        },
+        {
+          "rank": 20,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA",
+              "C9",
+              "S9"
+            ]
+          },
+          "q": -1.5808398723602295
+        },
+        {
+          "rank": 21,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA"
+            ]
+          },
+          "q": -1.646682858467102
+        },
+        {
+          "rank": 22,
+          "response": {
+            "action": "play",
+            "cards": [
+              "DA",
+              "SA"
+            ]
+          },
+          "q": -1.659204363822937
+        },
+        {
+          "rank": 23,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA"
+            ]
+          },
+          "q": -1.6619398593902588
+        },
+        {
+          "rank": 24,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "SA"
+            ]
+          },
+          "q": -1.6632506847381592
+        },
+        {
+          "rank": 25,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA",
+              "H8",
+              "S8"
+            ]
+          },
+          "q": -1.8433315753936768
+        },
+        {
+          "rank": 26,
+          "response": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "DA",
+              "SA",
+              "H8",
+              "H8"
+            ]
+          },
+          "q": -1.8538262844085693
+        },
+        {
+          "rank": 27,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8",
+              "S8",
+              "CA",
+              "DA"
+            ]
+          },
+          "q": -1.9183213710784912
+        },
+        {
+          "rank": 28,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8",
+              "S8",
+              "DA",
+              "SA"
+            ]
+          },
+          "q": -1.9188027381896973
+        },
+        {
+          "rank": 29,
+          "response": {
+            "action": "play",
+            "cards": [
+              "H8",
+              "H8",
+              "S8",
+              "CA",
+              "SA"
+            ]
+          },
+          "q": -1.9215354919433594
+        }
+      ]
+    },
+    "47": {
+      "seat": "N",
+      "hand": [
+        "RJ",
+        "S2",
+        "DA",
+        "HK",
+        "DK",
+        "HQ",
+        "DQ",
+        "HJ",
+        "HJ",
+        "D9",
+        "C9",
+        "H5",
+        "H5"
+      ],
+      "history_events": 46,
+      "history_tokens": 183,
+      "actual": {
+        "action": "play",
+        "cards": [
+          "C9",
+          "D9"
+        ]
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "response": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "D9"
+            ]
+          },
+          "q": -1.141709804534912
+        },
+        {
+          "rank": 2,
+          "response": {
+            "action": "play",
+            "cards": [
+              "HJ",
+              "HJ"
+            ]
+          },
+          "q": -1.366687297821045
+        },
+        {
+          "rank": 3,
+          "response": {
+            "action": "play",
+            "cards": [
+              "DQ",
+              "HQ"
+            ]
+          },
+          "q": -1.3788540363311768
+        },
+        {
+          "rank": 4,
+          "response": {
+            "action": "pass"
+          },
+          "q": -1.4173908233642578
+        },
+        {
+          "rank": 5,
+          "response": {
+            "action": "play",
+            "cards": [
+              "DK",
+              "HK"
+            ]
+          },
+          "q": -1.4981045722961426
+        }
+      ]
+    }
+  }
+}

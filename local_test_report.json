@@ -1,0 +1,1331 @@
+{
+  "games": 100,
+  "seed": 2026,
+  "budget_seconds": 0.15,
+  "score": [
+    154,
+    56
+  ],
+  "own_score_distribution": {
+    "3": 38,
+    "1": 24,
+    "0": 30,
+    "2": 8
+  },
+  "violations": [
+    0,
+    0
+  ],
+  "status": {
+    "FINISHED": 100
+  },
+  "latency_ms": {
+    "mean": 3.08,
+    "p95": 13.35,
+    "max": 135.26
+  },
+  "elapsed_seconds": 15.53,
+  "details": [
+    {
+      "game": 1,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 65,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 2,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 76,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 3,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 73,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 4,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 68,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 5,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 80,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 6,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 84,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 7,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 70,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 8,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 89,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 9,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 81,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 10,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 80,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 11,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 83,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 12,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 94,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 13,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 67,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 14,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 73,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 15,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 76,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 16,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 89,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 17,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 88,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 18,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 82,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 19,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 65,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 20,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 75,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 21,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 62,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 22,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 86,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 23,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 77,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 24,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 87,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 25,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 72,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 26,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 81,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 27,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 81,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 28,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 77,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 29,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 77,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 30,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 31,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 92,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 32,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 48,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 33,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 89,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 34,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 78,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 35,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 66,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 36,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 37,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 92,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 38,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 53,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 39,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 97,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 40,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 59,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 41,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 81,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 42,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 90,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 43,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 79,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 44,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 79,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 45,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 64,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 46,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 64,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 47,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 88,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 48,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 83,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 49,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 87,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 50,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 89,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 51,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 62,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 52,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 75,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 53,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 108,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 54,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 93,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 55,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 99,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 56,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 87,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 57,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 74,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 58,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 74,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 59,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 88,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 60,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 93,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 61,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 77,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 62,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 77,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 63,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 93,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 64,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 65,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 90,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 66,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 70,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 67,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 68,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 59,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 69,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 93,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 70,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 71,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 80,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 72,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 67,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 73,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 75,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 74,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 70,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 75,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 91,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 76,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 83,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 77,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 77,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 78,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 71,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 79,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 90,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 80,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 67,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 81,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 95,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 82,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 95,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 83,
+      "score": [
+        2,
+        0
+      ],
+      "steps": 83,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 84,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 92,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 85,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 82,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 86,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 81,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 87,
+      "score": [
+        0,
+        3
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 88,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 87,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 89,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 80,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 90,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 91,
+      "score": [
+        1,
+        0
+      ],
+      "steps": 73,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 92,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 102,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 93,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 80,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 94,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 90,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 95,
+      "score": [
+        0,
+        2
+      ],
+      "steps": 87,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 96,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 75,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 97,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 87,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 98,
+      "score": [
+        3,
+        0
+      ],
+      "steps": 85,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 99,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 78,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 100,
+      "score": [
+        0,
+        1
+      ],
+      "steps": 99,
+      "status": "FINISHED",
+      "violations": [
+        0,
+        0
+      ]
+    }
+  ],
+  "note": "Local approximate referee and local greedy opponent, not official scores."
+}

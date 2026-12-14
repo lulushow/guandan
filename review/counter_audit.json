@@ -1,0 +1,572 @@
+{
+  "export": "guandan-export-TEAM-2ec89dd62cfb4d22-20261213-072947",
+  "matches_sha256": "63a8a6dbf8bb9875e3ccdd492e2f1bdc269689f2b0e3896da287f397a83edc3a",
+  "source_sha256": {
+    "counter_model.py": "530f9f6f00628f03b750809fc9a7f46c503ac0a26954e002c8e110625e26a239",
+    "review/build_counter_choices.py": "2871929f9a9b10ea69f03254294fd72458b2250bf60ef0970fd8f28775c1f681",
+    "review/evaluate_counters.py": "c126795538ff8fbfa844e891f89f24fdfd5c48c4f7a8ae35056e6a7920123858",
+    "review/evaluate_opponents.py": "6b2df48074060901378fe4c047212e1ca3136ec080c56e2ff9de80591172e926",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "bomb_timing.py": "26b11e9ba787084b0424bdd82ff1a2b4fc0da5ae601f61c5ae2805071816f0d8",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a"
+  },
+  "method": "History before each DEBUG game only. Each non-finishing bomb before first place is one trial. The alternative plays are excluded. Historical data informed design.",
+  "all": {
+    "n": 25,
+    "could_counter": 16,
+    "counters": 7,
+    "previous_brier": 0.15971149828106973,
+    "two_stage_brier": 0.1343723147191379,
+    "capacity_brier": 0.09120407717082485,
+    "mean_risk": 0.2232605269955139
+  },
+  "first_four": {
+    "n": 10,
+    "could_counter": 8,
+    "counters": 3,
+    "previous_brier": 0.16375977584355225,
+    "two_stage_brier": 0.24495424264302557,
+    "capacity_brier": 0.138507080078125,
+    "mean_risk": 0.2742469883786848
+  },
+  "later": {
+    "n": 15,
+    "could_counter": 8,
+    "counters": 4,
+    "previous_brier": 0.15701264657274808,
+    "two_stage_brier": 0.06065102943654615,
+    "capacity_brier": 0.05966874189929141,
+    "mean_risk": 0.1892695527400666
+  },
+  "events": [
+    {
+      "capacity": 0.3671875,
+      "willingness": 0.5,
+      "counter_risk": 0.18359375,
+      "similar": 0,
+      "method": "sample",
+      "samples": 128,
+      "game": 1,
+      "step": 41,
+      "cards": [
+        "C10",
+        "C10",
+        "D10",
+        "D10",
+        "S10"
+      ],
+      "previous": 0.302775,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.6015625,
+      "willingness": 0.512987012987013,
+      "counter_risk": 0.30859375,
+      "similar": 0,
+      "method": "sample",
+      "samples": 128,
+      "game": 2,
+      "step": 11,
+      "cards": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "previous": 0.258487654,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.8046875,
+      "willingness": 0.5266990291262136,
+      "counter_risk": 0.423828125,
+      "similar": 0,
+      "method": "sample",
+      "samples": 128,
+      "game": 2,
+      "step": 27,
+      "cards": [
+        "C7",
+        "H7",
+        "H7",
+        "S7"
+      ],
+      "previous": 0.204737542,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.390625,
+      "willingness": 0.505,
+      "counter_risk": 0.197265625,
+      "similar": 0,
+      "method": "sample",
+      "samples": 128,
+      "game": 2,
+      "step": 53,
+      "cards": [
+        "CQ",
+        "DQ",
+        "HQ",
+        "SQ"
+      ],
+      "previous": 0.25609375,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.9765625,
+      "willingness": 0.40622222222222215,
+      "counter_risk": 0.39670138888888884,
+      "similar": 1,
+      "method": "sample",
+      "samples": 128,
+      "game": 3,
+      "step": 25,
+      "cards": [
+        "C7",
+        "C7",
+        "D7",
+        "S7"
+      ],
+      "previous": 0.249374338,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.6171875,
+      "willingness": 0.41215189873417724,
+      "counter_risk": 0.254375,
+      "similar": 3,
+      "method": "sample",
+      "samples": 128,
+      "game": 3,
+      "step": 49,
+      "cards": [
+        "CQ",
+        "DQ",
+        "DQ",
+        "SQ"
+      ],
+      "previous": 0.509389838,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.9921875,
+      "willingness": 0.3171653543307087,
+      "counter_risk": 0.3146875,
+      "similar": 3,
+      "method": "sample",
+      "samples": 128,
+      "game": 4,
+      "step": 9,
+      "cards": [
+        "D10",
+        "H10",
+        "H10",
+        "S10"
+      ],
+      "previous": 0.159027634,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.9921875,
+      "willingness": 0.31338582677165355,
+      "counter_risk": 0.31093750000000003,
+      "similar": 3,
+      "method": "sample",
+      "samples": 128,
+      "game": 4,
+      "step": 21,
+      "cards": [
+        "D3",
+        "D3",
+        "H3",
+        "S3"
+      ],
+      "previous": 0.159027634,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.5234375,
+      "willingness": 0.4614681693572951,
+      "counter_risk": 0.24154974489795916,
+      "similar": 5,
+      "method": "sample",
+      "samples": 128,
+      "game": 4,
+      "step": 41,
+      "cards": [
+        "C4",
+        "D4",
+        "D4",
+        "H4"
+      ],
+      "previous": 0.304292355,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.5546875,
+      "willingness": 0.2,
+      "counter_risk": 0.11093750000000001,
+      "similar": 3,
+      "method": "sample",
+      "samples": 128,
+      "game": 4,
+      "step": 43,
+      "cards": [
+        "CJ",
+        "DJ",
+        "HJ",
+        "HJ",
+        "SJ"
+      ],
+      "previous": 0.215222269,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.8828125,
+      "willingness": 0.6283185840707964,
+      "counter_risk": 0.5546875,
+      "similar": 6,
+      "method": "sample",
+      "samples": 128,
+      "game": 5,
+      "step": 39,
+      "cards": [
+        "C9",
+        "H9",
+        "S9",
+        "H2"
+      ],
+      "previous": 0.142533825,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.75,
+      "willingness": 0.5182291666666666,
+      "counter_risk": 0.388671875,
+      "similar": 6,
+      "method": "sample",
+      "samples": 128,
+      "game": 5,
+      "step": 59,
+      "cards": [
+        "D3",
+        "H3",
+        "S3",
+        "S3"
+      ],
+      "previous": 0.514563402,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.027567670424813284,
+      "willingness": 0.5006471095772217,
+      "counter_risk": 0.01380167451596023,
+      "similar": 6,
+      "method": "exact",
+      "samples": 0,
+      "game": 5,
+      "step": 81,
+      "cards": [
+        "CJ",
+        "HJ",
+        "SJ",
+        "SJ"
+      ],
+      "previous": 0.252100356,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.7421875,
+      "willingness": 0.15477582846003898,
+      "counter_risk": 0.11487268518518519,
+      "similar": 7,
+      "method": "sample",
+      "samples": 128,
+      "game": 6,
+      "step": 15,
+      "cards": [
+        "D10",
+        "H10",
+        "S10",
+        "S10"
+      ],
+      "previous": 0.070434703,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.671875,
+      "willingness": 0.13522825150732126,
+      "counter_risk": 0.09085648148148147,
+      "similar": 7,
+      "method": "sample",
+      "samples": 128,
+      "game": 6,
+      "step": 35,
+      "cards": [
+        "C6",
+        "D6",
+        "H6",
+        "H2"
+      ],
+      "previous": 0.070434703,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.03125,
+      "willingness": 0.5454545454545454,
+      "counter_risk": 0.017045454545454544,
+      "similar": 9,
+      "method": "sample",
+      "samples": 128,
+      "game": 6,
+      "step": 59,
+      "cards": [
+        "DA",
+        "HA",
+        "SA",
+        "SA"
+      ],
+      "previous": 0.569486051,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 1.0,
+      "willingness": 0.7178460743801653,
+      "counter_risk": 0.7178460743801653,
+      "similar": 9,
+      "method": "sample",
+      "samples": 128,
+      "game": 7,
+      "step": 17,
+      "cards": [
+        "C4",
+        "D4",
+        "S4",
+        "S4"
+      ],
+      "previous": 0.372345782,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.9375,
+      "willingness": 0.5929752066115702,
+      "counter_risk": 0.5559142561983471,
+      "similar": 9,
+      "method": "sample",
+      "samples": 128,
+      "game": 7,
+      "step": 21,
+      "cards": [
+        "CJ",
+        "DJ",
+        "HJ",
+        "SJ"
+      ],
+      "previous": 0.372345782,
+      "played": true,
+      "possible": true
+    },
+    {
+      "capacity": 0.24613899613899615,
+      "willingness": 0.5454545454545454,
+      "counter_risk": 0.13425763425763426,
+      "similar": 9,
+      "method": "exact",
+      "samples": 0,
+      "game": 7,
+      "step": 35,
+      "cards": [
+        "C2",
+        "C2",
+        "D2",
+        "S2"
+      ],
+      "previous": 0.313791694,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.0,
+      "willingness": null,
+      "counter_risk": 0.0,
+      "similar": 9,
+      "method": "exact",
+      "samples": 0,
+      "game": 7,
+      "step": 59,
+      "cards": [
+        "CA",
+        "DA",
+        "HA",
+        "SA"
+      ],
+      "previous": 0.0,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.75,
+      "willingness": 0.09689349112426036,
+      "counter_risk": 0.07267011834319527,
+      "similar": 11,
+      "method": "sample",
+      "samples": 128,
+      "game": 9,
+      "step": 7,
+      "cards": [
+        "C8",
+        "C9",
+        "C10",
+        "CJ",
+        "CQ"
+      ],
+      "previous": 0.122359149,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.953125,
+      "willingness": 0.09845765835677564,
+      "counter_risk": 0.09384245562130178,
+      "similar": 11,
+      "method": "sample",
+      "samples": 128,
+      "game": 9,
+      "step": 21,
+      "cards": [
+        "C5",
+        "D5",
+        "H5",
+        "S5"
+      ],
+      "previous": 0.039708962,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.8828125,
+      "willingness": 0.09388909252762215,
+      "counter_risk": 0.08288646449704143,
+      "similar": 11,
+      "method": "sample",
+      "samples": 128,
+      "game": 9,
+      "step": 29,
+      "cards": [
+        "C4",
+        "D4",
+        "H4",
+        "H2"
+      ],
+      "previous": 0.039708962,
+      "played": false,
+      "possible": true
+    },
+    {
+      "capacity": 0.0027472527472527475,
+      "willingness": 0.6153846153846154,
+      "counter_risk": 0.0016906170752324602,
+      "similar": 11,
+      "method": "exact",
+      "samples": 0,
+      "game": 9,
+      "step": 79,
+      "cards": [
+        "CA",
+        "DA",
+        "DA",
+        "SA"
+      ],
+      "previous": 0.286376489,
+      "played": false,
+      "possible": false
+    },
+    {
+      "capacity": 0.0,
+      "willingness": null,
+      "counter_risk": 0.0,
+      "similar": 11,
+      "method": "exact",
+      "samples": 0,
+      "game": 9,
+      "step": 93,
+      "cards": [
+        "CQ",
+        "DQ",
+        "HQ",
+        "SQ"
+      ],
+      "previous": 0.0,
+      "played": false,
+      "possible": false
+    }
+  ],
+  "hypothetical": [
+    {
+      "capacity": 0.3515625,
+      "willingness": 0.6206443129520054,
+      "counter_risk": 0.2181952662721894,
+      "similar": 11,
+      "method": "sample",
+      "samples": 128,
+      "game": 9,
+      "step": 61,
+      "cards": [
+        "CQ",
+        "DQ",
+        "HQ",
+        "SQ"
+      ]
+    },
+    {
+      "capacity": 0.109375,
+      "willingness": 0.6153846153846155,
+      "counter_risk": 0.06730769230769232,
+      "similar": 11,
+      "method": "sample",
+      "samples": 128,
+      "game": 9,
+      "step": 63,
+      "cards": [
+        "CA",
+        "DA",
+        "DA",
+        "SA"
+      ]
+    },
+    {
+      "capacity": 0.03985169029175366,
+      "willingness": 0.6160518438565414,
+      "counter_risk": 0.024550707285034674,
+      "similar": 11,
+      "method": "exact",
+      "samples": 0,
+      "game": 9,
+      "step": 77,
+      "cards": [
+        "CQ",
+        "DQ",
+        "HQ",
+        "SQ"
+      ]
+    }
+  ]
+}

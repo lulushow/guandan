@@ -1,0 +1,6072 @@
+{
+  "deals": 480,
+  "training": false,
+  "training_deals": 1248,
+  "fit_sha256": "4cc7183a35cf4872958c7a6cbc63ba10da6415a74bebcb27410910af28b6975c",
+  "v2_samples": 128,
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "danlm_policy.py": "236dae2750bf9e6ad97b6c78641afbc5df3705cc7c6147fc4d3b8ecf2c7523b1",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/compare_rival.py": "bd7e5e85a809b17dc52ea308bf965e0d3640983f3235879dd6f7c8100fc6290e",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "review/compare_p0.py": "401e568dfb3b47589aa0654698a968ad80cb254cb249b781a9c9720d7b1ea929",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "review/compare_control.py": "4d579ad61b273d039ad9957572f941a17af55a0058d84d3492e66d43fc2cca8e",
+    "review/compare_chain.py": "61e864768431b1c13db7d1b1d702add1195d171c97a3d07c152a733909c4f419",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "review/compare_pressure.py": "b89124b7cb357239092fb627d776b9aadd58aab92ce1406a311c06a0b35b0359",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_rollout.py": "a7ea0e137b5a6ad4dfddc8b1ae374c76e21172263cfe4ec947b3e97fbccbef02",
+    "review/compare_mc.py": "7366e61f05c6ad6ee9aae6b438aab3f5f8440e3b1f6a344c4fc4a053ec08eaed",
+    "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "review/compare_team.py": "67ca09212dd73903eacc788415bbff1e8fd65dcc75b95ae912835e9d96cbea7e",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "review/compare_bomb_calibration.py": "b98e17fea0f3931df00e44a2998e4517010c1158a586f4a628b028d2578a8d64",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "review/compare_support.py": "561394a09cf9d9b340aac7b26049816e1dd0d0878e98b6c30b6bc82c3f8a95b8",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "review/compare_continuation.py": "69480a47a8299aeb588ba6946d339fb6286bb23b66f615e4ec76309fd30d4b55",
+    "review/feed_trials.py": "5b33f1b55b4376c40fa3fb6ccb06dd70dc300a2d6fc4b9ed7e31dec8166ebe45",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "review/delivery_trials.py": "b8aa6e294554622d91b8ad791986cf6c5e5cc85fb91165d0a639c5e086333d3c",
+    "review/replay_export.py": "1d955c867046bc61a22ec96cc0b81ec3ca79ba25a7eb3d47db78dec457cc6dc0",
+    "handoff.py": "4b27bbeb8d11018a68af605c8e597d981cb3bb53f33bf7c69c7d9d59ed515488",
+    "review/delivery_calibration.py": "e87fab98e3b5de771015eee627cbe3906c575edbba671507252e9cd355a0958d",
+    "review/live_bomb_audit.py": "13d6bbf9025487817b4b3dd915d564b7f4fc1127f42259329b3a1846137773cf",
+    "review/handoff_calibration.py": "b23264501011a0c7244292865aa742bbc91767791907a559819bf3f0a979e3f9"
+  },
+  "inputs": [
+    {
+      "file": "handoff_test.json",
+      "sha256": "fa30b84518059264a50cec7ce54d0d9838bd78fc350c7330ad13a0abb6207adb",
+      "training_archive": null,
+      "deals": 480,
+      "reference_sha256": null,
+      "frozen_matches": 0,
+      "summary": {
+        "first_opportunity_rank": {
+          "n": 101,
+          "v2": 0.87357523,
+          "v3": 0.83517766,
+          "brier_delta": -0.03839757,
+          "paired_se": 0.01952004
+        },
+        "first_single_posterior_rank": {
+          "n": 65,
+          "v2": 0.81533165,
+          "v3": 0.79376743,
+          "brier_delta": -0.02156422,
+          "paired_se": 0.02467441
+        },
+        "reachable": {
+          "n": 65,
+          "excluded_zero_support": 0,
+          "observed": 50,
+          "v2": {
+            "expected": 42.30469,
+            "bias": -0.1183894,
+            "brier": 0.1122399
+          },
+          "v3": {
+            "expected": 46.07088,
+            "bias": -0.060448,
+            "brier": 0.09673069
+          },
+          "brier_delta": -0.01550921,
+          "paired_se": 0.01083001
+        },
+        "answered": {
+          "n": 65,
+          "excluded_zero_support": 0,
+          "observed": 52,
+          "v2": {
+            "expected": 55.03906,
+            "bias": 0.0467548,
+            "brier": 0.05925575
+          },
+          "v3": {
+            "expected": 55.09646,
+            "bias": 0.0476379,
+            "brier": 0.06114714
+          },
+          "brier_delta": 0.00189139,
+          "paired_se": 0.00179675
+        },
+        "can_block": {
+          "n": 65,
+          "excluded_zero_support": 0,
+          "observed": 34,
+          "v2": {
+            "expected": 31.78906,
+            "bias": -0.0340144,
+            "brier": 0.15408936
+          },
+          "v3": {
+            "expected": 30.63712,
+            "bias": -0.0517365,
+            "brier": 0.1342738
+          },
+          "brier_delta": -0.01981555,
+          "paired_se": 0.01062315
+        },
+        "blocked": {
+          "n": 65,
+          "excluded_zero_support": 0,
+          "observed": 30,
+          "v2": {
+            "expected": 26.60156,
+            "bias": -0.0522837,
+            "brier": 0.16674899
+          },
+          "v3": {
+            "expected": 24.98021,
+            "bias": -0.0772276,
+            "brier": 0.16205426
+          },
+          "brier_delta": -0.00469473,
+          "paired_se": 0.01015628
+        },
+        "delivered": {
+          "n": 65,
+          "excluded_zero_support": 0,
+          "observed": 20,
+          "v2": {
+            "expected": 15.70312,
+            "bias": -0.0661058,
+            "brier": 0.19141188
+          },
+          "v3": {
+            "expected": 21.09067,
+            "bias": 0.0167796,
+            "brier": 0.17391355
+          },
+          "brier_delta": -0.01749833,
+          "paired_se": 0.01726209
+        },
+        "blocked_given_reachable": {
+          "n": 50,
+          "excluded_zero_support": 0,
+          "observed": 30,
+          "v2": {
+            "expected": 31.70545,
+            "bias": 0.0341089,
+            "brier": 0.20433005
+          },
+          "v3": {
+            "expected": 27.86026,
+            "bias": -0.0427947,
+            "brier": 0.18327993
+          },
+          "brier_delta": -0.02105012,
+          "paired_se": 0.01786524
+        },
+        "can_block_given_reachable": {
+          "n": 50,
+          "excluded_zero_support": 0,
+          "observed": 34,
+          "v2": {
+            "expected": 37.95981,
+            "bias": 0.0791962,
+            "brier": 0.13936453
+          },
+          "v3": {
+            "expected": 34.20614,
+            "bias": 0.0041228,
+            "brier": 0.11938709
+          },
+          "brier_delta": -0.01997745,
+          "paired_se": 0.01782874
+        },
+        "blocked_given_can_block": {
+          "n": 34,
+          "excluded_zero_support": 0,
+          "observed": 30,
+          "v2": {
+            "expected": 28.09661,
+            "bias": -0.0559822,
+            "brier": 0.11875998
+          },
+          "v3": {
+            "expected": 27.5218,
+            "bias": -0.0728883,
+            "brier": 0.10582919
+          },
+          "brier_delta": -0.01293078,
+          "paired_se": 0.00923923
+        }
+      }
+    }
+  ],
+  "summary": {
+    "first_opportunity_rank": {
+      "n": 101,
+      "v2": 0.87357523,
+      "v3": 0.83517766,
+      "brier_delta": -0.03839757,
+      "paired_se": 0.01952004
+    },
+    "first_single_posterior_rank": {
+      "n": 65,
+      "v2": 0.81533165,
+      "v3": 0.79376743,
+      "brier_delta": -0.02156422,
+      "paired_se": 0.02467441
+    },
+    "reachable": {
+      "n": 65,
+      "excluded_zero_support": 0,
+      "observed": 50,
+      "v2": {
+        "expected": 42.30469,
+        "bias": -0.1183894,
+        "brier": 0.1122399
+      },
+      "v3": {
+        "expected": 46.07088,
+        "bias": -0.060448,
+        "brier": 0.09673069
+      },
+      "brier_delta": -0.01550921,
+      "paired_se": 0.01083001
+    },
+    "answered": {
+      "n": 65,
+      "excluded_zero_support": 0,
+      "observed": 52,
+      "v2": {
+        "expected": 55.03906,
+        "bias": 0.0467548,
+        "brier": 0.05925575
+      },
+      "v3": {
+        "expected": 55.09646,
+        "bias": 0.0476379,
+        "brier": 0.06114714
+      },
+      "brier_delta": 0.00189139,
+      "paired_se": 0.00179675
+    },
+    "can_block": {
+      "n": 65,
+      "excluded_zero_support": 0,
+      "observed": 34,
+      "v2": {
+        "expected": 31.78906,
+        "bias": -0.0340144,
+        "brier": 0.15408936
+      },
+      "v3": {
+        "expected": 30.63712,
+        "bias": -0.0517365,
+        "brier": 0.1342738
+      },
+      "brier_delta": -0.01981555,
+      "paired_se": 0.01062315
+    },
+    "blocked": {
+      "n": 65,
+      "excluded_zero_support": 0,
+      "observed": 30,
+      "v2": {
+        "expected": 26.60156,
+        "bias": -0.0522837,
+        "brier": 0.16674899
+      },
+      "v3": {
+        "expected": 24.98021,
+        "bias": -0.0772276,
+        "brier": 0.16205426
+      },
+      "brier_delta": -0.00469473,
+      "paired_se": 0.01015628
+    },
+    "delivered": {
+      "n": 65,
+      "excluded_zero_support": 0,
+      "observed": 20,
+      "v2": {
+        "expected": 15.70312,
+        "bias": -0.0661058,
+        "brier": 0.19141188
+      },
+      "v3": {
+        "expected": 21.09067,
+        "bias": 0.0167796,
+        "brier": 0.17391355
+      },
+      "brier_delta": -0.01749833,
+      "paired_se": 0.01726209
+    },
+    "blocked_given_reachable": {
+      "n": 50,
+      "excluded_zero_support": 0,
+      "observed": 30,
+      "v2": {
+        "expected": 31.70545,
+        "bias": 0.0341089,
+        "brier": 0.20433005
+      },
+      "v3": {
+        "expected": 27.86026,
+        "bias": -0.0427947,
+        "brier": 0.18327993
+      },
+      "brier_delta": -0.02105012,
+      "paired_se": 0.01786524
+    },
+    "can_block_given_reachable": {
+      "n": 50,
+      "excluded_zero_support": 0,
+      "observed": 34,
+      "v2": {
+        "expected": 37.95981,
+        "bias": 0.0791962,
+        "brier": 0.13936453
+      },
+      "v3": {
+        "expected": 34.20614,
+        "bias": 0.0041228,
+        "brier": 0.11938709
+      },
+      "brier_delta": -0.01997745,
+      "paired_se": 0.01782874
+    },
+    "blocked_given_can_block": {
+      "n": 34,
+      "excluded_zero_support": 0,
+      "observed": 30,
+      "v2": {
+        "expected": 28.09661,
+        "bias": -0.0559822,
+        "brier": 0.11875998
+      },
+      "v3": {
+        "expected": 27.5218,
+        "bias": -0.0728883,
+        "brier": 0.10582919
+      },
+      "brier_delta": -0.01293078,
+      "paired_se": 0.00923923
+    }
+  },
+  "rows": [
+    {
+      "seed": 7510005,
+      "rank": {
+        "step": 72,
+        "seat": "W",
+        "actual": "K",
+        "v2": {
+          "6": 0.27027,
+          "8": 0.135135,
+          "K": 0.081081,
+          "A": 0.243243,
+          "2": 0.27027
+        },
+        "v3": {
+          "6": 0.223901,
+          "8": 0.11195,
+          "K": 0.074573,
+          "A": 0.223719,
+          "2": 0.365857
+        }
+      },
+      "single": {
+        "step": 72,
+        "seat": "W",
+        "offer": 13,
+        "last": "K",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.546875,
+          "answered": 0.9375,
+          "can_block": 0.3203125,
+          "blocked": 0.3125,
+          "delivered": 0.234375,
+          "posterior": {
+            "6": 0.123211,
+            "2": 0.336716,
+            "K": 0.160984,
+            "A": 0.191377,
+            "8": 0.187712
+          }
+        },
+        "v3": {
+          "reachable": 0.5895757561687643,
+          "answered": 0.924435872788887,
+          "can_block": 0.3472420897087858,
+          "blocked": 0.3249126417630746,
+          "delivered": 0.2646631144056898,
+          "posterior": {
+            "6": 0.223901,
+            "8": 0.11195,
+            "K": 0.074573,
+            "A": 0.223719,
+            "2": 0.365857
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510006,
+      "rank": {
+        "step": 62,
+        "seat": "E",
+        "actual": "Q",
+        "v2": {
+          "4": 0.045872,
+          "7": 0.045872,
+          "J": 0.091743,
+          "Q": 0.183486,
+          "K": 0.165138,
+          "A": 0.055046,
+          "2": 0.091743,
+          "RJ": 0.321101
+        },
+        "v3": {
+          "4": 0.028078,
+          "7": 0.028078,
+          "J": 0.056156,
+          "Q": 0.112313,
+          "K": 0.112221,
+          "A": 0.037407,
+          "2": 0.09176,
+          "RJ": 0.533986
+        }
+      },
+      "single": {
+        "step": 62,
+        "seat": "E",
+        "offer": 8,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.8359375,
+          "answered": 0.9765625,
+          "can_block": 0.7890625,
+          "blocked": 0.6875,
+          "delivered": 0.1484375,
+          "posterior": {
+            "RJ": 0.275157,
+            "J": 0.11571,
+            "K": 0.186942,
+            "Q": 0.05016,
+            "2": 0.174189,
+            "4": 0.083141,
+            "7": 0.052808,
+            "A": 0.061894
+          }
+        },
+        "v3": {
+          "reachable": 0.9438436890864697,
+          "answered": 0.9799999999999998,
+          "can_block": 0.8387176011101344,
+          "blocked": 0.6125794531951764,
+          "delivered": 0.33126423589129333,
+          "posterior": {
+            "4": 0.028078,
+            "7": 0.028078,
+            "J": 0.056156,
+            "Q": 0.112313,
+            "K": 0.112221,
+            "A": 0.037407,
+            "2": 0.09176,
+            "RJ": 0.533986
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510022,
+      "rank": {
+        "step": 93,
+        "seat": "S",
+        "actual": "9",
+        "v2": {
+          "3": 0.5,
+          "9": 0.166667,
+          "J": 0.333333
+        },
+        "v3": {
+          "3": 0.5,
+          "9": 0.166667,
+          "J": 0.333333
+        }
+      }
+    },
+    {
+      "seed": 7510023,
+      "rank": {
+        "step": 107,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "3": 0.079365,
+          "8": 0.15873,
+          "9": 0.15873,
+          "J": 0.15873,
+          "K": 0.285714,
+          "2": 0.15873
+        },
+        "v3": {
+          "3": 0.070103,
+          "8": 0.140206,
+          "9": 0.140206,
+          "J": 0.140206,
+          "K": 0.280183,
+          "2": 0.229098
+        }
+      },
+      "single": {
+        "step": 107,
+        "seat": "N",
+        "offer": 15,
+        "last": "2",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "8": 0.149858,
+            "2": 0.225171,
+            "K": 0.2536,
+            "3": 0.091857,
+            "J": 0.155146,
+            "9": 0.124368
+          }
+        },
+        "v3": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "3": 0.070103,
+            "8": 0.140206,
+            "9": 0.140206,
+            "J": 0.140206,
+            "K": 0.280183,
+            "2": 0.229098
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510024,
+      "rank": {
+        "step": 62,
+        "seat": "E",
+        "actual": "J",
+        "v2": {
+          "3": 0.057471,
+          "4": 0.114943,
+          "J": 0.114943,
+          "K": 0.275862,
+          "A": 0.206897,
+          "2": 0.229885
+        },
+        "v3": {
+          "3": 0.047935,
+          "4": 0.095869,
+          "J": 0.095869,
+          "K": 0.255443,
+          "A": 0.191582,
+          "2": 0.313302
+        }
+      },
+      "single": {
+        "step": 62,
+        "seat": "E",
+        "offer": 3,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.9453125,
+          "answered": 0.96875,
+          "can_block": 0.65625,
+          "blocked": 0.5546875,
+          "delivered": 0.390625,
+          "posterior": {
+            "K": 0.249968,
+            "3": 0.050192,
+            "A": 0.216431,
+            "J": 0.134378,
+            "4": 0.150904,
+            "2": 0.198128
+          }
+        },
+        "v3": {
+          "reachable": 0.9520654883283735,
+          "answered": 0.9800000000000009,
+          "can_block": 0.5683827942291544,
+          "blocked": 0.5032389134037719,
+          "delivered": 0.4488265749246008,
+          "posterior": {
+            "3": 0.047935,
+            "4": 0.095869,
+            "J": 0.095869,
+            "K": 0.255443,
+            "A": 0.191582,
+            "2": 0.313302
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510035,
+      "rank": {
+        "step": 79,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "4": 0.228441,
+          "J": 0.11422,
+          "Q": 0.005711,
+          "K": 0.137065,
+          "A": 0.274129,
+          "2": 0.228441,
+          "BJ": 0.011993
+        },
+        "v3": {
+          "4": 0.191376,
+          "J": 0.095688,
+          "Q": 0.004784,
+          "K": 0.12748,
+          "A": 0.25496,
+          "2": 0.312711,
+          "BJ": 0.013
+        }
+      }
+    },
+    {
+      "seed": 7510037,
+      "rank": {
+        "step": 83,
+        "seat": "N",
+        "actual": "9",
+        "v2": {
+          "5": 0.181818,
+          "8": 0.090909,
+          "9": 0.272727,
+          "10": 0.090909,
+          "J": 0.090909,
+          "Q": 0.090909,
+          "2": 0.181818
+        },
+        "v3": {
+          "5": 0.149795,
+          "8": 0.074897,
+          "9": 0.224692,
+          "10": 0.074897,
+          "J": 0.074897,
+          "Q": 0.074897,
+          "2": 0.325923
+        }
+      }
+    },
+    {
+      "seed": 7510039,
+      "rank": {
+        "step": 59,
+        "seat": "N",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.15,
+          "4": 0.1,
+          "7": 0.05,
+          "J": 0.05,
+          "K": 0.06,
+          "A": 0.24,
+          "BJ": 0.175,
+          "RJ": 0.175
+        },
+        "v3": {
+          "3": 0.108307,
+          "4": 0.072205,
+          "7": 0.036102,
+          "J": 0.036102,
+          "K": 0.048098,
+          "A": 0.19239,
+          "BJ": 0.163499,
+          "RJ": 0.343296
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 7,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.6640625,
+          "answered": 0.8125,
+          "can_block": 0.21875,
+          "blocked": 0.203125,
+          "delivered": 0.4609375,
+          "posterior": {
+            "J": 0.087037,
+            "A": 0.063084,
+            "BJ": 0.19402,
+            "4": 0.134983,
+            "K": 0.076029,
+            "3": 0.143188,
+            "RJ": 0.21778,
+            "7": 0.083879
+          }
+        },
+        "v3": {
+          "reachable": 0.7833850699569236,
+          "answered": 0.7796271141551293,
+          "can_block": 0.2398628195886792,
+          "blocked": 0.21307879950475236,
+          "delivered": 0.5703062704521707,
+          "posterior": {
+            "3": 0.108307,
+            "4": 0.072205,
+            "7": 0.036102,
+            "J": 0.036102,
+            "K": 0.048098,
+            "A": 0.19239,
+            "BJ": 0.163499,
+            "RJ": 0.343296
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510048,
+      "rank": {
+        "step": 91,
+        "seat": "N",
+        "actual": "Q",
+        "v2": {
+          "3": 0.105263,
+          "4": 0.210526,
+          "5": 0.157895,
+          "J": 0.157895,
+          "Q": 0.052632,
+          "K": 0.315789
+        },
+        "v3": {
+          "3": 0.101723,
+          "4": 0.203446,
+          "5": 0.152584,
+          "J": 0.152584,
+          "Q": 0.050861,
+          "K": 0.338801
+        }
+      }
+    },
+    {
+      "seed": 7510055,
+      "rank": {
+        "step": 56,
+        "seat": "W",
+        "actual": "9",
+        "v2": {
+          "3": 0.055249,
+          "7": 0.055249,
+          "9": 0.055249,
+          "J": 0.220994,
+          "Q": 0.220994,
+          "K": 0.066298,
+          "A": 0.132597,
+          "RJ": 0.19337
+        },
+        "v3": {
+          "3": 0.040807,
+          "7": 0.040807,
+          "9": 0.040807,
+          "J": 0.163228,
+          "Q": 0.163228,
+          "K": 0.054365,
+          "A": 0.10873,
+          "RJ": 0.38803
+        }
+      }
+    },
+    {
+      "seed": 7510057,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "J",
+        "v2": {
+          "3": 0.464576,
+          "J": 0.232288,
+          "A": 0.278746,
+          "RJ": 0.02439
+        },
+        "v3": {
+          "3": 0.433133,
+          "J": 0.216567,
+          "A": 0.288521,
+          "RJ": 0.061779
+        }
+      },
+      "single": {
+        "step": 79,
+        "seat": "N",
+        "offer": 10,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": false,
+          "can_block": true,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.46875,
+          "answered": 0.9765625,
+          "can_block": 0.4296875,
+          "blocked": 0.4296875,
+          "delivered": 0.0390625,
+          "posterior": {
+            "A": 0.191312,
+            "3": 0.52985,
+            "J": 0.256299,
+            "RJ": 0.02254
+          }
+        },
+        "v3": {
+          "reachable": 0.5668667698032621,
+          "answered": 0.9799999999999962,
+          "can_block": 0.48975007348579375,
+          "blocked": 0.4282140403547926,
+          "delivered": 0.13865272944847004,
+          "posterior": {
+            "3": 0.433133,
+            "J": 0.216567,
+            "A": 0.288521,
+            "RJ": 0.061779
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510059,
+      "rank": {
+        "step": 67,
+        "seat": "N",
+        "actual": "10",
+        "v2": {
+          "4": 0.19802,
+          "10": 0.09901,
+          "J": 0.19802,
+          "Q": 0.29703,
+          "2": 0.207921
+        },
+        "v3": {
+          "4": 0.174956,
+          "10": 0.087478,
+          "J": 0.174956,
+          "Q": 0.262434,
+          "2": 0.300175
+        }
+      },
+      "single": {
+        "step": 67,
+        "seat": "N",
+        "offer": 8,
+        "last": "10",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.7578125,
+          "answered": 0.9765625,
+          "can_block": 0.609375,
+          "blocked": 0.5703125,
+          "delivered": 0.1875,
+          "posterior": {
+            "J": 0.257286,
+            "2": 0.145437,
+            "10": 0.093903,
+            "4": 0.235827,
+            "Q": 0.267548
+          }
+        },
+        "v3": {
+          "reachable": 0.8250437221090633,
+          "answered": 0.9800000000000006,
+          "can_block": 0.5947892485436264,
+          "blocked": 0.5253704531973175,
+          "delivered": 0.29967326891174706,
+          "posterior": {
+            "4": 0.174956,
+            "10": 0.087478,
+            "J": 0.174956,
+            "Q": 0.262434,
+            "2": 0.300175
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510063,
+      "rank": {
+        "step": 47,
+        "seat": "N",
+        "actual": "Q",
+        "v2": {
+          "3": 0.064795,
+          "4": 0.107991,
+          "5": 0.107991,
+          "6": 0.086393,
+          "7": 0.043197,
+          "8": 0.021598,
+          "9": 0.064795,
+          "10": 0.043197,
+          "J": 0.021598,
+          "Q": 0.12959,
+          "K": 0.155508,
+          "A": 0.077754,
+          "BJ": 0.075594
+        },
+        "v3": {
+          "3": 0.050412,
+          "4": 0.084019,
+          "5": 0.084019,
+          "6": 0.067215,
+          "7": 0.033608,
+          "8": 0.016804,
+          "9": 0.050412,
+          "10": 0.033608,
+          "J": 0.016804,
+          "Q": 0.100823,
+          "K": 0.134322,
+          "A": 0.067161,
+          "BJ": 0.260794
+        }
+      },
+      "single": {
+        "step": 47,
+        "seat": "N",
+        "offer": 5,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.7265625,
+          "answered": 0.984375,
+          "can_block": 0.703125,
+          "blocked": 0.59375,
+          "delivered": 0.1328125,
+          "posterior": {
+            "5": 0.090418,
+            "J": 0.021408,
+            "4": 0.093395,
+            "Q": 0.129608,
+            "7": 0.073893,
+            "A": 0.093327,
+            "BJ": 0.050729,
+            "10": 0.074935,
+            "K": 0.163314,
+            "3": 0.067615,
+            "6": 0.077602,
+            "8": 0.021339,
+            "9": 0.042418
+          }
+        },
+        "v3": {
+          "reachable": 0.78154966312103,
+          "answered": 0.98,
+          "can_block": 0.6516957292091631,
+          "blocked": 0.525779306053698,
+          "delivered": 0.25577035706733203,
+          "posterior": {
+            "3": 0.050412,
+            "4": 0.084019,
+            "5": 0.084019,
+            "6": 0.067215,
+            "7": 0.033608,
+            "8": 0.016804,
+            "9": 0.050412,
+            "10": 0.033608,
+            "J": 0.016804,
+            "Q": 0.100823,
+            "K": 0.134322,
+            "A": 0.067161,
+            "BJ": 0.260794
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510072,
+      "rank": {
+        "step": 51,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "4": 0.068966,
+          "6": 0.068966,
+          "7": 0.034483,
+          "8": 0.034483,
+          "9": 0.068966,
+          "10": 0.068966,
+          "Q": 0.034483,
+          "A": 0.206897,
+          "2": 0.413793
+        },
+        "v3": {
+          "4": 0.043498,
+          "6": 0.043498,
+          "7": 0.021749,
+          "8": 0.021749,
+          "9": 0.043498,
+          "10": 0.043498,
+          "Q": 0.021749,
+          "A": 0.19291,
+          "2": 0.567853
+        }
+      },
+      "single": {
+        "step": 51,
+        "seat": "N",
+        "offer": 9,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.6875,
+          "answered": 0.9609375,
+          "can_block": 0.6875,
+          "blocked": 0.5859375,
+          "delivered": 0.1015625,
+          "posterior": {
+            "6": 0.077328,
+            "A": 0.232621,
+            "10": 0.053053,
+            "9": 0.065067,
+            "8": 0.02296,
+            "2": 0.39168,
+            "7": 0.038594,
+            "4": 0.100823,
+            "Q": 0.017874
+          }
+        },
+        "v3": {
+          "reachable": 0.8260092422879578,
+          "answered": 0.9800000000000001,
+          "can_block": 0.8260092422879578,
+          "blocked": 0.7245425382802351,
+          "delivered": 0.10146670400772195,
+          "posterior": {
+            "4": 0.043498,
+            "6": 0.043498,
+            "7": 0.021749,
+            "8": 0.021749,
+            "9": 0.043498,
+            "10": 0.043498,
+            "Q": 0.021749,
+            "A": 0.19291,
+            "2": 0.567853
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510074,
+      "rank": {
+        "step": 58,
+        "seat": "E",
+        "actual": "A",
+        "v2": {
+          "6": 0.103093,
+          "7": 0.103093,
+          "8": 0.103093,
+          "9": 0.103093,
+          "10": 0.103093,
+          "A": 0.123711,
+          "RJ": 0.360825
+        },
+        "v3": {
+          "6": 0.063127,
+          "7": 0.063127,
+          "8": 0.063127,
+          "9": 0.063127,
+          "10": 0.063127,
+          "A": 0.0841,
+          "RJ": 0.600266
+        }
+      },
+      "single": {
+        "step": 58,
+        "seat": "E",
+        "offer": 3,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9765625,
+          "can_block": 0.5546875,
+          "blocked": 0.46875,
+          "delivered": 0.53125,
+          "posterior": {
+            "RJ": 0.398806,
+            "8": 0.108519,
+            "A": 0.123711,
+            "9": 0.130222,
+            "7": 0.081389,
+            "10": 0.075963,
+            "6": 0.081389
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9800000000000005,
+          "can_block": 0.38202819205106014,
+          "blocked": 0.3480584142848422,
+          "delivered": 0.6519415857151581,
+          "posterior": {
+            "6": 0.063127,
+            "7": 0.063127,
+            "8": 0.063127,
+            "9": 0.063127,
+            "10": 0.063127,
+            "A": 0.0841,
+            "RJ": 0.600266
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510076,
+      "rank": {
+        "step": 62,
+        "seat": "E",
+        "actual": "10",
+        "v2": {
+          "3": 0.136986,
+          "5": 0.068493,
+          "6": 0.068493,
+          "7": 0.068493,
+          "8": 0.068493,
+          "10": 0.068493,
+          "J": 0.068493,
+          "Q": 0.205479,
+          "K": 0.246575
+        },
+        "v3": {
+          "3": 0.133362,
+          "5": 0.066681,
+          "6": 0.066681,
+          "7": 0.066681,
+          "8": 0.066681,
+          "10": 0.066681,
+          "J": 0.066681,
+          "Q": 0.200043,
+          "K": 0.266508
+        }
+      },
+      "single": {
+        "step": 66,
+        "seat": "E",
+        "offer": 8,
+        "last": "10",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.5234375,
+          "answered": 1.0,
+          "can_block": 0.5,
+          "blocked": 0.40625,
+          "delivered": 0.1171875,
+          "posterior": {
+            "7": 0.091084,
+            "K": 0.201597,
+            "3": 0.173557,
+            "J": 0.082695,
+            "10": 0.052382,
+            "Q": 0.180692,
+            "8": 0.075781,
+            "5": 0.066874,
+            "6": 0.075338
+          }
+        },
+        "v3": {
+          "reachable": 0.5999132414698145,
+          "answered": 0.979999999999999,
+          "can_block": 0.571732092860036,
+          "blocked": 0.48295291412669983,
+          "delivered": 0.11696032734311523,
+          "posterior": {
+            "3": 0.133362,
+            "5": 0.066681,
+            "6": 0.066681,
+            "7": 0.066681,
+            "8": 0.066681,
+            "10": 0.066681,
+            "J": 0.066681,
+            "Q": 0.200043,
+            "K": 0.266508
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510085,
+      "rank": {
+        "step": 43,
+        "seat": "N",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.001745,
+          "6": 0.034904,
+          "7": 0.139616,
+          "9": 0.104712,
+          "10": 0.139616,
+          "J": 0.139616,
+          "K": 0.08377,
+          "A": 0.041885,
+          "2": 0.069808,
+          "BJ": 0.122164,
+          "RJ": 0.122164
+        },
+        "v3": {
+          "3": 0.001339,
+          "6": 0.026772,
+          "7": 0.107088,
+          "9": 0.080316,
+          "10": 0.107088,
+          "J": 0.107088,
+          "K": 0.071334,
+          "A": 0.035667,
+          "2": 0.087492,
+          "BJ": 0.121244,
+          "RJ": 0.254573
+        }
+      }
+    },
+    {
+      "seed": 7510086,
+      "rank": {
+        "step": 65,
+        "seat": "S",
+        "actual": "2",
+        "v2": {
+          "3": 0.045455,
+          "4": 0.136364,
+          "5": 0.045455,
+          "6": 0.045455,
+          "7": 0.045455,
+          "10": 0.090909,
+          "J": 0.227273,
+          "K": 0.163636,
+          "A": 0.109091,
+          "2": 0.090909
+        },
+        "v3": {
+          "3": 0.04179,
+          "4": 0.125369,
+          "5": 0.04179,
+          "6": 0.04179,
+          "7": 0.04179,
+          "10": 0.08358,
+          "J": 0.208949,
+          "K": 0.167023,
+          "A": 0.111349,
+          "2": 0.13657
+        }
+      }
+    },
+    {
+      "seed": 7510095,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "4": 0.094967,
+          "5": 0.14245,
+          "6": 0.047483,
+          "7": 0.094967,
+          "8": 0.047483,
+          "10": 0.047483,
+          "J": 0.047483,
+          "Q": 0.047483,
+          "K": 0.002849,
+          "2": 0.094967,
+          "BJ": 0.166192,
+          "RJ": 0.166192
+        },
+        "v3": {
+          "4": 0.068091,
+          "5": 0.102137,
+          "6": 0.034046,
+          "7": 0.068091,
+          "8": 0.034046,
+          "10": 0.034046,
+          "J": 0.034046,
+          "Q": 0.034046,
+          "K": 0.002268,
+          "2": 0.111262,
+          "BJ": 0.154184,
+          "RJ": 0.323738
+        }
+      },
+      "single": {
+        "step": 71,
+        "seat": "N",
+        "offer": 4,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.9140625,
+          "answered": 0.9921875,
+          "can_block": 0.625,
+          "blocked": 0.546875,
+          "delivered": 0.3671875,
+          "posterior": {
+            "5": 0.1161,
+            "4": 0.099959,
+            "2": 0.085472,
+            "K": 0.004011,
+            "7": 0.107411,
+            "6": 0.040554,
+            "J": 0.033919,
+            "RJ": 0.26842,
+            "8": 0.05596,
+            "10": 0.017696,
+            "BJ": 0.159436,
+            "Q": 0.011061
+          }
+        },
+        "v3": {
+          "reachable": 0.9319086696380335,
+          "answered": 0.9800000000000008,
+          "can_block": 0.5882057843665935,
+          "blocked": 0.4920452212316056,
+          "delivered": 0.4398634484064285,
+          "posterior": {
+            "4": 0.068091,
+            "5": 0.102137,
+            "6": 0.034046,
+            "7": 0.068091,
+            "8": 0.034046,
+            "10": 0.034046,
+            "J": 0.034046,
+            "Q": 0.034046,
+            "K": 0.002268,
+            "2": 0.111262,
+            "BJ": 0.154184,
+            "RJ": 0.323738
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510106,
+      "rank": {
+        "step": 61,
+        "seat": "S",
+        "actual": "A",
+        "v2": {
+          "3": 0.006173,
+          "4": 0.061728,
+          "5": 0.123457,
+          "6": 0.061728,
+          "J": 0.185185,
+          "A": 0.222222,
+          "2": 0.123457,
+          "RJ": 0.216049
+        },
+        "v3": {
+          "3": 0.004189,
+          "4": 0.041887,
+          "5": 0.083774,
+          "6": 0.041887,
+          "J": 0.125661,
+          "A": 0.167412,
+          "2": 0.136888,
+          "RJ": 0.398301
+        }
+      },
+      "single": {
+        "step": 61,
+        "seat": "S",
+        "offer": 8,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.671875,
+          "answered": 0.8984375,
+          "can_block": 0.34375,
+          "blocked": 0.34375,
+          "delivered": 0.328125,
+          "posterior": {
+            "A": 0.203818,
+            "J": 0.223087,
+            "5": 0.14666,
+            "RJ": 0.146199,
+            "4": 0.097773,
+            "2": 0.099615,
+            "3": 0.004579,
+            "6": 0.078269
+          }
+        },
+        "v3": {
+          "reachable": 0.8282628981741387,
+          "answered": 0.9170777358387103,
+          "can_block": 0.2505451191020277,
+          "blocked": 0.23044155161685773,
+          "delivered": 0.5978213465572809,
+          "posterior": {
+            "3": 0.004189,
+            "4": 0.041887,
+            "5": 0.083774,
+            "6": 0.041887,
+            "J": 0.125661,
+            "A": 0.167412,
+            "2": 0.136888,
+            "RJ": 0.398301
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510116,
+      "rank": {
+        "step": 54,
+        "seat": "E",
+        "actual": "9",
+        "v2": {
+          "3": 0.096918,
+          "4": 0.145377,
+          "5": 0.096918,
+          "6": 0.145377,
+          "7": 0.193836,
+          "9": 0.048459,
+          "10": 0.096918,
+          "K": 0.174452,
+          "A": 0.001745
+        },
+        "v3": {
+          "3": 0.095072,
+          "4": 0.142608,
+          "5": 0.095072,
+          "6": 0.142608,
+          "7": 0.190144,
+          "9": 0.047536,
+          "10": 0.095072,
+          "K": 0.189989,
+          "A": 0.0019
+        }
+      },
+      "single": {
+        "step": 54,
+        "seat": "E",
+        "offer": 10,
+        "last": "9",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.2421875,
+          "answered": 0.984375,
+          "can_block": 0.2421875,
+          "blocked": 0.2421875,
+          "delivered": 0.0,
+          "posterior": {
+            "7": 0.036219,
+            "6": 0.112272,
+            "3": 0.132859,
+            "10": 0.187503,
+            "5": 0.044803,
+            "K": 0.260656,
+            "A": 0.001296,
+            "4": 0.144596,
+            "9": 0.079796
+          }
+        },
+        "v3": {
+          "reachable": 0.1918890275606948,
+          "answered": 0.9790604477037473,
+          "can_block": 0.19148507389520356,
+          "blocked": 0.18669797229154214,
+          "delivered": 0.005191055269152686,
+          "posterior": {
+            "3": 0.095072,
+            "4": 0.142608,
+            "5": 0.095072,
+            "6": 0.142608,
+            "7": 0.190144,
+            "9": 0.047536,
+            "10": 0.095072,
+            "K": 0.189989,
+            "A": 0.0019
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510118,
+      "rank": {
+        "step": 65,
+        "seat": "S",
+        "actual": "J",
+        "v2": {
+          "3": 0.082988,
+          "4": 0.248963,
+          "7": 0.012448,
+          "J": 0.165975,
+          "K": 0.19917,
+          "RJ": 0.290456
+        },
+        "v3": {
+          "3": 0.054575,
+          "4": 0.163725,
+          "7": 0.008186,
+          "J": 0.10915,
+          "K": 0.145415,
+          "RJ": 0.518949
+        }
+      },
+      "single": {
+        "step": 65,
+        "seat": "S",
+        "offer": 12,
+        "last": "J",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.3984375,
+          "answered": 0.953125,
+          "can_block": 0.2265625,
+          "blocked": 0.2265625,
+          "delivered": 0.171875,
+          "posterior": {
+            "7": 0.02006,
+            "K": 0.208414,
+            "4": 0.392376,
+            "J": 0.133731,
+            "RJ": 0.170674,
+            "3": 0.074746
+          }
+        },
+        "v3": {
+          "reachable": 0.6643640490264181,
+          "answered": 0.9723817247203673,
+          "can_block": 0.13764110799336265,
+          "blocked": 0.1348882858334954,
+          "delivered": 0.5294757631929229,
+          "posterior": {
+            "3": 0.054575,
+            "4": 0.163725,
+            "7": 0.008186,
+            "J": 0.10915,
+            "K": 0.145415,
+            "RJ": 0.518949
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510123,
+      "rank": {
+        "step": 68,
+        "seat": "W",
+        "actual": "J",
+        "v2": {
+          "3": 0.083333,
+          "4": 0.166667,
+          "6": 0.083333,
+          "7": 0.166667,
+          "8": 0.083333,
+          "9": 0.041667,
+          "J": 0.041667,
+          "Q": 0.083333,
+          "K": 0.1,
+          "A": 0.15
+        },
+        "v3": {
+          "3": 0.081099,
+          "4": 0.162198,
+          "6": 0.081099,
+          "7": 0.162198,
+          "8": 0.081099,
+          "9": 0.040549,
+          "J": 0.040549,
+          "Q": 0.081099,
+          "K": 0.108044,
+          "A": 0.162066
+        }
+      },
+      "single": {
+        "step": 76,
+        "seat": "W",
+        "offer": 3,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.9296875,
+          "answered": 0.9609375,
+          "can_block": 0.90625,
+          "blocked": 0.6875,
+          "delivered": 0.2421875,
+          "posterior": {
+            "9": 0.073312,
+            "Q": 0.138791,
+            "K": 0.16599,
+            "8": 0.090825,
+            "6": 0.100474,
+            "3": 0.085474,
+            "7": 0.030956,
+            "A": 0.25409,
+            "J": 0.06009
+          }
+        },
+        "v3": {
+          "reachable": 0.9032004142077282,
+          "answered": 0.9799999999999993,
+          "can_block": 0.8888567478296314,
+          "blocked": 0.7438515038242803,
+          "delivered": 0.15934891038344814,
+          "posterior": {
+            "3": 0.0968,
+            "6": 0.0968,
+            "7": 0.193599,
+            "8": 0.0968,
+            "9": 0.0484,
+            "J": 0.0484,
+            "Q": 0.0968,
+            "K": 0.128961,
+            "A": 0.193442
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510129,
+      "rank": {
+        "step": 79,
+        "seat": "N",
+        "actual": "J",
+        "v2": {
+          "4": 0.096154,
+          "8": 0.096154,
+          "9": 0.096154,
+          "10": 0.096154,
+          "J": 0.192308,
+          "Q": 0.192308,
+          "K": 0.230769
+        },
+        "v3": {
+          "4": 0.093769,
+          "8": 0.093769,
+          "9": 0.093769,
+          "10": 0.093769,
+          "J": 0.187538,
+          "Q": 0.187538,
+          "K": 0.249847
+        }
+      },
+      "single": {
+        "step": 79,
+        "seat": "N",
+        "offer": 10,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.5859375,
+          "answered": 0.984375,
+          "can_block": 0.515625,
+          "blocked": 0.46875,
+          "delivered": 0.1171875,
+          "posterior": {
+            "Q": 0.143219,
+            "J": 0.199966,
+            "4": 0.163599,
+            "8": 0.120363,
+            "9": 0.103791,
+            "K": 0.23906,
+            "10": 0.030002
+          }
+        },
+        "v3": {
+          "reachable": 0.6249237484192482,
+          "answered": 0.9800000000000006,
+          "can_block": 0.5433165075497992,
+          "blocked": 0.4883724596896833,
+          "delivered": 0.1365512887295647,
+          "posterior": {
+            "4": 0.093769,
+            "8": 0.093769,
+            "9": 0.093769,
+            "10": 0.093769,
+            "J": 0.187538,
+            "Q": 0.187538,
+            "K": 0.249847
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510134,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "A",
+        "v2": {
+          "3": 0.046083,
+          "5": 0.138249,
+          "10": 0.230415,
+          "Q": 0.092166,
+          "K": 0.110599,
+          "A": 0.221198,
+          "BJ": 0.16129
+        },
+        "v3": {
+          "3": 0.042513,
+          "5": 0.127539,
+          "10": 0.212565,
+          "Q": 0.085026,
+          "K": 0.113276,
+          "A": 0.226551,
+          "BJ": 0.192531
+        }
+      }
+    },
+    {
+      "seed": 7510137,
+      "rank": {
+        "step": 60,
+        "seat": "W",
+        "actual": "BJ",
+        "v2": {
+          "8": 0.16129,
+          "J": 0.080645,
+          "Q": 0.080645,
+          "K": 0.387097,
+          "2": 0.008065,
+          "BJ": 0.282258
+        },
+        "v3": {
+          "8": 0.079961,
+          "J": 0.03998,
+          "Q": 0.03998,
+          "K": 0.213055,
+          "2": 0.006533,
+          "BJ": 0.62049
+        }
+      },
+      "single": {
+        "step": 60,
+        "seat": "W",
+        "offer": 8,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.7734375,
+          "answered": 0.9765625,
+          "can_block": 0.6796875,
+          "blocked": 0.4140625,
+          "delivered": 0.359375,
+          "posterior": {
+            "BJ": 0.350633,
+            "2": 0.012129,
+            "8": 0.225241,
+            "K": 0.197461,
+            "J": 0.09828,
+            "Q": 0.116257
+          }
+        },
+        "v3": {
+          "reachable": 0.9200391791967223,
+          "answered": 0.9800000000000009,
+          "can_block": 0.7676333933529144,
+          "blocked": 0.44613173964787267,
+          "delivered": 0.47390743954884934,
+          "posterior": {
+            "8": 0.079961,
+            "J": 0.03998,
+            "Q": 0.03998,
+            "K": 0.213055,
+            "2": 0.006533,
+            "BJ": 0.62049
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510151,
+      "rank": {
+        "step": 51,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "3": 0.136333,
+          "4": 0.090888,
+          "7": 0.090888,
+          "9": 0.045444,
+          "10": 0.181777,
+          "J": 0.045444,
+          "Q": 0.045444,
+          "K": 0.054533,
+          "A": 0.054533,
+          "2": 0.090888,
+          "BJ": 0.159055,
+          "RJ": 0.004772
+        },
+        "v3": {
+          "3": 0.105387,
+          "4": 0.070258,
+          "7": 0.070258,
+          "9": 0.035129,
+          "10": 0.140516,
+          "J": 0.035129,
+          "Q": 0.035129,
+          "K": 0.046801,
+          "A": 0.08334,
+          "2": 0.152868,
+          "BJ": 0.21184,
+          "RJ": 0.013344
+        }
+      }
+    },
+    {
+      "seed": 7510152,
+      "rank": {
+        "step": 72,
+        "seat": "W",
+        "actual": "5",
+        "v2": {
+          "3": 0.002481,
+          "4": 0.049628,
+          "5": 0.099256,
+          "6": 0.049628,
+          "7": 0.099256,
+          "9": 0.099256,
+          "10": 0.099256,
+          "Q": 0.148883,
+          "A": 0.17866,
+          "RJ": 0.173697
+        },
+        "v3": {
+          "3": 0.00055,
+          "4": 0.037707,
+          "5": 0.075414,
+          "6": 0.037707,
+          "7": 0.075414,
+          "9": 0.075414,
+          "10": 0.075414,
+          "Q": 0.113121,
+          "A": 0.150705,
+          "RJ": 0.358553
+        }
+      },
+      "single": {
+        "step": 72,
+        "seat": "W",
+        "offer": 11,
+        "last": "5",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.46875,
+          "answered": 0.6328125,
+          "can_block": 0.1328125,
+          "blocked": 0.1328125,
+          "delivered": 0.3359375,
+          "posterior": {
+            "10": 0.089528,
+            "Q": 0.156536,
+            "7": 0.141997,
+            "9": 0.098752,
+            "5": 0.083703,
+            "A": 0.160706,
+            "4": 0.055921,
+            "RJ": 0.16866,
+            "6": 0.04165,
+            "3": 0.002549
+          }
+        },
+        "v3": {
+          "reachable": 0.6223796912861177,
+          "answered": 0.6830093714405293,
+          "can_block": 0.1156341842230308,
+          "blocked": 0.10807937131318093,
+          "delivered": 0.5143003199729368,
+          "posterior": {
+            "3": 0.00055,
+            "4": 0.037707,
+            "5": 0.075414,
+            "6": 0.037707,
+            "7": 0.075414,
+            "9": 0.075414,
+            "10": 0.075414,
+            "Q": 0.113121,
+            "A": 0.150705,
+            "RJ": 0.358553
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510155,
+      "rank": {
+        "step": 69,
+        "seat": "S",
+        "actual": "J",
+        "v2": {
+          "3": 0.175824,
+          "4": 0.131868,
+          "5": 0.087912,
+          "7": 0.043956,
+          "8": 0.002198,
+          "9": 0.087912,
+          "10": 0.087912,
+          "J": 0.043956,
+          "Q": 0.131868,
+          "A": 0.052747,
+          "RJ": 0.153846
+        },
+        "v3": {
+          "3": 0.138451,
+          "4": 0.103838,
+          "5": 0.069225,
+          "7": 0.034613,
+          "8": 0.001731,
+          "9": 0.069225,
+          "10": 0.069225,
+          "J": 0.034613,
+          "Q": 0.103838,
+          "A": 0.046113,
+          "RJ": 0.329129
+        }
+      }
+    },
+    {
+      "seed": 7510157,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "5",
+        "v2": {
+          "5": 0.11236,
+          "9": 0.11236,
+          "10": 0.11236,
+          "J": 0.11236,
+          "Q": 0.011236,
+          "K": 0.269663,
+          "A": 0.269663
+        },
+        "v3": {
+          "5": 0.106056,
+          "9": 0.106056,
+          "10": 0.106056,
+          "J": 0.106056,
+          "Q": 0.010606,
+          "K": 0.282586,
+          "A": 0.282586
+        }
+      }
+    },
+    {
+      "seed": 7510175,
+      "rank": {
+        "step": 82,
+        "seat": "E",
+        "actual": "2",
+        "v2": {
+          "4": 0.204082,
+          "J": 0.102041,
+          "A": 0.489796,
+          "2": 0.204082
+        },
+        "v3": {
+          "4": 0.172458,
+          "J": 0.086229,
+          "A": 0.459514,
+          "2": 0.281799
+        }
+      }
+    },
+    {
+      "seed": 7510190,
+      "rank": {
+        "step": 61,
+        "seat": "S",
+        "actual": "A",
+        "v2": {
+          "3": 0.15,
+          "4": 0.15,
+          "5": 0.05,
+          "9": 0.1,
+          "Q": 0.05,
+          "K": 0.24,
+          "A": 0.06,
+          "2": 0.2
+        },
+        "v3": {
+          "3": 0.105806,
+          "4": 0.105806,
+          "5": 0.035269,
+          "9": 0.070537,
+          "Q": 0.062804,
+          "K": 0.250263,
+          "A": 0.062566,
+          "2": 0.306949
+        }
+      },
+      "single": {
+        "step": 61,
+        "seat": "S",
+        "offer": 9,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.4765625,
+          "answered": 0.9765625,
+          "can_block": 0.4765625,
+          "blocked": 0.3984375,
+          "delivered": 0.078125,
+          "posterior": {
+            "3": 0.156374,
+            "4": 0.159938,
+            "K": 0.08345,
+            "9": 0.110952,
+            "A": 0.092324,
+            "2": 0.248031,
+            "Q": 0.095871,
+            "5": 0.05306
+          }
+        },
+        "v3": {
+          "reachable": 0.6825824940353312,
+          "answered": 0.9799999999999992,
+          "can_block": 0.6825824940353312,
+          "blocked": 0.5652492850510165,
+          "delivered": 0.11733320898431461,
+          "posterior": {
+            "3": 0.105806,
+            "4": 0.105806,
+            "5": 0.035269,
+            "9": 0.070537,
+            "Q": 0.062804,
+            "K": 0.250263,
+            "A": 0.062566,
+            "2": 0.306949
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510193,
+      "rank": {
+        "step": 64,
+        "seat": "W",
+        "actual": "RJ",
+        "v2": {
+          "4": 0.040323,
+          "6": 0.040323,
+          "7": 0.040323,
+          "9": 0.120968,
+          "Q": 0.040323,
+          "K": 0.048387,
+          "A": 0.145161,
+          "2": 0.241935,
+          "BJ": 0.141129,
+          "RJ": 0.141129
+        },
+        "v3": {
+          "4": 0.023332,
+          "6": 0.023332,
+          "7": 0.023332,
+          "9": 0.069996,
+          "Q": 0.023332,
+          "K": 0.031084,
+          "A": 0.093253,
+          "2": 0.22875,
+          "BJ": 0.188163,
+          "RJ": 0.295426
+        }
+      }
+    },
+    {
+      "seed": 7510200,
+      "rank": {
+        "step": 88,
+        "seat": "W",
+        "actual": "2",
+        "v2": {
+          "3": 0.086207,
+          "5": 0.172414,
+          "6": 0.086207,
+          "9": 0.086207,
+          "10": 0.086207,
+          "K": 0.206897,
+          "A": 0.103448,
+          "2": 0.172414
+        },
+        "v3": {
+          "3": 0.023239,
+          "5": 0.159279,
+          "6": 0.07964,
+          "9": 0.07964,
+          "10": 0.07964,
+          "K": 0.212199,
+          "A": 0.1061,
+          "2": 0.260264
+        }
+      },
+      "single": {
+        "step": 88,
+        "seat": "W",
+        "offer": 15,
+        "last": "2",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "9": 0.052949,
+            "2": 0.205289,
+            "5": 0.211645,
+            "A": 0.087331,
+            "10": 0.078749,
+            "K": 0.19108,
+            "6": 0.079307,
+            "3": 0.09365
+          }
+        },
+        "v3": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "3": 0.023239,
+            "5": 0.159279,
+            "6": 0.07964,
+            "9": 0.07964,
+            "10": 0.07964,
+            "K": 0.212199,
+            "A": 0.1061,
+            "2": 0.260264
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510210,
+      "rank": {
+        "step": 66,
+        "seat": "E",
+        "actual": "K",
+        "v2": {
+          "6": 0.141844,
+          "8": 0.070922,
+          "J": 0.070922,
+          "Q": 0.070922,
+          "K": 0.085106,
+          "A": 0.170213,
+          "2": 0.141844,
+          "RJ": 0.248227
+        },
+        "v3": {
+          "6": 0.091854,
+          "8": 0.045927,
+          "J": 0.045927,
+          "Q": 0.045927,
+          "K": 0.061186,
+          "A": 0.122372,
+          "2": 0.150091,
+          "RJ": 0.436716
+        }
+      },
+      "single": {
+        "step": 66,
+        "seat": "E",
+        "offer": 4,
+        "last": "K",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9375,
+          "can_block": 0.65625,
+          "blocked": 0.515625,
+          "delivered": 0.484375,
+          "posterior": {
+            "K": 0.083528,
+            "8": 0.091179,
+            "RJ": 0.299844,
+            "6": 0.123454,
+            "A": 0.148994,
+            "Q": 0.064611,
+            "J": 0.069716,
+            "2": 0.118674
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9799999999999994,
+          "can_block": 0.49548319042452676,
+          "blocked": 0.4460132794990026,
+          "delivered": 0.5539867205009975,
+          "posterior": {
+            "6": 0.091854,
+            "8": 0.045927,
+            "J": 0.045927,
+            "Q": 0.045927,
+            "K": 0.061186,
+            "A": 0.122372,
+            "2": 0.150091,
+            "RJ": 0.436716
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510212,
+      "rank": {
+        "step": 74,
+        "seat": "E",
+        "actual": "J",
+        "v2": {
+          "4": 0.428571,
+          "8": 0.142857,
+          "J": 0.142857,
+          "Q": 0.285714
+        },
+        "v3": {
+          "4": 0.428571,
+          "8": 0.142857,
+          "J": 0.142857,
+          "Q": 0.285714
+        }
+      }
+    },
+    {
+      "seed": 7510214,
+      "rank": {
+        "step": 41,
+        "seat": "S",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.111888,
+          "4": 0.055944,
+          "5": 0.111888,
+          "6": 0.055944,
+          "7": 0.027972,
+          "8": 0.027972,
+          "9": 0.027972,
+          "10": 0.055944,
+          "J": 0.004196,
+          "Q": 0.055944,
+          "K": 0.100699,
+          "A": 0.167832,
+          "BJ": 0.097902,
+          "RJ": 0.097902
+        },
+        "v3": {
+          "3": 0.091229,
+          "4": 0.045615,
+          "5": 0.091229,
+          "6": 0.045615,
+          "7": 0.022807,
+          "8": 0.022807,
+          "9": 0.022807,
+          "10": 0.045615,
+          "J": 0.003421,
+          "Q": 0.045615,
+          "K": 0.091155,
+          "A": 0.151925,
+          "BJ": 0.103288,
+          "RJ": 0.216873
+        }
+      },
+      "single": {
+        "step": 41,
+        "seat": "S",
+        "offer": 9,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.5,
+          "answered": 0.984375,
+          "can_block": 0.4765625,
+          "blocked": 0.3671875,
+          "delivered": 0.1328125,
+          "posterior": {
+            "3": 0.092845,
+            "8": 0.041671,
+            "5": 0.12449,
+            "A": 0.101816,
+            "10": 0.025769,
+            "BJ": 0.120053,
+            "K": 0.101135,
+            "Q": 0.101644,
+            "J": 0.008982,
+            "6": 0.045244,
+            "4": 0.05894,
+            "7": 0.116306,
+            "RJ": 0.029503,
+            "9": 0.031603
+          }
+        },
+        "v3": {
+          "reachable": 0.6578909540220308,
+          "answered": 0.9800000000000003,
+          "can_block": 0.5960729938817592,
+          "blocked": 0.43820351832139043,
+          "delivered": 0.2196874357006405,
+          "posterior": {
+            "3": 0.091229,
+            "4": 0.045615,
+            "5": 0.091229,
+            "6": 0.045615,
+            "7": 0.022807,
+            "8": 0.022807,
+            "9": 0.022807,
+            "10": 0.045615,
+            "J": 0.003421,
+            "Q": 0.045615,
+            "K": 0.091155,
+            "A": 0.151925,
+            "BJ": 0.103288,
+            "RJ": 0.216873
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510215,
+      "rank": {
+        "step": 74,
+        "seat": "E",
+        "actual": "RJ",
+        "v2": {
+          "4": 0.183486,
+          "9": 0.091743,
+          "J": 0.183486,
+          "K": 0.110092,
+          "A": 0.110092,
+          "RJ": 0.321101
+        },
+        "v3": {
+          "4": 0.037038,
+          "9": 0.063464,
+          "J": 0.126927,
+          "K": 0.084549,
+          "A": 0.084549,
+          "RJ": 0.603472
+        }
+      },
+      "single": {
+        "step": 74,
+        "seat": "E",
+        "offer": 5,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.8203125,
+          "answered": 1.0,
+          "can_block": 0.4375,
+          "blocked": 0.3828125,
+          "delivered": 0.4375,
+          "posterior": {
+            "J": 0.212559,
+            "A": 0.120636,
+            "9": 0.088459,
+            "4": 0.189418,
+            "RJ": 0.288732,
+            "K": 0.100196
+          }
+        },
+        "v3": {
+          "reachable": 0.962962099478465,
+          "answered": 0.9799999999999996,
+          "can_block": 0.30945068008902216,
+          "blocked": 0.26859640952174246,
+          "delivered": 0.6943656899567221,
+          "posterior": {
+            "4": 0.037038,
+            "9": 0.063464,
+            "J": 0.126927,
+            "K": 0.084549,
+            "A": 0.084549,
+            "RJ": 0.603472
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510216,
+      "rank": {
+        "step": 62,
+        "seat": "E",
+        "actual": "RJ",
+        "v2": {
+          "4": 0.148148,
+          "10": 0.074074,
+          "J": 0.074074,
+          "K": 0.266667,
+          "A": 0.177778,
+          "RJ": 0.259259
+        },
+        "v3": {
+          "4": 0.085752,
+          "10": 0.042876,
+          "J": 0.042876,
+          "K": 0.171365,
+          "A": 0.114243,
+          "RJ": 0.542887
+        }
+      },
+      "single": {
+        "step": 62,
+        "seat": "E",
+        "offer": 9,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.8203125,
+          "answered": 0.96875,
+          "can_block": 0.5625,
+          "blocked": 0.46875,
+          "delivered": 0.3515625,
+          "posterior": {
+            "K": 0.248498,
+            "10": 0.080901,
+            "4": 0.155844,
+            "A": 0.181168,
+            "J": 0.073552,
+            "RJ": 0.260037
+          }
+        },
+        "v3": {
+          "reachable": 0.914247783445959,
+          "answered": 0.9799999999999983,
+          "can_block": 0.3621488922022674,
+          "blocked": 0.33597300999208585,
+          "delivered": 0.5782747734538728,
+          "posterior": {
+            "4": 0.085752,
+            "10": 0.042876,
+            "J": 0.042876,
+            "K": 0.171365,
+            "A": 0.114243,
+            "RJ": 0.542887
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510220,
+      "rank": {
+        "step": 54,
+        "seat": "E",
+        "actual": "Q",
+        "v2": {
+          "4": 0.002257,
+          "6": 0.090293,
+          "8": 0.13544,
+          "10": 0.225734,
+          "J": 0.13544,
+          "Q": 0.090293,
+          "K": 0.054176,
+          "A": 0.108352,
+          "RJ": 0.158014
+        },
+        "v3": {
+          "4": 0.001751,
+          "6": 0.070039,
+          "8": 0.105058,
+          "10": 0.175097,
+          "J": 0.105058,
+          "Q": 0.070039,
+          "K": 0.046654,
+          "A": 0.093309,
+          "RJ": 0.332996
+        }
+      },
+      "single": {
+        "step": 54,
+        "seat": "E",
+        "offer": 3,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9921875,
+          "can_block": 0.71875,
+          "blocked": 0.6328125,
+          "delivered": 0.3671875,
+          "posterior": {
+            "A": 0.124906,
+            "10": 0.217508,
+            "J": 0.123419,
+            "4": 0.002754,
+            "Q": 0.116093,
+            "K": 0.046224,
+            "8": 0.115032,
+            "6": 0.094601,
+            "RJ": 0.159464
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9799999999999995,
+          "can_block": 0.5756530945480605,
+          "blocked": 0.49587590611680527,
+          "delivered": 0.5041240938831943,
+          "posterior": {
+            "4": 0.001751,
+            "6": 0.070039,
+            "8": 0.105058,
+            "10": 0.175097,
+            "J": 0.105058,
+            "Q": 0.070039,
+            "K": 0.046654,
+            "A": 0.093309,
+            "RJ": 0.332996
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510221,
+      "rank": {
+        "step": 64,
+        "seat": "W",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.06192,
+          "6": 0.247678,
+          "10": 0.123839,
+          "J": 0.123839,
+          "Q": 0.003096,
+          "A": 0.22291,
+          "BJ": 0.216718
+        },
+        "v3": {
+          "3": 0.026132,
+          "6": 0.10453,
+          "10": 0.052265,
+          "J": 0.052265,
+          "Q": 0.001307,
+          "A": 0.357929,
+          "BJ": 0.405572
+        }
+      },
+      "single": {
+        "step": 64,
+        "seat": "W",
+        "offer": 9,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.8046875,
+          "answered": 0.9921875,
+          "can_block": 0.71875,
+          "blocked": 0.5390625,
+          "delivered": 0.265625,
+          "posterior": {
+            "A": 0.237182,
+            "10": 0.090567,
+            "3": 0.082712,
+            "J": 0.176773,
+            "6": 0.104649,
+            "Q": 0.00383,
+            "BJ": 0.304288
+          }
+        },
+        "v3": {
+          "reachable": 0.8693375831694523,
+          "answered": 0.9799999999999996,
+          "can_block": 0.7429058895755765,
+          "blocked": 0.5195193789227632,
+          "delivered": 0.3498182042466891,
+          "posterior": {
+            "3": 0.026132,
+            "6": 0.10453,
+            "10": 0.052265,
+            "J": 0.052265,
+            "Q": 0.001307,
+            "A": 0.357929,
+            "BJ": 0.405572
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510224,
+      "rank": {
+        "step": 73,
+        "seat": "S",
+        "actual": "BJ",
+        "v2": {
+          "7": 0.074074,
+          "8": 0.074074,
+          "9": 0.074074,
+          "BJ": 0.518519,
+          "RJ": 0.259259
+        },
+        "v3": {
+          "7": 0.046368,
+          "8": 0.046368,
+          "9": 0.046368,
+          "BJ": 0.419981,
+          "RJ": 0.440913
+        }
+      }
+    },
+    {
+      "seed": 7510225,
+      "rank": {
+        "step": 70,
+        "seat": "E",
+        "actual": "RJ",
+        "v2": {
+          "7": 0.290698,
+          "Q": 0.116279,
+          "A": 0.069767,
+          "2": 0.116279,
+          "BJ": 0.203488,
+          "RJ": 0.203488
+        },
+        "v3": {
+          "7": 0.195023,
+          "Q": 0.078009,
+          "A": 0.051964,
+          "2": 0.127468,
+          "BJ": 0.176642,
+          "RJ": 0.370893
+        }
+      },
+      "single": {
+        "step": 82,
+        "seat": "E",
+        "offer": 3,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9453125,
+          "can_block": 0.3671875,
+          "blocked": 0.3046875,
+          "delivered": 0.6953125,
+          "posterior": {
+            "RJ": 0.36096,
+            "7": 0.178014,
+            "Q": 0.085471,
+            "A": 0.066438,
+            "2": 0.139875,
+            "BJ": 0.169242
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.980000000000001,
+          "can_block": 0.3810439407550661,
+          "blocked": 0.32517940181387966,
+          "delivered": 0.6748205981861212,
+          "posterior": {
+            "7": 0.195023,
+            "Q": 0.078009,
+            "A": 0.051964,
+            "2": 0.127468,
+            "BJ": 0.176642,
+            "RJ": 0.370893
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510231,
+      "rank": {
+        "step": 53,
+        "seat": "S",
+        "actual": "5",
+        "v2": {
+          "3": 0.133333,
+          "5": 0.066667,
+          "6": 0.066667,
+          "8": 0.066667,
+          "Q": 0.066667,
+          "2": 0.133333,
+          "BJ": 0.233333,
+          "RJ": 0.233333
+        },
+        "v3": {
+          "3": 0.065084,
+          "5": 0.032542,
+          "6": 0.032542,
+          "8": 0.032542,
+          "Q": 0.032542,
+          "2": 0.106347,
+          "BJ": 0.147373,
+          "RJ": 0.551029
+        }
+      },
+      "single": {
+        "step": 57,
+        "seat": "S",
+        "offer": 3,
+        "last": "5",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.859375,
+          "answered": 1.0,
+          "can_block": 0.5703125,
+          "blocked": 0.46875,
+          "delivered": 0.390625,
+          "posterior": {
+            "3": 0.142393,
+            "Q": 0.069917,
+            "8": 0.038788,
+            "5": 0.0884,
+            "BJ": 0.198357,
+            "2": 0.171273,
+            "RJ": 0.229158,
+            "6": 0.061714
+          }
+        },
+        "v3": {
+          "reachable": 0.9349164945223181,
+          "answered": 0.9799999999999996,
+          "can_block": 0.33293436343021937,
+          "blocked": 0.2508663030977536,
+          "delivered": 0.6840501914245645,
+          "posterior": {
+            "3": 0.065084,
+            "5": 0.032542,
+            "6": 0.032542,
+            "8": 0.032542,
+            "Q": 0.032542,
+            "2": 0.106347,
+            "BJ": 0.147373,
+            "RJ": 0.551029
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510237,
+      "rank": {
+        "step": 64,
+        "seat": "W",
+        "actual": "J",
+        "v2": {
+          "5": 0.088106,
+          "9": 0.088106,
+          "J": 0.132159,
+          "Q": 0.132159,
+          "K": 0.317181,
+          "2": 0.088106,
+          "BJ": 0.154185
+        },
+        "v3": {
+          "5": 0.077549,
+          "9": 0.077549,
+          "J": 0.116323,
+          "Q": 0.116323,
+          "K": 0.309942,
+          "2": 0.126715,
+          "BJ": 0.175599
+        }
+      },
+      "single": {
+        "step": 64,
+        "seat": "W",
+        "offer": 3,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9921875,
+          "can_block": 0.8828125,
+          "blocked": 0.703125,
+          "delivered": 0.296875,
+          "posterior": {
+            "K": 0.142762,
+            "9": 0.108028,
+            "2": 0.166958,
+            "J": 0.15795,
+            "5": 0.151768,
+            "Q": 0.141873,
+            "BJ": 0.130661
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9799999999999992,
+          "can_block": 0.8801929264582825,
+          "blocked": 0.7483902178298676,
+          "delivered": 0.25160978217013197,
+          "posterior": {
+            "5": 0.077549,
+            "9": 0.077549,
+            "J": 0.116323,
+            "Q": 0.116323,
+            "K": 0.309942,
+            "2": 0.126715,
+            "BJ": 0.175599
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510240,
+      "rank": {
+        "step": 69,
+        "seat": "S",
+        "actual": "3",
+        "v2": {
+          "3": 0.05,
+          "6": 0.2,
+          "7": 0.1,
+          "8": 0.1,
+          "2": 0.2,
+          "BJ": 0.35
+        },
+        "v3": {
+          "3": 0.040661,
+          "6": 0.162644,
+          "7": 0.081322,
+          "8": 0.081322,
+          "2": 0.265763,
+          "BJ": 0.368288
+        }
+      }
+    },
+    {
+      "seed": 7510246,
+      "rank": {
+        "step": 67,
+        "seat": "N",
+        "actual": "7",
+        "v2": {
+          "3": 0.131004,
+          "4": 0.087336,
+          "5": 0.043668,
+          "6": 0.087336,
+          "7": 0.087336,
+          "9": 0.131004,
+          "10": 0.087336,
+          "J": 0.043668,
+          "Q": 0.043668,
+          "K": 0.052402,
+          "A": 0.052402,
+          "BJ": 0.152838
+        },
+        "v3": {
+          "3": 0.124002,
+          "4": 0.082668,
+          "5": 0.041334,
+          "6": 0.082668,
+          "7": 0.082668,
+          "9": 0.124002,
+          "10": 0.082668,
+          "J": 0.041334,
+          "Q": 0.041334,
+          "K": 0.055067,
+          "A": 0.055067,
+          "BJ": 0.187191
+        }
+      },
+      "single": {
+        "step": 67,
+        "seat": "N",
+        "offer": 11,
+        "last": "7",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.328125,
+          "answered": 0.9765625,
+          "can_block": 0.1953125,
+          "blocked": 0.1875,
+          "delivered": 0.140625,
+          "posterior": {
+            "A": 0.068519,
+            "3": 0.139492,
+            "6": 0.125371,
+            "9": 0.105214,
+            "5": 0.062189,
+            "7": 0.076815,
+            "Q": 0.083225,
+            "4": 0.083176,
+            "10": 0.075794,
+            "K": 0.043145,
+            "BJ": 0.122515,
+            "J": 0.014545
+          }
+        },
+        "v3": {
+          "reachable": 0.3386584608518377,
+          "answered": 0.9764201948931917,
+          "can_block": 0.1410371009442683,
+          "blocked": 0.1177893149092354,
+          "delivered": 0.2208691459426023,
+          "posterior": {
+            "3": 0.124002,
+            "4": 0.082668,
+            "5": 0.041334,
+            "6": 0.082668,
+            "7": 0.082668,
+            "9": 0.124002,
+            "10": 0.082668,
+            "J": 0.041334,
+            "Q": 0.041334,
+            "K": 0.055067,
+            "A": 0.055067,
+            "BJ": 0.187191
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510247,
+      "rank": {
+        "step": 67,
+        "seat": "N",
+        "actual": "A",
+        "v2": {
+          "6": 0.155039,
+          "7": 0.232558,
+          "J": 0.077519,
+          "Q": 0.077519,
+          "A": 0.186047,
+          "BJ": 0.271318
+        },
+        "v3": {
+          "6": 0.140912,
+          "7": 0.211368,
+          "J": 0.070456,
+          "Q": 0.070456,
+          "A": 0.18773,
+          "BJ": 0.319078
+        }
+      }
+    },
+    {
+      "seed": 7510251,
+      "rank": {
+        "step": 61,
+        "seat": "S",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.050607,
+          "6": 0.202429,
+          "7": 0.202429,
+          "J": 0.050607,
+          "Q": 0.151822,
+          "K": 0.003036,
+          "A": 0.060729,
+          "2": 0.101215,
+          "RJ": 0.177126
+        },
+        "v3": {
+          "3": 0.016282,
+          "6": 0.065127,
+          "7": 0.065127,
+          "J": 0.016282,
+          "Q": 0.048845,
+          "K": 0.001085,
+          "A": 0.074336,
+          "2": 0.182346,
+          "RJ": 0.53057
+        }
+      },
+      "single": {
+        "step": 61,
+        "seat": "S",
+        "offer": 15,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": false,
+          "can_block": true,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.28125,
+          "answered": 0.9140625,
+          "can_block": 0.2734375,
+          "blocked": 0.25,
+          "delivered": 0.03125,
+          "posterior": {
+            "7": 0.096103,
+            "6": 0.086939,
+            "Q": 0.16461,
+            "RJ": 0.271865,
+            "A": 0.093608,
+            "2": 0.213069,
+            "J": 0.057415,
+            "K": 0.003793,
+            "3": 0.012597
+          }
+        },
+        "v3": {
+          "reachable": 0.5305702490507692,
+          "answered": 0.8767578247381694,
+          "can_block": 0.5135558386770914,
+          "blocked": 0.4416580212622986,
+          "delivered": 0.0889122277884707,
+          "posterior": {
+            "3": 0.016282,
+            "6": 0.065127,
+            "7": 0.065127,
+            "J": 0.016282,
+            "Q": 0.048845,
+            "K": 0.001085,
+            "A": 0.074336,
+            "2": 0.182346,
+            "RJ": 0.53057
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510257,
+      "rank": {
+        "step": 92,
+        "seat": "W",
+        "actual": "8",
+        "v2": {
+          "4": 0.5,
+          "5": 0.333333,
+          "8": 0.166667
+        },
+        "v3": {
+          "4": 0.5,
+          "5": 0.333333,
+          "8": 0.166667
+        }
+      },
+      "single": {
+        "step": 92,
+        "seat": "W",
+        "offer": 6,
+        "last": "8",
+        "actual": {
+          "reachable": true,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.234375,
+          "answered": 0.3046875,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.234375,
+          "posterior": {
+            "4": 0.429688,
+            "5": 0.335938,
+            "8": 0.234375
+          }
+        },
+        "v3": {
+          "reachable": 0.16666666666666663,
+          "answered": 0.3198985200845661,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.16666666666666663,
+          "posterior": {
+            "4": 0.5,
+            "5": 0.333333,
+            "8": 0.166667
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510258,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "10",
+        "v2": {
+          "4": 0.186047,
+          "9": 0.004651,
+          "10": 0.093023,
+          "J": 0.27907,
+          "A": 0.111628,
+          "BJ": 0.325581
+        },
+        "v3": {
+          "4": 0.167912,
+          "9": 0.004198,
+          "10": 0.083956,
+          "J": 0.251868,
+          "A": 0.11185,
+          "BJ": 0.380216
+        }
+      },
+      "single": {
+        "step": 78,
+        "seat": "E",
+        "offer": 9,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9609375,
+          "can_block": 0.5,
+          "blocked": 0.4296875,
+          "delivered": 0.5703125,
+          "posterior": {
+            "A": 0.087217,
+            "BJ": 0.433946,
+            "10": 0.111159,
+            "2": 0.25652,
+            "J": 0.111159
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9800000000000014,
+          "can_block": 0.5245505034356891,
+          "blocked": 0.40902280420640896,
+          "delivered": 0.5909771957935921,
+          "posterior": {
+            "10": 0.089855,
+            "J": 0.089855,
+            "A": 0.119709,
+            "2": 0.293649,
+            "BJ": 0.406931
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510259,
+      "rank": {
+        "step": 64,
+        "seat": "W",
+        "actual": "10",
+        "v2": {
+          "3": 0.116959,
+          "10": 0.05848,
+          "Q": 0.05848,
+          "A": 0.350877,
+          "2": 0.005848,
+          "BJ": 0.204678,
+          "RJ": 0.204678
+        },
+        "v3": {
+          "3": 0.080443,
+          "10": 0.040222,
+          "Q": 0.040222,
+          "A": 0.267925,
+          "2": 0.006572,
+          "BJ": 0.182153,
+          "RJ": 0.382463
+        }
+      },
+      "single": {
+        "step": 68,
+        "seat": "W",
+        "offer": 10,
+        "last": "10",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.765625,
+          "answered": 0.9453125,
+          "can_block": 0.3125,
+          "blocked": 0.296875,
+          "delivered": 0.46875,
+          "posterior": {
+            "A": 0.248922,
+            "2": 0.008675,
+            "10": 0.066257,
+            "RJ": 0.195685,
+            "BJ": 0.205087,
+            "3": 0.168328,
+            "Q": 0.107046
+          }
+        },
+        "v3": {
+          "reachable": 0.8793354912396276,
+          "answered": 0.9475215207621643,
+          "can_block": 0.2714573115201047,
+          "blocked": 0.24947062124181243,
+          "delivered": 0.6298648699978153,
+          "posterior": {
+            "3": 0.080443,
+            "10": 0.040222,
+            "Q": 0.040222,
+            "A": 0.267925,
+            "2": 0.006572,
+            "BJ": 0.182153,
+            "RJ": 0.382463
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510263,
+      "rank": {
+        "step": 84,
+        "seat": "W",
+        "actual": "A",
+        "v2": {
+          "3": 0.111732,
+          "6": 0.055866,
+          "7": 0.111732,
+          "8": 0.055866,
+          "9": 0.055866,
+          "10": 0.055866,
+          "J": 0.223464,
+          "A": 0.134078,
+          "BJ": 0.195531
+        },
+        "v3": {
+          "3": 0.092686,
+          "6": 0.046343,
+          "7": 0.092686,
+          "8": 0.046343,
+          "9": 0.046343,
+          "10": 0.046343,
+          "J": 0.185372,
+          "A": 0.164423,
+          "BJ": 0.279463
+        }
+      },
+      "single": {
+        "step": 99,
+        "seat": "N",
+        "offer": 16,
+        "last": "A",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "7": 0.233994,
+            "A": 0.766006
+          }
+        },
+        "v3": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "7": 0.272889,
+            "A": 0.727111
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510264,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "8",
+        "v2": {
+          "5": 0.088496,
+          "8": 0.088496,
+          "Q": 0.088496,
+          "K": 0.318584,
+          "A": 0.106195,
+          "BJ": 0.309735
+        },
+        "v3": {
+          "5": 0.077774,
+          "8": 0.077774,
+          "Q": 0.077774,
+          "K": 0.310844,
+          "A": 0.103615,
+          "BJ": 0.35222
+        }
+      }
+    },
+    {
+      "seed": 7510272,
+      "rank": {
+        "step": 84,
+        "seat": "W",
+        "actual": "3",
+        "v2": {
+          "3": 0.193237,
+          "4": 0.096618,
+          "7": 0.144928,
+          "8": 0.048309,
+          "9": 0.048309,
+          "10": 0.048309,
+          "J": 0.048309,
+          "Q": 0.048309,
+          "A": 0.057971,
+          "2": 0.096618,
+          "RJ": 0.169082
+        },
+        "v3": {
+          "3": 0.142302,
+          "4": 0.071151,
+          "7": 0.106727,
+          "8": 0.035576,
+          "9": 0.035576,
+          "10": 0.035576,
+          "J": 0.035576,
+          "Q": 0.035576,
+          "A": 0.047395,
+          "2": 0.116262,
+          "RJ": 0.338285
+        }
+      }
+    },
+    {
+      "seed": 7510273,
+      "rank": {
+        "step": 77,
+        "seat": "S",
+        "actual": "3",
+        "v2": {
+          "3": 0.196078,
+          "4": 0.098039,
+          "J": 0.196078,
+          "A": 0.117647,
+          "2": 0.392157
+        },
+        "v3": {
+          "3": 0.155421,
+          "4": 0.07771,
+          "J": 0.155421,
+          "A": 0.10353,
+          "2": 0.507919
+        }
+      }
+    },
+    {
+      "seed": 7510298,
+      "rank": {
+        "step": 87,
+        "seat": "N",
+        "actual": "A",
+        "v2": {
+          "4": 0.301205,
+          "10": 0.180723,
+          "J": 0.120482,
+          "Q": 0.180723,
+          "K": 0.144578,
+          "A": 0.072289
+        },
+        "v3": {
+          "4": 0.241965,
+          "10": 0.145179,
+          "J": 0.096786,
+          "Q": 0.258527,
+          "K": 0.171696,
+          "A": 0.085848
+        }
+      }
+    },
+    {
+      "seed": 7510300,
+      "rank": {
+        "step": 69,
+        "seat": "S",
+        "actual": "BJ",
+        "v2": {
+          "K": 0.087591,
+          "2": 0.145985,
+          "BJ": 0.510949,
+          "RJ": 0.255474
+        },
+        "v3": {
+          "K": 0.057507,
+          "2": 0.141066,
+          "BJ": 0.390971,
+          "RJ": 0.410457
+        }
+      },
+      "single": {
+        "step": 69,
+        "seat": "S",
+        "offer": 10,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.984375,
+          "can_block": 0.6640625,
+          "blocked": 0.609375,
+          "delivered": 0.390625,
+          "posterior": {
+            "2": 0.112995,
+            "RJ": 0.250804,
+            "K": 0.105903,
+            "BJ": 0.530298
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9800000000000008,
+          "can_block": 0.5218753736514166,
+          "blocked": 0.39613904520227944,
+          "delivered": 0.6038609547977215,
+          "posterior": {
+            "K": 0.057507,
+            "2": 0.141066,
+            "BJ": 0.390971,
+            "RJ": 0.410457
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510301,
+      "rank": {
+        "step": 59,
+        "seat": "N",
+        "actual": "A",
+        "v2": {
+          "3": 0.058824,
+          "4": 0.058824,
+          "5": 0.117647,
+          "6": 0.117647,
+          "7": 0.117647,
+          "8": 0.058824,
+          "9": 0.058824,
+          "10": 0.058824,
+          "K": 0.141176,
+          "A": 0.211765
+        },
+        "v3": {
+          "3": 0.056621,
+          "4": 0.056621,
+          "5": 0.113242,
+          "6": 0.113242,
+          "7": 0.113242,
+          "8": 0.056621,
+          "9": 0.056621,
+          "10": 0.056621,
+          "K": 0.150867,
+          "A": 0.2263
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 6,
+        "last": "A",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.65625,
+          "answered": 0.984375,
+          "can_block": 0.625,
+          "blocked": 0.546875,
+          "delivered": 0.109375,
+          "posterior": {
+            "K": 0.195399,
+            "7": 0.110491,
+            "3": 0.044192,
+            "5": 0.145964,
+            "6": 0.118243,
+            "A": 0.168916,
+            "8": 0.082062,
+            "10": 0.061402,
+            "4": 0.029772,
+            "9": 0.043559
+          }
+        },
+        "v3": {
+          "reachable": 0.6602731091476868,
+          "answered": 0.9800000000000003,
+          "can_block": 0.610974798398017,
+          "blocked": 0.5166562916680413,
+          "delivered": 0.1436168174796454,
+          "posterior": {
+            "3": 0.056621,
+            "4": 0.056621,
+            "5": 0.113242,
+            "6": 0.113242,
+            "7": 0.113242,
+            "8": 0.056621,
+            "9": 0.056621,
+            "10": 0.056621,
+            "K": 0.150867,
+            "A": 0.2263
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510302,
+      "rank": {
+        "step": 83,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "10": 0.195886,
+          "J": 0.195886,
+          "Q": 0.195886,
+          "2": 0.391773,
+          "BJ": 0.020568
+        },
+        "v3": {
+          "10": 0.06819,
+          "J": 0.06819,
+          "Q": 0.06819,
+          "2": 0.763682,
+          "BJ": 0.031749
+        }
+      }
+    },
+    {
+      "seed": 7510304,
+      "rank": {
+        "step": 68,
+        "seat": "W",
+        "actual": "8",
+        "v2": {
+          "8": 0.111111,
+          "10": 0.444444,
+          "2": 0.444444
+        },
+        "v3": {
+          "8": 0.086685,
+          "10": 0.346739,
+          "2": 0.566576
+        }
+      }
+    },
+    {
+      "seed": 7510306,
+      "rank": {
+        "step": 69,
+        "seat": "S",
+        "actual": "RJ",
+        "v2": {
+          "4": 0.106952,
+          "5": 0.106952,
+          "8": 0.053476,
+          "Q": 0.160428,
+          "K": 0.192513,
+          "A": 0.192513,
+          "RJ": 0.187166
+        },
+        "v3": {
+          "4": 0.078424,
+          "5": 0.078424,
+          "8": 0.039212,
+          "Q": 0.117636,
+          "K": 0.15672,
+          "A": 0.15672,
+          "RJ": 0.372864
+        }
+      },
+      "single": {
+        "step": 69,
+        "seat": "S",
+        "offer": 10,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.734375,
+          "answered": 0.9765625,
+          "can_block": 0.46875,
+          "blocked": 0.421875,
+          "delivered": 0.3125,
+          "posterior": {
+            "K": 0.201058,
+            "A": 0.152851,
+            "5": 0.123104,
+            "4": 0.106904,
+            "Q": 0.100792,
+            "8": 0.046304,
+            "RJ": 0.268987
+          }
+        },
+        "v3": {
+          "reachable": 0.8039401814409799,
+          "answered": 0.9800000000000003,
+          "can_block": 0.43107650823319493,
+          "blocked": 0.41076736161925126,
+          "delivered": 0.3931728198217283,
+          "posterior": {
+            "4": 0.078424,
+            "5": 0.078424,
+            "8": 0.039212,
+            "Q": 0.117636,
+            "K": 0.15672,
+            "A": 0.15672,
+            "RJ": 0.372864
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510307,
+      "rank": {
+        "step": 58,
+        "seat": "E",
+        "actual": "9",
+        "v2": {
+          "5": 0.361664,
+          "9": 0.361664,
+          "10": 0.271248,
+          "K": 0.005425
+        },
+        "v3": {
+          "5": 0.361448,
+          "9": 0.361448,
+          "10": 0.271086,
+          "K": 0.006019
+        }
+      }
+    },
+    {
+      "seed": 7510309,
+      "rank": {
+        "step": 65,
+        "seat": "S",
+        "actual": "4",
+        "v2": {
+          "4": 0.135135,
+          "A": 0.324324,
+          "2": 0.540541
+        },
+        "v3": {
+          "4": 0.069214,
+          "A": 0.328405,
+          "2": 0.602381
+        }
+      }
+    },
+    {
+      "seed": 7510310,
+      "rank": {
+        "step": 46,
+        "seat": "E",
+        "actual": "Q",
+        "v2": {
+          "5": 0.073529,
+          "8": 0.036765,
+          "9": 0.036765,
+          "10": 0.036765,
+          "J": 0.036765,
+          "Q": 0.110294,
+          "K": 0.088235,
+          "A": 0.176471,
+          "2": 0.147059,
+          "BJ": 0.128676,
+          "RJ": 0.128676
+        },
+        "v3": {
+          "5": 0.053238,
+          "8": 0.026619,
+          "9": 0.026619,
+          "10": 0.026619,
+          "J": 0.026619,
+          "Q": 0.079857,
+          "K": 0.070926,
+          "A": 0.141852,
+          "2": 0.173983,
+          "BJ": 0.120551,
+          "RJ": 0.253118
+        }
+      },
+      "single": {
+        "step": 46,
+        "seat": "E",
+        "offer": 6,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.875,
+          "answered": 0.984375,
+          "can_block": 0.8671875,
+          "blocked": 0.6875,
+          "delivered": 0.1875,
+          "posterior": {
+            "RJ": 0.104118,
+            "BJ": 0.142784,
+            "A": 0.024983,
+            "5": 0.088655,
+            "Q": 0.121071,
+            "J": 0.06423,
+            "9": 0.020371,
+            "2": 0.244606,
+            "K": 0.089359,
+            "8": 0.077504,
+            "10": 0.022318
+          }
+        },
+        "v3": {
+          "reachable": 0.9467621018620526,
+          "answered": 0.9800000000000003,
+          "can_block": 0.9037140213101013,
+          "blocked": 0.6765951264559755,
+          "delivered": 0.2701669754060768,
+          "posterior": {
+            "5": 0.053238,
+            "8": 0.026619,
+            "9": 0.026619,
+            "10": 0.026619,
+            "J": 0.026619,
+            "Q": 0.079857,
+            "K": 0.070926,
+            "A": 0.141852,
+            "2": 0.173983,
+            "BJ": 0.120551,
+            "RJ": 0.253118
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510316,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "2",
+        "v2": {
+          "3": 0.076775,
+          "4": 0.230326,
+          "5": 0.001919,
+          "6": 0.038388,
+          "7": 0.038388,
+          "8": 0.038388,
+          "9": 0.115163,
+          "J": 0.076775,
+          "Q": 0.076775,
+          "A": 0.230326,
+          "2": 0.076775
+        },
+        "v3": {
+          "3": 0.071481,
+          "4": 0.214444,
+          "5": 0.001787,
+          "6": 0.035741,
+          "7": 0.035741,
+          "8": 0.035741,
+          "9": 0.107222,
+          "J": 0.071481,
+          "Q": 0.071481,
+          "A": 0.238078,
+          "2": 0.116802
+        }
+      },
+      "single": {
+        "step": 57,
+        "seat": "S",
+        "offer": 5,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.7890625,
+          "answered": 0.9921875,
+          "can_block": 0.7890625,
+          "blocked": 0.7109375,
+          "delivered": 0.078125,
+          "posterior": {
+            "A": 0.34696,
+            "5": 0.001348,
+            "J": 0.060028,
+            "7": 0.038426,
+            "4": 0.125687,
+            "6": 0.065407,
+            "3": 0.062724,
+            "Q": 0.11059,
+            "2": 0.02147,
+            "9": 0.125932,
+            "8": 0.041429
+          }
+        },
+        "v3": {
+          "reachable": 0.7122870059690126,
+          "answered": 0.9800000000000012,
+          "can_block": 0.7009789814929441,
+          "blocked": 0.5601199939711473,
+          "delivered": 0.15216701199786545,
+          "posterior": {
+            "3": 0.071481,
+            "4": 0.214444,
+            "5": 0.001787,
+            "6": 0.035741,
+            "7": 0.035741,
+            "8": 0.035741,
+            "9": 0.107222,
+            "J": 0.071481,
+            "Q": 0.071481,
+            "A": 0.238078,
+            "2": 0.116802
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510328,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "J",
+        "v2": {
+          "5": 0.022543,
+          "10": 0.450857,
+          "J": 0.450857,
+          "A": 0.048693,
+          "2": 0.027051
+        },
+        "v3": {
+          "5": 0.022046,
+          "10": 0.440928,
+          "J": 0.440928,
+          "A": 0.052868,
+          "2": 0.043229
+        }
+      },
+      "single": {
+        "step": 75,
+        "seat": "N",
+        "offer": 4,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.984375,
+          "can_block": 0.9296875,
+          "blocked": 0.859375,
+          "delivered": 0.140625,
+          "posterior": {
+            "5": 0.031673,
+            "2": 0.039664,
+            "10": 0.573943,
+            "A": 0.034689,
+            "J": 0.32003
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.980000000000001,
+          "can_block": 0.9089534860481022,
+          "blocked": 0.8148593677430183,
+          "delivered": 0.18514063225698496,
+          "posterior": {
+            "5": 0.022046,
+            "10": 0.440928,
+            "J": 0.440928,
+            "A": 0.052868,
+            "2": 0.043229
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510340,
+      "rank": {
+        "step": 74,
+        "seat": "E",
+        "actual": "9",
+        "v2": {
+          "9": 0.175439,
+          "A": 0.210526,
+          "BJ": 0.614035
+        },
+        "v3": {
+          "9": 0.145751,
+          "A": 0.194177,
+          "BJ": 0.660072
+        }
+      }
+    },
+    {
+      "seed": 7510342,
+      "rank": {
+        "step": 59,
+        "seat": "N",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.114155,
+          "9": 0.114155,
+          "J": 0.057078,
+          "Q": 0.171233,
+          "K": 0.136986,
+          "A": 0.006849,
+          "BJ": 0.199772,
+          "RJ": 0.199772
+        },
+        "v3": {
+          "3": 0.033953,
+          "9": 0.033953,
+          "J": 0.016977,
+          "Q": 0.05093,
+          "K": 0.045234,
+          "A": 0.002262,
+          "BJ": 0.263476,
+          "RJ": 0.553215
+        }
+      },
+      "single": {
+        "step": 59,
+        "seat": "N",
+        "offer": 11,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.7421875,
+          "answered": 0.984375,
+          "can_block": 0.53125,
+          "blocked": 0.4765625,
+          "delivered": 0.265625,
+          "posterior": {
+            "3": 0.117757,
+            "J": 0.055734,
+            "RJ": 0.217081,
+            "BJ": 0.232989,
+            "K": 0.150948,
+            "Q": 0.118629,
+            "A": 0.008848,
+            "9": 0.098016
+          }
+        },
+        "v3": {
+          "reachable": 0.9151165520210637,
+          "answered": 0.9800000000000003,
+          "can_block": 0.3619018524399619,
+          "blocked": 0.2641923824978841,
+          "delivered": 0.65092416952318,
+          "posterior": {
+            "3": 0.033953,
+            "9": 0.033953,
+            "J": 0.016977,
+            "Q": 0.05093,
+            "K": 0.045234,
+            "A": 0.002262,
+            "BJ": 0.263476,
+            "RJ": 0.553215
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510347,
+      "rank": {
+        "step": 60,
+        "seat": "W",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.04717,
+          "4": 0.09434,
+          "6": 0.141509,
+          "J": 0.04717,
+          "A": 0.056604,
+          "2": 0.283019,
+          "BJ": 0.165094,
+          "RJ": 0.165094
+        },
+        "v3": {
+          "3": 0.025254,
+          "4": 0.050508,
+          "6": 0.075761,
+          "J": 0.025254,
+          "A": 0.033644,
+          "2": 0.24759,
+          "BJ": 0.114368,
+          "RJ": 0.427621
+        }
+      },
+      "single": {
+        "step": 71,
+        "seat": "N",
+        "offer": 3,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.96875,
+          "can_block": 0.9453125,
+          "blocked": 0.640625,
+          "delivered": 0.359375,
+          "posterior": {
+            "A": 0.142227,
+            "J": 0.135479,
+            "RJ": 0.391496,
+            "5": 0.123806,
+            "Q": 0.139185,
+            "7": 0.067807
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9800000000000002,
+          "can_block": 0.9346590904471266,
+          "blocked": 0.660474528388173,
+          "delivered": 0.33952547161182733,
+          "posterior": {
+            "5": 0.095979,
+            "7": 0.047989,
+            "J": 0.047989,
+            "Q": 0.095979,
+            "A": 0.255735,
+            "RJ": 0.456328
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510348,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.092807,
+          "4": 0.00232,
+          "5": 0.046404,
+          "6": 0.232019,
+          "8": 0.185615,
+          "K": 0.055684,
+          "A": 0.222738,
+          "BJ": 0.162413
+        },
+        "v3": {
+          "3": 0.086059,
+          "4": 0.002151,
+          "5": 0.043029,
+          "6": 0.215146,
+          "8": 0.172117,
+          "K": 0.057326,
+          "A": 0.229303,
+          "BJ": 0.194869
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 3,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.796875,
+          "answered": 0.9921875,
+          "can_block": 0.75,
+          "blocked": 0.5859375,
+          "delivered": 0.2109375,
+          "posterior": {
+            "A": 0.298646,
+            "8": 0.152149,
+            "5": 0.016472,
+            "BJ": 0.18277,
+            "3": 0.204035,
+            "6": 0.086422,
+            "4": 0.002646,
+            "K": 0.056859
+          }
+        },
+        "v3": {
+          "reachable": 0.9139414633882218,
+          "answered": 0.9800000000000004,
+          "can_block": 0.8791747787415366,
+          "blocked": 0.6924094823555179,
+          "delivered": 0.22153198103270377,
+          "posterior": {
+            "3": 0.086059,
+            "4": 0.002151,
+            "5": 0.043029,
+            "6": 0.215146,
+            "8": 0.172117,
+            "K": 0.057326,
+            "A": 0.229303,
+            "BJ": 0.194869
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510349,
+      "rank": {
+        "step": 81,
+        "seat": "S",
+        "actual": "2",
+        "v2": {
+          "4": 0.119048,
+          "5": 0.357143,
+          "K": 0.285714,
+          "2": 0.238095
+        },
+        "v3": {
+          "4": 0.041101,
+          "5": 0.123302,
+          "K": 0.375295,
+          "2": 0.460302
+        }
+      }
+    },
+    {
+      "seed": 7510353,
+      "rank": {
+        "step": 61,
+        "seat": "S",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.083333,
+          "4": 0.041667,
+          "5": 0.083333,
+          "8": 0.041667,
+          "9": 0.041667,
+          "10": 0.125,
+          "J": 0.041667,
+          "Q": 0.041667,
+          "K": 0.25,
+          "A": 0.1,
+          "2": 0.004167,
+          "BJ": 0.145833
+        },
+        "v3": {
+          "3": 0.054041,
+          "4": 0.02702,
+          "5": 0.054041,
+          "8": 0.02702,
+          "9": 0.02702,
+          "10": 0.081061,
+          "J": 0.02702,
+          "Q": 0.02702,
+          "K": 0.17999,
+          "A": 0.071996,
+          "2": 0.004415,
+          "BJ": 0.419353
+        }
+      },
+      "single": {
+        "step": 65,
+        "seat": "S",
+        "offer": 6,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.703125,
+          "answered": 0.9765625,
+          "can_block": 0.5703125,
+          "blocked": 0.5234375,
+          "delivered": 0.1796875,
+          "posterior": {
+            "A": 0.101166,
+            "8": 0.052732,
+            "10": 0.191167,
+            "5": 0.136501,
+            "K": 0.139928,
+            "Q": 0.063107,
+            "3": 0.127287,
+            "2": 0.006359,
+            "BJ": 0.059188,
+            "J": 0.05008,
+            "4": 0.037397,
+            "9": 0.035088
+          }
+        },
+        "v3": {
+          "reachable": 0.8648977157472195,
+          "answered": 0.983711879350435,
+          "can_block": 0.37946945345739025,
+          "blocked": 0.34128064588318013,
+          "delivered": 0.5236170698640396,
+          "posterior": {
+            "3": 0.054041,
+            "4": 0.02702,
+            "5": 0.054041,
+            "8": 0.02702,
+            "9": 0.02702,
+            "10": 0.081061,
+            "J": 0.02702,
+            "Q": 0.02702,
+            "K": 0.17999,
+            "A": 0.071996,
+            "2": 0.004415,
+            "BJ": 0.419353
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510368,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "A",
+        "v2": {
+          "8": 0.163934,
+          "Q": 0.245902,
+          "A": 0.098361,
+          "2": 0.491803
+        },
+        "v3": {
+          "8": 0.090208,
+          "Q": 0.240956,
+          "A": 0.080013,
+          "2": 0.588823
+        }
+      }
+    },
+    {
+      "seed": 7510369,
+      "rank": {
+        "step": 70,
+        "seat": "E",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.147059,
+          "9": 0.073529,
+          "A": 0.264706,
+          "BJ": 0.257353,
+          "RJ": 0.257353
+        },
+        "v3": {
+          "3": 0.095082,
+          "9": 0.047541,
+          "A": 0.19001,
+          "BJ": 0.215302,
+          "RJ": 0.452065
+        }
+      },
+      "single": {
+        "step": 74,
+        "seat": "E",
+        "offer": 8,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.8125,
+          "answered": 0.9453125,
+          "can_block": 0.3203125,
+          "blocked": 0.3125,
+          "delivered": 0.5,
+          "posterior": {
+            "9": 0.08268,
+            "3": 0.175496,
+            "A": 0.23642,
+            "RJ": 0.281523,
+            "BJ": 0.22388
+          }
+        },
+        "v3": {
+          "reachable": 0.9049177653242189,
+          "answered": 0.9380801633692554,
+          "can_block": 0.25670769092938156,
+          "blocked": 0.2247059866927589,
+          "delivered": 0.6802117786314602,
+          "posterior": {
+            "3": 0.095082,
+            "9": 0.047541,
+            "A": 0.19001,
+            "BJ": 0.215302,
+            "RJ": 0.452065
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510371,
+      "rank": {
+        "step": 56,
+        "seat": "W",
+        "actual": "9",
+        "v2": {
+          "3": 0.070922,
+          "4": 0.106383,
+          "5": 0.070922,
+          "6": 0.106383,
+          "7": 0.035461,
+          "8": 0.141844,
+          "9": 0.070922,
+          "Q": 0.035461,
+          "A": 0.042553,
+          "2": 0.070922,
+          "BJ": 0.124113,
+          "RJ": 0.124113
+        },
+        "v3": {
+          "3": 0.054588,
+          "4": 0.081882,
+          "5": 0.054588,
+          "6": 0.081882,
+          "7": 0.027294,
+          "8": 0.109176,
+          "9": 0.054588,
+          "Q": 0.027294,
+          "A": 0.036363,
+          "2": 0.089198,
+          "BJ": 0.123608,
+          "RJ": 0.259538
+        }
+      },
+      "single": {
+        "step": 56,
+        "seat": "W",
+        "offer": 13,
+        "last": "9",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.453125,
+          "answered": 0.9609375,
+          "can_block": 0.3359375,
+          "blocked": 0.2265625,
+          "delivered": 0.2265625,
+          "posterior": {
+            "9": 0.069906,
+            "6": 0.097273,
+            "BJ": 0.145136,
+            "3": 0.052951,
+            "RJ": 0.150202,
+            "2": 0.10013,
+            "8": 0.07212,
+            "Q": 0.001094,
+            "4": 0.103766,
+            "7": 0.07286,
+            "5": 0.089758,
+            "A": 0.044805
+          }
+        },
+        "v3": {
+          "reachable": 0.5087061577416843,
+          "answered": 0.962758142133651,
+          "can_block": 0.29725035294827595,
+          "blocked": 0.16970200621307419,
+          "delivered": 0.33900415152861,
+          "posterior": {
+            "3": 0.054588,
+            "4": 0.081882,
+            "5": 0.054588,
+            "6": 0.081882,
+            "7": 0.027294,
+            "8": 0.109176,
+            "9": 0.054588,
+            "Q": 0.027294,
+            "A": 0.036363,
+            "2": 0.089198,
+            "BJ": 0.123608,
+            "RJ": 0.259538
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510380,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "Q",
+        "v2": {
+          "4": 0.212766,
+          "5": 0.053191,
+          "6": 0.053191,
+          "7": 0.106383,
+          "8": 0.053191,
+          "9": 0.053191,
+          "10": 0.053191,
+          "Q": 0.159574,
+          "K": 0.12766,
+          "A": 0.12766
+        },
+        "v3": {
+          "4": 0.206943,
+          "5": 0.051736,
+          "6": 0.051736,
+          "7": 0.103471,
+          "8": 0.051736,
+          "9": 0.051736,
+          "10": 0.051736,
+          "Q": 0.155207,
+          "K": 0.13785,
+          "A": 0.13785
+        }
+      },
+      "single": {
+        "step": 71,
+        "seat": "N",
+        "offer": 8,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.625,
+          "answered": 0.9140625,
+          "can_block": 0.3828125,
+          "blocked": 0.34375,
+          "delivered": 0.28125,
+          "posterior": {
+            "8": 0.047908,
+            "7": 0.138882,
+            "K": 0.123674,
+            "10": 0.116202,
+            "5": 0.071018,
+            "4": 0.055545,
+            "Q": 0.202408,
+            "9": 0.093606,
+            "A": 0.087741,
+            "6": 0.063016
+          }
+        },
+        "v3": {
+          "reachable": 0.5343783071714499,
+          "answered": 0.910718789513616,
+          "can_block": 0.26364162468010033,
+          "blocked": 0.24738016109528332,
+          "delivered": 0.2869981460761663,
+          "posterior": {
+            "4": 0.206943,
+            "5": 0.051736,
+            "6": 0.051736,
+            "7": 0.103471,
+            "8": 0.051736,
+            "9": 0.051736,
+            "10": 0.051736,
+            "Q": 0.155207,
+            "K": 0.13785,
+            "A": 0.13785
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510382,
+      "rank": {
+        "step": 49,
+        "seat": "S",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.131926,
+          "4": 0.158311,
+          "5": 0.105541,
+          "6": 0.105541,
+          "10": 0.05277,
+          "J": 0.079156,
+          "K": 0.063325,
+          "A": 0.158311,
+          "2": 0.05277,
+          "RJ": 0.092348
+        },
+        "v3": {
+          "3": 0.108454,
+          "4": 0.130144,
+          "5": 0.086763,
+          "6": 0.086763,
+          "10": 0.043381,
+          "J": 0.065072,
+          "K": 0.057795,
+          "A": 0.144487,
+          "2": 0.070886,
+          "RJ": 0.206255
+        }
+      },
+      "single": {
+        "step": 49,
+        "seat": "S",
+        "offer": 6,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.609375,
+          "answered": 0.96875,
+          "can_block": 0.609375,
+          "blocked": 0.453125,
+          "delivered": 0.15625,
+          "posterior": {
+            "10": 0.095892,
+            "A": 0.158443,
+            "5": 0.081758,
+            "K": 0.0286,
+            "RJ": 0.150224,
+            "J": 0.112239,
+            "4": 0.181032,
+            "3": 0.06555,
+            "6": 0.054805,
+            "2": 0.071456
+          }
+        },
+        "v3": {
+          "reachable": 0.5878765968125073,
+          "answered": 0.9800000000000002,
+          "can_block": 0.5878765968125073,
+          "blocked": 0.4122955846254481,
+          "delivered": 0.17558101218705915,
+          "posterior": {
+            "3": 0.108454,
+            "4": 0.130144,
+            "5": 0.086763,
+            "6": 0.086763,
+            "10": 0.043381,
+            "J": 0.065072,
+            "K": 0.057795,
+            "A": 0.144487,
+            "2": 0.070886,
+            "RJ": 0.206255
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510383,
+      "rank": {
+        "step": 57,
+        "seat": "S",
+        "actual": "Q",
+        "v2": {
+          "3": 0.084388,
+          "4": 0.042194,
+          "8": 0.21097,
+          "9": 0.042194,
+          "10": 0.042194,
+          "J": 0.084388,
+          "Q": 0.042194,
+          "K": 0.151899,
+          "A": 0.151899,
+          "BJ": 0.147679
+        },
+        "v3": {
+          "3": 0.078363,
+          "4": 0.039182,
+          "8": 0.195908,
+          "9": 0.039182,
+          "10": 0.039182,
+          "J": 0.078363,
+          "Q": 0.039182,
+          "K": 0.156599,
+          "A": 0.156599,
+          "BJ": 0.177443
+        }
+      }
+    },
+    {
+      "seed": 7510392,
+      "rank": {
+        "step": 73,
+        "seat": "S",
+        "actual": "RJ",
+        "v2": {
+          "5": 0.067114,
+          "8": 0.134228,
+          "J": 0.268456,
+          "K": 0.080537,
+          "A": 0.080537,
+          "2": 0.134228,
+          "RJ": 0.234899
+        },
+        "v3": {
+          "5": 0.035529,
+          "8": 0.071059,
+          "J": 0.142117,
+          "K": 0.047334,
+          "A": 0.047334,
+          "2": 0.206764,
+          "RJ": 0.449864
+        }
+      },
+      "single": {
+        "step": 73,
+        "seat": "S",
+        "offer": 9,
+        "last": "RJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.6953125,
+          "answered": 0.96875,
+          "can_block": 0.671875,
+          "blocked": 0.4609375,
+          "delivered": 0.234375,
+          "posterior": {
+            "2": 0.090373,
+            "A": 0.116621,
+            "8": 0.200358,
+            "J": 0.095456,
+            "RJ": 0.299961,
+            "5": 0.104691,
+            "K": 0.092541
+          }
+        },
+        "v3": {
+          "reachable": 0.8934121129794435,
+          "answered": 0.9799999999999999,
+          "can_block": 0.8460230404431078,
+          "blocked": 0.4947653231055724,
+          "delivered": 0.39864678987387103,
+          "posterior": {
+            "5": 0.035529,
+            "8": 0.071059,
+            "J": 0.142117,
+            "K": 0.047334,
+            "A": 0.047334,
+            "2": 0.206764,
+            "RJ": 0.449864
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510394,
+      "rank": {
+        "step": 66,
+        "seat": "E",
+        "actual": "2",
+        "v2": {
+          "5": 0.076923,
+          "8": 0.076923,
+          "10": 0.153846,
+          "2": 0.153846,
+          "BJ": 0.269231,
+          "RJ": 0.269231
+        },
+        "v3": {
+          "5": 0.046936,
+          "8": 0.046936,
+          "10": 0.093872,
+          "2": 0.153387,
+          "BJ": 0.21256,
+          "RJ": 0.446309
+        }
+      }
+    },
+    {
+      "seed": 7510398,
+      "rank": {
+        "step": 97,
+        "seat": "S",
+        "actual": "A",
+        "v2": {
+          "5": 0.234742,
+          "9": 0.234742,
+          "Q": 0.234742,
+          "K": 0.014085,
+          "A": 0.28169
+        },
+        "v3": {
+          "5": 0.227332,
+          "9": 0.227332,
+          "Q": 0.227332,
+          "K": 0.015143,
+          "A": 0.302862
+        }
+      }
+    },
+    {
+      "seed": 7510402,
+      "rank": {
+        "step": 70,
+        "seat": "E",
+        "actual": "4",
+        "v2": {
+          "4": 0.158604,
+          "7": 0.158604,
+          "8": 0.158604,
+          "10": 0.158604,
+          "J": 0.158604,
+          "A": 0.190325,
+          "RJ": 0.016653
+        },
+        "v3": {
+          "4": 0.146194,
+          "7": 0.146194,
+          "8": 0.146194,
+          "10": 0.146194,
+          "J": 0.146194,
+          "A": 0.194766,
+          "RJ": 0.074265
+        }
+      },
+      "single": {
+        "step": 82,
+        "seat": "E",
+        "offer": 12,
+        "last": "4",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.2109375,
+          "answered": 0.2890625,
+          "can_block": 0.046875,
+          "blocked": 0.046875,
+          "delivered": 0.1640625,
+          "posterior": {
+            "J": 0.217697,
+            "10": 0.145131,
+            "8": 0.217745,
+            "A": 0.178679,
+            "RJ": 0.022858,
+            "7": 0.136145,
+            "4": 0.081745
+          }
+        },
+        "v3": {
+          "reachable": 0.2690313217305719,
+          "answered": 0.29294901097473786,
+          "can_block": 0.06718329393762906,
+          "blocked": 0.06718329393762906,
+          "delivered": 0.2018480277929429,
+          "posterior": {
+            "4": 0.146194,
+            "7": 0.146194,
+            "8": 0.146194,
+            "10": 0.146194,
+            "J": 0.146194,
+            "A": 0.194766,
+            "RJ": 0.074265
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510403,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "4": 0.076336,
+          "7": 0.076336,
+          "8": 0.076336,
+          "J": 0.076336,
+          "Q": 0.076336,
+          "K": 0.366412,
+          "A": 0.091603,
+          "2": 0.160305
+        },
+        "v3": {
+          "4": 0.066257,
+          "7": 0.066257,
+          "8": 0.066257,
+          "J": 0.066257,
+          "Q": 0.066257,
+          "K": 0.353085,
+          "A": 0.088271,
+          "2": 0.227357
+        }
+      },
+      "single": {
+        "step": 63,
+        "seat": "N",
+        "offer": 8,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.78125,
+          "answered": 0.9765625,
+          "can_block": 0.734375,
+          "blocked": 0.6171875,
+          "delivered": 0.1640625,
+          "posterior": {
+            "2": 0.229345,
+            "K": 0.306537,
+            "Q": 0.116445,
+            "8": 0.050441,
+            "A": 0.089867,
+            "J": 0.054831,
+            "4": 0.074298,
+            "7": 0.078237
+          }
+        },
+        "v3": {
+          "reachable": 0.8012280514993672,
+          "answered": 0.98,
+          "can_block": 0.7423712132275797,
+          "blocked": 0.6489747555454349,
+          "delivered": 0.15225329595393225,
+          "posterior": {
+            "4": 0.066257,
+            "7": 0.066257,
+            "8": 0.066257,
+            "J": 0.066257,
+            "Q": 0.066257,
+            "K": 0.353085,
+            "A": 0.088271,
+            "2": 0.227357
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510406,
+      "rank": {
+        "step": 88,
+        "seat": "W",
+        "actual": "A",
+        "v2": {
+          "3": 0.183486,
+          "8": 0.091743,
+          "10": 0.091743,
+          "Q": 0.091743,
+          "A": 0.220183,
+          "RJ": 0.321101
+        },
+        "v3": {
+          "3": 0.098395,
+          "8": 0.049197,
+          "10": 0.049197,
+          "Q": 0.049197,
+          "A": 0.131086,
+          "RJ": 0.622926
+        }
+      }
+    },
+    {
+      "seed": 7510410,
+      "rank": {
+        "step": 59,
+        "seat": "N",
+        "actual": "Q",
+        "v2": {
+          "3": 0.1849,
+          "5": 0.308166,
+          "6": 0.246533,
+          "9": 0.1849,
+          "Q": 0.061633,
+          "2": 0.007396,
+          "RJ": 0.006471
+        },
+        "v3": {
+          "3": 0.155322,
+          "5": 0.25887,
+          "6": 0.207096,
+          "9": 0.276588,
+          "Q": 0.06894,
+          "2": 0.013518,
+          "RJ": 0.019666
+        }
+      }
+    },
+    {
+      "seed": 7510412,
+      "rank": {
+        "step": 47,
+        "seat": "N",
+        "actual": "K",
+        "v2": {
+          "5": 0.134228,
+          "6": 0.033557,
+          "8": 0.033557,
+          "9": 0.033557,
+          "10": 0.167785,
+          "K": 0.241611,
+          "A": 0.120805,
+          "BJ": 0.11745,
+          "RJ": 0.11745
+        },
+        "v3": {
+          "5": 0.105186,
+          "6": 0.026296,
+          "8": 0.026296,
+          "9": 0.026296,
+          "10": 0.131482,
+          "K": 0.210201,
+          "A": 0.1051,
+          "BJ": 0.11909,
+          "RJ": 0.250051
+        }
+      },
+      "single": {
+        "step": 47,
+        "seat": "N",
+        "offer": 4,
+        "last": "K",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.984375,
+          "can_block": 0.9921875,
+          "blocked": 0.71875,
+          "delivered": 0.28125,
+          "posterior": {
+            "BJ": 0.062207,
+            "10": 0.121459,
+            "5": 0.103725,
+            "K": 0.194055,
+            "A": 0.113742,
+            "9": 0.068938,
+            "RJ": 0.225384,
+            "8": 0.068082,
+            "6": 0.042408
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9799999999999999,
+          "can_block": 0.980698908061181,
+          "blocked": 0.7210601128544248,
+          "delivered": 0.2789398871455753,
+          "posterior": {
+            "5": 0.105186,
+            "6": 0.026296,
+            "8": 0.026296,
+            "9": 0.026296,
+            "10": 0.131482,
+            "K": 0.210201,
+            "A": 0.1051,
+            "BJ": 0.11909,
+            "RJ": 0.250051
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510415,
+      "rank": {
+        "step": 70,
+        "seat": "E",
+        "actual": "10",
+        "v2": {
+          "3": 0.180723,
+          "7": 0.180723,
+          "9": 0.180723,
+          "10": 0.120482,
+          "J": 0.060241,
+          "Q": 0.060241,
+          "K": 0.144578,
+          "A": 0.072289
+        },
+        "v3": {
+          "3": 0.176504,
+          "7": 0.176504,
+          "9": 0.176504,
+          "10": 0.11767,
+          "J": 0.058835,
+          "Q": 0.058835,
+          "K": 0.156765,
+          "A": 0.078383
+        }
+      },
+      "single": {
+        "step": 70,
+        "seat": "E",
+        "offer": 6,
+        "last": "10",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.8359375,
+          "answered": 1.0,
+          "can_block": 0.703125,
+          "blocked": 0.6171875,
+          "delivered": 0.21875,
+          "posterior": {
+            "10": 0.120524,
+            "A": 0.108835,
+            "7": 0.173423,
+            "9": 0.210806,
+            "K": 0.098973,
+            "3": 0.173111,
+            "J": 0.045282,
+            "Q": 0.069045
+          }
+        },
+        "v3": {
+          "reachable": 0.82349563984223,
+          "answered": 0.9800000000000011,
+          "can_block": 0.7451130489590088,
+          "blocked": 0.6354805804255425,
+          "delivered": 0.18801505941668775,
+          "posterior": {
+            "3": 0.176504,
+            "7": 0.176504,
+            "9": 0.176504,
+            "10": 0.11767,
+            "J": 0.058835,
+            "Q": 0.058835,
+            "K": 0.156765,
+            "A": 0.078383
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510419,
+      "rank": {
+        "step": 63,
+        "seat": "N",
+        "actual": "2",
+        "v2": {
+          "3": 0.095193,
+          "4": 0.095193,
+          "5": 0.095193,
+          "6": 0.095193,
+          "7": 0.095193,
+          "9": 0.095193,
+          "K": 0.228463,
+          "2": 0.190386,
+          "RJ": 0.009995
+        },
+        "v3": {
+          "3": 0.036619,
+          "4": 0.036619,
+          "5": 0.036619,
+          "6": 0.036619,
+          "7": 0.036619,
+          "9": 0.036619,
+          "K": 0.334374,
+          "2": 0.410112,
+          "RJ": 0.035799
+        }
+      }
+    },
+    {
+      "seed": 7510424,
+      "rank": {
+        "step": 56,
+        "seat": "W",
+        "actual": "RJ",
+        "v2": {
+          "3": 0.037175,
+          "4": 0.111524,
+          "5": 0.111524,
+          "J": 0.148699,
+          "Q": 0.037175,
+          "K": 0.04461,
+          "A": 0.04461,
+          "2": 0.074349,
+          "BJ": 0.130112,
+          "RJ": 0.260223
+        },
+        "v3": {
+          "3": 0.024109,
+          "4": 0.072326,
+          "5": 0.072326,
+          "J": 0.096434,
+          "Q": 0.024109,
+          "K": 0.032119,
+          "A": 0.032119,
+          "2": 0.078787,
+          "BJ": 0.109181,
+          "RJ": 0.458492
+        }
+      },
+      "single": {
+        "step": 79,
+        "seat": "N",
+        "offer": 17,
+        "last": "Q",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "Q": 0.177677,
+            "RJ": 0.667686,
+            "J": 0.154637
+          }
+        },
+        "v3": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "J": 0.086889,
+            "Q": 0.086889,
+            "RJ": 0.826222
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510426,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "9",
+        "v2": {
+          "6": 0.08,
+          "9": 0.08,
+          "J": 0.32,
+          "Q": 0.24,
+          "BJ": 0.28
+        },
+        "v3": {
+          "6": 0.073917,
+          "9": 0.073917,
+          "J": 0.295667,
+          "Q": 0.22175,
+          "BJ": 0.33475
+        }
+      },
+      "single": {
+        "step": 84,
+        "seat": "W",
+        "offer": 16,
+        "last": "6",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "Q": 0.367188,
+            "9": 0.320312,
+            "6": 0.3125
+          }
+        },
+        "v3": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "6": 0.333333,
+            "9": 0.333333,
+            "Q": 0.333333
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510429,
+      "rank": {
+        "step": 74,
+        "seat": "E",
+        "actual": "BJ",
+        "v2": {
+          "8": 0.064935,
+          "10": 0.064935,
+          "A": 0.155844,
+          "2": 0.25974,
+          "BJ": 0.227273,
+          "RJ": 0.227273
+        },
+        "v3": {
+          "8": 0.039622,
+          "10": 0.039622,
+          "A": 0.105574,
+          "2": 0.258974,
+          "BJ": 0.17944,
+          "RJ": 0.376767
+        }
+      },
+      "single": {
+        "step": 74,
+        "seat": "E",
+        "offer": 4,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.9921875,
+          "can_block": 0.59375,
+          "blocked": 0.515625,
+          "delivered": 0.484375,
+          "posterior": {
+            "BJ": 0.257007,
+            "A": 0.180899,
+            "RJ": 0.145366,
+            "2": 0.318643,
+            "10": 0.048777,
+            "8": 0.049308
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9799999999999995,
+          "can_block": 0.42762284579704063,
+          "blocked": 0.3350519681340637,
+          "delivered": 0.6649480318659361,
+          "posterior": {
+            "8": 0.039622,
+            "10": 0.039622,
+            "A": 0.105574,
+            "2": 0.258974,
+            "BJ": 0.17944,
+            "RJ": 0.376767
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510434,
+      "rank": {
+        "step": 80,
+        "seat": "W",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.10582,
+          "5": 0.05291,
+          "6": 0.05291,
+          "7": 0.05291,
+          "J": 0.31746,
+          "Q": 0.10582,
+          "K": 0.126984,
+          "BJ": 0.185185
+        },
+        "v3": {
+          "3": 0.064135,
+          "5": 0.032067,
+          "6": 0.032067,
+          "7": 0.032067,
+          "J": 0.192404,
+          "Q": 0.064135,
+          "K": 0.085443,
+          "BJ": 0.497681
+        }
+      },
+      "single": {
+        "step": 80,
+        "seat": "W",
+        "offer": 12,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.2578125,
+          "answered": 0.6640625,
+          "can_block": 0.0859375,
+          "blocked": 0.078125,
+          "delivered": 0.1796875,
+          "posterior": {
+            "7": 0.084951,
+            "K": 0.114904,
+            "J": 0.301616,
+            "Q": 0.136656,
+            "5": 0.058251,
+            "3": 0.077961,
+            "6": 0.068609,
+            "BJ": 0.157051
+          }
+        },
+        "v3": {
+          "reachable": 0.5831242275975371,
+          "answered": 0.7039951056876051,
+          "can_block": 0.09514842542417695,
+          "blocked": 0.09450563900218605,
+          "delivered": 0.488618588595351,
+          "posterior": {
+            "3": 0.064135,
+            "5": 0.032067,
+            "6": 0.032067,
+            "7": 0.032067,
+            "J": 0.192404,
+            "Q": 0.064135,
+            "K": 0.085443,
+            "BJ": 0.497681
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510435,
+      "rank": {
+        "step": 71,
+        "seat": "N",
+        "actual": "4",
+        "v2": {
+          "4": 0.247525,
+          "6": 0.082508,
+          "7": 0.247525,
+          "9": 0.082508,
+          "10": 0.247525,
+          "Q": 0.082508,
+          "A": 0.009901
+        },
+        "v3": {
+          "4": 0.247255,
+          "6": 0.082418,
+          "7": 0.247255,
+          "9": 0.082418,
+          "10": 0.247255,
+          "Q": 0.082418,
+          "A": 0.01098
+        }
+      },
+      "single": {
+        "step": 71,
+        "seat": "N",
+        "offer": 4,
+        "last": "4",
+        "actual": {
+          "reachable": false,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.75,
+          "answered": 1.0,
+          "can_block": 0.703125,
+          "blocked": 0.625,
+          "delivered": 0.125,
+          "posterior": {
+            "7": 0.18273,
+            "6": 0.054274,
+            "10": 0.220731,
+            "Q": 0.114002,
+            "A": 0.013052,
+            "4": 0.257135,
+            "9": 0.158076
+          }
+        },
+        "v3": {
+          "reachable": 0.7527450432529307,
+          "answered": 0.9800000000000001,
+          "can_block": 0.6995411123036951,
+          "blocked": 0.6081906619478921,
+          "delivered": 0.1445543813050379,
+          "posterior": {
+            "4": 0.247255,
+            "6": 0.082418,
+            "7": 0.247255,
+            "9": 0.082418,
+            "10": 0.247255,
+            "Q": 0.082418,
+            "A": 0.01098
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510439,
+      "rank": {
+        "step": 59,
+        "seat": "N",
+        "actual": "Q",
+        "v2": {
+          "10": 0.059172,
+          "J": 0.236686,
+          "Q": 0.118343,
+          "K": 0.142012,
+          "2": 0.236686,
+          "BJ": 0.207101
+        },
+        "v3": {
+          "10": 0.048241,
+          "J": 0.192964,
+          "Q": 0.096482,
+          "K": 0.128538,
+          "2": 0.315305,
+          "BJ": 0.218471
+        }
+      },
+      "single": {
+        "step": 59,
+        "seat": "N",
+        "offer": 9,
+        "last": "Q",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 1.0,
+          "answered": 0.96875,
+          "can_block": 0.796875,
+          "blocked": 0.59375,
+          "delivered": 0.40625,
+          "posterior": {
+            "Q": 0.117409,
+            "J": 0.162781,
+            "K": 0.13061,
+            "10": 0.067054,
+            "2": 0.338777,
+            "BJ": 0.183369
+          }
+        },
+        "v3": {
+          "reachable": 1.0,
+          "answered": 0.9800000000000006,
+          "can_block": 0.754995137790418,
+          "blocked": 0.6196866439546408,
+          "delivered": 0.3803133560453606,
+          "posterior": {
+            "10": 0.048241,
+            "J": 0.192964,
+            "Q": 0.096482,
+            "K": 0.128538,
+            "2": 0.315305,
+            "BJ": 0.218471
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510445,
+      "rank": {
+        "step": 65,
+        "seat": "S",
+        "actual": "4",
+        "v2": {
+          "4": 0.061728,
+          "5": 0.185185,
+          "6": 0.123457,
+          "8": 0.123457,
+          "10": 0.123457,
+          "J": 0.185185,
+          "A": 0.074074,
+          "2": 0.123457
+        },
+        "v3": {
+          "4": 0.056817,
+          "5": 0.170452,
+          "6": 0.113635,
+          "8": 0.113635,
+          "10": 0.113635,
+          "J": 0.170452,
+          "A": 0.075695,
+          "2": 0.18568
+        }
+      }
+    },
+    {
+      "seed": 7510450,
+      "rank": {
+        "step": 73,
+        "seat": "S",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.060606,
+          "Q": 0.060606,
+          "2": 0.242424,
+          "BJ": 0.212121,
+          "RJ": 0.424242
+        },
+        "v3": {
+          "3": 0.023777,
+          "Q": 0.023777,
+          "2": 0.206938,
+          "BJ": 0.143385,
+          "RJ": 0.602123
+        }
+      }
+    },
+    {
+      "seed": 7510456,
+      "rank": {
+        "step": 75,
+        "seat": "N",
+        "actual": "BJ",
+        "v2": {
+          "3": 0.1,
+          "4": 0.05,
+          "5": 0.1,
+          "6": 0.1,
+          "7": 0.2,
+          "8": 0.15,
+          "A": 0.12,
+          "2": 0.005,
+          "BJ": 0.175
+        },
+        "v3": {
+          "3": 0.061828,
+          "4": 0.030914,
+          "5": 0.061828,
+          "6": 0.061828,
+          "7": 0.123656,
+          "8": 0.092742,
+          "A": 0.08237,
+          "2": 0.005051,
+          "BJ": 0.479781
+        }
+      },
+      "single": {
+        "step": 75,
+        "seat": "N",
+        "offer": 3,
+        "last": "BJ",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": false,
+          "blocked": false,
+          "delivered": true
+        },
+        "v2": {
+          "reachable": 0.9140625,
+          "answered": 0.9921875,
+          "can_block": 0.59375,
+          "blocked": 0.5234375,
+          "delivered": 0.390625,
+          "posterior": {
+            "A": 0.183624,
+            "3": 0.081874,
+            "5": 0.112371,
+            "8": 0.092187,
+            "4": 0.057157,
+            "7": 0.030878,
+            "6": 0.10779,
+            "BJ": 0.326043,
+            "2": 0.008076
+          }
+        },
+        "v3": {
+          "reachable": 0.9381719001129476,
+          "answered": 0.9825972426291285,
+          "can_block": 0.5022811872586095,
+          "blocked": 0.4558538021126292,
+          "delivered": 0.4823180980003183,
+          "posterior": {
+            "3": 0.061828,
+            "4": 0.030914,
+            "5": 0.061828,
+            "6": 0.061828,
+            "7": 0.123656,
+            "8": 0.092742,
+            "A": 0.08237,
+            "2": 0.005051,
+            "BJ": 0.479781
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510460,
+      "rank": {
+        "step": 86,
+        "seat": "E",
+        "actual": "2",
+        "v2": {
+          "4": 0.113636,
+          "Q": 0.113636,
+          "K": 0.545455,
+          "2": 0.227273
+        },
+        "v3": {
+          "4": 0.094366,
+          "Q": 0.094366,
+          "K": 0.502877,
+          "2": 0.308391
+        }
+      },
+      "single": {
+        "step": 86,
+        "seat": "E",
+        "offer": 14,
+        "last": "2",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.28125,
+          "answered": 0.7890625,
+          "can_block": 0.125,
+          "blocked": 0.109375,
+          "delivered": 0.171875,
+          "posterior": {
+            "4": 0.134359,
+            "K": 0.490598,
+            "Q": 0.115834,
+            "2": 0.25921
+          }
+        },
+        "v3": {
+          "reachable": 0.30839098008377047,
+          "answered": 0.7654596850101709,
+          "can_block": 0.14848287340978733,
+          "blocked": 0.12769527113241708,
+          "delivered": 0.1806957089513535,
+          "posterior": {
+            "4": 0.094366,
+            "Q": 0.094366,
+            "K": 0.502877,
+            "2": 0.308391
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510462,
+      "rank": {
+        "step": 64,
+        "seat": "W",
+        "actual": "J",
+        "v2": {
+          "3": 0.176471,
+          "6": 0.058824,
+          "7": 0.235294,
+          "10": 0.117647,
+          "J": 0.058824,
+          "2": 0.352941
+        },
+        "v3": {
+          "3": 0.144202,
+          "6": 0.048067,
+          "7": 0.19227,
+          "10": 0.096135,
+          "J": 0.048067,
+          "2": 0.471258
+        }
+      },
+      "single": {
+        "step": 64,
+        "seat": "W",
+        "offer": 3,
+        "last": "J",
+        "actual": {
+          "reachable": true,
+          "answered": true,
+          "can_block": true,
+          "blocked": true,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.75,
+          "answered": 0.953125,
+          "can_block": 0.6640625,
+          "blocked": 0.4765625,
+          "delivered": 0.2734375,
+          "posterior": {
+            "3": 0.231084,
+            "2": 0.456221,
+            "7": 0.046701,
+            "J": 0.043335,
+            "10": 0.151704,
+            "6": 0.070955
+          }
+        },
+        "v3": {
+          "reachable": 0.8557975060166969,
+          "answered": 0.9800000000000016,
+          "can_block": 0.7868120122382332,
+          "blocked": 0.6531389555639258,
+          "delivered": 0.20265855045277187,
+          "posterior": {
+            "3": 0.144202,
+            "6": 0.048067,
+            "7": 0.19227,
+            "10": 0.096135,
+            "J": 0.048067,
+            "2": 0.471258
+          }
+        }
+      }
+    },
+    {
+      "seed": 7510469,
+      "rank": {
+        "step": 84,
+        "seat": "W",
+        "actual": "J",
+        "v2": {
+          "9": 0.005236,
+          "10": 0.104712,
+          "J": 0.104712,
+          "2": 0.418848,
+          "BJ": 0.366492
+        },
+        "v3": {
+          "9": 0.003812,
+          "10": 0.07625,
+          "J": 0.07625,
+          "2": 0.498372,
+          "BJ": 0.345316
+        }
+      },
+      "single": {
+        "step": 91,
+        "seat": "N",
+        "offer": 16,
+        "last": "9",
+        "actual": {
+          "reachable": false,
+          "answered": false,
+          "can_block": false,
+          "blocked": false,
+          "delivered": false
+        },
+        "v2": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "4": 0.126594,
+            "7": 0.241519,
+            "9": 0.249545,
+            "5": 0.099784,
+            "6": 0.110542,
+            "3": 0.092669,
+            "J": 0.079349
+          }
+        },
+        "v3": {
+          "reachable": 0.0,
+          "answered": 0.0,
+          "can_block": 0.0,
+          "blocked": 0.0,
+          "delivered": 0.0,
+          "posterior": {
+            "3": 0.111111,
+            "4": 0.111111,
+            "5": 0.111111,
+            "6": 0.111111,
+            "7": 0.222222,
+            "9": 0.222222,
+            "J": 0.111111
+          }
+        }
+      }
+    }
+  ],
+  "definitions": [
+    "Natural self-play. Score the first eligible lead per deal for rank and independently the first actual single per deal for intervention. No candidate branch or future observation enters prediction.",
+    "At a fixed observed single the reference is delivery_calibration.forecast's V2 arm with 128 draws, and V3 is handoff.forecast on the same public prefix. Frozen matches require exact reproduction of archived reference rows.",
+    "Rank Brier sums squared errors over 15 ranks. Binary Brier averages squared error. Deltas are V3 minus V2. Paired SE uses one observation per included deal.",
+    "Reachable means partner could beat the lead. Can_block also requires a legal denial. Answered is the middle seat playing. Blocked is actual denial. Delivered is an immediate partner exit.",
+    "Conditional metrics divide predicted joint probabilities and score only realized conditions with support in both arms. Training samples are descriptive only. No arena win rate is measured."
+  ]
+}

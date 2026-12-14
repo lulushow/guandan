@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "arena-match-export/1.0",
+  "generatedAt": "2026-12-13T07:29:47Z",
+  "generator": {
+    "name": "guandan-arena-platform",
+    "api": "v1"
+  },
+  "event": {
+    "eventId": "EVT-DEFAULT",
+    "name": "不完全信息博弈 AI 对抗赛",
+    "status": "REGISTRATION",
+    "ruleSet": {
+      "gameDeadlineMs": 900000,
+      "actTimeoutMs": 2000,
+      "seatOrder": [
+        "S",
+        "E",
+        "N",
+        "W"
+      ],
+      "firstSeat": "S"
+    }
+  },
+  "team": {
+    "teamId": "TEAM-2ec89dd62cfb4d22",
+    "name": "chenlu",
+    "seatsBySide": {
+      "SN": [
+        "S",
+        "N"
+      ],
+      "WE": [
+        "W",
+        "E"
+      ]
+    }
+  },
+  "selection": {
+    "mode": "ALL",
+    "matchIds": [
+      "MATCH-7199869ad99046f7",
+      "MATCH-400a2d5e6c054d72",
+      "MATCH-b2cee5f3fe834870",
+      "MATCH-fb0f24ca663d4437",
+      "MATCH-fb1bcd0406664ab2",
+      "MATCH-8c4eb98a193948f3",
+      "MATCH-535c7c26cd4847c0",
+      "MATCH-4295c965b1074712",
+      "MATCH-426baf5c1948475e"
+    ],
+    "includeSteps": true,
+    "includeDebug": true
+  },
+  "counts": {
+    "matches": 9,
+    "debugMatches": 9,
+    "games": 9,
+    "scores": 36,
+    "steps": 774
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4242,
+      "sha256": "c9c52b9123f4f794bc7a22bbbede6f2cc3a06331c671cbbba90cb8fb197e7773"
+    },
+    {
+      "path": "games.csv",
+      "bytes": 1464,
+      "sha256": "62500bb278439fd57551e356bba93b4a78a32735ccf7b30e15389ac7e4f3235f"
+    },
+    {
+      "path": "matches.csv",
+      "bytes": 1346,
+      "sha256": "b2bc4cd058071552ff520161ed86d1b292b74990184cb4ea9632abe66d0d726b"
+    },
+    {
+      "path": "matches.json",
+      "bytes": 829577,
+      "sha256": "63a8a6dbf8bb9875e3ccdd492e2f1bdc269689f2b0e3896da287f397a83edc3a"
+    },
+    {
+      "path": "steps.csv",
+      "bytes": 164930,
+      "sha256": "ae9efb5acac0d68855d6bd18ffa4e32b96a05a3d31270e66f4125e5e9f667485"
+    }
+  ],
+  "notes": [
+    "座位组 SN = S/N，WE = W/E；系列赛后半程换座，逐局看 game.mySide / game.mySeats。",
+    "复现一局的最小信息：seed + initialHands + firstSeat。",
+    "scores 里同队两行是同一条「本队本局得分」，不要相加。",
+    "kind=MATCH 是正式对阵、kind=DEBUG 是调试对局（对手为内置基线 AI，不计入赛果）。",
+    "只含本队参与的场次，不含其他队伍的数据。"
+  ]
+}

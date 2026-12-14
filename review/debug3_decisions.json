@@ -1,0 +1,2413 @@
+{
+  "source_sha256": {
+    "agent.py": "3d924d9790ddec613c6c8d95178215b4db629157f9d5a6a3f4047029713746bc",
+    "danlm_policy.py": "fd2dc3137c6e0bc2ee9a2f6320761d63616c4c2f5b0ece5cea26240fb70565d8",
+    "danlm_history.py": "8fa2898bc792fb2d00b2aa7224700f85370af4854872c3b43e5e882e475a1ef5",
+    "rules.py": "64ead1f564bfc37e03f89cff5f2981a49cab5205d94ea65a3ccb38d48d5e72e6",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+  },
+  "games": [
+    {
+      "game_id": "GAME-573b3d4cce794409",
+      "game_no": 3,
+      "kind": "DEBUG",
+      "my_seats": [
+        "S",
+        "N"
+      ],
+      "ranks": [
+        "W",
+        "S",
+        "N",
+        "E"
+      ],
+      "result": {
+        "myPoints": 0,
+        "opponentPoints": 1,
+        "myBestRank": 2,
+        "opponentBestRank": 1
+      },
+      "steps": 73,
+      "end_reason": "ALL_BUT_ONE_FINISHED",
+      "matched_decisions": 37,
+      "decisions": [
+        {
+          "seq": 1,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SK",
+            "DK",
+            "CK",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "H6",
+            "C6",
+            "D5",
+            "C5",
+            "C5",
+            "S4",
+            "S4",
+            "H4",
+            "H3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H4",
+              "S4",
+              "C5",
+              "D5",
+              "C6",
+              "H6"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H4",
+              "S4",
+              "C5",
+              "D5",
+              "C6",
+              "H6"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 239,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H4",
+                  "S4",
+                  "C5",
+                  "D5",
+                  "C6",
+                  "H6"
+                ]
+              },
+              "q": 0.7037581205368042
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S4",
+                  "S4",
+                  "C5",
+                  "D5",
+                  "C6",
+                  "H6"
+                ]
+              },
+              "q": 0.6551116108894348
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H3"
+                ]
+              },
+              "q": 0.6517664790153503
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H4",
+                  "S4",
+                  "C5",
+                  "C5",
+                  "C6",
+                  "H6"
+                ]
+              },
+              "q": 0.6262136101722717
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S4",
+                  "S4",
+                  "C5",
+                  "C5",
+                  "C6",
+                  "H6"
+                ]
+              },
+              "q": 0.576630175113678
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 3,
+          "seat": "N",
+          "observed_hand": [
+            "C2",
+            "SA",
+            "CA",
+            "HK",
+            "CK",
+            "HQ",
+            "SJ",
+            "CJ",
+            "D10",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "H8",
+            "C8",
+            "H7",
+            "D7",
+            "S6",
+            "H6",
+            "D6",
+            "S5",
+            "S5",
+            "H5",
+            "H4",
+            "D4",
+            "D4",
+            "C3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H6",
+              "S6",
+              "D7",
+              "H7",
+              "C8",
+              "H8"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H6",
+              "S6",
+              "D7",
+              "H7",
+              "C8",
+              "H8"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 17,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H6",
+                  "S6",
+                  "D7",
+                  "H7",
+                  "C8",
+                  "H8"
+                ]
+              },
+              "q": -0.6217994689941406
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6",
+                  "S6",
+                  "D7",
+                  "H7",
+                  "C8",
+                  "H8"
+                ]
+              },
+              "q": -0.6225946545600891
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D6",
+                  "H6",
+                  "D7",
+                  "H7",
+                  "C8",
+                  "H8"
+                ]
+              },
+              "q": -0.6315574049949646
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H4",
+                  "H5",
+                  "H6",
+                  "H7",
+                  "H8"
+                ]
+              },
+              "q": -0.6418004631996155
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.7507708072662354
+            }
+          ],
+          "pass_q": -0.7507708072662354,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 5,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SK",
+            "DK",
+            "CK",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 15,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 1.3008568286895752
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              },
+              "q": 0.3293849229812622
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": -0.017700428143143654
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ",
+                  "SQ",
+                  "DK",
+                  "SK",
+                  "CA",
+                  "HA"
+                ]
+              },
+              "q": -1.416013479232788
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ",
+                  "SQ",
+                  "CK",
+                  "DK",
+                  "CA",
+                  "HA"
+                ]
+              },
+              "q": -1.4175293445587158
+            }
+          ],
+          "pass_q": 1.3008568286895752,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 7,
+          "seat": "N",
+          "observed_hand": [
+            "C2",
+            "SA",
+            "CA",
+            "HK",
+            "CK",
+            "HQ",
+            "SJ",
+            "CJ",
+            "D10",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "D6",
+            "S5",
+            "S5",
+            "H5",
+            "H4",
+            "D4",
+            "D4",
+            "C3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "C3",
+              "D4",
+              "H5",
+              "D6"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C2",
+              "C3",
+              "D4",
+              "H5",
+              "D6"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 116,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "C3",
+                  "D4",
+                  "H5",
+                  "D6"
+                ]
+              },
+              "q": -0.5267952084541321
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "C3",
+                  "H4",
+                  "H5",
+                  "D6"
+                ]
+              },
+              "q": -0.5280290246009827
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "C3",
+                  "H4",
+                  "S5",
+                  "D6"
+                ]
+              },
+              "q": -0.5374779105186462
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "C3",
+                  "D4",
+                  "S5",
+                  "D6"
+                ]
+              },
+              "q": -0.5385188460350037
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D4",
+                  "D4",
+                  "H4",
+                  "H5",
+                  "S5",
+                  "S5"
+                ]
+              },
+              "q": -0.5834401845932007
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 9,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SK",
+            "DK",
+            "CK",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 3,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.8762988448143005
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              },
+              "q": 0.567691445350647
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.24877192080020905
+            }
+          ],
+          "pass_q": 0.8762988448143005,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 11,
+          "seat": "N",
+          "observed_hand": [
+            "SA",
+            "CA",
+            "HK",
+            "CK",
+            "HQ",
+            "SJ",
+            "CJ",
+            "D10",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5",
+            "H4",
+            "D4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "CJ",
+              "HQ",
+              "CK",
+              "SA"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "D10",
+              "CJ",
+              "HQ",
+              "CK",
+              "SA"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 10,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D10",
+                  "CJ",
+                  "HQ",
+                  "CK",
+                  "SA"
+                ]
+              },
+              "q": -1.182663083076477
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D10",
+                  "SJ",
+                  "HQ",
+                  "CK",
+                  "SA"
+                ]
+              },
+              "q": -1.1862058639526367
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D10",
+                  "CJ",
+                  "HQ",
+                  "CK",
+                  "CA"
+                ]
+              },
+              "q": -1.1968863010406494
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D10",
+                  "CJ",
+                  "HQ",
+                  "HK",
+                  "SA"
+                ]
+              },
+              "q": -1.1979643106460571
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D10",
+                  "SJ",
+                  "HQ",
+                  "CK",
+                  "CA"
+                ]
+              },
+              "q": -1.2000399827957153
+            }
+          ],
+          "pass_q": -1.336268663406372,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 13,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SK",
+            "DK",
+            "CK",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 3,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 1.1618703603744507
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              },
+              "q": 0.05877118557691574
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": -0.24258872866630554
+            }
+          ],
+          "pass_q": 1.1618703603744507,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 15,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5",
+            "H4",
+            "D4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D4",
+              "H4"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "D4",
+              "H4"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 29,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D4",
+                  "H4"
+                ]
+              },
+              "q": -0.7355502247810364
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S5",
+                  "S5"
+                ]
+              },
+              "q": -0.7477280497550964
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H4"
+                ]
+              },
+              "q": -1.1174805164337158
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "SJ"
+                ]
+              },
+              "q": -1.1325794458389282
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S5"
+                ]
+              },
+              "q": -1.134352207183838
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 17,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SK",
+            "DK",
+            "CK",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 3,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.9468345642089844
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              },
+              "q": 0.5448876023292542
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.2824465036392212
+            }
+          ],
+          "pass_q": 0.9468345642089844,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 19,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.8799954056739807
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.9969305396080017
+            }
+          ],
+          "pass_q": -0.8799954056739807,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 21,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SK",
+            "DK",
+            "CK",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "SK"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "CK",
+              "DK",
+              "SK"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 10,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CK",
+                  "DK",
+                  "SK"
+                ]
+              },
+              "q": 0.7892867922782898
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.4168090522289276
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              },
+              "q": 0.08000624179840088
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": -0.0903010219335556
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7"
+                ]
+              },
+              "q": -0.6216298937797546
+            }
+          ],
+          "pass_q": 0.4168090522289276,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 23,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.3139052391052246
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -1.035881757736206
+            }
+          ],
+          "pass_q": -0.3139052391052246,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 25,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "S7",
+            "D7",
+            "C7",
+            "C7",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "D7",
+              "S7"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C7",
+              "C7",
+              "D7",
+              "S7"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 3,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7",
+                  "C7",
+                  "D7",
+                  "S7"
+                ]
+              },
+              "q": 0.4219512343406677
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.4057069420814514
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.18253862857818604
+            }
+          ],
+          "pass_q": 0.4057069420814514,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 27,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.23086707293987274
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.9863534569740295
+            }
+          ],
+          "pass_q": -0.23086707293987274,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 29,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "S2",
+            "HA",
+            "CA",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9",
+            "C5",
+            "S4",
+            "H3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HA",
+              "S2",
+              "H3",
+              "S4",
+              "C5"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "HA",
+              "S2",
+              "H3",
+              "S4",
+              "C5"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 31,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA",
+                  "S2",
+                  "H3",
+                  "S4",
+                  "C5"
+                ]
+              },
+              "q": 0.6084050536155701
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "S2",
+                  "H3",
+                  "S4",
+                  "C5"
+                ]
+              },
+              "q": 0.5911175608634949
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "H9"
+                ]
+              },
+              "q": 0.13755930960178375
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H10"
+                ]
+              },
+              "q": -0.07633212208747864
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA"
+                ]
+              },
+              "q": -0.09348466247320175
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 31,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.5050448179244995
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.9825711846351624
+            }
+          ],
+          "pass_q": -0.5050448179244995,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 33,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "CA",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.6915069818496704
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.053985945880413055
+            }
+          ],
+          "pass_q": 0.6915069818496704,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 35,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9",
+            "S5",
+            "S5"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "S5",
+              "S5"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "S5",
+              "S5"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 7,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S5",
+                  "S5"
+                ]
+              },
+              "q": 0.011999567970633507
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.580420970916748
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.9306328892707825
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "S9"
+                ]
+              },
+              "q": -1.4608550071716309
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -1.46278715133667
+            }
+          ],
+          "pass_q": -0.580420970916748,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 37,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "CA",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10",
+            "H9",
+            "C9"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "H9"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "H9"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 7,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "H9"
+                ]
+              },
+              "q": 1.2800045013427734
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.7187545895576477
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.10832563787698746
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ",
+                  "DQ"
+                ]
+              },
+              "q": -0.5090160965919495
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ"
+                ]
+              },
+              "q": -0.5113010406494141
+            }
+          ],
+          "pass_q": 0.7187545895576477,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 39,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.09571898728609085
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.29924604296684265
+            }
+          ],
+          "pass_q": 0.09571898728609085,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 41,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "CA",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 1.1198358535766602
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.7256725430488586
+            }
+          ],
+          "pass_q": 1.1198358535766602,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 43,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "SJ",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "SJ"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "SJ"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 9,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "SJ"
+                ]
+              },
+              "q": 0.6295372247695923
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": 0.6156565546989441
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA"
+                ]
+              },
+              "q": 0.4644830524921417
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.10384200513362885
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.5614504218101501
+            }
+          ],
+          "pass_q": -0.10384200513362885,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 45,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "CA",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 4,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA"
+                ]
+              },
+              "q": 1.9324930906295776
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 1.2491891384124756
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "q": 1.073472023010254
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.6900891661643982
+            }
+          ],
+          "pass_q": 1.2491891384124756,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 47,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.7747651934623718
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": 0.12956863641738892
+            }
+          ],
+          "pass_q": 0.7747651934623718,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 49,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "SQ",
+            "DQ",
+            "DQ",
+            "CQ",
+            "H10"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CQ",
+              "DQ",
+              "DQ",
+              "SQ"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "CQ",
+              "DQ",
+              "DQ",
+              "SQ"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "DQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.4640492796897888
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.3229074478149414
+            }
+          ],
+          "pass_q": 0.3229074478149414,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 51,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 53,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "H10"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 55,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 57,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "H10"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 59,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 6,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.29953473806381226
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": 0.2840985059738159
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.6185572743415833
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "S9"
+                ]
+              },
+              "q": -0.6257230639457703
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.6497721076011658
+            }
+          ],
+          "pass_q": 0.29953473806381226,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 61,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "H10"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H10"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H10"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 3,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H10"
+                ]
+              },
+              "q": 0.7518629431724548
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "q": -0.06541452556848526
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.7565180063247681
+            }
+          ],
+          "pass_q": -0.7565180063247681,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 63,
+          "seat": "N",
+          "observed_hand": [
+            "CA",
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "CA"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 4,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA"
+                ]
+              },
+              "q": 0.7958612442016602
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": 0.7669997811317444
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.18862415850162506
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -0.006151953712105751
+            }
+          ],
+          "pass_q": 0.18862415850162506,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 65,
+          "seat": "S",
+          "observed_hand": [
+            "RJ"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "forced_finish",
+          "override": null
+        },
+        {
+          "seq": 67,
+          "seat": "N",
+          "observed_hand": [
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 69,
+          "seat": "N",
+          "observed_hand": [
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.2805535793304443
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -1.3218004703521729
+            }
+          ],
+          "pass_q": -1.2805535793304443,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 71,
+          "seat": "N",
+          "observed_hand": [
+            "HK",
+            "S9",
+            "H9",
+            "D9",
+            "C9"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "D9",
+              "H9",
+              "S9"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C9",
+              "D9",
+              "H9",
+              "S9"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "H9",
+                  "S9"
+                ]
+              },
+              "q": -1.2322989702224731
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.4326575994491577
+            }
+          ],
+          "pass_q": -1.4326575994491577,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 73,
+          "seat": "N",
+          "observed_hand": [
+            "HK"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "forced_finish",
+          "override": null
+        }
+      ]
+    }
+  ]
+}

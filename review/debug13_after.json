@@ -1,0 +1,4403 @@
+{
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "danlm_policy.py": "90fb111fdaab42430ae558e8ecf6394dda3c2eba0ecbaa2d90404dbe130098ec",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_rollout.py": "afa5d1b36975224667d396009be4df9e6947bb441df3b85eb6f28dcc0583a13d",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "mc_team.py": "f8d53f9a462423af553aa03d89fb2475600213847aad51665ffbaaf580614cc9",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+  },
+  "games": [
+    {
+      "game_id": "GAME-530eb887c0654533",
+      "game_no": 13,
+      "kind": "DEBUG",
+      "round": 0,
+      "stage": "DEBUG",
+      "my_seats": [
+        "S",
+        "N"
+      ],
+      "ranks": [
+        "E",
+        "W",
+        "S",
+        "N"
+      ],
+      "result": {
+        "myPoints": 0,
+        "opponentPoints": 3,
+        "myBestRank": 3,
+        "opponentBestRank": 1
+      },
+      "steps": 71,
+      "end_reason": "ONE_TEAM_FINISHED",
+      "baseline": {
+        "ordinary_available": 12,
+        "ordinary_available_passed": 2,
+        "bomb_only": 8,
+        "bomb_only_passed": 6,
+        "finish_available": 2,
+        "finish_taken": 2
+      },
+      "matched_decisions": 36,
+      "decisions": [
+        {
+          "seq": 1,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "BJ",
+            "C2",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "DK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7",
+            "D6",
+            "C6",
+            "D4",
+            "C4",
+            "S3",
+            "H3",
+            "C3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3",
+              "S3",
+              "C6",
+              "D6"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C3",
+              "H3",
+              "S3",
+              "C6",
+              "D6"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 140,
+          "scored_count": 140,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C3",
+                  "H3",
+                  "S3",
+                  "C6",
+                  "D6"
+                ]
+              },
+              "q": -0.5774213671684265
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C3",
+                  "H3",
+                  "S3",
+                  "C4",
+                  "D4"
+                ]
+              },
+              "q": -0.5834395289421082
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C3",
+                  "H3",
+                  "S3",
+                  "C8",
+                  "C8"
+                ]
+              },
+              "q": -0.5925611853599548
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C3",
+                  "H3",
+                  "S3"
+                ]
+              },
+              "q": -0.631844699382782
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C6",
+                  "D6"
+                ]
+              },
+              "q": -0.6757435202598572
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null,
+          "hand_plan": {
+            "complete": true,
+            "nodes": 296,
+            "alternatives": 4,
+            "turns_before": 9,
+            "turns_after": 9,
+            "singles_before": 5,
+            "singles_after": 5,
+            "q_gap": 0.0
+          }
+        },
+        {
+          "seq": 3,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "H7",
+            "C7",
+            "H6",
+            "D6",
+            "S5",
+            "H5",
+            "S4",
+            "H4",
+            "H4",
+            "H3"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H3",
+              "H4",
+              "H5",
+              "H6",
+              "H7"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H3",
+              "H4",
+              "H5",
+              "H6",
+              "H7"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 20,
+          "scored_count": 20,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H3",
+                  "H4",
+                  "H5",
+                  "H6",
+                  "H7"
+                ]
+              },
+              "q": -1.0769822597503662
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2",
+                  "S2",
+                  "C10",
+                  "D10"
+                ]
+              },
+              "q": -1.1409199237823486
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2",
+                  "S2",
+                  "H5",
+                  "S5"
+                ]
+              },
+              "q": -1.1506009101867676
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H4",
+                  "H5",
+                  "H6",
+                  "H7",
+                  "H8"
+                ]
+              },
+              "q": -1.247092366218567
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.247450828552246
+            }
+          ],
+          "pass_q": -1.247450828552246,
+          "reason": "model",
+          "override": null,
+          "bomb_timing": {
+            "prior_games": 9,
+            "similar": 13,
+            "counter_risk": 0.07828501213297606,
+            "owner_left": 22,
+            "single_turn_tail": false,
+            "adjustment": 0.0,
+            "q_bomb": -1.07698,
+            "q_other": -1.14092,
+            "capacity": 0.8978919610554008,
+            "willingness": 0.08718756323528973,
+            "method": "sample",
+            "samples": 128,
+            "uniform_capacity": 0.8984375,
+            "evidence": 1,
+            "reserve_odds": {
+              "E": 0.962,
+              "W": 0.962
+            },
+            "reserve_samples": {
+              "E": 18,
+              "W": 18
+            },
+            "candidate": {
+              "action": "play",
+              "cards": [
+                "H3",
+                "H4",
+                "H5",
+                "H6",
+                "H7"
+              ]
+            },
+            "reserve_guard": false,
+            "follow": {
+              "left": 22,
+              "lead": 0.9217149878670239,
+              "continuation": null,
+              "turns": null,
+              "next_play": null,
+              "route": "long_tail",
+              "bonus": 0.0,
+              "guard": "ordinary_reply"
+            },
+            "comparison_allowed": true
+          },
+          "belief": {
+            "evidence": 1,
+            "ordinary_passes": 0,
+            "bomb_passes": 0,
+            "group_plays": 1
+          },
+          "bomb_decision": {
+            "outcome": "used",
+            "reason": "model_q",
+            "owner": "E",
+            "count": 3,
+            "scored": 3,
+            "strengths": 3,
+            "evaluated": 3,
+            "other": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "C10",
+                "D10"
+              ]
+            },
+            "other_q": -1.14092,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "H3",
+                    "H4",
+                    "H5",
+                    "H6",
+                    "H7"
+                  ]
+                },
+                "q": -1.07698,
+                "adjustment": 0.0,
+                "gain": 0.06394,
+                "risk": 0.07829,
+                "reserve_guard": false,
+                "lead": 0.92171,
+                "continuation": null,
+                "turns": null,
+                "route": "long_tail",
+                "next": null,
+                "guard": "ordinary_reply"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "H4",
+                    "H5",
+                    "H6",
+                    "H7",
+                    "H8"
+                  ]
+                },
+                "q": -1.24709,
+                "adjustment": 0.0,
+                "gain": -0.10617,
+                "risk": 0.07689,
+                "reserve_guard": false,
+                "lead": 0.92311,
+                "continuation": null,
+                "turns": null,
+                "route": "long_tail",
+                "next": null,
+                "guard": "ordinary_reply"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.67347,
+                "adjustment": -0.0,
+                "gain": -0.53255,
+                "risk": 0.09991,
+                "reserve_guard": false,
+                "lead": 0.90009,
+                "continuation": null,
+                "turns": null,
+                "route": "long_tail",
+                "next": null,
+                "guard": "ordinary_reply"
+              }
+            ]
+          }
+        },
+        {
+          "seq": 5,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "BJ",
+            "C2",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "DK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7",
+            "D4",
+            "C4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 7,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4",
+            "H4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H4"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H4"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 111,
+          "scored_count": 111,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H4"
+                ]
+              },
+              "q": -0.9586192965507507
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S4"
+                ]
+              },
+              "q": -0.972871720790863
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H8",
+                  "S8"
+                ]
+              },
+              "q": -0.9942261576652527
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D8",
+                  "H8"
+                ]
+              },
+              "q": -1.000749111175537
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S5"
+                ]
+              },
+              "q": -1.0068912506103516
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": null,
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "other_q": -0.95862,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.81395,
+                "gain": -0.85533
+              }
+            ]
+          },
+          "post_bomb": {
+            "original": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "interruption": {
+              "ability": 1.0,
+              "bomb_capacity": 1.0,
+              "plain_capacity": 1.0,
+              "bomb_cut": 0.018069795723898854,
+              "plain_cut": 0.9236960214355303,
+              "immediate_exit": 0.0,
+              "survive": 0.05823418284057,
+              "through": 0.05823418284057
+            },
+            "original_risk": {
+              "ability": 1.0,
+              "bomb_capacity": 1.0,
+              "plain_capacity": 1.0,
+              "bomb_cut": 0.018069795723898854,
+              "plain_cut": 0.9236960214355303,
+              "immediate_exit": 0.0,
+              "survive": 0.05823418284057,
+              "through": 0.05823418284057
+            },
+            "turns": null,
+            "options": 4
+          },
+          "monte_carlo": {
+            "mode": "post_bomb",
+            "post_bomb": true,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 8,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "H4"
+                  ]
+                },
+                "q": -0.958619,
+                "kind": "SINGLE",
+                "main": 4,
+                "next_exit": null,
+                "head": 0.25,
+                "sweep": 0.0,
+                "swept": 0.5,
+                "points": 0.25,
+                "against": 2.0,
+                "bomb_cut": 0.0,
+                "plain_cut": 1.0,
+                "enemy_exit": 0.0,
+                "control": 0.375,
+                "plain_retake": 0.375,
+                "continuation": 0.125,
+                "plain_chain": 0.125,
+                "partner_control": 0.375,
+                "partner_first": 0.25,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": 0.08375,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "H8",
+                    "S8"
+                  ]
+                },
+                "q": -0.994226,
+                "kind": "PAIR",
+                "main": 8,
+                "next_exit": null,
+                "head": 0.625,
+                "sweep": 0.5,
+                "swept": 0.375,
+                "points": 1.625,
+                "against": 1.125,
+                "bomb_cut": 0.0,
+                "plain_cut": 1.0,
+                "enemy_exit": 0.0,
+                "control": 0.375,
+                "plain_retake": 0.375,
+                "continuation": 0.125,
+                "plain_chain": 0.125,
+                "partner_control": 0.25,
+                "partner_first": 0.375,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 1,
+                "control_lost": 1,
+                "guard": null,
+                "head_gained": 4,
+                "head_lost": 1,
+                "points_better": 4,
+                "points_worse": 1,
+                "value": 0.878534,
+                "reason": "weak_votes"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "H4",
+                    "S5",
+                    "D6",
+                    "S7",
+                    "S8"
+                  ]
+                },
+                "q": -1.096431,
+                "kind": "STRAIGHT",
+                "main": 8,
+                "next_exit": null,
+                "head": 0.75,
+                "sweep": 0.5,
+                "swept": 0.125,
+                "points": 1.75,
+                "against": 0.5,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.875,
+                "enemy_exit": 0.0,
+                "control": 0.125,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.25,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 1,
+                "control_lost": 3,
+                "guard": null,
+                "head_gained": 5,
+                "head_lost": 1,
+                "points_better": 6,
+                "points_worse": 1,
+                "value": 1.041975,
+                "reason": "bomb_risk"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "requested": 8,
+            "width": 3,
+            "evidence": {
+              "evidence": 3,
+              "ordinary_passes": 0,
+              "bomb_passes": 2,
+              "group_plays": 1
+            },
+            "unique_deals": 8,
+            "elapsed_ms": 131.83,
+            "applied": false
+          },
+          "support": {
+            "mode": "post_bomb",
+            "reason": "bomb_risk",
+            "original": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "H4"
+              ]
+            },
+            "changed": false,
+            "applied": false,
+            "elapsed_ms": 131.83,
+            "partner_left": 22
+          }
+        },
+        {
+          "seq": 9,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "BJ",
+            "C2",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "DK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7",
+            "D4",
+            "C4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "DK"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "DK"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 9,
+          "scored_count": 9,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DK"
+                ]
+              },
+              "q": -0.6197207570075989
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "SK"
+                ]
+              },
+              "q": -0.6232870221138
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA"
+                ]
+              },
+              "q": -0.6307159066200256
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "SA"
+                ]
+              },
+              "q": -0.6346214413642883
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "q": -0.6630614399909973
+            }
+          ],
+          "pass_q": -0.7239335775375366,
+          "reason": "model",
+          "override": null,
+          "hand_plan": {
+            "complete": true,
+            "nodes": 189,
+            "alternatives": 3,
+            "turns_before": 8,
+            "turns_after": 8,
+            "singles_before": 4,
+            "singles_after": 4,
+            "q_gap": 0.0
+          }
+        },
+        {
+          "seq": 11,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 6,
+          "scored_count": 6,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.6801037788391113
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2"
+                ]
+              },
+              "q": -0.7554327249526978
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S2"
+                ]
+              },
+              "q": -0.7986962795257568
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HA"
+                ]
+              },
+              "q": -1.0270681381225586
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DA"
+                ]
+              },
+              "q": -1.0302484035491943
+            }
+          ],
+          "pass_q": -0.6801037788391113,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "partner_on_top",
+            "owner": "S",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.6801,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.55291,
+                "gain": -0.87281
+              }
+            ]
+          }
+        },
+        {
+          "seq": 13,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "BJ",
+            "C2",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7",
+            "D4",
+            "C4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 4,
+          "scored_count": 4,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "q": -0.2604162395000458
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "q": -0.33213719725608826
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "q": -0.44622260332107544
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.4530874192714691
+            }
+          ],
+          "pass_q": -0.4530874192714691,
+          "reason": "model",
+          "override": null,
+          "pressure": {
+            "mode": "follow",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "preserve_hand"
+          }
+        },
+        {
+          "seq": 15,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.28622642159461975
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -1.3385545015335083
+            }
+          ],
+          "pass_q": -0.28622642159461975,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "partner_on_top",
+            "owner": "S",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.28623,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.33855,
+                "gain": -1.05233
+              }
+            ]
+          }
+        },
+        {
+          "seq": 17,
+          "seat": "S",
+          "observed_hand": [
+            "RJ",
+            "BJ",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7",
+            "D4",
+            "C4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "RJ"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "RJ"
+                ]
+              },
+              "q": -0.20435062050819397
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.3712943494319916
+            }
+          ],
+          "pass_q": -0.3712943494319916,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 19,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.15957355499267578
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -1.2990849018096924
+            }
+          ],
+          "pass_q": -0.15957355499267578,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "partner_on_top",
+            "owner": "S",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.15957,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.29908,
+                "gain": -1.13951
+              }
+            ]
+          }
+        },
+        {
+          "seq": 21,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7",
+            "D4",
+            "C4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C4",
+              "D4"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 73,
+          "scored_count": 73,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C4",
+                  "D4"
+                ]
+              },
+              "q": -0.0133147481828928
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D7",
+                  "H7",
+                  "S7",
+                  "C4",
+                  "D4"
+                ]
+              },
+              "q": -0.018205443397164345
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C8",
+                  "C8"
+                ]
+              },
+              "q": -0.05476953834295273
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H10"
+                ]
+              },
+              "q": -0.05890881270170212
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              },
+              "q": -0.09597248584032059
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null,
+          "hand_plan": {
+            "complete": true,
+            "nodes": 136,
+            "alternatives": 4,
+            "turns_before": 7,
+            "turns_after": 7,
+            "singles_before": 3,
+            "singles_after": 3,
+            "q_gap": 0.0
+          },
+          "pressure": {
+            "mode": "lead",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "no_gain",
+            "original": {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "C4",
+                  "D4"
+                ]
+              },
+              "q_gap": 0.0,
+              "plain_reply": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "SA"
+                ]
+              },
+              "reserve": null,
+              "keep": 0.05844,
+              "plain_cut": 0.92511,
+              "bomb_cut": 0.01645,
+              "exit_now": 0.0,
+              "plain_cover": 0.0,
+              "bomb_cover": 0.0,
+              "bomb_near_exit": 0.0
+            },
+            "evaluated": 3
+          }
+        },
+        {
+          "seq": 23,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 5,
+          "scored_count": 5,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.1881786584854126
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DA",
+                  "HA"
+                ]
+              },
+              "q": -0.37662288546562195
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2"
+                ]
+              },
+              "q": -0.6270251870155334
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S2",
+                  "S2"
+                ]
+              },
+              "q": -0.6495713591575623
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -1.094619631767273
+            }
+          ],
+          "pass_q": -0.1881786584854126,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.18818,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.09462,
+                "gain": -0.90644
+              }
+            ]
+          }
+        },
+        {
+          "seq": 25,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "C2",
+            "SA",
+            "CA",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "SA"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "CA",
+              "SA"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "SA"
+                ]
+              },
+              "q": -0.28776639699935913
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.5810049772262573
+            }
+          ],
+          "pass_q": -0.5810049772262573,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 27,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 4,
+          "scored_count": 4,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.14237573742866516
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2"
+                ]
+              },
+              "q": -0.7667527794837952
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S2",
+                  "S2"
+                ]
+              },
+              "q": -0.7907042503356934
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -1.3703036308288574
+            }
+          ],
+          "pass_q": -0.14237573742866516,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "partner_on_top",
+            "owner": "S",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.14238,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.3703,
+                "gain": -1.22793
+              }
+            ]
+          }
+        },
+        {
+          "seq": 29,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "C2",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D9",
+            "D9",
+            "C8",
+            "C8",
+            "S7",
+            "H7",
+            "D7"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "S7",
+              "C8",
+              "C8",
+              "D9",
+              "D9"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H7",
+              "S7",
+              "C8",
+              "C8",
+              "D9",
+              "D9"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 59,
+          "scored_count": 59,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H7",
+                  "S7",
+                  "C8",
+                  "C8",
+                  "D9",
+                  "D9"
+                ]
+              },
+              "q": 0.021825527772307396
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D7",
+                  "H7",
+                  "C8",
+                  "C8",
+                  "D9",
+                  "D9"
+                ]
+              },
+              "q": 0.01881921850144863
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H7",
+                  "S7",
+                  "C8",
+                  "C8",
+                  "D9",
+                  "H9"
+                ]
+              },
+              "q": 0.011737680062651634
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H10"
+                ]
+              },
+              "q": 0.011410778388381004
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D7",
+                  "H7",
+                  "C8",
+                  "C8",
+                  "D9",
+                  "H9"
+                ]
+              },
+              "q": 0.009981578215956688
+            }
+          ],
+          "pass_q": null,
+          "reason": "model",
+          "override": null,
+          "hand_plan": {
+            "complete": true,
+            "nodes": 57,
+            "alternatives": 6,
+            "turns_before": 5,
+            "turns_after": 5,
+            "singles_before": 4,
+            "singles_after": 4,
+            "q_gap": 0.0
+          },
+          "pressure": {
+            "mode": "lead",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "slow_exit",
+            "original": {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "H7",
+                  "S7",
+                  "C8",
+                  "C8",
+                  "D9",
+                  "D9"
+                ]
+              },
+              "q_gap": 0.0,
+              "plain_reply": null,
+              "reserve": null,
+              "keep": 0.06919,
+              "plain_cut": 0.71404,
+              "bomb_cut": 0.21676,
+              "exit_now": 0.0,
+              "plain_cover": 0.0,
+              "bomb_cover": 0.0,
+              "bomb_near_exit": 0.0
+            },
+            "evaluated": 4,
+            "proposal": {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "D7",
+                  "H7",
+                  "S7"
+                ]
+              },
+              "q_gap": 0.08107,
+              "plain_reply": {
+                "action": "play",
+                "cards": [
+                  "D9",
+                  "D9",
+                  "H9"
+                ]
+              },
+              "reserve": null,
+              "keep": 0.03271,
+              "plain_cut": 0.91532,
+              "bomb_cut": 0.05197,
+              "exit_now": 0.0,
+              "plain_cover": 0.0,
+              "bomb_cover": 0.0,
+              "bomb_near_exit": 0.0
+            },
+            "intent": "pressure",
+            "trial": {
+              "pairs": 20,
+              "unique_deals": 20,
+              "candidate_first": 17,
+              "alternative_first": 17,
+              "gained": 2,
+              "lost": 2,
+              "head_delta": 0.0,
+              "adjustment": 0.0,
+              "candidate": {
+                "next_free": 8,
+                "early_win": 0,
+                "early_loss": 0,
+                "team_lead": 8,
+                "mate_first": 1,
+                "first_partner": 0,
+                "free_lead": 0,
+                "first_bomb": 1,
+                "first_plain": 19,
+                "first_bomb_first": 1,
+                "first_bomb_retake": 0,
+                "first_bomb_exit": 0,
+                "enemy_bomb": 3,
+                "team_bomb": 0,
+                "bomb_exit": 0,
+                "bomb_first": 3,
+                "bomb_retake": 0,
+                "plain_retake": 8
+              },
+              "alternative": {
+                "next_free": 5,
+                "early_win": 0,
+                "early_loss": 0,
+                "team_lead": 5,
+                "mate_first": 4,
+                "first_partner": 0,
+                "free_lead": 1,
+                "first_bomb": 5,
+                "first_plain": 14,
+                "first_bomb_first": 4,
+                "first_bomb_retake": 0,
+                "first_bomb_exit": 0,
+                "enemy_bomb": 5,
+                "team_bomb": 0,
+                "bomb_exit": 0,
+                "bomb_first": 4,
+                "bomb_retake": 0,
+                "plain_retake": 4
+              }
+            }
+          }
+        },
+        {
+          "seq": 31,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.3852255940437317
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -0.9580598473548889
+            }
+          ],
+          "pass_q": -0.3852255940437317,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.38523,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.95806,
+                "gain": -0.57283
+              }
+            ]
+          }
+        },
+        {
+          "seq": 33,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "C2",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D7"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 35,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "S7",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "S7"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 21,
+          "scored_count": 21,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S7"
+                ]
+              },
+              "q": -0.11768903583288193
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C7"
+                ]
+              },
+              "q": -0.12918247282505035
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              },
+              "q": -0.30686184763908386
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": -0.333193838596344
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S8"
+                ]
+              },
+              "q": -0.6177882552146912
+            }
+          ],
+          "pass_q": -0.6848706603050232,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "play",
+              "cards": [
+                "S7"
+              ]
+            },
+            "other_q": -0.11769,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.34026,
+                "gain": -1.22257
+              }
+            ]
+          }
+        },
+        {
+          "seq": 37,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "C2",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D7"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "C2"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 9,
+          "scored_count": 9,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C2"
+                ]
+              },
+              "q": 0.21427512168884277
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H10"
+                ]
+              },
+              "q": 0.15692587196826935
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              },
+              "q": 0.11839405447244644
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.25777047872543335
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "q": -0.2692505717277527
+            }
+          ],
+          "pass_q": -0.25777047872543335,
+          "reason": "model",
+          "override": null,
+          "hand_plan": {
+            "complete": true,
+            "nodes": 13,
+            "alternatives": 2,
+            "turns_before": 4,
+            "turns_after": 4,
+            "singles_before": 3,
+            "singles_after": 3,
+            "q_gap": 0.0
+          },
+          "pressure": {
+            "mode": "follow",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "preserve_hand"
+          },
+          "monte_carlo": {
+            "mode": "return_lead",
+            "post_bomb": false,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 8,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "C2"
+                  ]
+                },
+                "q": 0.214275,
+                "kind": "SINGLE",
+                "main": 15,
+                "next_exit": null,
+                "head": 0.375,
+                "sweep": 0.25,
+                "swept": 0.375,
+                "points": 1.0,
+                "against": 1.5,
+                "bomb_cut": 0.375,
+                "plain_cut": 0.625,
+                "enemy_exit": 0.0,
+                "control": 0.0,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.25,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": 0.370625,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "pass"
+                },
+                "q": -0.25777,
+                "kind": "PASS",
+                "main": null,
+                "next_exit": null,
+                "head": 0.25,
+                "sweep": 0.125,
+                "swept": 0.375,
+                "points": 0.625,
+                "against": 1.625,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.125,
+                "plain_retake": 0.125,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.125,
+                "partner_first": 0.0,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 1,
+                "control_lost": 0,
+                "guard": "break_chain",
+                "head_gained": 0,
+                "head_lost": 1,
+                "points_better": 2,
+                "points_worse": 2,
+                "value": -0.074082,
+                "reason": "break_chain"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "H10"
+                  ]
+                },
+                "q": 0.156926,
+                "kind": "SINGLE",
+                "main": 10,
+                "next_exit": null,
+                "head": 0.5,
+                "sweep": 0.25,
+                "swept": 0.5,
+                "points": 1.125,
+                "against": 1.5,
+                "bomb_cut": 0.0,
+                "plain_cut": 1.0,
+                "enemy_exit": 0.0,
+                "control": 0.125,
+                "plain_retake": 0.125,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.125,
+                "partner_first": 0.25,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 1,
+                "control_lost": 0,
+                "guard": "weak_retake",
+                "head_gained": 2,
+                "head_lost": 1,
+                "points_better": 3,
+                "points_worse": 1,
+                "value": 0.512472,
+                "reason": "weak_retake"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "requested": 8,
+            "width": 3,
+            "evidence": {
+              "evidence": 9,
+              "ordinary_passes": 3,
+              "bomb_passes": 2,
+              "group_plays": 4
+            },
+            "unique_deals": 8,
+            "elapsed_ms": 48.26,
+            "applied": false
+          },
+          "support": {
+            "mode": "return_lead",
+            "reason": "weak_retake",
+            "original": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "changed": false,
+            "applied": false,
+            "elapsed_ms": 48.26,
+            "partner_left": 20
+          }
+        },
+        {
+          "seq": 39,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.024693867191672325
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -1.250293493270874
+            }
+          ],
+          "pass_q": -0.024693867191672325,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "partner_on_top",
+            "owner": "S",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.02469,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.25029,
+                "gain": -1.2256
+              }
+            ]
+          }
+        },
+        {
+          "seq": 41,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D7"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 43,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.4166826605796814
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -0.9164420366287231
+            }
+          ],
+          "pass_q": -0.4166826605796814,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "W",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.41668,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.91644,
+                "gain": -0.49976
+              }
+            ]
+          }
+        },
+        {
+          "seq": 45,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9",
+            "D7"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D7"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "D7"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 9,
+          "scored_count": 9,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D7"
+                ]
+              },
+              "q": -0.041104622185230255
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H10"
+                ]
+              },
+              "q": -0.055022843182086945
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "C10"
+                ]
+              },
+              "q": -0.0936959907412529
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "q": -0.5753941535949707
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.7306467890739441
+            }
+          ],
+          "pass_q": -0.7306467890739441,
+          "reason": "model",
+          "override": null,
+          "hand_plan": {
+            "complete": true,
+            "nodes": 11,
+            "alternatives": 2,
+            "turns_before": 3,
+            "turns_after": 3,
+            "singles_before": 2,
+            "singles_after": 2,
+            "q_gap": 0.0
+          },
+          "pressure": {
+            "mode": "follow",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "preserve_hand"
+          }
+        },
+        {
+          "seq": 47,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "HK",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "HK"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 13,
+          "scored_count": 13,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q": -0.11875691264867783
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              },
+              "q": -0.12215486913919449
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2"
+                ]
+              },
+              "q": -0.4501538872718811
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "S2"
+                ]
+              },
+              "q": -0.49889928102493286
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.5697703957557678
+            }
+          ],
+          "pass_q": -0.5697703957557678,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "play",
+              "cards": [
+                "HK"
+              ]
+            },
+            "other_q": -0.11876,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -1.32494,
+                "gain": -1.20618
+              }
+            ]
+          },
+          "pressure": {
+            "mode": "follow",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "no_gain",
+            "original": {
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HK"
+                ]
+              },
+              "q_gap": 0.0,
+              "plain_reply": {
+                "action": "play",
+                "cards": [
+                  "S2"
+                ]
+              },
+              "reserve": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "keep": 0.0616,
+              "plain_cut": 0.9205,
+              "bomb_cut": 0.0179,
+              "exit_now": 0.0,
+              "plain_cover": 0.0,
+              "bomb_cover": 0.0005,
+              "bomb_near_exit": 0.0
+            },
+            "evaluated": 2
+          }
+        },
+        {
+          "seq": 49,
+          "seat": "S",
+          "observed_hand": [
+            "BJ",
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "BJ"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "q": -0.16255605220794678
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.5032714605331421
+            }
+          ],
+          "pass_q": -0.5032714605331421,
+          "reason": "model",
+          "override": null,
+          "monte_carlo": {
+            "mode": "save_joker",
+            "post_bomb": false,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 16,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "BJ"
+                  ]
+                },
+                "q": -0.162556,
+                "kind": "SINGLE",
+                "main": 16,
+                "next_exit": null,
+                "head": 0.6875,
+                "sweep": 0.375,
+                "swept": 0.125,
+                "points": 1.5625,
+                "against": 0.5625,
+                "bomb_cut": 0.75,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.25,
+                "plain_retake": 0.25,
+                "continuation": 0.0625,
+                "plain_chain": 0.0625,
+                "partner_control": 0.0,
+                "partner_first": 0.125,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": 1.0225,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "pass"
+                },
+                "q": -0.503271,
+                "kind": "PASS",
+                "main": null,
+                "next_exit": null,
+                "head": 0.75,
+                "sweep": 0.375,
+                "swept": 0.1875,
+                "points": 1.6875,
+                "against": 0.625,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.0,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.3125,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 4,
+                "head_gained": 3,
+                "head_lost": 2,
+                "points_better": 6,
+                "points_worse": 6,
+                "value": 0.899269,
+                "reason": "weak_votes"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "requested": 16,
+            "width": 2,
+            "evidence": {
+              "evidence": 7,
+              "ordinary_passes": 3,
+              "bomb_passes": 0,
+              "group_plays": 4
+            },
+            "unique_deals": 16,
+            "elapsed_ms": 76.25,
+            "applied": false
+          },
+          "support": {
+            "mode": "save_joker",
+            "reason": "weak_votes",
+            "original": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            },
+            "changed": false,
+            "applied": false,
+            "elapsed_ms": 76.25,
+            "partner_left": 19
+          }
+        },
+        {
+          "seq": 51,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.23023584485054016
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -0.69796222448349
+            }
+          ],
+          "pass_q": -0.23023584485054016,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.23024,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.69796,
+                "gain": -0.46773
+              }
+            ]
+          },
+          "pressure": {
+            "mode": "follow",
+            "selected": "keep",
+            "timeout": false,
+            "reason": "no_gain"
+          },
+          "monte_carlo": {
+            "mode": "cover",
+            "post_bomb": false,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 16,
+            "candidates": [
+              {
+                "action": {
+                  "action": "pass"
+                },
+                "q": -0.230236,
+                "kind": "PASS",
+                "main": null,
+                "next_exit": null,
+                "head": 0.75,
+                "sweep": 0.4375,
+                "swept": 0.1875,
+                "points": 1.6875,
+                "against": 0.625,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.0,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.3125,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": 1.0675,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.697962,
+                "kind": "BOMB",
+                "main": 11,
+                "next_exit": null,
+                "head": 0.75,
+                "sweep": 0.3125,
+                "swept": 0.0625,
+                "points": 1.5,
+                "against": 0.4375,
+                "bomb_cut": 0.125,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.875,
+                "plain_retake": 0.0,
+                "continuation": 0.0625,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.0625,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 14,
+                "control_lost": 0,
+                "guard": "weak_relay",
+                "head_gained": 1,
+                "head_lost": 1,
+                "points_better": 5,
+                "points_worse": 5,
+                "value": 0.885492,
+                "reason": "weak_relay"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "requested": 16,
+            "width": 2,
+            "evidence": {
+              "evidence": 6,
+              "ordinary_passes": 2,
+              "bomb_passes": 0,
+              "group_plays": 4
+            },
+            "unique_deals": 16,
+            "elapsed_ms": 29.72,
+            "applied": false
+          },
+          "support": {
+            "mode": "cover",
+            "reason": "weak_relay",
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "changed": false,
+            "applied": false,
+            "elapsed_ms": 29.72,
+            "partner_left": 6
+          }
+        },
+        {
+          "seq": 53,
+          "seat": "S",
+          "observed_hand": [
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 55,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -0.7175330519676208
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -0.8608686327934265
+            }
+          ],
+          "pass_q": -0.7175330519676208,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": -0.71753,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.86087,
+                "gain": -0.14334
+              }
+            ]
+          },
+          "monte_carlo": {
+            "mode": "cover",
+            "post_bomb": false,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 16,
+            "candidates": [
+              {
+                "action": {
+                  "action": "pass"
+                },
+                "q": -0.717533,
+                "kind": "PASS",
+                "main": null,
+                "next_exit": null,
+                "head": 0.625,
+                "sweep": 0.3125,
+                "swept": 0.0625,
+                "points": 1.5,
+                "against": 0.75,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.0,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.1875,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": 0.87375,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.860869,
+                "kind": "BOMB",
+                "main": 11,
+                "next_exit": null,
+                "head": 0.625,
+                "sweep": 0.25,
+                "swept": 0.25,
+                "points": 1.1875,
+                "against": 0.9375,
+                "bomb_cut": 0.0625,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.9375,
+                "plain_retake": 0.0,
+                "continuation": 0.25,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.0,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 15,
+                "control_lost": 0,
+                "guard": "weak_relay",
+                "head_gained": 4,
+                "head_lost": 4,
+                "points_better": 5,
+                "points_worse": 7,
+                "value": 0.783699,
+                "reason": "weak_relay"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "requested": 16,
+            "width": 2,
+            "evidence": {
+              "evidence": 6,
+              "ordinary_passes": 2,
+              "bomb_passes": 0,
+              "group_plays": 4
+            },
+            "unique_deals": 16,
+            "elapsed_ms": 22.09,
+            "applied": false
+          },
+          "support": {
+            "mode": "cover",
+            "reason": "weak_relay",
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "changed": false,
+            "applied": false,
+            "elapsed_ms": 22.09,
+            "partner_left": 6
+          }
+        },
+        {
+          "seq": 57,
+          "seat": "S",
+          "observed_hand": [
+            "SK",
+            "SQ",
+            "SJ",
+            "H10",
+            "C10",
+            "H9"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "H10",
+              "SJ",
+              "SQ",
+              "SK"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "H9",
+              "H10",
+              "SJ",
+              "SQ",
+              "SK"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 3,
+          "scored_count": 3,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H9",
+                  "H10",
+                  "SJ",
+                  "SQ",
+                  "SK"
+                ]
+              },
+              "q": -0.40298718214035034
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "H9",
+                  "C10",
+                  "SJ",
+                  "SQ",
+                  "SK"
+                ]
+              },
+              "q": -0.4523237347602844
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.8604962825775146
+            }
+          ],
+          "pass_q": -1.8604962825775146,
+          "reason": "model",
+          "override": null
+        },
+        {
+          "seq": 59,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.9402371048927307
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": -0.9215371012687683
+            }
+          ],
+          "pass_q": 0.9402371048927307,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "partner_on_top",
+            "owner": "S",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": 0.94024,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -0.92154,
+                "gain": -1.86177
+              }
+            ]
+          }
+        },
+        {
+          "seq": 61,
+          "seat": "S",
+          "observed_hand": [
+            "C10"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 63,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 2,
+          "scored_count": 2,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": 0.842529833316803
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "CJ",
+                  "CJ",
+                  "DJ",
+                  "HJ"
+                ]
+              },
+              "q": 0.2806149125099182
+            }
+          ],
+          "pass_q": 0.842529833316803,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "q_gap",
+            "owner": "W",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "pass"
+            },
+            "other_q": 0.84253,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": 0.28061,
+                "gain": -0.56191
+              }
+            ]
+          },
+          "monte_carlo": {
+            "mode": "cover",
+            "post_bomb": false,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 24,
+            "candidates": [
+              {
+                "action": {
+                  "action": "pass"
+                },
+                "q": 0.84253,
+                "kind": "PASS",
+                "main": null,
+                "next_exit": null,
+                "head": 0.791667,
+                "sweep": 0.25,
+                "swept": 0.041667,
+                "points": 1.583333,
+                "against": 0.333333,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.0,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.625,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": 1.140625,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": 0.280615,
+                "kind": "BOMB",
+                "main": 11,
+                "next_exit": null,
+                "head": 0.708333,
+                "sweep": 0.416667,
+                "swept": 0.041667,
+                "points": 1.75,
+                "against": 0.416667,
+                "bomb_cut": 0.083333,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.916667,
+                "plain_retake": 0.0,
+                "continuation": 0.791667,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.458333,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 22,
+                "control_lost": 0,
+                "guard": "weak_relay",
+                "head_gained": 1,
+                "head_lost": 3,
+                "points_better": 9,
+                "points_worse": 5,
+                "value": 0.926739,
+                "reason": "weak_relay"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "requested": 24,
+            "width": 2,
+            "evidence": {
+              "evidence": 6,
+              "ordinary_passes": 2,
+              "bomb_passes": 0,
+              "group_plays": 4
+            },
+            "unique_deals": 24,
+            "elapsed_ms": 32.94,
+            "applied": false
+          },
+          "support": {
+            "mode": "cover",
+            "reason": "weak_relay",
+            "original": {
+              "action": "pass"
+            },
+            "selected": {
+              "action": "pass"
+            },
+            "changed": false,
+            "applied": false,
+            "elapsed_ms": 32.94,
+            "partner_left": 1
+          }
+        },
+        {
+          "seq": 65,
+          "seat": "S",
+          "observed_hand": [
+            "C10"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 67,
+          "seat": "N",
+          "observed_hand": [
+            "S2",
+            "S2",
+            "D2",
+            "HA",
+            "DA",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "H8",
+            "D8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D2",
+              "S2",
+              "S2",
+              "D8",
+              "H8"
+            ]
+          },
+          "local": {
+            "action": "play",
+            "cards": [
+              "D2",
+              "S2",
+              "S2",
+              "D8",
+              "H8"
+            ]
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 11,
+          "scored_count": 11,
+          "truncated": false,
+          "raw_top": [
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2",
+                  "S2",
+                  "D8",
+                  "H8"
+                ]
+              },
+              "q": -1.6218074560165405
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2",
+                  "S2",
+                  "D8",
+                  "S8"
+                ]
+              },
+              "q": -1.6220731735229492
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2",
+                  "S2",
+                  "H8",
+                  "S8"
+                ]
+              },
+              "q": -1.6229655742645264
+            },
+            {
+              "response": {
+                "action": "play",
+                "cards": [
+                  "D2",
+                  "S2",
+                  "S2",
+                  "C10",
+                  "D10"
+                ]
+              },
+              "q": -1.7152596712112427
+            },
+            {
+              "response": {
+                "action": "pass"
+              },
+              "q": -1.7904123067855835
+            }
+          ],
+          "pass_q": -1.7904123067855835,
+          "reason": "model",
+          "override": null,
+          "bomb_decision": {
+            "outcome": "held",
+            "reason": "placement_q",
+            "owner": "E",
+            "count": 1,
+            "scored": 1,
+            "strengths": 1,
+            "evaluated": 0,
+            "other": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "D8",
+                "H8"
+              ]
+            },
+            "other_q": -1.62181,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -2.03951,
+                "gain": -0.41771
+              }
+            ]
+          },
+          "monte_carlo": {
+            "mode": "placement",
+            "post_bomb": false,
+            "single_enemy": false,
+            "status": "complete",
+            "team": true,
+            "after_retake": false,
+            "samples": 24,
+            "candidates": [
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "D2",
+                    "S2",
+                    "S2",
+                    "D8",
+                    "H8"
+                  ]
+                },
+                "q": -1.621807,
+                "kind": "TRIPLET_WITH_PAIR",
+                "main": 15,
+                "next_exit": null,
+                "head": 0.0,
+                "sweep": 0.0,
+                "swept": 0.125,
+                "points": 0.0,
+                "against": 1.375,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 1.0,
+                "plain_retake": 1.0,
+                "continuation": 1.0,
+                "plain_chain": 1.0,
+                "partner_control": 0.0,
+                "partner_first": 0.0,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 0,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 0,
+                "points_worse": 0,
+                "value": -0.325,
+                "reason": "incumbent"
+              },
+              {
+                "action": {
+                  "action": "pass"
+                },
+                "q": -1.790412,
+                "kind": "PASS",
+                "main": null,
+                "next_exit": null,
+                "head": 0.0,
+                "sweep": 0.0,
+                "swept": 0.375,
+                "points": 0.0,
+                "against": 1.958333,
+                "bomb_cut": 0.0,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.0,
+                "plain_retake": 0.0,
+                "continuation": 0.0,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.0,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 24,
+                "guard": null,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 5,
+                "points_worse": 13,
+                "value": -1.06593,
+                "reason": "weak_votes"
+              },
+              {
+                "action": {
+                  "action": "play",
+                  "cards": [
+                    "CJ",
+                    "CJ",
+                    "DJ",
+                    "HJ"
+                  ]
+                },
+                "q": -2.039513,
+                "kind": "BOMB",
+                "main": 11,
+                "next_exit": null,
+                "head": 0.0,
+                "sweep": 0.0,
+                "swept": 0.0,
+                "points": 0.0,
+                "against": 1.166667,
+                "bomb_cut": 0.041667,
+                "plain_cut": 0.0,
+                "enemy_exit": 0.0,
+                "control": 0.958333,
+                "plain_retake": 0.0,
+                "continuation": 0.958333,
+                "plain_chain": 0.0,
+                "partner_control": 0.0,
+                "partner_first": 0.0,
+                "early_win": 0.0,
+                "single_exit": 0.0,
+                "control_gained": 0,
+                "control_lost": 1,
+                "guard": null,
+                "head_gained": 0,
+                "head_lost": 0,
+                "points_better": 5,
+                "points_worse": 3,
+                "value": -0.607166,
+                "reason": "weak_votes"
+              }
+            ],
+            "changed": false,
+            "original": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "D8",
+                "H8"
+              ]
+            },
+            "selected": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2",
+                "S2",
+                "D8",
+                "H8"
+              ]
+            },
+            "requested": 24,
+            "width": 3,
+            "evidence": {
+              "evidence": 6,
+              "ordinary_passes": 2,
+              "bomb_passes": 0,
+              "group_plays": 4
+            },
+            "unique_deals": 8,
+            "elapsed_ms": 16.2,
+            "applied": false
+          }
+        },
+        {
+          "seq": 69,
+          "seat": "S",
+          "observed_hand": [
+            "C10"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        },
+        {
+          "seq": 70,
+          "seat": "N",
+          "observed_hand": [
+            "HA",
+            "DA",
+            "DQ",
+            "HJ",
+            "DJ",
+            "CJ",
+            "CJ",
+            "D10",
+            "C10",
+            "S8",
+            "C7",
+            "D6",
+            "S5",
+            "S4"
+          ],
+          "actual": {
+            "action": "pass"
+          },
+          "local": {
+            "action": "pass"
+          },
+          "source": "AGENT",
+          "same_choice": true,
+          "candidates": 1,
+          "scored_count": 0,
+          "truncated": false,
+          "raw_top": [],
+          "pass_q": null,
+          "reason": "no_legal_play",
+          "override": null
+        }
+      ]
+    }
+  ]
+}

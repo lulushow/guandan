@@ -1,0 +1,30 @@
+{
+  "seed_start": 4031000,
+  "seed_end": 4031255,
+  "policy": "proven_first_play only (next_opponent disabled) vs previous DanLM",
+  "hash_seed": 0,
+  "budget_seconds": 0.85,
+  "summary": {
+    "deals": 256,
+    "games": 512,
+    "candidate_firsts": 256,
+    "baseline_firsts": 256,
+    "candidate_rate": 0.5,
+    "overridden_turns": 14
+  },
+  "blocks": [
+    {
+      "seed_start": 4031000,
+      "deals": 160,
+      "candidate_firsts": 160,
+      "overridden_turns": 11
+    },
+    {
+      "seed_start": 4031160,
+      "deals": 96,
+      "candidate_firsts": 96,
+      "overridden_turns": 3
+    }
+  ],
+  "timing_note": "An interrupted game after the first 160 complete paired deals reported a 511-second wall-clock jump; the remaining 96 paired deals were run again from the start of that block. Only complete paired deals enter this summary."
+}

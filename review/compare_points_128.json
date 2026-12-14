@@ -1,0 +1,3045 @@
+{
+  "complete": true,
+  "summary": {
+    "deals": 128,
+    "games": 256,
+    "candidate_points": 280,
+    "original_points": 277,
+    "candidate_distribution": {
+      "0": 128,
+      "1": 40,
+      "2": 24,
+      "3": 64
+    },
+    "original_distribution": {
+      "1": 42,
+      "0": 128,
+      "2": 23,
+      "3": 63
+    },
+    "extra_points_when_first": 3,
+    "points_denied_without_first": 0,
+    "pairs": {
+      "tie": 125,
+      "gain": 3
+    },
+    "change_reasons": {
+      "secure_third": 2,
+      "secure_second": 7
+    },
+    "decisions": 5470,
+    "peak_ms": 47.0,
+    "first_mismatches": 0,
+    "illegal_actions": 0,
+    "fallbacks": 0
+  },
+  "seed": 6319000,
+  "hash_seed": "0",
+  "budget_seconds": 0.85,
+  "full_opening_pairs": 6,
+  "original_sha256": {
+    "agent.py": "108f36d4d06277c1758407920424b962563702f00372d9177d5742083bc1604f",
+    "danlm_policy.py": "1eef8a14329bc8d4a52b5068d8bcb5f54aab01ead5462c8d4b0c4e9660f0e0d1",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "ebcb8edae622513bd68acb9cc92ef3c82799b061b8706e85780a35b617ef8979",
+    "headrace.py": "423d40b6dae6c57d8d1911023a0b3ed832ba71812a0f28f00c6bc89af7d89d21",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+  },
+  "candidate_sha256": {
+    "agent.py": "108f36d4d06277c1758407920424b962563702f00372d9177d5742083bc1604f",
+    "danlm_policy.py": "45813dd16b90891907dac3ba7391eeeee4ae653d0c1241e8be70292e72b58b54",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244"
+  },
+  "results": [
+    {
+      "seed": 6319000,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 76,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 76,
+          "peak_ms": 47.0
+        }
+      ]
+    },
+    {
+      "seed": 6319001,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 2,
+          "changes": [],
+          "calls": 102,
+          "peak_ms": 47.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 2,
+          "changes": [],
+          "calls": 102,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319002,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 95,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 95,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319003,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 79,
+          "peak_ms": 32.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 79,
+          "peak_ms": 47.0
+        }
+      ]
+    },
+    {
+      "seed": 6319004,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 86,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 86,
+          "peak_ms": 32.0
+        }
+      ]
+    },
+    {
+      "seed": 6319005,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 95,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 95,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319006,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319007,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 19,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 19,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319008,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [
+            {
+              "step": 68,
+              "seat": "W",
+              "old": {
+                "action": "pass"
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "DQ"
+                ]
+              },
+              "reason": "secure_third"
+            }
+          ],
+          "calls": 26,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319009,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319010,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319011,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [
+            {
+              "step": 70,
+              "seat": "E",
+              "old": {
+                "action": "pass"
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 37,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319012,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319013,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319014,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319015,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319016,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 35,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 35,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319017,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 15.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319018,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319019,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319020,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 24,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 24,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319021,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [
+            {
+              "step": 68,
+              "seat": "E",
+              "old": {
+                "action": "pass"
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "CA",
+                  "DA",
+                  "HA",
+                  "SA"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 19,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319022,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319023,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 38,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 38,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319024,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [
+            {
+              "step": 90,
+              "seat": "W",
+              "old": {
+                "action": "play",
+                "cards": [
+                  "C6",
+                  "D6",
+                  "H6"
+                ]
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "BJ"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 7,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319025,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319026,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319027,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 16,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 16,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319028,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319029,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [
+            {
+              "step": 59,
+              "seat": "N",
+              "old": {
+                "action": "play",
+                "cards": [
+                  "D2"
+                ]
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "S9",
+                  "S9"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 17,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319030,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 2,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 15.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 2,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319031,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 21,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 21,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319032,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 21,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 21,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319033,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319034,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 2,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 2,
+          "peak_ms": 15.0
+        }
+      ]
+    },
+    {
+      "seed": 6319035,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 25,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 25,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319036,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319037,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319038,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319039,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319040,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319041,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319042,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 2,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 2,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319043,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 19,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 19,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319044,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319045,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 47.0
+        }
+      ]
+    },
+    {
+      "seed": 6319046,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319047,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319048,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 31,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 31,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319049,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 25,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 25,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319050,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319051,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319052,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319053,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319054,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319055,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319056,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319057,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319058,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [
+            {
+              "step": 80,
+              "seat": "N",
+              "old": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "SQ",
+                  "SQ"
+                ]
+              },
+              "new": {
+                "action": "pass"
+              },
+              "reason": "secure_third"
+            }
+          ],
+          "calls": 37,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 36,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319059,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319060,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319061,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319062,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319063,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [
+            {
+              "step": 77,
+              "seat": "N",
+              "old": {
+                "action": "play",
+                "cards": [
+                  "HJ",
+                  "HJ"
+                ]
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "SA",
+                  "SA"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 31,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 31,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319064,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319065,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 9,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 9,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319066,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 16,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 16,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319067,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319068,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 34,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 34,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319069,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 32.0
+        }
+      ]
+    },
+    {
+      "seed": 6319070,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319071,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319072,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319073,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319074,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319075,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319076,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 24,
+          "peak_ms": 32.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 24,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319077,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 42,
+          "peak_ms": 47.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 42,
+          "peak_ms": 46.0
+        }
+      ]
+    },
+    {
+      "seed": 6319078,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 36,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 36,
+          "peak_ms": 32.0
+        }
+      ]
+    },
+    {
+      "seed": 6319079,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 32.0
+        }
+      ]
+    },
+    {
+      "seed": 6319080,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 36,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 36,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319081,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319082,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 35,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 35,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319083,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319084,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319085,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 32,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 32,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319086,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319087,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 15.0
+        }
+      ]
+    },
+    {
+      "seed": 6319088,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319089,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 15,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 15,
+          "peak_ms": 32.0
+        }
+      ]
+    },
+    {
+      "seed": 6319090,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319091,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 16,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 16,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319092,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 32.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319093,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319094,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 2,
+          "changes": [],
+          "calls": 15,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [
+            {
+              "step": 90,
+              "seat": "E",
+              "old": {
+                "action": "play",
+                "cards": [
+                  "H3"
+                ]
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "D2"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319095,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 40,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319096,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 5,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319097,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319098,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319099,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319100,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319101,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319102,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 47.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319103,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 20,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319104,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319105,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319106,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 4,
+          "peak_ms": 0
+        }
+      ]
+    },
+    {
+      "seed": 6319107,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319108,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 3,
+          "changes": [],
+          "calls": 13,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319109,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 27,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 27,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319110,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 23,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319111,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 25,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 25,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319112,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 3,
+          "changes": [],
+          "calls": 8,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319113,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 21,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 21,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319114,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 3,
+          "changes": [],
+          "calls": 10,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319115,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 3,
+          "peak_ms": 15.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 3,
+          "peak_ms": 15.0
+        }
+      ]
+    },
+    {
+      "seed": 6319116,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319117,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 1,
+          "changes": [],
+          "calls": 30,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319118,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 7,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319119,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 2,
+          "changes": [],
+          "calls": 28,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319120,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [
+            {
+              "step": 61,
+              "seat": "S",
+              "old": {
+                "action": "pass"
+              },
+              "new": {
+                "action": "play",
+                "cards": [
+                  "C2",
+                  "D2",
+                  "D2",
+                  "S2"
+                ]
+              },
+              "reason": "secure_second"
+            }
+          ],
+          "calls": 13,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 22,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319121,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 46,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 2,
+          "changes": [],
+          "calls": 46,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319122,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 34,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 34,
+          "peak_ms": 31.0
+        }
+      ]
+    },
+    {
+      "seed": 6319123,
+      "control_points": 2,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 26,
+          "peak_ms": 31.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 2,
+          "changes": [],
+          "calls": 26,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319124,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "W",
+          "points": 1,
+          "changes": [],
+          "calls": 17,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319125,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "S",
+          "points": 1,
+          "changes": [],
+          "calls": 14,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319126,
+      "control_points": 1,
+      "games": [
+        {
+          "side": "SN",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 46,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "E",
+          "points": 1,
+          "changes": [],
+          "calls": 46,
+          "peak_ms": 16.0
+        }
+      ]
+    },
+    {
+      "seed": 6319127,
+      "control_points": 3,
+      "games": [
+        {
+          "side": "SN",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        },
+        {
+          "side": "EW",
+          "first": "N",
+          "points": 3,
+          "changes": [],
+          "calls": 11,
+          "peak_ms": 16.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "services": [
+    "active",
+    "active"
+  ],
+  "verified": 30,
+  "release": ".release-bomb-f66af967f9f0",
+  "acts": [
+    {
+      "seq": 1,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 88.97,
+      "fallback_reason": null
+    },
+    {
+      "seq": 3,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 39.68,
+      "fallback_reason": null
+    },
+    {
+      "seq": 5,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 21.42,
+      "fallback_reason": null
+    },
+    {
+      "seq": 7,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 351.08,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "timeout",
+        "changed": false,
+        "applied": false,
+        "samples": 0,
+        "elapsed_ms": 286.58
+      }
+    },
+    {
+      "seq": 9,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 39.41,
+      "fallback_reason": null
+    },
+    {
+      "seq": 11,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 22.25,
+      "fallback_reason": null
+    },
+    {
+      "seq": 13,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 374.03,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "timeout",
+        "changed": false,
+        "applied": false,
+        "samples": 0,
+        "elapsed_ms": 314.08
+      }
+    },
+    {
+      "seq": 15,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 20.5,
+      "fallback_reason": null
+    },
+    {
+      "seq": 17,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 35.55,
+      "fallback_reason": null
+    },
+    {
+      "seq": 19,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 30.38,
+      "fallback_reason": null
+    },
+    {
+      "seq": 21,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 15.65,
+      "fallback_reason": null
+    },
+    {
+      "seq": 23,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 170.56,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 116.71
+      }
+    },
+    {
+      "seq": 25,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 129.21,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 99.92
+      }
+    },
+    {
+      "seq": 27,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 15.53,
+      "fallback_reason": null
+    },
+    {
+      "seq": 29,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 177.22,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 106.69
+      }
+    },
+    {
+      "seq": 31,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 283.03,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 12,
+        "elapsed_ms": 117.35
+      }
+    },
+    {
+      "seq": 33,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 25.75,
+      "fallback_reason": null
+    },
+    {
+      "seq": 35,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 194.54,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 16,
+        "elapsed_ms": 141.73
+      }
+    },
+    {
+      "seq": 37,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 129.25,
+      "fallback_reason": null
+    },
+    {
+      "seq": 39,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 166.53,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "return_lead",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 16,
+        "elapsed_ms": 135.37
+      }
+    },
+    {
+      "seq": 41,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 37.48,
+      "fallback_reason": null
+    },
+    {
+      "seq": 43,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 2.77,
+      "fallback_reason": null
+    },
+    {
+      "seq": 45,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 151.9,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "post_bomb",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 16,
+        "elapsed_ms": 111.6
+      }
+    },
+    {
+      "seq": 47,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 21.9,
+      "fallback_reason": null
+    },
+    {
+      "seq": 49,
+      "seat": "S",
+      "instance": "A",
+      "event": "act",
+      "elapsed_ms": 2.27,
+      "fallback_reason": null
+    },
+    {
+      "seq": 51,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 3.22,
+      "fallback_reason": null
+    },
+    {
+      "seq": 54,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 91.73,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "placement",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 24,
+        "elapsed_ms": 65.72
+      }
+    },
+    {
+      "seq": 57,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 73.73,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "placement",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 24,
+        "elapsed_ms": 51.0
+      }
+    },
+    {
+      "seq": 60,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 59.03,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "placement",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 32,
+        "elapsed_ms": 28.28
+      }
+    },
+    {
+      "seq": 63,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 71.4,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "placement",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 32,
+        "elapsed_ms": 39.16
+      }
+    },
+    {
+      "seq": 66,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 127.92,
+      "fallback_reason": null,
+      "mc": {
+        "mode": "placement",
+        "status": "complete",
+        "changed": false,
+        "applied": false,
+        "samples": 32,
+        "elapsed_ms": 105.56
+      }
+    },
+    {
+      "seq": 69,
+      "seat": "N",
+      "instance": "B",
+      "event": "act",
+      "elapsed_ms": 1.55,
+      "fallback_reason": null
+    }
+  ],
+  "callbacks": [
+    {
+      "seq": 1,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 3,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 5,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 7,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 9,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 11,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 13,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 15,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 17,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 19,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 21,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 23,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 25,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 27,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 29,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 31,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 33,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 35,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 37,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 39,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 41,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 43,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 45,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 47,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 49,
+      "seat": "S",
+      "instance": "A",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 51,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 54,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 57,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 60,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 63,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 66,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    },
+    {
+      "seq": 69,
+      "seat": "N",
+      "instance": "B",
+      "event": "callback",
+      "success": true
+    }
+  ],
+  "log_act_lines": 32
+}

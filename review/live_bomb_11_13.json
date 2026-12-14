@@ -1,0 +1,2040 @@
+{
+  "matches_sha256": "4d2c14856a61d9e635c57e5162794ed5bb8d8b2c1ccd5339416ef17c0874319f",
+  "source_sha256": {
+    "review/live_bomb_audit.py": "13d6bbf9025487817b4b3dd915d564b7f4fc1127f42259329b3a1846137773cf",
+    "review/team_hidden.py": "a56e8d88885034bf903d31bb94d027be98ef5741e03da131a1a8056fba97ed3e",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/build_rollout_opponent.py": "d992cc692abb733c4faf581840473c0463fa6dcc0b876d5d596aa5de32ab2bab",
+    "review/replay_export.py": "61d0363942bb7e38a28d8d9d826174c4b693e81fe949b193de1e3b2bdd79d022",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "mc_rollout.py": "58fdcea714c9de87eeb2d987f9ffaa47f57768ae6768ab334e8b645d43f42d1c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725"
+  },
+  "base_draws_per_forecast": 128,
+  "min_extra_draws_per_adjusted_seat": 32,
+  "labels": [
+    "pass",
+    "ordinary",
+    "bomb"
+  ],
+  "protocol": [
+    "Predict only the next adjacent opposing seat after our non-finishing play before first exit. A pass counts even if a later player bombs.",
+    "Old and new are RolloutOpponent with calibrate_bombs disabled and enabled. Use strictly earlier profiles capped at DEBUG 9 for reserve and counters, 10 for rollout.",
+    "Old uses 128 weighted joint deals. New starts with the same 128 and can mix in a retained-bomb stratum of at least 32 additional joint deals per adjusted rival. Both response choice and hidden-menu weights may differ.",
+    "Scores use all eligible responses including non-bombs. Brier is the mean sum of squared errors across three classes. Bomb Brier uses only bomb versus no bomb.",
+    "Expected bombs is the sum of bomb probabilities. Signed errors are probability minus outcome. Negative Brier changes improve the score.",
+    "Games 1-10 influenced development. Later games are separate. Scoring a forecast does not measure a change in team wins."
+  ],
+  "summary": {
+    "all": {
+      "n": 49,
+      "bombs": 3,
+      "observed": {
+        "ordinary": 15,
+        "pass": 31,
+        "bomb": 3
+      },
+      "old": {
+        "brier": 0.4403131,
+        "bomb_brier": 0.049466,
+        "expected_bombs": 4.2736,
+        "expected": {
+          "pass": 21.323,
+          "ordinary": 23.4035,
+          "bomb": 4.2736
+        },
+        "by_class": {
+          "pass": 0.2190314,
+          "ordinary": 0.1718158,
+          "bomb": 0.049466
+        }
+      },
+      "new": {
+        "brier": 0.4531661,
+        "bomb_brier": 0.0500458,
+        "expected_bombs": 5.4441,
+        "expected": {
+          "pass": 19.9966,
+          "ordinary": 23.5592,
+          "bomb": 5.4441
+        },
+        "by_class": {
+          "pass": 0.2277253,
+          "ordinary": 0.1753949,
+          "bomb": 0.0500458
+        }
+      }
+    },
+    "first_five": {
+      "n": 0,
+      "bombs": 0,
+      "old": null,
+      "new": null
+    },
+    "after_five": {
+      "n": 0,
+      "bombs": 0,
+      "old": null,
+      "new": null
+    },
+    "last_three_of_ten": {
+      "n": 0,
+      "bombs": 0,
+      "old": null,
+      "new": null
+    },
+    "after_ten": {
+      "n": 49,
+      "bombs": 3,
+      "observed": {
+        "ordinary": 15,
+        "pass": 31,
+        "bomb": 3
+      },
+      "old": {
+        "brier": 0.4403131,
+        "bomb_brier": 0.049466,
+        "expected_bombs": 4.2736,
+        "expected": {
+          "pass": 21.323,
+          "ordinary": 23.4035,
+          "bomb": 4.2736
+        },
+        "by_class": {
+          "pass": 0.2190314,
+          "ordinary": 0.1718158,
+          "bomb": 0.049466
+        }
+      },
+      "new": {
+        "brier": 0.4531661,
+        "bomb_brier": 0.0500458,
+        "expected_bombs": 5.4441,
+        "expected": {
+          "pass": 19.9966,
+          "ordinary": 23.5592,
+          "bomb": 5.4441
+        },
+        "by_class": {
+          "pass": 0.2277253,
+          "ordinary": 0.1753949,
+          "bomb": 0.0500458
+        }
+      }
+    },
+    "ordinary": {
+      "n": 42,
+      "bombs": 3,
+      "observed": {
+        "ordinary": 15,
+        "pass": 24,
+        "bomb": 3
+      },
+      "old": {
+        "brier": 0.5071623,
+        "bomb_brier": 0.0544422,
+        "expected_bombs": 3.3952,
+        "expected": {
+          "pass": 15.2013,
+          "ordinary": 23.4035,
+          "bomb": 3.3952
+        },
+        "by_class": {
+          "pass": 0.2522684,
+          "ordinary": 0.2004517,
+          "bomb": 0.0544422
+        }
+      },
+      "new": {
+        "brier": 0.523056,
+        "bomb_brier": 0.0555679,
+        "expected_bombs": 4.5825,
+        "expected": {
+          "pass": 13.8583,
+          "ordinary": 23.5592,
+          "bomb": 4.5825
+        },
+        "by_class": {
+          "pass": 0.2628607,
+          "ordinary": 0.2046274,
+          "bomb": 0.0555679
+        }
+      }
+    },
+    "bombs": {
+      "n": 7,
+      "bombs": 0,
+      "observed": {
+        "pass": 7
+      },
+      "old": {
+        "brier": 0.0392181,
+        "bomb_brier": 0.0196091,
+        "expected_bombs": 0.8783,
+        "expected": {
+          "pass": 6.1217,
+          "ordinary": 0.0,
+          "bomb": 0.8783
+        },
+        "by_class": {
+          "pass": 0.0196091,
+          "ordinary": 0.0,
+          "bomb": 0.0196091
+        }
+      },
+      "new": {
+        "brier": 0.0338267,
+        "bomb_brier": 0.0169134,
+        "expected_bombs": 0.8617,
+        "expected": {
+          "pass": 6.1383,
+          "ordinary": 0.0,
+          "bomb": 0.8617
+        },
+        "by_class": {
+          "pass": 0.0169134,
+          "ordinary": 0.0,
+          "bomb": 0.0169134
+        }
+      }
+    }
+  },
+  "games": [
+    {
+      "game": 11,
+      "game_id": "GAME-e128b4be97304df9",
+      "status": "FINISHED",
+      "end_reason": "ONE_TEAM_FINISHED",
+      "our_seats": [
+        "S",
+        "N"
+      ],
+      "steps": 69,
+      "points": 3,
+      "against": 0,
+      "ranks": [
+        {
+          "seat": "S",
+          "rank": 1
+        },
+        {
+          "seat": "N",
+          "rank": 2
+        },
+        {
+          "seat": "E",
+          "rank": 3
+        },
+        {
+          "seat": "W",
+          "rank": 4
+        }
+      ],
+      "head": "S",
+      "head_step": 49,
+      "head_ours": true,
+      "ours": {
+        "actions": 32,
+        "timeouts": 0,
+        "violations": 0,
+        "violation_reasons": {},
+        "fallbacks": 0,
+        "max_ms": 501,
+        "reported_by_seat": {
+          "S": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          },
+          "N": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          }
+        }
+      },
+      "opponents": {
+        "actions": 37,
+        "timeouts": 0,
+        "violations": 0,
+        "violation_reasons": {},
+        "fallbacks": 0,
+        "max_ms": 31,
+        "reported_by_seat": {
+          "E": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          },
+          "W": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          }
+        }
+      },
+      "eligible": true,
+      "prior_games": {
+        "reserve": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "counter_choices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "rollout_opponent": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "scores": {
+        "n": 14,
+        "bombs": 1,
+        "observed": {
+          "ordinary": 5,
+          "pass": 8,
+          "bomb": 1
+        },
+        "old": {
+          "brier": 0.3025598,
+          "bomb_brier": 0.0498602,
+          "expected_bombs": 1.5951,
+          "expected": {
+            "pass": 6.6206,
+            "ordinary": 5.7844,
+            "bomb": 1.5951
+          },
+          "by_class": {
+            "pass": 0.1589742,
+            "ordinary": 0.0937254,
+            "bomb": 0.0498602
+          }
+        },
+        "new": {
+          "brier": 0.3267591,
+          "bomb_brier": 0.0439338,
+          "expected_bombs": 1.9012,
+          "expected": {
+            "pass": 6.0946,
+            "ordinary": 6.0042,
+            "bomb": 1.9012
+          },
+          "by_class": {
+            "pass": 0.1698368,
+            "ordinary": 0.1129885,
+            "bomb": 0.0439338
+          }
+        }
+      }
+    },
+    {
+      "game": 12,
+      "game_id": "GAME-5848e09c4a2143d0",
+      "status": "FINISHED",
+      "end_reason": "ONE_TEAM_FINISHED",
+      "our_seats": [
+        "S",
+        "N"
+      ],
+      "steps": 87,
+      "points": 3,
+      "against": 0,
+      "ranks": [
+        {
+          "seat": "S",
+          "rank": 1
+        },
+        {
+          "seat": "N",
+          "rank": 2
+        },
+        {
+          "seat": "E",
+          "rank": 3
+        },
+        {
+          "seat": "W",
+          "rank": 4
+        }
+      ],
+      "head": "S",
+      "head_step": 77,
+      "head_ours": true,
+      "ours": {
+        "actions": 43,
+        "timeouts": 0,
+        "violations": 0,
+        "violation_reasons": {},
+        "fallbacks": 0,
+        "max_ms": 352,
+        "reported_by_seat": {
+          "S": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          },
+          "N": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          }
+        }
+      },
+      "opponents": {
+        "actions": 44,
+        "timeouts": 0,
+        "violations": 0,
+        "violation_reasons": {},
+        "fallbacks": 0,
+        "max_ms": 38,
+        "reported_by_seat": {
+          "E": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          },
+          "W": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          }
+        }
+      },
+      "eligible": true,
+      "prior_games": {
+        "reserve": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "counter_choices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "rollout_opponent": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "scores": {
+        "n": 20,
+        "bombs": 0,
+        "observed": {
+          "pass": 16,
+          "ordinary": 4
+        },
+        "old": {
+          "brier": 0.6078715,
+          "bomb_brier": 0.0227892,
+          "expected_bombs": 1.5896,
+          "expected": {
+            "pass": 8.1946,
+            "ordinary": 10.2158,
+            "bomb": 1.5896
+          },
+          "by_class": {
+            "pass": 0.3136231,
+            "ordinary": 0.2714592,
+            "bomb": 0.0227892
+          }
+        },
+        "new": {
+          "brier": 0.6357357,
+          "bomb_brier": 0.0385338,
+          "expected_bombs": 1.9816,
+          "expected": {
+            "pass": 7.9079,
+            "ordinary": 10.1105,
+            "bomb": 1.9816
+          },
+          "by_class": {
+            "pass": 0.3314036,
+            "ordinary": 0.2657982,
+            "bomb": 0.0385338
+          }
+        }
+      }
+    },
+    {
+      "game": 13,
+      "game_id": "GAME-530eb887c0654533",
+      "status": "FINISHED",
+      "end_reason": "ONE_TEAM_FINISHED",
+      "our_seats": [
+        "S",
+        "N"
+      ],
+      "steps": 71,
+      "points": 0,
+      "against": 3,
+      "ranks": [
+        {
+          "seat": "E",
+          "rank": 1
+        },
+        {
+          "seat": "W",
+          "rank": 2
+        },
+        {
+          "seat": "S",
+          "rank": 3
+        },
+        {
+          "seat": "N",
+          "rank": 4
+        }
+      ],
+      "head": "E",
+      "head_step": 66,
+      "head_ours": false,
+      "ours": {
+        "actions": 36,
+        "timeouts": 0,
+        "violations": 0,
+        "violation_reasons": {},
+        "fallbacks": 0,
+        "max_ms": 323,
+        "reported_by_seat": {
+          "S": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          },
+          "N": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          }
+        }
+      },
+      "opponents": {
+        "actions": 35,
+        "timeouts": 0,
+        "violations": 0,
+        "violation_reasons": {},
+        "fallbacks": 0,
+        "max_ms": 266,
+        "reported_by_seat": {
+          "E": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          },
+          "W": {
+            "timeouts": 0,
+            "violations": 0,
+            "forfeited": false
+          }
+        }
+      },
+      "eligible": true,
+      "prior_games": {
+        "reserve": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "counter_choices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "rollout_opponent": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "scores": {
+        "n": 15,
+        "bombs": 2,
+        "observed": {
+          "ordinary": 6,
+          "pass": 7,
+          "bomb": 2
+        },
+        "old": {
+          "brier": 0.3454718,
+          "bomb_brier": 0.0846671,
+          "expected_bombs": 1.0888,
+          "expected": {
+            "pass": 6.5079,
+            "ordinary": 7.4033,
+            "bomb": 1.0888
+          },
+          "by_class": {
+            "pass": 0.1489624,
+            "ordinary": 0.1118423,
+            "bomb": 0.0846671
+          }
+        },
+        "new": {
+          "brier": 0.3277198,
+          "bomb_brier": 0.0710998,
+          "expected_bombs": 1.5614,
+          "expected": {
+            "pass": 5.9941,
+            "ordinary": 7.4445,
+            "bomb": 1.5614
+          },
+          "by_class": {
+            "pass": 0.1435169,
+            "ordinary": 0.1131031,
+            "bomb": 0.0710998
+          }
+        }
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "game": 11,
+      "step": 1,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 22,
+      "old": [
+        0.23539807052926834,
+        0.7583891566654886,
+        0.006212772805244177
+      ],
+      "new": [
+        0.23539807052926834,
+        0.7583891566654886,
+        0.006212772805244177
+      ],
+      "actual": "ordinary",
+      "reply_step": 2,
+      "old_brier": 0.1138266497716458,
+      "old_bomb_error": 0.006212772805244177,
+      "old_bomb_brier": 3.85985459295816e-05,
+      "new_brier": 0.1138266497716458,
+      "new_bomb_error": 0.006212772805244177,
+      "new_bomb_brier": 3.85985459295816e-05,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 11,
+      "step": 3,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 23,
+      "old": [
+        0.8365205646730433,
+        0.0,
+        0.1634794353269585
+      ],
+      "new": [
+        0.8365205646730433,
+        0.0,
+        0.1634794353269585
+      ],
+      "actual": "pass",
+      "reply_step": 4,
+      "old_brier": 0.05345105154964184,
+      "old_bomb_error": 0.1634794353269585,
+      "old_bomb_brier": 0.026725525774821204,
+      "new_brier": 0.05345105154964184,
+      "new_bomb_error": 0.1634794353269585,
+      "new_bomb_brier": 0.026725525774821204,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 11,
+      "step": 7,
+      "seat": "N",
+      "kind": "STRAIGHT",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.21304483418803788,
+        0.7842558021245896,
+        0.0026993636873710505
+      ],
+      "new": [
+        0.21304483418803788,
+        0.7842558021245896,
+        0.0026993636873710505
+      ],
+      "actual": "ordinary",
+      "reply_step": 8,
+      "old_brier": 0.0919409468554295,
+      "old_bomb_error": 0.0026993636873710505,
+      "old_bomb_brier": 7.286564316697435e-06,
+      "new_brier": 0.0919409468554295,
+      "new_bomb_error": 0.0026993636873710505,
+      "new_bomb_brier": 7.286564316697435e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 11,
+      "step": 9,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 18,
+      "old": [
+        0.8654111303704971,
+        0.0,
+        0.1345888696295024
+      ],
+      "new": [
+        0.8654111303704971,
+        0.0,
+        0.1345888696295024
+      ],
+      "actual": "pass",
+      "reply_step": 10,
+      "old_brier": 0.03622832765629452,
+      "old_bomb_error": 0.1345888696295024,
+      "old_bomb_brier": 0.018114163828147192,
+      "new_brier": 0.03622832765629452,
+      "new_bomb_error": 0.1345888696295024,
+      "new_bomb_brier": 0.018114163828147192,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 11,
+      "step": 13,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.5119192689461978,
+        0.45551803387703826,
+        0.0325626971767639
+      ],
+      "new": [
+        0.5119192689461978,
+        0.45551803387703826,
+        0.0325626971767639
+      ],
+      "actual": "pass",
+      "reply_step": 14,
+      "old_brier": 0.44677980846064225,
+      "old_bomb_error": 0.0325626971767639,
+      "old_bomb_brier": 0.0010603292474256276,
+      "new_brier": 0.44677980846064225,
+      "new_bomb_error": 0.0325626971767639,
+      "new_bomb_brier": 0.0010603292474256276,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 11,
+      "step": 19,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.9509788712075541,
+        0.0,
+        0.04902112879244592
+      ],
+      "new": [
+        0.9124024874853808,
+        0.0,
+        0.08759751251461889
+      ],
+      "actual": "pass",
+      "reply_step": 20,
+      "old_brier": 0.00480614213617114,
+      "old_bomb_error": 0.04902112879244592,
+      "old_bomb_brier": 0.0024030710680855703,
+      "new_brier": 0.015346648397497685,
+      "new_bomb_error": 0.08759751251461889,
+      "new_bomb_brier": 0.007673324198748813,
+      "bomb_brier_change": 0.005270253130663243
+    },
+    {
+      "game": 11,
+      "step": 23,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.18343157773421018,
+        0.8154216109096509,
+        0.001146811356138485
+      ],
+      "new": [
+        0.18571070234113712,
+        0.812867892976588,
+        0.0014214046822742478
+      ],
+      "actual": "ordinary",
+      "reply_step": 24,
+      "old_brier": 0.06771764060553645,
+      "old_bomb_error": 0.001146811356138485,
+      "old_bomb_brier": 1.315176286568191e-06,
+      "new_brier": 0.06950891083433094,
+      "new_bomb_error": 0.0014214046822742478,
+      "new_bomb_brier": 2.020391270791155e-06,
+      "bomb_brier_change": 7.05214984222964e-07
+    },
+    {
+      "game": 11,
+      "step": 25,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 12,
+      "old": [
+        0.3314390312305097,
+        0.4802524856072312,
+        0.18830848316225904
+      ],
+      "new": [
+        0.20705186451499139,
+        0.6816279717493724,
+        0.11132016373563659
+      ],
+      "actual": "pass",
+      "reply_step": 26,
+      "old_brier": 0.7130763037247939,
+      "old_bomb_error": 0.18830848316225904,
+      "old_bomb_brier": 0.0354600848308708,
+      "new_brier": 1.1057756162944437,
+      "new_bomb_error": 0.11132016373563659,
+      "new_bomb_brier": 0.01239217885412894,
+      "bomb_brier_change": -0.02306790597674186
+    },
+    {
+      "game": 11,
+      "step": 29,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.1640734951353633,
+        0.8324066216689561,
+        0.003519883195681535
+      ],
+      "new": [
+        0.16408543007907284,
+        0.832336892431912,
+        0.0035776774890151726
+      ],
+      "actual": "ordinary",
+      "reply_step": 30,
+      "old_brier": 0.055020041844057746,
+      "old_bomb_error": 0.003519883195681535,
+      "old_bomb_brier": 1.2389577711241255e-05,
+      "new_brier": 0.05504774577983795,
+      "new_bomb_error": 0.0035776774890151726,
+      "new_bomb_brier": 1.279977621540591e-05,
+      "bomb_brier_change": 4.1019850416465514e-07
+    },
+    {
+      "game": 11,
+      "step": 31,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 12,
+      "old": [
+        0.6097558620750684,
+        0.0,
+        0.39024413792493184
+      ],
+      "new": [
+        0.42059171597633155,
+        0.0,
+        0.5794082840236685
+      ],
+      "actual": "pass",
+      "reply_step": 32,
+      "old_brier": 0.3045809743695463,
+      "old_bomb_error": 0.39024413792493184,
+      "old_bomb_brier": 0.15229048718477323,
+      "new_brier": 0.6714279191905043,
+      "new_bomb_error": 0.5794082840236685,
+      "new_bomb_brier": 0.33571395959525213,
+      "bomb_brier_change": 0.1834234724104789
+    },
+    {
+      "game": 11,
+      "step": 35,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.162562432020593,
+        0.8338943816168229,
+        0.003543186362583554
+      ],
+      "new": [
+        0.16172128756199566,
+        0.8341126130506663,
+        0.004166099387338327
+      ],
+      "actual": "ordinary",
+      "reply_step": 36,
+      "old_brier": 0.054030174932507564,
+      "old_bomb_error": 0.003543186362583554,
+      "old_bomb_brier": 1.2554169599998078e-05,
+      "new_brier": 0.05368975638369284,
+      "new_bomb_error": 0.004166099387338327,
+      "new_bomb_brier": 1.7356384105180782e-05,
+      "bomb_brier_change": 4.802214505182704e-06
+    },
+    {
+      "game": 11,
+      "step": 39,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 10,
+      "old": [
+        0.6335000442214966,
+        0.0,
+        0.36649995577850353
+      ],
+      "new": [
+        0.4205917159763312,
+        0.0,
+        0.5794082840236684
+      ],
+      "actual": "bomb",
+      "reply_step": 40,
+      "old_brier": 0.8026446120572761,
+      "old_bomb_error": -0.6335000442214964,
+      "old_bomb_brier": 0.40132230602863794,
+      "new_brier": 0.35379478309583007,
+      "new_bomb_error": -0.4205917159763316,
+      "new_bomb_brier": 0.1768973915479152,
+      "bomb_brier_change": -0.22442491448072274
+    },
+    {
+      "game": 11,
+      "step": 41,
+      "seat": "S",
+      "kind": "BOMB",
+      "next_seat": "E",
+      "bomb": true,
+      "left": 6,
+      "old": [
+        0.7539464611559349,
+        0.0,
+        0.24605353884406483
+      ],
+      "new": [
+        0.8092062270129391,
+        0.0,
+        0.19079377298706066
+      ],
+      "actual": "pass",
+      "reply_step": 42,
+      "old_brier": 0.12108468795537558,
+      "old_bomb_error": 0.24605353884406483,
+      "old_bomb_brier": 0.06054234397768772,
+      "new_brier": 0.07280452762127616,
+      "new_bomb_error": 0.19079377298706066,
+      "new_bomb_brier": 0.03640226381063803,
+      "bomb_brier_change": -0.024140080167049688
+    },
+    {
+      "game": 11,
+      "step": 45,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 4,
+      "old": [
+        0.16858506221222158,
+        0.8242249214224363,
+        0.007190016365341703
+      ],
+      "new": [
+        0.15098123124875443,
+        0.8450778969680282,
+        0.00394087178321737
+      ],
+      "actual": "pass",
+      "reply_step": 46,
+      "old_brier": 1.3706492162058106,
+      "old_bomb_error": 0.007190016365341703,
+      "old_bomb_brier": 5.1696335333881507e-05,
+      "new_brier": 1.435005052106198,
+      "new_bomb_error": 0.00394087178321737,
+      "new_bomb_brier": 1.553047041175885e-05,
+      "bomb_brier_change": -3.6165864922122656e-05
+    },
+    {
+      "game": 12,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.31351261951975634,
+        0.6721453190487757,
+        0.014342061431468666
+      ],
+      "new": [
+        0.31351261951975634,
+        0.6721453190487757,
+        0.014342061431468666
+      ],
+      "actual": "pass",
+      "reply_step": 2,
+      "old_brier": 0.9232499482039113,
+      "old_bomb_error": 0.014342061431468666,
+      "old_bomb_brier": 0.00020569472610402104,
+      "new_brier": 0.9232499482039113,
+      "new_bomb_error": 0.014342061431468666,
+      "new_bomb_brier": 0.00020569472610402104,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 3,
+      "seat": "N",
+      "kind": "STRAIGHT_FLUSH",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 22,
+      "old": [
+        0.9416015190340619,
+        0.0,
+        0.05839848096593901
+      ],
+      "new": [
+        0.9416015190340619,
+        0.0,
+        0.05839848096593901
+      ],
+      "actual": "pass",
+      "reply_step": 4,
+      "old_brier": 0.00682076515825818,
+      "old_bomb_error": 0.05839848096593901,
+      "old_bomb_brier": 0.003410382579129141,
+      "new_brier": 0.00682076515825818,
+      "new_bomb_error": 0.05839848096593901,
+      "new_bomb_brier": 0.003410382579129141,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 7,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.18932891171396138,
+        0.8091129448835037,
+        0.0015581434025348031
+      ],
+      "new": [
+        0.18932891171396138,
+        0.8091129448835037,
+        0.0015581434025348031
+      ],
+      "actual": "ordinary",
+      "reply_step": 8,
+      "old_brier": 0.07228573243270414,
+      "old_bomb_error": 0.0015581434025348031,
+      "old_bomb_brier": 2.4278108628627336e-06,
+      "new_brier": 0.07228573243270414,
+      "new_bomb_error": 0.0015581434025348031,
+      "new_bomb_brier": 2.4278108628627336e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 11,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.18308121660830584,
+        0.8152861061332873,
+        0.001632677258406937
+      ],
+      "new": [
+        0.18308121660830584,
+        0.8152861061332873,
+        0.001632677258406937
+      ],
+      "actual": "pass",
+      "reply_step": 12,
+      "old_brier": 1.3320503991471737,
+      "old_bomb_error": 0.001632677258406937,
+      "old_bomb_brier": 2.665635030119192e-06,
+      "new_brier": 1.3320503991471737,
+      "new_bomb_error": 0.001632677258406937,
+      "new_bomb_brier": 2.665635030119192e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 15,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.460106759083629,
+        0.494877468504887,
+        0.04501577241148385
+      ],
+      "new": [
+        0.460106759083629,
+        0.494877468504887,
+        0.04501577241148385
+      ],
+      "actual": "pass",
+      "reply_step": 16,
+      "old_brier": 0.5384148401867906,
+      "old_bomb_error": 0.04501577241148385,
+      "old_bomb_brier": 0.0020264197658025106,
+      "new_brier": 0.5384148401867906,
+      "new_bomb_error": 0.04501577241148385,
+      "new_bomb_brier": 0.0020264197658025106,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 19,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.18903369979830784,
+        0.8093330786853412,
+        0.001633221516350522
+      ],
+      "new": [
+        0.18903369979830784,
+        0.8093330786853412,
+        0.001633221516350522
+      ],
+      "actual": "ordinary",
+      "reply_step": 20,
+      "old_brier": 0.07209028195556852,
+      "old_bomb_error": 0.001633221516350522,
+      "old_bomb_brier": 2.6674125214702986e-06,
+      "new_brier": 0.07209028195556852,
+      "new_bomb_error": 0.001633221516350522,
+      "new_bomb_brier": 2.6674125214702986e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 21,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.8908476913740164,
+        0.0,
+        0.10915230862598367
+      ],
+      "new": [
+        0.8908476913740164,
+        0.0,
+        0.10915230862598367
+      ],
+      "actual": "pass",
+      "reply_step": 22,
+      "old_brier": 0.023828452956763956,
+      "old_bomb_error": 0.10915230862598367,
+      "old_bomb_brier": 0.011914226478381989,
+      "new_brier": 0.023828452956763956,
+      "new_bomb_error": 0.10915230862598367,
+      "new_bomb_brier": 0.011914226478381989,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 25,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.18928787321720977,
+        0.809159064449533,
+        0.0015530623332566244
+      ],
+      "new": [
+        0.18928787321720977,
+        0.809159064449533,
+        0.0015530623332566244
+      ],
+      "actual": "pass",
+      "reply_step": 26,
+      "old_brier": 1.3119949560961295,
+      "old_bomb_error": 0.0015530623332566244,
+      "old_bomb_brier": 2.41200261098051e-06,
+      "new_brier": 1.3119949560961295,
+      "new_bomb_error": 0.0015530623332566244,
+      "new_bomb_brier": 2.41200261098051e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 29,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 18,
+      "old": [
+        0.1892789710004406,
+        0.8091690688699329,
+        0.0015519601296255477
+      ],
+      "new": [
+        0.1892789710004406,
+        0.8091690688699329,
+        0.0015519601296255477
+      ],
+      "actual": "pass",
+      "reply_step": 30,
+      "old_brier": 1.3120255774581828,
+      "old_bomb_error": 0.0015519601296255477,
+      "old_bomb_brier": 2.4085802439473468e-06,
+      "new_brier": 1.3120255774581828,
+      "new_bomb_error": 0.0015519601296255477,
+      "new_bomb_brier": 2.4085802439473468e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 33,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.18747572849337113,
+        0.8110181509470186,
+        0.0015061205596108766
+      ],
+      "new": [
+        0.18747572849337113,
+        0.8110181509470186,
+        0.0015061205596108766
+      ],
+      "actual": "pass",
+      "reply_step": 34,
+      "old_brier": 1.317948401352039,
+      "old_bomb_error": 0.0015061205596108766,
+      "old_bomb_brier": 2.2683991400825802e-06,
+      "new_brier": 1.317948401352039,
+      "new_bomb_error": 0.0015061205596108766,
+      "new_bomb_brier": 2.2683991400825802e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 37,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 16,
+      "old": [
+        0.8936825264691904,
+        0.0,
+        0.10631747353080999
+      ],
+      "new": [
+        0.8936825264691904,
+        0.0,
+        0.10631747353080999
+      ],
+      "actual": "pass",
+      "reply_step": 38,
+      "old_brier": 0.022606810355948873,
+      "old_bomb_error": 0.10631747353080999,
+      "old_bomb_brier": 0.011303405177974483,
+      "new_brier": 0.022606810355948873,
+      "new_bomb_error": 0.10631747353080999,
+      "new_bomb_brier": 0.011303405177974483,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 41,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 15,
+      "old": [
+        0.18802784159806107,
+        0.8104209958677981,
+        0.001551162534140325
+      ],
+      "new": [
+        0.18802784159806107,
+        0.8104209958677981,
+        0.001551162534140325
+      ],
+      "actual": "ordinary",
+      "reply_step": 42,
+      "old_brier": 0.07129707412899028,
+      "old_bomb_error": 0.001551162534140325,
+      "old_bomb_brier": 2.406105207320635e-06,
+      "new_brier": 0.07129707412899028,
+      "new_bomb_error": 0.001551162534140325,
+      "new_bomb_brier": 2.406105207320635e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 45,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 14,
+      "old": [
+        0.8910927754352826,
+        0.0,
+        0.10890722456471733
+      ],
+      "new": [
+        0.8910927754352826,
+        0.0,
+        0.10890722456471733
+      ],
+      "actual": "pass",
+      "reply_step": 46,
+      "old_brier": 0.023721567124779543,
+      "old_bomb_error": 0.10890722456471733,
+      "old_bomb_brier": 0.011860783562389768,
+      "new_brier": 0.023721567124779543,
+      "new_bomb_error": 0.10890722456471733,
+      "new_bomb_brier": 0.011860783562389768,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 49,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 13,
+      "old": [
+        0.18927848077642936,
+        0.8091696197896905,
+        0.001551899433879824
+      ],
+      "new": [
+        0.18927848077642936,
+        0.8091696197896905,
+        0.001551899433879824
+      ],
+      "actual": "pass",
+      "reply_step": 50,
+      "old_brier": 1.3120272637146195,
+      "old_bomb_error": 0.001551899433879824,
+      "old_bomb_brier": 2.4083918528765184e-06,
+      "new_brier": 1.3120272637146195,
+      "new_bomb_error": 0.001551899433879824,
+      "new_bomb_brier": 2.4083918528765184e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 53,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 12,
+      "old": [
+        0.49039069311886646,
+        0.0,
+        0.5096093068811334
+      ],
+      "new": [
+        0.3404314334855831,
+        0.0,
+        0.6595685665144164
+      ],
+      "actual": "pass",
+      "reply_step": 54,
+      "old_brier": 0.5194032913197386,
+      "old_bomb_error": 0.5096093068811334,
+      "old_bomb_brier": 0.2597016456598692,
+      "new_brier": 0.8700613878677649,
+      "new_bomb_error": 0.6595685665144164,
+      "new_bomb_brier": 0.43503069393388216,
+      "bomb_brier_change": 0.17532904827401297
+    },
+    {
+      "game": 12,
+      "step": 57,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 11,
+      "old": [
+        0.16423693567463563,
+        0.8314517295150705,
+        0.004311334810293884
+      ],
+      "new": [
+        0.16423693567463563,
+        0.8314517295150705,
+        0.004311334810293884
+      ],
+      "actual": "pass",
+      "reply_step": 58,
+      "old_brier": 1.3898304658119716,
+      "old_bomb_error": 0.004311334810293884,
+      "old_bomb_brier": 1.8587607846451802e-05,
+      "new_brier": 1.3898304658119716,
+      "new_bomb_error": 0.004311334810293884,
+      "new_bomb_brier": 1.8587607846451802e-05,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 63,
+      "seat": "N",
+      "kind": "BOMB",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 14,
+      "old": [
+        0.8733818137435577,
+        0.0,
+        0.12661818625644222
+      ],
+      "new": [
+        0.8733818137435577,
+        0.0,
+        0.12661818625644222
+      ],
+      "actual": "pass",
+      "reply_step": 64,
+      "old_brier": 0.0320643301817422,
+      "old_bomb_error": 0.12661818625644222,
+      "old_bomb_brier": 0.016032165090871093,
+      "new_brier": 0.0320643301817422,
+      "new_bomb_error": 0.12661818625644222,
+      "new_bomb_brier": 0.016032165090871093,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 12,
+      "step": 67,
+      "seat": "N",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.21083394852627613,
+        0.740897961504502,
+        0.04826808996922196
+      ],
+      "new": [
+        0.2011862241733627,
+        0.740897961504502,
+        0.05791581432213535
+      ],
+      "actual": "ordinary",
+      "reply_step": 68,
+      "old_brier": 0.11391462871297986,
+      "old_bomb_error": 0.04826808996922196,
+      "old_bomb_brier": 0.0023298085092769054,
+      "new_brier": 0.11096400469825311,
+      "new_bomb_error": 0.05791581432213535,
+      "new_bomb_brier": 0.003354241548596058,
+      "bomb_brier_change": 0.0010244330393191525
+    },
+    {
+      "game": 12,
+      "step": 69,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 6,
+      "old": [
+        0.34919614898932344,
+        0.29091583405501137,
+        0.35988801695566525
+      ],
+      "new": [
+        0.2539940490849719,
+        0.2562180387429956,
+        0.48978791217203266
+      ],
+      "actual": "pass",
+      "reply_step": 70,
+      "old_brier": 0.6376970597425311,
+      "old_bomb_error": 0.35988801695566525,
+      "old_bomb_brier": 0.1295193847482812,
+      "new_brier": 0.8620647610877813,
+      "new_bomb_error": 0.48978791217203266,
+      "new_bomb_brier": 0.2398921989098388,
+      "bomb_brier_change": 0.11037281416155759
+    },
+    {
+      "game": 12,
+      "step": 73,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 5,
+      "old": [
+        0.21087684940442755,
+        0.7028517334393632,
+        0.08627141715620869
+      ],
+      "new": [
+        0.17902920752037496,
+        0.6322701188693393,
+        0.18870067361028556
+      ],
+      "actual": "pass",
+      "reply_step": 74,
+      "old_brier": 1.124158663422741,
+      "old_bomb_error": 0.08627141715620869,
+      "old_bomb_brier": 0.007442757418140579,
+      "new_brier": 1.1093664895406474,
+      "new_bomb_error": 0.18870067361028556,
+      "new_bomb_brier": 0.03560794422097552,
+      "bomb_brier_change": 0.02816518680283494
+    },
+    {
+      "game": 13,
+      "step": 1,
+      "seat": "S",
+      "kind": "TRIPLET_WITH_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 22,
+      "old": [
+        0.20262137510865852,
+        0.7954920236235168,
+        0.001886601267824731
+      ],
+      "new": [
+        0.20262137510865852,
+        0.7954920236235168,
+        0.001886601267824731
+      ],
+      "actual": "ordinary",
+      "reply_step": 2,
+      "old_brier": 0.08288249331687168,
+      "old_bomb_error": 0.001886601267824731,
+      "old_bomb_brier": 3.5592643437578826e-06,
+      "new_brier": 0.08288249331687168,
+      "new_bomb_error": 0.001886601267824731,
+      "new_bomb_brier": 3.5592643437578826e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 3,
+      "seat": "N",
+      "kind": "STRAIGHT_FLUSH",
+      "next_seat": "W",
+      "bomb": true,
+      "left": 22,
+      "old": [
+        0.8998214697503082,
+        0.0,
+        0.10017853024969314
+      ],
+      "new": [
+        0.8998214697503082,
+        0.0,
+        0.10017853024969314
+      ],
+      "actual": "pass",
+      "reply_step": 4,
+      "old_brier": 0.020071475845977103,
+      "old_bomb_error": 0.10017853024969314,
+      "old_bomb_brier": 0.010035737922988685,
+      "new_brier": 0.020071475845977103,
+      "new_bomb_error": 0.10017853024969314,
+      "new_bomb_brier": 0.010035737922988685,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 7,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.18959740312489326,
+        0.8088112109425674,
+        0.0015913859325379163
+      ],
+      "new": [
+        0.18959740312489326,
+        0.8088112109425674,
+        0.0015913859325379163
+      ],
+      "actual": "ordinary",
+      "reply_step": 8,
+      "old_brier": 0.07250286084213704,
+      "old_bomb_error": 0.0015913859325379163,
+      "old_bomb_brier": 2.5325091862795734e-06,
+      "new_brier": 0.07250286084213704,
+      "new_bomb_error": 0.0015913859325379163,
+      "new_bomb_brier": 2.5325091862795734e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 9,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 21,
+      "old": [
+        0.19083464430705366,
+        0.8066854237619285,
+        0.0024799319310181834
+      ],
+      "new": [
+        0.19083464430705366,
+        0.8066854237619285,
+        0.0024799319310181834
+      ],
+      "actual": "pass",
+      "reply_step": 10,
+      "old_brier": 1.305496095826037,
+      "old_bomb_error": 0.0024799319310181834,
+      "old_bomb_brier": 6.150062382483576e-06,
+      "new_brier": 1.305496095826037,
+      "new_bomb_error": 0.0024799319310181834,
+      "new_bomb_brier": 6.150062382483576e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 13,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.5087725927797858,
+        0.44964806036691873,
+        0.04157934685329482
+      ],
+      "new": [
+        0.5087725927797858,
+        0.44964806036691873,
+        0.04157934685329482
+      ],
+      "actual": "pass",
+      "reply_step": 14,
+      "old_brier": 0.4452165858807729,
+      "old_bomb_error": 0.04157934685329482,
+      "old_bomb_brier": 0.001728842084746598,
+      "new_brier": 0.4452165858807729,
+      "new_bomb_error": 0.04157934685329482,
+      "new_bomb_brier": 0.001728842084746598,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 17,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.9041935095935268,
+        0.0,
+        0.09580649040647284
+      ],
+      "new": [
+        0.9041935095935268,
+        0.0,
+        0.09580649040647284
+      ],
+      "actual": "pass",
+      "reply_step": 18,
+      "old_brier": 0.018357767208011203,
+      "old_bomb_error": 0.09580649040647284,
+      "old_bomb_brier": 0.009178883604005572,
+      "new_brier": 0.018357767208011203,
+      "new_bomb_error": 0.09580649040647284,
+      "new_bomb_brier": 0.009178883604005572,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 21,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 17,
+      "old": [
+        0.1886197557448059,
+        0.8098180529800133,
+        0.0015621912751814092
+      ],
+      "new": [
+        0.1886197557448059,
+        0.8098180529800133,
+        0.0015621912751814092
+      ],
+      "actual": "ordinary",
+      "reply_step": 22,
+      "old_brier": 0.07174902567112353,
+      "old_bomb_error": 0.0015621912751814092,
+      "old_bomb_brier": 2.4404415802529173e-06,
+      "new_brier": 0.07174902567112353,
+      "new_bomb_error": 0.0015621912751814092,
+      "new_bomb_brier": 2.4404415802529173e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 25,
+      "seat": "S",
+      "kind": "PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 15,
+      "old": [
+        0.42829683785962347,
+        0.54072715141586,
+        0.030976010724516743
+      ],
+      "new": [
+        0.42829683785962347,
+        0.54072715141586,
+        0.030976010724516743
+      ],
+      "actual": "pass",
+      "reply_step": 26,
+      "old_brier": 0.6201898711200214,
+      "old_bomb_error": 0.030976010724516743,
+      "old_bomb_brier": 0.0009595132404053763,
+      "new_brier": 0.6201898711200214,
+      "new_bomb_error": 0.030976010724516743,
+      "new_bomb_brier": 0.0009595132404053763,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 29,
+      "seat": "S",
+      "kind": "TRIPLE_PAIR",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 9,
+      "old": [
+        0.34467287067766894,
+        0.5247197429340437,
+        0.13060738638828698
+      ],
+      "new": [
+        0.31601329674786716,
+        0.5247197429340437,
+        0.15926696031808873
+      ],
+      "actual": "bomb",
+      "reply_step": 30,
+      "old_brier": 1.1499737130085594,
+      "old_bomb_error": -0.869392613611713,
+      "old_bomb_brier": 0.7558435166026054,
+      "new_brier": 1.0820272563590105,
+      "new_bomb_error": -0.8407330396819113,
+      "new_bomb_brier": 0.7068320440127862,
+      "bomb_brier_change": -0.049011472589819194
+    },
+    {
+      "game": 13,
+      "step": 35,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 20,
+      "old": [
+        0.18982996840900992,
+        0.8085498512236211,
+        0.0016201803673695002
+      ],
+      "new": [
+        0.1899288796399097,
+        0.8084386935690847,
+        0.0016324267910052387
+      ],
+      "actual": "ordinary",
+      "reply_step": 36,
+      "old_brier": 0.07269120135708612,
+      "old_bomb_error": 0.0016201803673695002,
+      "old_bomb_brier": 2.6249844228095686e-06,
+      "new_brier": 0.07277137826001832,
+      "new_bomb_error": 0.0016324267910052387,
+      "new_bomb_brier": 2.6648172279916615e-06,
+      "bomb_brier_change": 3.983280518209294e-08
+    },
+    {
+      "game": 13,
+      "step": 37,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 8,
+      "old": [
+        0.48365092621269756,
+        0.2098200532621632,
+        0.3065290205251393
+      ],
+      "new": [
+        0.34719205306540685,
+        0.2509361719275527,
+        0.4018717750070402
+      ],
+      "actual": "pass",
+      "reply_step": 38,
+      "old_brier": 0.4046008611760433,
+      "old_bomb_error": 0.3065290205251393,
+      "old_bomb_brier": 0.09396004042410128,
+      "new_brier": 0.6506281015099219,
+      "new_bomb_error": 0.4018717750070402,
+      "new_bomb_brier": 0.16150092354730913,
+      "bomb_brier_change": 0.06754088312320786
+    },
+    {
+      "game": 13,
+      "step": 45,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 7,
+      "old": [
+        0.16259266657650231,
+        0.8338865373869527,
+        0.0035207960365449664
+      ],
+      "new": [
+        0.16172128756199555,
+        0.8341126130506658,
+        0.004166099387338324
+      ],
+      "actual": "ordinary",
+      "reply_step": 46,
+      "old_brier": 0.054042453690484854,
+      "old_bomb_error": 0.0035207960365449664,
+      "old_bomb_brier": 1.2396004730950743e-05,
+      "new_brier": 0.053689756383692985,
+      "new_bomb_error": 0.004166099387338324,
+      "new_bomb_brier": 1.735638410518076e-05,
+      "bomb_brier_change": 4.960379374230015e-06
+    },
+    {
+      "game": 13,
+      "step": 47,
+      "seat": "N",
+      "kind": "SINGLE",
+      "next_seat": "W",
+      "bomb": false,
+      "left": 19,
+      "old": [
+        0.18327061094612568,
+        0.8151339387460983,
+        0.0015954503077774554
+      ],
+      "new": [
+        0.18327061094612568,
+        0.8151339387460983,
+        0.0015954503077774554
+      ],
+      "actual": "ordinary",
+      "reply_step": 48,
+      "old_brier": 0.06776612290178208,
+      "old_bomb_error": 0.0015954503077774554,
+      "old_bomb_brier": 2.545461684587177e-06,
+      "new_brier": 0.06776612290178208,
+      "new_bomb_error": 0.0015954503077774554,
+      "new_bomb_brier": 2.545461684587177e-06,
+      "bomb_brier_change": 0.0
+    },
+    {
+      "game": 13,
+      "step": 49,
+      "seat": "S",
+      "kind": "SINGLE",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 6,
+      "old": [
+        0.631084890331189,
+        0.0,
+        0.36891510966881064
+      ],
+      "new": [
+        0.40248520710059166,
+        0.0,
+        0.5975147928994085
+      ],
+      "actual": "bomb",
+      "reply_step": 50,
+      "old_brier": 0.7965362776086582,
+      "old_bomb_error": -0.6310848903311894,
+      "old_bomb_brier": 0.3982681388043294,
+      "new_brier": 0.3239886838696122,
+      "new_bomb_error": -0.40248520710059155,
+      "new_bomb_brier": 0.16199434193480608,
+      "bomb_brier_change": -0.2362737968695233
+    },
+    {
+      "game": 13,
+      "step": 57,
+      "seat": "S",
+      "kind": "STRAIGHT",
+      "next_seat": "E",
+      "bomb": false,
+      "left": 1,
+      "old": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "new": [
+        0.8807124199129296,
+        0.0,
+        0.1192875800870709
+      ],
+      "actual": "pass",
+      "reply_step": 58,
+      "old_brier": 0.0,
+      "old_bomb_error": 0.0,
+      "old_bomb_brier": 0.0,
+      "new_brier": 0.02845905352605859,
+      "new_bomb_error": 0.1192875800870709,
+      "new_bomb_brier": 0.014229526763029353,
+      "bomb_brier_change": 0.014229526763029353
+    }
+  ]
+}

@@ -1,0 +1,1111 @@
+{
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "bd21554f8ee48fb767aed274c46acef9f09267af63d2aea91779c5b28e86e7e4",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "handoff.py": "d36ac761432aa6fc46b90c6a02a9a22020b929930dddc341f24425191ceba4b4",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "mc_rollout.py": "a3d099dd970e5cf803976a0d2ca5a0403973fb4e97e0b397cef1a12b0c708d39",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "58dc65b22ff5f62c2efe63f101d17474c4dd26496a911915b56aa83e8d5fc1bb",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "review/build_opponents.py": "c39d43bfcbcb31bbc6c4bff0d686e274083c79392c7acc2c8dc23d35d8c88cf2",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/http_mc.py": "a2728f345cab7df7ff85c21a7999a6c676e154dc11a37f669bf99509c2186051",
+    "review/http_support.py": "03145fd891e83a7d57e1603ce6f5905a99af13db206c34f221dd962f74e43492",
+    "review/replay_export.py": "67dcea91ca41c2e7360ccc2b9fccf1ce06e409b2d3668039caf5f553232db688",
+    "review/replay_mc.py": "5301022f8d1d1bb37448eba2706d9f7bb03e684f6b2efe9f428a86b8c42bf3d7",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "460242b71e677104a4ba4f651961cf6e95d7050c1274e9ba54870545c9b3c84e",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c"
+  },
+  "files": {
+    "handoff_verified_trials.json": "e5f12184158b0c3e5f45242318237192798d17615acbbc69a0f9798db9ba4abf",
+    "handoff_verified_replies.json": "134dc54833c4bb3721eabaf5ac47825e0d3dc43ba24675e3186678e0c63f9275",
+    "recovery_regression.json": "02ac4a26208868b24c526c8c72beb6b464431d13c647b6e9c3b0c65b2f79196a"
+  },
+  "cases": [
+    {
+      "seed": 7910058,
+      "step": 82,
+      "trap": false,
+      "prefix_sha256": "5312a247cd5226c2312477c2920bc6d8725309f218e5f6bb8867ca3378266052",
+      "v4_reason": "head_or_points",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910149,
+      "step": 61,
+      "trap": false,
+      "prefix_sha256": "cdc4b49a1d25c52162589b0ff52c19937a902c32697a6252d9f3cef2bbd63807",
+      "v4_reason": "control_trap",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "head": false,
+        "control": true
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "RJ"
+          ]
+        },
+        "head": false,
+        "control": true
+      }
+    },
+    {
+      "seed": 7910294,
+      "step": 65,
+      "trap": false,
+      "prefix_sha256": "640d5021f8761622c9f474540a2763ae180e6c2f0f709bea47d3384f7a291fa2",
+      "v4_reason": "uncertain_head",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "head": true,
+        "control": true
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "head": true,
+        "control": true
+      }
+    },
+    {
+      "seed": 7910377,
+      "step": 63,
+      "trap": false,
+      "prefix_sha256": "276ceb62a8973877abcc5116e81ad54bfaa0056293a82ff9c0758775e55f6ffb",
+      "v4_reason": "supported",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": false,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "DQ",
+            "HQ",
+            "SQ",
+            "SQ"
+          ]
+        },
+        "head": true,
+        "control": true
+      }
+    },
+    {
+      "seed": 7910414,
+      "step": 52,
+      "trap": false,
+      "prefix_sha256": "f261f66bab67996ddf6a648efb3f1762606c840ad78f8fd45fe22a4cccd79641",
+      "v4_reason": "head_or_points",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910435,
+      "step": 63,
+      "trap": false,
+      "prefix_sha256": "b145f75d1f3895ec5d6cd397f647f6e4b31c41c8904fb386a5995577ca526b2d",
+      "v4_reason": "uncertain_head",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "C5",
+            "H5",
+            "H5"
+          ]
+        },
+        "head": true,
+        "control": true
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C5",
+            "C5",
+            "H5",
+            "H5"
+          ]
+        },
+        "head": true,
+        "control": true
+      }
+    },
+    {
+      "seed": 7910438,
+      "step": 66,
+      "trap": true,
+      "prefix_sha256": "c22d8972decb12677947cf789d7f7f66291b55cbf768085737066a59e34d3f8d",
+      "v4_reason": "exposed_tail",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910455,
+      "step": 65,
+      "trap": false,
+      "prefix_sha256": "7d49b5b4178a70bd675e676f9341b7dc2e123b0cf1973eea2fb9872ccc0faa3e",
+      "v4_reason": "supported",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "C6",
+            "D6",
+            "H6",
+            "S6"
+          ]
+        },
+        "head": true,
+        "control": true
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "C6",
+            "C6",
+            "D6",
+            "H6",
+            "S6"
+          ]
+        },
+        "head": true,
+        "control": true
+      }
+    },
+    {
+      "seed": 7910524,
+      "step": 75,
+      "trap": false,
+      "prefix_sha256": "dfc5b63922eb1ad6a51f5b491beb44eeb0a64490440320f6a29525915089b6f6",
+      "v4_reason": "uncertain_head",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "head": false,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "CA"
+          ]
+        },
+        "head": false,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910557,
+      "step": 55,
+      "trap": false,
+      "prefix_sha256": "75715a43c1e464ab3a2389f42079709f7faf764100c8ca42b35f1af8205519a6",
+      "v4_reason": "control_trap",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910592,
+      "step": 42,
+      "trap": true,
+      "prefix_sha256": "01044e8fb2e1cde1411cc6de8dddc480f3c085077ac98ea29b813376a859046f",
+      "v4_reason": "exposed_tail",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910592,
+      "step": 62,
+      "trap": false,
+      "prefix_sha256": "1e12e3889ed7c2e161cefccec71f148ccde5f863085ec29931dfdecb7a93cc85",
+      "v4_reason": "head_or_points",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "CJ",
+            "DJ",
+            "HJ",
+            "SJ",
+            "SJ"
+          ]
+        },
+        "head": true,
+        "control": true
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "CJ",
+            "DJ",
+            "HJ",
+            "SJ",
+            "SJ"
+          ]
+        },
+        "head": true,
+        "control": true
+      }
+    },
+    {
+      "seed": 7910628,
+      "step": 74,
+      "trap": false,
+      "prefix_sha256": "ac2e335cd212ec9d5762fcb3336da7f9b59c227d973158833c7e1ec2dea36488",
+      "v4_reason": "control_trap",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910635,
+      "step": 62,
+      "trap": false,
+      "prefix_sha256": "312f7ad900e84d48d3d4436015fcc8e91b5d81a73ad96176b2f59bd431bbcbe8",
+      "v4_reason": "uncertain_head",
+      "v3": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "play",
+          "cards": [
+            "BJ"
+          ]
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910635,
+      "step": 86,
+      "trap": true,
+      "prefix_sha256": "7159b6d016f43528b5e97fc1330f6e22417f684b663d4a5c6ad705c22fa4c1ef",
+      "v4_reason": "control_trap",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": true,
+        "control": false
+      }
+    },
+    {
+      "seed": 7910639,
+      "step": 69,
+      "trap": false,
+      "prefix_sha256": "8e78357338ffad2ed3795d26502a9a288793df67d244fb0a66c8edcdfe4a32b6",
+      "v4_reason": "uncertain_head",
+      "v3": {
+        "action": {
+          "action": "pass"
+        },
+        "head": false,
+        "control": false
+      },
+      "v4": {
+        "action": {
+          "action": "pass"
+        },
+        "head": false,
+        "control": false
+      }
+    }
+  ],
+  "summary": {
+    "requests": 68,
+    "checked_traces": 136,
+    "http_ms": {
+      "n": 68,
+      "mean": 49.827,
+      "p95": 143.301,
+      "maximum": 199.202,
+      "p99": 199.202
+    },
+    "server_ms": {
+      "n": 68,
+      "mean": 39.25,
+      "p95": 141.0,
+      "maximum": 187.0
+    },
+    "callback_ms": {
+      "n": 68,
+      "mean": 14.221,
+      "p95": 25.024,
+      "maximum": 26.139
+    },
+    "act_over_2s": 0,
+    "callbacks_over_2s": 0,
+    "server_over_budget": 0,
+    "fallbacks": {},
+    "truncated": 0,
+    "mc_status": {
+      "complete": 28
+    },
+    "mc_applied": 1,
+    "mc_ms": {
+      "n": 28,
+      "mean": 44.261,
+      "p95": 114.41,
+      "maximum": 131.75
+    }
+  },
+  "probes": [
+    {
+      "seed": 7910377,
+      "step": 63,
+      "http_ms": 124.795,
+      "response": {
+        "action": "play",
+        "cards": [
+          "CQ",
+          "DQ",
+          "HQ",
+          "SQ",
+          "SQ"
+        ]
+      },
+      "handoff": {
+        "mode": "recover",
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "play",
+          "cards": [
+            "CQ",
+            "DQ",
+            "HQ",
+            "SQ",
+            "SQ"
+          ]
+        },
+        "reason": "supported",
+        "changed": true,
+        "applied": true,
+        "partner_left": 1,
+        "last_rank": {
+          "3": 0.155031,
+          "5": 0.155031,
+          "8": 0.051677,
+          "9": 0.051677,
+          "10": 0.051677,
+          "J": 0.155031,
+          "Q": 0.051677,
+          "K": 0.137693,
+          "A": 0.006885,
+          "2": 0.168881,
+          "RJ": 0.014742
+        },
+        "cut_by": "W",
+        "middle_played": true,
+        "recovery_policy": "paired_head",
+        "owner_exit": {
+          "left": 5,
+          "uniform": 0.00387,
+          "estimate": 0.11126,
+          "before": 0.0,
+          "after": 0.11126
+        },
+        "posterior": {
+          "3": 0.148848,
+          "5": 0.150782,
+          "8": 0.049004,
+          "9": 0.059134,
+          "10": 0.053807,
+          "J": 0.153478,
+          "Q": 0.056857,
+          "K": 0.151279,
+          "A": 0.005829,
+          "2": 0.157623,
+          "RJ": 0.013359
+        },
+        "samples": 42,
+        "unique_deals": 42,
+        "candidates": [
+          {
+            "head": 32,
+            "head_gained": 0,
+            "head_lost": 0,
+            "control": 0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "control_head_gained": 0,
+            "control_head_lost": 0,
+            "control_no_head": 0,
+            "head_after_control": 0,
+            "points": 79,
+            "against": 14,
+            "swept": 1,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 11,
+            "bomb_cut": 0,
+            "attempted_return": 0,
+            "returned": 0,
+            "ordinary_return": 0,
+            "used_reserve": 0,
+            "tail_turns": null,
+            "ordinary_stop": false,
+            "action": {
+              "action": "pass"
+            },
+            "q": 1.51418,
+            "head_rate": 0.761905,
+            "head_delta": 0.0,
+            "reason": "incumbent"
+          },
+          {
+            "head": 40,
+            "head_gained": 8,
+            "head_lost": 0,
+            "control": 42,
+            "control_gained": 42,
+            "control_lost": 0,
+            "control_head_gained": 8,
+            "control_head_lost": 0,
+            "control_no_head": 34,
+            "head_after_control": 40,
+            "points": 95,
+            "against": 2,
+            "swept": 0,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 31,
+            "partner_first": 2,
+            "bomb_cut": 0,
+            "attempted_return": 42,
+            "returned": 42,
+            "ordinary_return": 0,
+            "used_reserve": 42,
+            "tail_turns": 2,
+            "ordinary_stop": false,
+            "next_lead": {
+              "action": "play",
+              "cards": [
+                "C9",
+                "D9",
+                "S9",
+                "D5",
+                "H5"
+              ]
+            },
+            "action": {
+              "action": "play",
+              "cards": [
+                "CQ",
+                "DQ",
+                "HQ",
+                "SQ",
+                "SQ"
+              ]
+            },
+            "q": 0.53116,
+            "head_rate": 0.952381,
+            "head_delta": 0.190476,
+            "reason": "supported"
+          }
+        ],
+        "verification": {
+          "samples": 24,
+          "unique_deals": 24,
+          "candidates": [
+            {
+              "head": 19,
+              "head_gained": 0,
+              "head_lost": 0,
+              "control": 0,
+              "control_gained": 0,
+              "control_lost": 0,
+              "control_head_gained": 0,
+              "control_head_lost": 0,
+              "control_no_head": 0,
+              "head_after_control": 0,
+              "points": 46,
+              "against": 7,
+              "swept": 0,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 0,
+              "partner_first": 10,
+              "bomb_cut": 0,
+              "attempted_return": 0,
+              "returned": 0,
+              "ordinary_return": 0,
+              "used_reserve": 0,
+              "tail_turns": null,
+              "ordinary_stop": false,
+              "action": {
+                "action": "pass"
+              },
+              "q": 1.51418,
+              "head_rate": 0.791667,
+              "head_delta": 0.0,
+              "reason": "incumbent"
+            },
+            {
+              "head": 20,
+              "head_gained": 2,
+              "head_lost": 1,
+              "control": 24,
+              "control_gained": 24,
+              "control_lost": 0,
+              "control_head_gained": 2,
+              "control_head_lost": 1,
+              "control_no_head": 21,
+              "head_after_control": 20,
+              "points": 47,
+              "against": 5,
+              "swept": 0,
+              "enemy_exit": 0,
+              "single_exit": 0,
+              "continuation": 14,
+              "partner_first": 2,
+              "bomb_cut": 0,
+              "attempted_return": 24,
+              "returned": 24,
+              "ordinary_return": 0,
+              "used_reserve": 24,
+              "tail_turns": 2,
+              "ordinary_stop": false,
+              "next_lead": {
+                "action": "play",
+                "cards": [
+                  "C9",
+                  "D9",
+                  "S9",
+                  "D5",
+                  "H5"
+                ]
+              },
+              "action": {
+                "action": "play",
+                "cards": [
+                  "CQ",
+                  "DQ",
+                  "HQ",
+                  "SQ",
+                  "SQ"
+                ]
+              },
+              "q": 0.53116,
+              "head_rate": 0.833333,
+              "head_delta": 0.041667,
+              "reason": "supported"
+            }
+          ]
+        },
+        "saved_bomb": false,
+        "elapsed_ms": 55.92
+      }
+    },
+    {
+      "seed": 7910438,
+      "step": 66,
+      "http_ms": 71.918,
+      "response": {
+        "action": "pass"
+      },
+      "handoff": {
+        "mode": "recover",
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "reason": "exposed_tail",
+        "changed": false,
+        "applied": false,
+        "partner_left": 1,
+        "last_rank": {
+          "J": 0.080577,
+          "Q": 0.080577,
+          "K": 0.053674,
+          "A": 0.107349,
+          "2": 0.013166,
+          "BJ": 0.625271,
+          "RJ": 0.039386
+        },
+        "cut_by": "N",
+        "middle_played": true,
+        "recovery_policy": "paired_head",
+        "posterior": {
+          "J": 0.11876,
+          "Q": 0.105693,
+          "K": 0.070814,
+          "A": 0.140639,
+          "2": 0.013774,
+          "BJ": 0.521084,
+          "RJ": 0.029237
+        },
+        "samples": 60,
+        "unique_deals": 41,
+        "candidates": [
+          {
+            "head": 31,
+            "head_gained": 0,
+            "head_lost": 0,
+            "control": 0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "control_head_gained": 0,
+            "control_head_lost": 0,
+            "control_no_head": 0,
+            "head_after_control": 0,
+            "points": 80,
+            "against": 47,
+            "swept": 5,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 30,
+            "bomb_cut": 0,
+            "attempted_return": 0,
+            "returned": 0,
+            "ordinary_return": 0,
+            "used_reserve": 0,
+            "tail_turns": null,
+            "ordinary_stop": false,
+            "action": {
+              "action": "pass"
+            },
+            "q": 0.99487,
+            "head_rate": 0.516667,
+            "head_delta": 0.0,
+            "reason": "incumbent"
+          },
+          {
+            "head": 31,
+            "head_gained": 3,
+            "head_lost": 3,
+            "control": 60,
+            "control_gained": 60,
+            "control_lost": 0,
+            "control_head_gained": 3,
+            "control_head_lost": 3,
+            "control_no_head": 54,
+            "head_after_control": 31,
+            "points": 75,
+            "against": 41,
+            "swept": 3,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 7,
+            "partner_first": 27,
+            "bomb_cut": 0,
+            "attempted_return": 60,
+            "returned": 60,
+            "ordinary_return": 0,
+            "used_reserve": 60,
+            "tail_turns": null,
+            "ordinary_stop": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DJ",
+                "HJ",
+                "SJ",
+                "SJ"
+              ]
+            },
+            "q": 0.05191,
+            "head_rate": 0.516667,
+            "head_delta": 0.0,
+            "reason": "exposed_tail"
+          }
+        ],
+        "elapsed_ms": 21.43
+      }
+    },
+    {
+      "seed": 7910592,
+      "step": 42,
+      "http_ms": 94.788,
+      "response": {
+        "action": "pass"
+      },
+      "handoff": {
+        "mode": "recover",
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "reason": "exposed_tail",
+        "changed": false,
+        "applied": false,
+        "partner_left": 1,
+        "last_rank": {
+          "5": 0.108723,
+          "7": 0.054362,
+          "8": 0.027181,
+          "10": 0.027181,
+          "Q": 0.054362,
+          "K": 0.036212,
+          "A": 0.108635,
+          "BJ": 0.123095,
+          "RJ": 0.460251
+        },
+        "cut_by": "N",
+        "middle_played": true,
+        "recovery_policy": "paired_head",
+        "posterior": {
+          "5": 0.092001,
+          "7": 0.071917,
+          "8": 0.031905,
+          "10": 0.046619,
+          "Q": 0.059815,
+          "K": 0.033276,
+          "A": 0.121575,
+          "BJ": 0.154326,
+          "RJ": 0.388566
+        },
+        "samples": 42,
+        "unique_deals": 35,
+        "candidates": [
+          {
+            "head": 37,
+            "head_gained": 0,
+            "head_lost": 0,
+            "control": 0,
+            "control_gained": 0,
+            "control_lost": 0,
+            "control_head_gained": 0,
+            "control_head_lost": 0,
+            "control_no_head": 0,
+            "head_after_control": 0,
+            "points": 91,
+            "against": 11,
+            "swept": 3,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 34,
+            "bomb_cut": 0,
+            "attempted_return": 0,
+            "returned": 0,
+            "ordinary_return": 0,
+            "used_reserve": 0,
+            "tail_turns": null,
+            "ordinary_stop": false,
+            "action": {
+              "action": "pass"
+            },
+            "q": 1.22113,
+            "head_rate": 0.880952,
+            "head_delta": 0.0,
+            "reason": "incumbent"
+          },
+          {
+            "head": 37,
+            "head_gained": 0,
+            "head_lost": 0,
+            "control": 42,
+            "control_gained": 42,
+            "control_lost": 0,
+            "control_head_gained": 0,
+            "control_head_lost": 0,
+            "control_no_head": 42,
+            "head_after_control": 37,
+            "points": 88,
+            "against": 8,
+            "swept": 1,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 34,
+            "bomb_cut": 0,
+            "attempted_return": 42,
+            "returned": 42,
+            "ordinary_return": 0,
+            "used_reserve": 42,
+            "tail_turns": null,
+            "ordinary_stop": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "DJ",
+                "SJ",
+                "SJ"
+              ]
+            },
+            "q": 0.154,
+            "head_rate": 0.880952,
+            "head_delta": 0.0,
+            "reason": "exposed_tail"
+          }
+        ],
+        "elapsed_ms": 39.48
+      }
+    },
+    {
+      "seed": 7910635,
+      "step": 86,
+      "http_ms": 67.155,
+      "response": {
+        "action": "pass"
+      },
+      "handoff": {
+        "mode": "recover",
+        "original": {
+          "action": "pass"
+        },
+        "selected": {
+          "action": "pass"
+        },
+        "reason": "control_trap",
+        "changed": false,
+        "applied": false,
+        "partner_left": 1,
+        "last_rank": {
+          "6": 0.109914,
+          "8": 0.219828,
+          "10": 0.329741,
+          "J": 0.329741,
+          "2": 0.010776
+        },
+        "cut_by": "S",
+        "middle_played": true,
+        "recovery_policy": "paired_head",
+        "posterior": {
+          "6": 0.095041,
+          "8": 0.214279,
+          "10": 0.337043,
+          "J": 0.34534,
+          "2": 0.008297
+        },
+        "samples": 60,
+        "unique_deals": 56,
+        "candidates": [
+          {
+            "head": 49,
+            "head_gained": 0,
+            "head_lost": 0,
+            "control": 14,
+            "control_gained": 0,
+            "control_lost": 0,
+            "control_head_gained": 0,
+            "control_head_lost": 0,
+            "control_no_head": 0,
+            "head_after_control": 14,
+            "points": 147,
+            "against": 11,
+            "swept": 0,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 13,
+            "partner_first": 1,
+            "bomb_cut": 0,
+            "attempted_return": 13,
+            "returned": 13,
+            "ordinary_return": 13,
+            "used_reserve": 0,
+            "tail_turns": null,
+            "ordinary_stop": false,
+            "action": {
+              "action": "pass"
+            },
+            "q": -0.63229,
+            "head_rate": 0.816667,
+            "head_delta": 0.0,
+            "reason": "incumbent"
+          },
+          {
+            "head": 26,
+            "head_gained": 0,
+            "head_lost": 23,
+            "control": 60,
+            "control_gained": 46,
+            "control_lost": 0,
+            "control_head_gained": 0,
+            "control_head_lost": 10,
+            "control_no_head": 36,
+            "head_after_control": 26,
+            "points": 78,
+            "against": 34,
+            "swept": 0,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 5,
+            "partner_first": 1,
+            "bomb_cut": 0,
+            "attempted_return": 60,
+            "returned": 60,
+            "ordinary_return": 60,
+            "used_reserve": 0,
+            "tail_turns": null,
+            "ordinary_stop": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            },
+            "q": -0.58993,
+            "head_rate": 0.433333,
+            "head_delta": -0.383333,
+            "reason": "control_trap"
+          }
+        ],
+        "elapsed_ms": 21.08
+      }
+    }
+  ]
+}

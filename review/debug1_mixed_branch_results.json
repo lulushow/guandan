@@ -1,0 +1,2009 @@
+{
+  "fixture": "debug1_replay.json",
+  "hash_seed": "0",
+  "score_order": [
+    "SN",
+    "EW"
+  ],
+  "profiles_SN": [
+    "danlm"
+  ],
+  "profiles_EW": [
+    "balanced",
+    "greedy"
+  ],
+  "design": "One fixed deal, real prefix, one forced action, then private observations for each seat and no wall-clock cutoff.",
+  "results": [
+    {
+      "branch": 37,
+      "choice": "pass",
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "W",
+        "E"
+      ],
+      "steps": 67,
+      "first_steps": [
+        [
+          37,
+          "S",
+          "pass"
+        ],
+        [
+          38,
+          "E",
+          "pass"
+        ],
+        [
+          39,
+          "N",
+          "pass"
+        ],
+        [
+          40,
+          "W",
+          [
+            "HQ",
+            "SQ",
+            "CK",
+            "CK",
+            "CA",
+            "SA"
+          ]
+        ],
+        [
+          41,
+          "S",
+          [
+            "C10",
+            "C10",
+            "D10",
+            "D10",
+            "S10"
+          ]
+        ],
+        [
+          42,
+          "E",
+          "pass"
+        ],
+        [
+          43,
+          "N",
+          "pass"
+        ],
+        [
+          44,
+          "W",
+          "pass"
+        ],
+        [
+          45,
+          "S",
+          [
+            "C5",
+            "S5"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 37,
+      "choice": [
+        "C10",
+        "C10",
+        "D10",
+        "D10",
+        "S10"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "E",
+        "W"
+      ],
+      "steps": 68,
+      "first_steps": [
+        [
+          37,
+          "S",
+          [
+            "C10",
+            "C10",
+            "D10",
+            "D10",
+            "S10"
+          ]
+        ],
+        [
+          38,
+          "E",
+          "pass"
+        ],
+        [
+          39,
+          "N",
+          "pass"
+        ],
+        [
+          40,
+          "W",
+          "pass"
+        ],
+        [
+          41,
+          "S",
+          [
+            "SQ"
+          ]
+        ],
+        [
+          42,
+          "E",
+          [
+            "SK"
+          ]
+        ],
+        [
+          43,
+          "N",
+          [
+            "S2"
+          ]
+        ],
+        [
+          44,
+          "W",
+          [
+            "CK",
+            "CK",
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          45,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 41,
+      "choice": [
+        "C10",
+        "C10",
+        "D10",
+        "D10",
+        "S10"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "W",
+        "E"
+      ],
+      "steps": 67,
+      "first_steps": [
+        [
+          41,
+          "S",
+          [
+            "C10",
+            "C10",
+            "D10",
+            "D10",
+            "S10"
+          ]
+        ],
+        [
+          42,
+          "E",
+          "pass"
+        ],
+        [
+          43,
+          "N",
+          "pass"
+        ],
+        [
+          44,
+          "W",
+          "pass"
+        ],
+        [
+          45,
+          "S",
+          [
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 41,
+      "choice": "pass",
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        1
+      ],
+      "finish": [
+        "W",
+        "N",
+        "S"
+      ],
+      "steps": 86,
+      "first_steps": [
+        [
+          41,
+          "S",
+          "pass"
+        ],
+        [
+          42,
+          "E",
+          "pass"
+        ],
+        [
+          43,
+          "N",
+          "pass"
+        ],
+        [
+          44,
+          "W",
+          [
+            "D9",
+            "H9",
+            "H9",
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          45,
+          "S",
+          [
+            "CA",
+            "DA",
+            "SA",
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "S",
+          "pass"
+        ],
+        [
+          49,
+          "E",
+          [
+            "C6",
+            "S7",
+            "C8",
+            "S9",
+            "H10"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 45,
+      "choice": [
+        "C5",
+        "S5"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "W",
+        "E"
+      ],
+      "steps": 67,
+      "first_steps": [
+        [
+          45,
+          "S",
+          [
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          "pass"
+        ],
+        [
+          50,
+          "E",
+          [
+            "C6",
+            "S7",
+            "C8",
+            "S9",
+            "H10"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 45,
+      "choice": [
+        "CA",
+        "DA",
+        "SA",
+        "C5",
+        "S5"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        1
+      ],
+      "finish": [
+        "W",
+        "N",
+        "S"
+      ],
+      "steps": 94,
+      "first_steps": [
+        [
+          45,
+          "S",
+          [
+            "CA",
+            "DA",
+            "SA",
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          "pass"
+        ],
+        [
+          50,
+          "E",
+          [
+            "C6",
+            "S7",
+            "C8",
+            "S9",
+            "H10"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 45,
+      "choice": [
+        "H8",
+        "H8",
+        "S8",
+        "C5",
+        "S5"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "W",
+        "E"
+      ],
+      "steps": 67,
+      "first_steps": [
+        [
+          45,
+          "S",
+          [
+            "H8",
+            "H8",
+            "S8",
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CQ",
+            "CQ",
+            "DQ",
+            "D5",
+            "S5"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA",
+            "SA",
+            "C9",
+            "S9"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "C9",
+        "D9"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "E",
+        "W"
+      ],
+      "steps": 74,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "C9",
+            "D9"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          "pass"
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          [
+            "SQ"
+          ]
+        ],
+        [
+          54,
+          "E",
+          [
+            "SK"
+          ]
+        ],
+        [
+          55,
+          "N",
+          [
+            "S2"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "HJ",
+        "HJ"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "E",
+        "W"
+      ],
+      "steps": 78,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "HJ",
+            "HJ"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          "pass"
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          [
+            "SA"
+          ]
+        ],
+        [
+          54,
+          "E",
+          "pass"
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "DQ",
+        "HQ"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "E",
+        "W"
+      ],
+      "steps": 78,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "DQ",
+            "HQ"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          "pass"
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          [
+            "SA"
+          ]
+        ],
+        [
+          54,
+          "E",
+          "pass"
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "DK",
+        "HK"
+      ],
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        3
+      ],
+      "finish": [
+        "W",
+        "E"
+      ],
+      "steps": 70,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "DK",
+            "HK"
+          ]
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          "pass"
+        ],
+        [
+          50,
+          "E",
+          "pass"
+        ],
+        [
+          51,
+          "N",
+          [
+            "H5",
+            "H5"
+          ]
+        ],
+        [
+          52,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ],
+        [
+          54,
+          "E",
+          "pass"
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": "pass",
+      "profile": "danlm",
+      "opponent": "balanced",
+      "score_SN_EW": [
+        0,
+        1
+      ],
+      "finish": [
+        "W",
+        "S",
+        "N"
+      ],
+      "steps": 88,
+      "first_steps": [
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          [
+            "C9",
+            "S9"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CQ",
+            "CQ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          [
+            "DK",
+            "HK"
+          ]
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ],
+        [
+          54,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 37,
+      "choice": "pass",
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "N",
+        "W",
+        "S"
+      ],
+      "steps": 94,
+      "first_steps": [
+        [
+          37,
+          "S",
+          "pass"
+        ],
+        [
+          38,
+          "E",
+          "pass"
+        ],
+        [
+          39,
+          "N",
+          "pass"
+        ],
+        [
+          40,
+          "W",
+          [
+            "HQ",
+            "SQ",
+            "CK",
+            "CK",
+            "CA",
+            "SA"
+          ]
+        ],
+        [
+          41,
+          "S",
+          [
+            "C10",
+            "C10",
+            "D10",
+            "D10",
+            "S10"
+          ]
+        ],
+        [
+          42,
+          "E",
+          "pass"
+        ],
+        [
+          43,
+          "N",
+          "pass"
+        ],
+        [
+          44,
+          "W",
+          "pass"
+        ],
+        [
+          45,
+          "S",
+          [
+            "C5",
+            "S5"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 37,
+      "choice": [
+        "C10",
+        "C10",
+        "D10",
+        "D10",
+        "S10"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "S",
+        "W",
+        "N"
+      ],
+      "steps": 86,
+      "first_steps": [
+        [
+          37,
+          "S",
+          [
+            "C10",
+            "C10",
+            "D10",
+            "D10",
+            "S10"
+          ]
+        ],
+        [
+          38,
+          "E",
+          "pass"
+        ],
+        [
+          39,
+          "N",
+          "pass"
+        ],
+        [
+          40,
+          "W",
+          "pass"
+        ],
+        [
+          41,
+          "S",
+          [
+            "SQ"
+          ]
+        ],
+        [
+          42,
+          "E",
+          [
+            "SK"
+          ]
+        ],
+        [
+          43,
+          "N",
+          [
+            "S2"
+          ]
+        ],
+        [
+          44,
+          "W",
+          [
+            "CK",
+            "CK",
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          45,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 41,
+      "choice": [
+        "C10",
+        "C10",
+        "D10",
+        "D10",
+        "S10"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "N",
+        "W",
+        "S"
+      ],
+      "steps": 94,
+      "first_steps": [
+        [
+          41,
+          "S",
+          [
+            "C10",
+            "C10",
+            "D10",
+            "D10",
+            "S10"
+          ]
+        ],
+        [
+          42,
+          "E",
+          "pass"
+        ],
+        [
+          43,
+          "N",
+          "pass"
+        ],
+        [
+          44,
+          "W",
+          "pass"
+        ],
+        [
+          45,
+          "S",
+          [
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "C8",
+            "D8"
+          ]
+        ],
+        [
+          47,
+          "N",
+          [
+            "C9",
+            "D9"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 41,
+      "choice": "pass",
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        0,
+        1
+      ],
+      "finish": [
+        "W",
+        "S",
+        "N"
+      ],
+      "steps": 78,
+      "first_steps": [
+        [
+          41,
+          "S",
+          "pass"
+        ],
+        [
+          42,
+          "E",
+          "pass"
+        ],
+        [
+          43,
+          "N",
+          "pass"
+        ],
+        [
+          44,
+          "W",
+          [
+            "D9",
+            "H9",
+            "H9",
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          45,
+          "S",
+          [
+            "CA",
+            "DA",
+            "SA",
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "S",
+          "pass"
+        ],
+        [
+          49,
+          "E",
+          [
+            "D3",
+            "D3",
+            "S3",
+            "D4",
+            "D4",
+            "H4"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 45,
+      "choice": [
+        "C5",
+        "S5"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "N",
+        "W",
+        "S"
+      ],
+      "steps": 94,
+      "first_steps": [
+        [
+          45,
+          "S",
+          [
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "C8",
+            "D8"
+          ]
+        ],
+        [
+          47,
+          "N",
+          [
+            "C9",
+            "D9"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 45,
+      "choice": [
+        "CA",
+        "DA",
+        "SA",
+        "C5",
+        "S5"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        0,
+        1
+      ],
+      "finish": [
+        "W",
+        "N",
+        "S"
+      ],
+      "steps": 86,
+      "first_steps": [
+        [
+          45,
+          "S",
+          [
+            "CA",
+            "DA",
+            "SA",
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          "pass"
+        ],
+        [
+          50,
+          "E",
+          [
+            "D3",
+            "D3",
+            "S3",
+            "D4",
+            "D4",
+            "H4"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 45,
+      "choice": [
+        "H8",
+        "H8",
+        "S8",
+        "C5",
+        "S5"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "S",
+        "W",
+        "N"
+      ],
+      "steps": 79,
+      "first_steps": [
+        [
+          45,
+          "S",
+          [
+            "H8",
+            "H8",
+            "S8",
+            "C5",
+            "S5"
+          ]
+        ],
+        [
+          46,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "D3",
+            "D3"
+          ]
+        ],
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA",
+            "SA",
+            "C9",
+            "S9"
+          ]
+        ],
+        [
+          50,
+          "E",
+          "pass"
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          [
+            "D2"
+          ]
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "C9",
+        "D9"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "N",
+        "W",
+        "S"
+      ],
+      "steps": 94,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "C9",
+            "D9"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ],
+        [
+          54,
+          "E",
+          [
+            "D3",
+            "D3",
+            "S3",
+            "D4",
+            "D4",
+            "H4"
+          ]
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "HJ",
+        "HJ"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "finish": [
+        "N",
+        "S"
+      ],
+      "steps": 105,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "HJ",
+            "HJ"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ],
+        [
+          54,
+          "E",
+          [
+            "D3",
+            "D3",
+            "S3",
+            "D4",
+            "D4",
+            "H4"
+          ]
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "DQ",
+        "HQ"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "finish": [
+        "N",
+        "S"
+      ],
+      "steps": 105,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "DQ",
+            "HQ"
+          ]
+        ],
+        [
+          48,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          49,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ],
+        [
+          54,
+          "E",
+          [
+            "D3",
+            "D3",
+            "S3",
+            "D4",
+            "D4",
+            "H4"
+          ]
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": [
+        "DK",
+        "HK"
+      ],
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        2,
+        0
+      ],
+      "finish": [
+        "S",
+        "W",
+        "N"
+      ],
+      "steps": 94,
+      "first_steps": [
+        [
+          47,
+          "N",
+          [
+            "DK",
+            "HK"
+          ]
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          "pass"
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ",
+            "SJ",
+            "SJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          "pass"
+        ],
+        [
+          52,
+          "W",
+          "pass"
+        ],
+        [
+          53,
+          "S",
+          "pass"
+        ],
+        [
+          54,
+          "E",
+          [
+            "D3",
+            "D3",
+            "S3",
+            "D4",
+            "D4",
+            "H4"
+          ]
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    },
+    {
+      "branch": 47,
+      "choice": "pass",
+      "profile": "danlm",
+      "opponent": "greedy",
+      "score_SN_EW": [
+        3,
+        0
+      ],
+      "finish": [
+        "N",
+        "S"
+      ],
+      "steps": 103,
+      "first_steps": [
+        [
+          47,
+          "N",
+          "pass"
+        ],
+        [
+          48,
+          "W",
+          "pass"
+        ],
+        [
+          49,
+          "S",
+          [
+            "C9",
+            "S9"
+          ]
+        ],
+        [
+          50,
+          "E",
+          [
+            "CJ",
+            "DJ"
+          ]
+        ],
+        [
+          51,
+          "N",
+          [
+            "DQ",
+            "HQ"
+          ]
+        ],
+        [
+          52,
+          "W",
+          [
+            "HK",
+            "SK"
+          ]
+        ],
+        [
+          53,
+          "S",
+          [
+            "CA",
+            "DA"
+          ]
+        ],
+        [
+          54,
+          "E",
+          "pass"
+        ],
+        [
+          55,
+          "N",
+          "pass"
+        ]
+      ]
+    }
+  ]
+}

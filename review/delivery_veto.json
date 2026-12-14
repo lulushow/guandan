@@ -1,0 +1,6329 @@
+{
+  "input_sha256": "d82dba418d50f38a47f692383db1021b21f4a8f1f1463dbd84eb6c1938c7af03",
+  "script_sha256": "50cf9fbb150d802d1a8ac3be2ea875a9de9cde43b8d9fc01d897a65f7c0b90d1",
+  "source_sha256": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "danlm_policy.py": "256963226edbc1b8fab94607b301cb5eeba07674980cdfa178ee5de89598062e",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "endgame.py": "45c912e384ef6f97378f423e35e813f7501b349665de1e553877f8a78403b35d",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/compare_rival.py": "bd7e5e85a809b17dc52ea308bf965e0d3640983f3235879dd6f7c8100fc6290e",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "bomb_timing.py": "5e43343e1e695c8e89ae26267acb787617b001fdbac4849ae3776a4321878c31",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "hand_plan.py": "a48935f8b3115346e2462e48fd60dbbe5739610acd2a6294ee43468ed7c2843f",
+    "counter_model.py": "2c1076a91b313e65993d33624b8692e52c2f727e443f1fb4d5b045b634c7e6fc",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "review/compare_p0.py": "401e568dfb3b47589aa0654698a968ad80cb254cb249b781a9c9720d7b1ea929",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "32da71eaaea242de00d803e09b11a1147ad487f1ccb41ae13e68d7f44b35d5b0",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "review/compare_control.py": "4d579ad61b273d039ad9957572f941a17af55a0058d84d3492e66d43fc2cca8e",
+    "review/compare_chain.py": "61e864768431b1c13db7d1b1d702add1195d171c97a3d07c152a733909c4f419",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "chain_risk.py": "46094db4f9adc079b59d3859c636fcb55b2d67e85247a96be486bba12db6fb3a",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "review/compare_pressure.py": "b89124b7cb357239092fb627d776b9aadd58aab92ce1406a311c06a0b35b0359",
+    "mc_search.py": "e36681e72bc13fcbe2b415fd076d0ae6faa4a1a383db0c3fae6eff83f69bf6e9",
+    "mc_rollout.py": "a7ea0e137b5a6ad4dfddc8b1ae374c76e21172263cfe4ec947b3e97fbccbef02",
+    "review/compare_mc.py": "7366e61f05c6ad6ee9aae6b438aab3f5f8440e3b1f6a344c4fc4a053ec08eaed",
+    "mc_team.py": "7eaf7369c52c8d5a23dfeecb5c50198f8338882d3829dfe8bc1c4683f3d10d08",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "review/compare_team.py": "67ca09212dd73903eacc788415bbff1e8fd65dcc75b95ae912835e9d96cbea7e",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "review/compare_bomb_calibration.py": "b98e17fea0f3931df00e44a2998e4517010c1158a586f4a628b028d2578a8d64",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "review/compare_support.py": "561394a09cf9d9b340aac7b26049816e1dd0d0878e98b6c30b6bc82c3f8a95b8",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "review/compare_continuation.py": "69480a47a8299aeb588ba6946d339fb6286bb23b66f615e4ec76309fd30d4b55",
+    "review/feed_trials.py": "5b33f1b55b4376c40fa3fb6ccb06dd70dc300a2d6fc4b9ed7e31dec8166ebe45",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "review/delivery_trials.py": "87e201de0f9d5cf8abd9893c5af58131b52d8eff549f434dc0b424ae991a97d2",
+    "review/replay_export.py": "dfa6a8b9e6c7d2b9196c63cd651bc59f1b74e42648633fcf43f3983642e30c59"
+  },
+  "hash_seed": 0,
+  "budget_seconds": 0.85,
+  "definitions": [
+    "Post-hoc stress check on the original simulated deals. Fixed action labels are not live decisions or platform results.",
+    "Opening-trick sensitivity vetoes only, deduplicated by seed and step. The original path must reproduce exactly.",
+    "Only verification.candidates[1] is forced. Both sides continue with continuation on and delivery off.",
+    "Control means our team exits before the next lead or wins that lead. Partner exit counts the same trick. Partner first covers later tricks too.",
+    "Cases from the same seed overlap. No win-rate inference or change to the original holdout."
+  ],
+  "stats": {
+    "calls": 479,
+    "peak_ms": 153.08,
+    "counter_timeout": 0,
+    "mc_timeout": 0
+  },
+  "summary": {
+    "events": 10,
+    "deals": 7,
+    "team_first": {
+      "old": 7,
+      "new": 8,
+      "gained": 1,
+      "lost": 0,
+      "same": 9
+    },
+    "trick_control": {
+      "old": 6,
+      "new": 7,
+      "gained": 2,
+      "lost": 1,
+      "same": 7
+    },
+    "partner_exit": {
+      "old": 1,
+      "new": 0,
+      "gained": 0,
+      "lost": 1,
+      "same": 9
+    },
+    "partner_immediate": {
+      "old": 1,
+      "new": 0,
+      "gained": 0,
+      "lost": 1,
+      "same": 9
+    },
+    "partner_first": {
+      "old": 3,
+      "new": 4,
+      "gained": 1,
+      "lost": 0,
+      "same": 9
+    },
+    "rival_exit": {
+      "old": 0,
+      "new": 0,
+      "gained": 0,
+      "lost": 0,
+      "same": 10
+    },
+    "denied": {
+      "old": 3,
+      "new": 2,
+      "gained": 1,
+      "lost": 2,
+      "same": 7
+    },
+    "retook_control": {
+      "old": 2,
+      "new": 2,
+      "gained": 1,
+      "lost": 1,
+      "same": 8
+    }
+  },
+  "by_mode": {
+    "offer": {
+      "events": 9,
+      "deals": 6,
+      "team_first": {
+        "old": 7,
+        "new": 8,
+        "gained": 1,
+        "lost": 0,
+        "same": 8
+      },
+      "trick_control": {
+        "old": 6,
+        "new": 7,
+        "gained": 2,
+        "lost": 1,
+        "same": 6
+      },
+      "partner_exit": {
+        "old": 1,
+        "new": 0,
+        "gained": 0,
+        "lost": 1,
+        "same": 8
+      },
+      "partner_immediate": {
+        "old": 1,
+        "new": 0,
+        "gained": 0,
+        "lost": 1,
+        "same": 8
+      },
+      "partner_first": {
+        "old": 3,
+        "new": 4,
+        "gained": 1,
+        "lost": 0,
+        "same": 8
+      },
+      "rival_exit": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 9
+      },
+      "denied": {
+        "old": 3,
+        "new": 2,
+        "gained": 1,
+        "lost": 2,
+        "same": 6
+      },
+      "retook_control": {
+        "old": 2,
+        "new": 2,
+        "gained": 1,
+        "lost": 1,
+        "same": 7
+      }
+    },
+    "recover": {
+      "events": 1,
+      "deals": 1,
+      "team_first": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "trick_control": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "partner_exit": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "partner_immediate": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "partner_first": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "rival_exit": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "denied": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      },
+      "retook_control": {
+        "old": 0,
+        "new": 0,
+        "gained": 0,
+        "lost": 0,
+        "same": 1
+      }
+    }
+  },
+  "cases": [
+    {
+      "seed": 7150018,
+      "step": 43,
+      "lead_step": 43,
+      "actor": "N",
+      "mode": "offer",
+      "prefix_sha256": "0c59edd22fdb8b7cde9797c95db26f88a18b0f8d9a5c23c29132c93b5a51023d",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D2"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "D3"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2"
+              ]
+            },
+            "q": 2.56803,
+            "reason": "incumbent",
+            "head": 16,
+            "points": 39,
+            "against": 0,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 13,
+            "partner_first": 10,
+            "bomb_cut": 0,
+            "reachable": 3,
+            "can_block": 0,
+            "answered": 6,
+            "blocked": 0,
+            "delivered": 3,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.1875,
+            "capacity_given_reach": 0.0,
+            "block_given_capacity": null,
+            "block_given_reach": 0.0,
+            "delivery_rate": 0.1875,
+            "regain_given_block": null
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3"
+              ]
+            },
+            "q": 2.5076,
+            "reason": "head_or_points",
+            "head": 15,
+            "points": 38,
+            "against": 3,
+            "swept": 1,
+            "control": 11,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 1,
+            "partner_first": 10,
+            "bomb_cut": 0,
+            "reachable": 16,
+            "can_block": 11,
+            "answered": 16,
+            "blocked": 6,
+            "delivered": 10,
+            "reclaimed": 1,
+            "plain_reclaimed": 1,
+            "reach_rate": 1.0,
+            "capacity_given_reach": 0.6875,
+            "block_given_capacity": 0.54545,
+            "block_given_reach": 0.375,
+            "delivery_rate": 0.625,
+            "regain_given_block": 0.16667
+          }
+        ]
+      },
+      "old": {
+        "first": "S",
+        "team_first": true,
+        "partner_first": true,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": true,
+        "single_cut_recovery": false,
+        "last_trick_step": 47,
+        "settled_step": 48,
+        "path": [
+          {
+            "step": 43,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2"
+              ]
+            }
+          },
+          {
+            "step": 44,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 45,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 46,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 47,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 48,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C6",
+                "H6",
+                "S6",
+                "D4",
+                "D4"
+              ]
+            }
+          },
+          {
+            "step": 49,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 50,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 51,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "SQ",
+                "H4",
+                "H4"
+              ]
+            }
+          },
+          {
+            "step": 52,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 53,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 54,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 55,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 56,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            }
+          },
+          {
+            "step": 57,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "S",
+        "team_first": true,
+        "partner_first": true,
+        "single": true,
+        "lower_than_partner": true,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": true,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": true,
+        "single_cut_recovery": false,
+        "last_trick_step": 47,
+        "settled_step": 48,
+        "path": [
+          {
+            "step": 43,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 44,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 45,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 46,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 47,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 48,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C6",
+                "H6",
+                "S6",
+                "D4",
+                "D4"
+              ]
+            }
+          },
+          {
+            "step": 49,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 50,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 51,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "SQ",
+                "H4",
+                "H4"
+              ]
+            }
+          },
+          {
+            "step": 52,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 53,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 54,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 55,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ"
+              ]
+            }
+          },
+          {
+            "step": 56,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            }
+          },
+          {
+            "step": 57,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150080,
+      "step": 39,
+      "lead_step": 39,
+      "actor": "N",
+      "mode": "offer",
+      "prefix_sha256": "f92d15a960318d1cd59b85896dfda83ad13080de24916da9bd8b75b725c42efd",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H6"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "H3",
+          "H3"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H6"
+              ]
+            },
+            "q": 1.4503,
+            "reason": "incumbent",
+            "head": 15,
+            "points": 29,
+            "against": 2,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 2,
+            "partner_first": 15,
+            "bomb_cut": 0,
+            "reachable": 12,
+            "can_block": 12,
+            "answered": 16,
+            "blocked": 2,
+            "delivered": 10,
+            "reclaimed": 2,
+            "plain_reclaimed": 2,
+            "reach_rate": 0.75,
+            "capacity_given_reach": 1.0,
+            "block_given_capacity": 0.16667,
+            "block_given_reach": 0.16667,
+            "delivery_rate": 0.625,
+            "regain_given_block": 1.0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "H3",
+                "H3"
+              ]
+            },
+            "q": 1.23025,
+            "reason": "weak_delay",
+            "head": 15,
+            "points": 32,
+            "against": 1,
+            "swept": 0,
+            "control": 7,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 7,
+            "partner_first": 14,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          }
+        ]
+      },
+      "old": {
+        "first": "S",
+        "team_first": true,
+        "partner_first": true,
+        "single": true,
+        "lower_than_partner": true,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": true,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": true,
+        "single_cut_recovery": false,
+        "last_trick_step": 43,
+        "settled_step": 44,
+        "path": [
+          {
+            "step": 39,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H6"
+              ]
+            }
+          },
+          {
+            "step": 40,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK"
+              ]
+            }
+          },
+          {
+            "step": 41,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 42,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 43,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 44,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "D8"
+              ]
+            }
+          },
+          {
+            "step": 45,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 46,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 47,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 48,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 49,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 50,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ",
+                "BJ"
+              ]
+            }
+          },
+          {
+            "step": 51,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 52,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 53,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 54,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "C6",
+                "D7",
+                "H8",
+                "H9"
+              ]
+            }
+          },
+          {
+            "step": 55,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 56,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 57,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 58,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 59,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S5"
+              ]
+            }
+          },
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "SA"
+              ]
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 62,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 63,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 64,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 65,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 66,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 67,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ"
+              ]
+            }
+          },
+          {
+            "step": 68,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            }
+          },
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 75,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 76,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 77,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 78,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 79,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 80,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4",
+                "S4"
+              ]
+            }
+          },
+          {
+            "step": 81,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 82,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 83,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "D8"
+              ]
+            }
+          },
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 86,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 87,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "H3",
+                "H3"
+              ]
+            }
+          },
+          {
+            "step": 88,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 89,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 90,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 91,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D10",
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S9"
+              ]
+            }
+          },
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "S",
+        "team_first": true,
+        "partner_first": true,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 42,
+        "settled_step": 43,
+        "path": [
+          {
+            "step": 39,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "H3",
+                "H3"
+              ]
+            }
+          },
+          {
+            "step": 40,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 41,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 42,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 43,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H6"
+              ]
+            }
+          },
+          {
+            "step": 44,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK"
+              ]
+            }
+          },
+          {
+            "step": 45,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 46,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 47,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 48,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "D8"
+              ]
+            }
+          },
+          {
+            "step": 49,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 50,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 51,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 52,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 53,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 54,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ",
+                "BJ"
+              ]
+            }
+          },
+          {
+            "step": 55,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 56,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 57,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 58,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "C6",
+                "D7",
+                "H8",
+                "H9"
+              ]
+            }
+          },
+          {
+            "step": 59,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 62,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 63,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S5"
+              ]
+            }
+          },
+          {
+            "step": 64,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "SA"
+              ]
+            }
+          },
+          {
+            "step": 65,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 66,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 67,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 68,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ"
+              ]
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 75,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 76,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 77,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 78,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 79,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 80,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 81,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 82,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 83,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4",
+                "S4"
+              ]
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 86,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 87,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "D8"
+              ]
+            }
+          },
+          {
+            "step": 88,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 89,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 90,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 91,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D10",
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S9"
+              ]
+            }
+          },
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150218,
+      "step": 50,
+      "lead_step": 50,
+      "actor": "E",
+      "mode": "offer",
+      "prefix_sha256": "8ad5acb9ca75471707dfaf1d68f6ea543276467f08089a911e1171a52b495042",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H8"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "S3"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H8"
+              ]
+            },
+            "q": 0.60788,
+            "reason": "incumbent",
+            "head": 13,
+            "points": 13,
+            "against": 3,
+            "swept": 0,
+            "control": 13,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 13,
+            "bomb_cut": 0,
+            "reachable": 16,
+            "can_block": 16,
+            "answered": 16,
+            "blocked": 3,
+            "delivered": 13,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 1.0,
+            "capacity_given_reach": 1.0,
+            "block_given_capacity": 0.1875,
+            "block_given_reach": 0.1875,
+            "delivery_rate": 0.8125,
+            "regain_given_block": 0.0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "S3"
+              ]
+            },
+            "q": 0.2714,
+            "reason": "head_or_points",
+            "head": 7,
+            "points": 7,
+            "against": 19,
+            "swept": 2,
+            "control": 0,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 7,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          }
+        ]
+      },
+      "old": {
+        "first": "S",
+        "team_first": false,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": true,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": true,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": true,
+        "single_cut_recovery": false,
+        "last_trick_step": 56,
+        "settled_step": 57,
+        "path": [
+          {
+            "step": 50,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H8"
+              ]
+            }
+          },
+          {
+            "step": 51,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            }
+          },
+          {
+            "step": 52,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 53,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          },
+          {
+            "step": 54,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 55,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 56,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 57,
+            "seat": "S",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HQ",
+                "HQ"
+              ]
+            }
+          },
+          {
+            "step": 58,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA",
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 59,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "S",
+        "team_first": false,
+        "partner_first": false,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": true,
+        "response_bomb": true,
+        "retook_control": true,
+        "ordinary_retake": false,
+        "cut_recovery": true,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 61,
+        "settled_step": 62,
+        "path": [
+          {
+            "step": 50,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "S3"
+              ]
+            }
+          },
+          {
+            "step": 51,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H6",
+                "S6"
+              ]
+            }
+          },
+          {
+            "step": 52,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 53,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HQ",
+                "HQ"
+              ]
+            }
+          },
+          {
+            "step": 54,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA",
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 55,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 56,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 57,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2",
+                "S2"
+              ]
+            }
+          },
+          {
+            "step": 58,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C7",
+                "C7",
+                "D7",
+                "D7"
+              ]
+            }
+          },
+          {
+            "step": 59,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 62,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D4",
+                "D4",
+                "H4"
+              ]
+            }
+          },
+          {
+            "step": 63,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "DJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 64,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 65,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 66,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "SK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 67,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CA",
+                "DA",
+                "H2"
+              ],
+              "wildcard": {
+                "H2": "CA"
+              }
+            }
+          },
+          {
+            "step": 68,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "RJ"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150237,
+      "step": 69,
+      "lead_step": 65,
+      "actor": "S",
+      "mode": "recover",
+      "prefix_sha256": "51716154100c4b643e5df97603b5173137a93571f99ff74ba904f2a7bea42fae",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S2"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "C3",
+          "C3",
+          "S3",
+          "S3"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "S2"
+              ]
+            },
+            "q": 0.93387,
+            "reason": "incumbent",
+            "head": 14,
+            "points": 38,
+            "against": 2,
+            "swept": 0,
+            "control": 12,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 12,
+            "partner_first": 0,
+            "bomb_cut": 4,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 4,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "C3",
+                "S3",
+                "S3"
+              ]
+            },
+            "q": 0.856,
+            "reason": "head_or_points",
+            "head": 13,
+            "points": 31,
+            "against": 3,
+            "swept": 0,
+            "control": 12,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 5,
+            "partner_first": 2,
+            "bomb_cut": 4,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          }
+        ]
+      },
+      "old": {
+        "first": "E",
+        "team_first": false,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": true,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": true,
+        "single_cut_recovery": false,
+        "last_trick_step": 73,
+        "settled_step": 74,
+        "path": [
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S2"
+              ]
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "HK",
+                "HK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C4",
+                "D4",
+                "H4",
+                "HJ",
+                "SJ"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "E",
+        "team_first": false,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": true,
+        "response_bomb": true,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": true,
+        "single_cut_recovery": false,
+        "last_trick_step": 73,
+        "settled_step": 74,
+        "path": [
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C3",
+                "C3",
+                "S3",
+                "S3"
+              ]
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "HK",
+                "HK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C4",
+                "D4",
+                "H4",
+                "HJ",
+                "SJ"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150312,
+      "step": 60,
+      "lead_step": 60,
+      "actor": "W",
+      "mode": "offer",
+      "prefix_sha256": "2308878e98b6ef322ad0776051842c0ca33f34004acea18eab3da1ae40b838b8",
+      "original": {
+        "action": "play",
+        "cards": [
+          "S8"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "H3"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "S8"
+              ]
+            },
+            "q": 1.92169,
+            "reason": "incumbent",
+            "head": 9,
+            "points": 18,
+            "against": 9,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 2,
+            "bomb_cut": 0,
+            "reachable": 9,
+            "can_block": 7,
+            "answered": 15,
+            "blocked": 7,
+            "delivered": 2,
+            "reclaimed": 7,
+            "plain_reclaimed": 7,
+            "reach_rate": 0.5625,
+            "capacity_given_reach": 0.77778,
+            "block_given_capacity": 1.0,
+            "block_given_reach": 0.77778,
+            "delivery_rate": 0.125,
+            "regain_given_block": 1.0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H3"
+              ]
+            },
+            "q": 1.86325,
+            "reason": "head_or_points",
+            "head": 8,
+            "points": 23,
+            "against": 8,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 0,
+            "partner_first": 6,
+            "bomb_cut": 0,
+            "reachable": 16,
+            "can_block": 14,
+            "answered": 16,
+            "blocked": 14,
+            "delivered": 2,
+            "reclaimed": 14,
+            "plain_reclaimed": 14,
+            "reach_rate": 1.0,
+            "capacity_given_reach": 0.875,
+            "block_given_capacity": 1.0,
+            "block_given_reach": 0.875,
+            "delivery_rate": 0.125,
+            "regain_given_block": 1.0
+          }
+        ]
+      },
+      "old": {
+        "first": "N",
+        "team_first": false,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": true,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": true,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": true,
+        "response_bomb": false,
+        "retook_control": true,
+        "ordinary_retake": true,
+        "cut_recovery": true,
+        "denied_recovery": true,
+        "single_cut": true,
+        "single_cut_recovery": true,
+        "last_trick_step": 67,
+        "settled_step": 68,
+        "path": [
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            }
+          },
+          {
+            "step": 62,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 63,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 64,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            }
+          },
+          {
+            "step": 65,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 66,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 67,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 68,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C7",
+                "D7"
+              ]
+            }
+          },
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 75,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S5",
+                "H6",
+                "D7",
+                "D8",
+                "D9"
+              ]
+            }
+          },
+          {
+            "step": 76,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 77,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 78,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 79,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S7"
+              ]
+            }
+          },
+          {
+            "step": 80,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DA",
+                "DA",
+                "HA",
+                "SA"
+              ]
+            }
+          },
+          {
+            "step": 81,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 82,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 83,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "H10"
+              ]
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 86,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 87,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S2",
+                "S2"
+              ]
+            }
+          },
+          {
+            "step": 88,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 89,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 90,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 91,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CA",
+                "SA"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "E",
+        "team_first": true,
+        "partner_first": true,
+        "single": true,
+        "lower_than_partner": true,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": true,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": true,
+        "response_bomb": false,
+        "retook_control": true,
+        "ordinary_retake": true,
+        "cut_recovery": true,
+        "denied_recovery": true,
+        "single_cut": true,
+        "single_cut_recovery": true,
+        "last_trick_step": 67,
+        "settled_step": 68,
+        "path": [
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H3"
+              ]
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            }
+          },
+          {
+            "step": 62,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 63,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 64,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            }
+          },
+          {
+            "step": 65,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 66,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 67,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 68,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C7",
+                "D7"
+              ]
+            }
+          },
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 75,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CA",
+                "SA"
+              ]
+            }
+          },
+          {
+            "step": 76,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 77,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 78,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 79,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S5",
+                "H6",
+                "D7",
+                "D8",
+                "D9"
+              ]
+            }
+          },
+          {
+            "step": 80,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 81,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 82,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 83,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S7"
+              ]
+            }
+          },
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DA",
+                "DA",
+                "HA",
+                "SA"
+              ]
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 86,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 87,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 88,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D9",
+                "S9",
+                "S9",
+                "C10",
+                "H10"
+              ]
+            }
+          },
+          {
+            "step": 89,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 90,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 91,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ"
+              ]
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D2"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150361,
+      "step": 84,
+      "lead_step": 84,
+      "actor": "W",
+      "mode": "offer",
+      "prefix_sha256": "a9f95a63713de32a2c377f5faa3a7a79e83fa51c5a767e3026ef22cb9f8c6061",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C5",
+          "H5"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "HA"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "H5"
+              ]
+            },
+            "q": 0.98481,
+            "reason": "incumbent",
+            "head": 8,
+            "points": 14,
+            "against": 10,
+            "swept": 1,
+            "control": 7,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 7,
+            "partner_first": 1,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "q": 0.23476,
+            "reason": "head_or_points",
+            "head": 8,
+            "points": 13,
+            "against": 10,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 1,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          }
+        ]
+      },
+      "old": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": true,
+        "response_play": true,
+        "response_bomb": false,
+        "retook_control": true,
+        "ordinary_retake": true,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 91,
+        "settled_step": 92,
+        "path": [
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "H5"
+              ]
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 86,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 87,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "CJ"
+              ]
+            }
+          },
+          {
+            "step": 88,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 89,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 90,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 91,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3",
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 98,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 99,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 87,
+        "settled_step": 88,
+        "path": [
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 86,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 87,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 88,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C5",
+                "H5"
+              ]
+            }
+          },
+          {
+            "step": 89,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 90,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 91,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CJ",
+                "CJ"
+              ]
+            }
+          },
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3",
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 98,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 99,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DK",
+                "SK"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150361,
+      "step": 92,
+      "lead_step": 92,
+      "actor": "W",
+      "mode": "offer",
+      "prefix_sha256": "f6661f717415f7aec779ee3a82a6ef2c92d3d451440c779658a4c6adcc4ad5fe",
+      "original": {
+        "action": "play",
+        "cards": [
+          "D3",
+          "D3"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "HA"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3",
+                "D3"
+              ]
+            },
+            "q": 0.30528,
+            "reason": "incumbent",
+            "head": 16,
+            "points": 31,
+            "against": 0,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "q": -0.63105,
+            "reason": "head_or_points",
+            "head": 11,
+            "points": 19,
+            "against": 6,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 3,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          }
+        ]
+      },
+      "old": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 95,
+        "settled_step": 96,
+        "path": [
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3",
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 98,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 99,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 95,
+        "settled_step": 96,
+        "path": [
+          {
+            "step": 92,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 93,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 94,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 95,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 98,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 99,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D3",
+                "D3"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150361,
+      "step": 96,
+      "lead_step": 96,
+      "actor": "W",
+      "mode": "offer",
+      "prefix_sha256": "1a79d36145a1244011c7ecb32edf38fb3337a51a34c4eea72864118cc88d4dbb",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C8",
+          "S8"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "HA"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            },
+            "q": 0.51904,
+            "reason": "incumbent",
+            "head": 16,
+            "points": 30,
+            "against": 0,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "q": -0.45193,
+            "reason": "head_or_points",
+            "head": 16,
+            "points": 29,
+            "against": 0,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          }
+        ]
+      },
+      "old": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 99,
+        "settled_step": 100,
+        "path": [
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 98,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 99,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 99,
+        "settled_step": 100,
+        "path": [
+          {
+            "step": 96,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 97,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 98,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 99,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C8",
+                "S8"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150361,
+      "step": 100,
+      "lead_step": 100,
+      "actor": "W",
+      "mode": "offer",
+      "prefix_sha256": "4b9d90302825434ef95640461273605f205045631060ee80837d02615f27d16a",
+      "original": {
+        "action": "play",
+        "cards": [
+          "H10",
+          "S10"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "HA"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            },
+            "q": 0.76501,
+            "reason": "incumbent",
+            "head": 6,
+            "points": 11,
+            "against": 11,
+            "swept": 0,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            },
+            "q": 0.0818,
+            "reason": "head_or_points",
+            "head": 10,
+            "points": 19,
+            "against": 14,
+            "swept": 3,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 16,
+            "partner_first": 0,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          }
+        ]
+      },
+      "old": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 103,
+        "settled_step": 104,
+        "path": [
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "W",
+        "team_first": true,
+        "partner_first": false,
+        "single": true,
+        "lower_than_partner": false,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 103,
+        "settled_step": 104,
+        "path": [
+          {
+            "step": 100,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HA"
+              ]
+            }
+          },
+          {
+            "step": 101,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 102,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 103,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 104,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 105,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 106,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 107,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 108,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HJ",
+                "SJ"
+              ]
+            }
+          },
+          {
+            "step": 109,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 110,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 111,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 112,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DQ",
+                "HQ",
+                "HQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 113,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 114,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 115,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 116,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "S4"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7150367,
+      "step": 59,
+      "lead_step": 59,
+      "actor": "N",
+      "mode": "offer",
+      "prefix_sha256": "6b5c6bb9519801c19f9673bfacfb573a56bc39c77a1487f1516fb52ec2cf6625",
+      "original": {
+        "action": "play",
+        "cards": [
+          "C2"
+        ]
+      },
+      "candidate": {
+        "action": "play",
+        "cards": [
+          "D6",
+          "S6",
+          "C7",
+          "H7",
+          "C8",
+          "C8"
+        ]
+      },
+      "verification": {
+        "samples": 16,
+        "candidates": [
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            },
+            "q": 2.55205,
+            "reason": "incumbent",
+            "head": 13,
+            "points": 28,
+            "against": 5,
+            "swept": 1,
+            "control": 16,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 9,
+            "partner_first": 7,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 12,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0,
+            "reach_rate": 0.0,
+            "capacity_given_reach": null,
+            "block_given_capacity": null,
+            "block_given_reach": null,
+            "delivery_rate": 0.0,
+            "regain_given_block": null
+          },
+          {
+            "action": {
+              "action": "play",
+              "cards": [
+                "D6",
+                "S6",
+                "C7",
+                "H7",
+                "C8",
+                "C8"
+              ]
+            },
+            "q": 2.31012,
+            "reason": "weak_delay",
+            "head": 14,
+            "points": 33,
+            "against": 4,
+            "swept": 1,
+            "control": 8,
+            "enemy_exit": 0,
+            "single_exit": 0,
+            "continuation": 7,
+            "partner_first": 5,
+            "bomb_cut": 0,
+            "reachable": 0,
+            "can_block": 0,
+            "answered": 0,
+            "blocked": 0,
+            "delivered": 0,
+            "reclaimed": 0,
+            "plain_reclaimed": 0
+          }
+        ]
+      },
+      "old": {
+        "first": "S",
+        "team_first": true,
+        "partner_first": true,
+        "single": true,
+        "lower_than_partner": true,
+        "next_enemy_played": false,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": true,
+        "partner_exit": true,
+        "rival_exit": false,
+        "trick_control": true,
+        "intervening_cut": false,
+        "response_turn": false,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 61,
+        "settled_step": 61,
+        "path": [
+          {
+            "step": 59,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C2"
+              ]
+            }
+          },
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            }
+          }
+        ]
+      },
+      "new": {
+        "first": "S",
+        "team_first": true,
+        "partner_first": true,
+        "single": false,
+        "lower_than_partner": false,
+        "next_enemy_played": true,
+        "next_enemy_bomb": false,
+        "denied": false,
+        "partner_immediate": false,
+        "partner_exit": false,
+        "rival_exit": false,
+        "trick_control": false,
+        "intervening_cut": true,
+        "response_turn": true,
+        "response_play": false,
+        "response_bomb": false,
+        "retook_control": false,
+        "ordinary_retake": false,
+        "cut_recovery": false,
+        "denied_recovery": false,
+        "single_cut": false,
+        "single_cut_recovery": false,
+        "last_trick_step": 63,
+        "settled_step": 64,
+        "path": [
+          {
+            "step": 59,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D6",
+                "S6",
+                "C7",
+                "H7",
+                "C8",
+                "C8"
+              ]
+            }
+          },
+          {
+            "step": 60,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "H9",
+                "S9",
+                "C10",
+                "D10",
+                "CJ",
+                "DJ"
+              ]
+            }
+          },
+          {
+            "step": 61,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 62,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 63,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 64,
+            "seat": "W",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D4",
+                "H4"
+              ]
+            }
+          },
+          {
+            "step": 65,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 66,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D5",
+                "H5"
+              ]
+            }
+          },
+          {
+            "step": 67,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "DJ",
+                "HJ"
+              ]
+            }
+          },
+          {
+            "step": 68,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 69,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 70,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CK",
+                "HK"
+              ]
+            }
+          },
+          {
+            "step": 71,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "C2",
+                "S2"
+              ]
+            }
+          },
+          {
+            "step": 72,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 73,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 74,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 75,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D5",
+                "H5",
+                "S5"
+              ]
+            }
+          },
+          {
+            "step": 76,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 77,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 78,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "CQ",
+                "DQ",
+                "SQ"
+              ]
+            }
+          },
+          {
+            "step": 79,
+            "seat": "N",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D10",
+                "H10",
+                "H10",
+                "S10"
+              ]
+            }
+          },
+          {
+            "step": 80,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 81,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 82,
+            "seat": "E",
+            "lead": false,
+            "action": {
+              "action": "pass"
+            }
+          },
+          {
+            "step": 83,
+            "seat": "N",
+            "lead": true,
+            "action": {
+              "action": "play",
+              "cards": [
+                "D9"
+              ]
+            }
+          },
+          {
+            "step": 84,
+            "seat": "W",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "HQ"
+              ]
+            }
+          },
+          {
+            "step": 85,
+            "seat": "S",
+            "lead": false,
+            "action": {
+              "action": "play",
+              "cards": [
+                "BJ"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
