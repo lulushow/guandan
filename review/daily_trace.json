@@ -1,0 +1,1864 @@
+{
+  "sha256": {
+    "export\\guandan-export-TEAM-2ec89dd62cfb4d22-20261215-004420\\matches.json": "a90c2cede55781914752f0a34648112a86d9b3f3c0b35e36b9d681057119b1bd",
+    "review\\ecs-20261214-debug15-34.log": "b2b8c6a56d452746993183e73be436b3b02099b38ec729eab39259347890e1aa",
+    "C:\\Users\\chenlu\\Downloads\\guandan_agents_v1\\guandan_agents\\review\\daily_trace.py": "df48e5af69d1f2ac92a86d98fe8e0f8fcdd6525c02c002f5627148261e5e03e8",
+    "C:\\Users\\chenlu\\Downloads\\guandan_agents_v1\\guandan_agents\\review\\daily_candidate.py": "dfccc828eca635bdc3c548b77dac420da60a00ebd7e5d31becc3b28b01170d50"
+  },
+  "total": {
+    "platform_acts": 864,
+    "platform_fallback": 3,
+    "platform_violations": 3,
+    "candidate_replays": 610,
+    "probe_one_choice": 4,
+    "probe_rejected": 12,
+    "ecs_acts": 780,
+    "ecs_callbacks": 780,
+    "mc_timeout": 6,
+    "mc_complete": 180,
+    "mc_applied": 2,
+    "new_release_acts": 598,
+    "mc_one_choice": 5
+  },
+  "games": [
+    {
+      "game": 15,
+      "stats": {
+        "platform_acts": 47,
+        "platform_fallback": 2,
+        "platform_violations": 2,
+        "candidate_replays": 37,
+        "probe_fallback": 0
+      },
+      "actions": []
+    },
+    {
+      "game": 16,
+      "stats": {
+        "platform_acts": 37,
+        "platform_fallback": 1,
+        "platform_violations": 1,
+        "candidate_replays": 29,
+        "probe_fallback": 0,
+        "probe_one_choice": 1,
+        "probe_used": 0,
+        "probe_rejected": 1
+      },
+      "actions": [
+        {
+          "seq": 38,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "one_choice",
+            "applied_candidate": null,
+            "evidence": {},
+            "elapsed_ms": 0.04
+          }
+        },
+        {
+          "seq": 52,
+          "seat": "W",
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D5",
+              "D5"
+            ]
+          },
+          "experimental": {
+            "action": "play",
+            "cards": [
+              "C10",
+              "D10",
+              "D10"
+            ]
+          },
+          "used": false,
+          "probe": {
+            "mode": "post_bomb",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "play",
+                  "cards": [
+                    "C10",
+                    "D10",
+                    "D10"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C10",
+                    "D10",
+                    "D10",
+                    "HJ",
+                    "SJ",
+                    "SJ"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C10",
+                    "D10",
+                    "D10",
+                    "D5",
+                    "D5"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "D7",
+                    "S8",
+                    "H9",
+                    "D10",
+                    "SJ"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 16,
+                "outcomes": [
+                  {
+                    "head": 4,
+                    "sweep": 1,
+                    "swept": 5,
+                    "points": 6,
+                    "against": 26,
+                    "bomb_cut": 0,
+                    "plain_cut": 9,
+                    "enemy_exit": 0,
+                    "control": 7,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 0,
+                    "continuation": 5,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 4,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 8,
+                    "sweep": 3,
+                    "swept": 4,
+                    "points": 16,
+                    "against": 18,
+                    "bomb_cut": 10,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 8,
+                    "head_gained": 5,
+                    "head_lost": 1,
+                    "points_better": 9,
+                    "points_worse": 3,
+                    "plain_retake": 0,
+                    "continuation": 6,
+                    "plain_chain": 0,
+                    "partner_control": 2,
+                    "partner_first": 7,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 1,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 6,
+                    "sweep": 0,
+                    "swept": 5,
+                    "points": 9,
+                    "against": 23,
+                    "bomb_cut": 0,
+                    "plain_cut": 7,
+                    "enemy_exit": 0,
+                    "control": 9,
+                    "head_gained": 4,
+                    "head_lost": 2,
+                    "points_better": 5,
+                    "points_worse": 3,
+                    "plain_retake": 0,
+                    "continuation": 5,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 6,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 2,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 5,
+                    "sweep": 1,
+                    "swept": 7,
+                    "points": 8,
+                    "against": 28,
+                    "bomb_cut": 2,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 14,
+                    "head_gained": 3,
+                    "head_lost": 2,
+                    "points_better": 4,
+                    "points_worse": 5,
+                    "plain_retake": 0,
+                    "continuation": 5,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 5,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 7,
+                    "control_lost": 0
+                  }
+                ]
+              },
+              "confirmation": {
+                "samples": 12,
+                "unique_deals": 12,
+                "outcomes": [
+                  {
+                    "head": 5,
+                    "sweep": 0,
+                    "swept": 4,
+                    "points": 5,
+                    "against": 17,
+                    "bomb_cut": 3,
+                    "plain_cut": 4,
+                    "enemy_exit": 0,
+                    "control": 6,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 1,
+                    "continuation": 6,
+                    "plain_chain": 1,
+                    "partner_control": 0,
+                    "partner_first": 5,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 6,
+                    "sweep": 0,
+                    "swept": 3,
+                    "points": 6,
+                    "against": 15,
+                    "bomb_cut": 4,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 8,
+                    "head_gained": 1,
+                    "head_lost": 0,
+                    "points_better": 1,
+                    "points_worse": 1,
+                    "plain_retake": 0,
+                    "continuation": 8,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 6,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 2,
+                    "control_lost": 0
+                  }
+                ]
+              },
+              "tested": {
+                "action": "play",
+                "cards": [
+                  "C10",
+                  "D10",
+                  "D10",
+                  "HJ",
+                  "SJ",
+                  "SJ"
+                ]
+              }
+            },
+            "elapsed_ms": 21.72
+          }
+        }
+      ]
+    },
+    {
+      "game": 17,
+      "stats": {
+        "platform_acts": 44,
+        "ecs_acts": 44,
+        "ecs_fallback": 0,
+        "new_release_acts": 0,
+        "ecs_callbacks": 44,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 28,
+        "probe_fallback": 0,
+        "mc_timeout": 2,
+        "mc_applied": 0,
+        "mc_complete": 6
+      },
+      "actions": []
+    },
+    {
+      "game": 18,
+      "stats": {
+        "platform_acts": 43,
+        "ecs_acts": 43,
+        "ecs_fallback": 0,
+        "new_release_acts": 0,
+        "ecs_callbacks": 43,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 22,
+        "probe_fallback": 0,
+        "mc_complete": 7,
+        "mc_applied": 0,
+        "mc_timeout": 1
+      },
+      "actions": []
+    },
+    {
+      "game": 19,
+      "stats": {
+        "platform_acts": 45,
+        "ecs_acts": 45,
+        "ecs_fallback": 0,
+        "new_release_acts": 0,
+        "ecs_callbacks": 45,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 43,
+        "probe_fallback": 0,
+        "mc_complete": 11,
+        "mc_applied": 1,
+        "probe_rejected": 1,
+        "probe_used": 0,
+        "mc_timeout": 2
+      },
+      "actions": [
+        {
+          "seq": 29,
+          "seat": "S",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C4",
+                    "D4",
+                    "D4",
+                    "H4",
+                    "S4"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 14,
+                "outcomes": [
+                  {
+                    "head": 3,
+                    "sweep": 0,
+                    "swept": 3,
+                    "points": 4,
+                    "against": 25,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 0,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 0,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 5,
+                    "sweep": 2,
+                    "swept": 10,
+                    "points": 9,
+                    "against": 32,
+                    "bomb_cut": 8,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 8,
+                    "head_gained": 4,
+                    "head_lost": 2,
+                    "points_better": 4,
+                    "points_worse": 8,
+                    "plain_retake": 0,
+                    "continuation": 2,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 4,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 8,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 46.07
+          }
+        }
+      ]
+    },
+    {
+      "game": 20,
+      "stats": {
+        "platform_acts": 50,
+        "ecs_acts": 50,
+        "ecs_fallback": 0,
+        "new_release_acts": 0,
+        "ecs_callbacks": 50,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 32,
+        "probe_fallback": 0,
+        "mc_complete": 9,
+        "mc_applied": 0,
+        "mc_timeout": 1
+      },
+      "actions": []
+    },
+    {
+      "game": 21,
+      "stats": {
+        "platform_acts": 45,
+        "ecs_acts": 45,
+        "ecs_fallback": 0,
+        "new_release_acts": 45,
+        "ecs_callbacks": 45,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 26,
+        "probe_fallback": 0,
+        "mc_complete": 9,
+        "mc_applied": 0,
+        "mc_one_choice": 1
+      },
+      "actions": []
+    },
+    {
+      "game": 22,
+      "stats": {
+        "platform_acts": 41,
+        "ecs_acts": 41,
+        "ecs_fallback": 0,
+        "new_release_acts": 41,
+        "ecs_callbacks": 41,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 31,
+        "probe_fallback": 0,
+        "mc_complete": 15,
+        "mc_applied": 0,
+        "probe_one_choice": 2,
+        "probe_used": 0,
+        "probe_rejected": 2,
+        "mc_one_choice": 2
+      },
+      "actions": [
+        {
+          "seq": 24,
+          "seat": "W",
+          "actual": {
+            "action": "play",
+            "cards": [
+              "DJ"
+            ]
+          },
+          "experimental": {
+            "action": "play",
+            "cards": [
+              "DJ"
+            ]
+          },
+          "used": false,
+          "probe": {
+            "mode": "post_bomb",
+            "status": "one_choice",
+            "applied_candidate": null,
+            "evidence": {},
+            "elapsed_ms": 0.06
+          }
+        },
+        {
+          "seq": 26,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "RJ"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C9",
+                    "C9",
+                    "D9",
+                    "D9",
+                    "H9"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 15,
+                "outcomes": [
+                  {
+                    "head": 8,
+                    "sweep": 3,
+                    "swept": 7,
+                    "points": 17,
+                    "against": 22,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 7,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 1,
+                    "continuation": 6,
+                    "plain_chain": 1,
+                    "partner_control": 1,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 6,
+                    "sweep": 2,
+                    "swept": 7,
+                    "points": 12,
+                    "against": 26,
+                    "bomb_cut": 12,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 11,
+                    "head_gained": 1,
+                    "head_lost": 3,
+                    "points_better": 3,
+                    "points_worse": 6,
+                    "plain_retake": 4,
+                    "continuation": 6,
+                    "plain_chain": 3,
+                    "partner_control": 0,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 5,
+                    "control_lost": 1
+                  },
+                  {
+                    "head": 4,
+                    "sweep": 3,
+                    "swept": 8,
+                    "points": 11,
+                    "against": 31,
+                    "bomb_cut": 1,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 15,
+                    "head_gained": 0,
+                    "head_lost": 4,
+                    "points_better": 4,
+                    "points_worse": 5,
+                    "plain_retake": 0,
+                    "continuation": 3,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 2,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 8,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 32.98
+          }
+        },
+        {
+          "seq": 40,
+          "seat": "W",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "one_choice",
+            "applied_candidate": null,
+            "evidence": {},
+            "elapsed_ms": 0.04
+          }
+        },
+        {
+          "seq": 42,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C9",
+                    "C9",
+                    "D9",
+                    "D9",
+                    "H9"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 16,
+                "outcomes": [
+                  {
+                    "head": 4,
+                    "sweep": 2,
+                    "swept": 5,
+                    "points": 9,
+                    "against": 24,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 0,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 0,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 4,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 3,
+                    "sweep": 0,
+                    "swept": 3,
+                    "points": 4,
+                    "against": 23,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 16,
+                    "head_gained": 0,
+                    "head_lost": 1,
+                    "points_better": 3,
+                    "points_worse": 5,
+                    "plain_retake": 0,
+                    "continuation": 5,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 16,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 9.71
+          }
+        }
+      ]
+    },
+    {
+      "game": 23,
+      "stats": {
+        "platform_acts": 49,
+        "ecs_acts": 49,
+        "ecs_fallback": 0,
+        "new_release_acts": 49,
+        "ecs_callbacks": 49,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 36,
+        "probe_fallback": 0,
+        "mc_complete": 14,
+        "mc_applied": 0,
+        "probe_rejected": 1,
+        "probe_used": 0
+      },
+      "actions": [
+        {
+          "seq": 65,
+          "seat": "S",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "CK",
+                    "DK",
+                    "HK",
+                    "SK"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 14,
+                "outcomes": [
+                  {
+                    "head": 14,
+                    "sweep": 4,
+                    "swept": 0,
+                    "points": 29,
+                    "against": 3,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 11,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 1,
+                    "continuation": 11,
+                    "plain_chain": 1,
+                    "partner_control": 1,
+                    "partner_first": 0,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 16,
+                    "sweep": 5,
+                    "swept": 0,
+                    "points": 29,
+                    "against": 0,
+                    "bomb_cut": 7,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 9,
+                    "head_gained": 2,
+                    "head_lost": 0,
+                    "points_better": 5,
+                    "points_worse": 4,
+                    "plain_retake": 0,
+                    "continuation": 9,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 1,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 3,
+                    "control_lost": 5
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 22.62
+          }
+        }
+      ]
+    },
+    {
+      "game": 24,
+      "stats": {
+        "platform_acts": 41,
+        "ecs_acts": 41,
+        "ecs_fallback": 0,
+        "new_release_acts": 41,
+        "ecs_callbacks": 41,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 34,
+        "probe_fallback": 0,
+        "mc_complete": 15,
+        "mc_applied": 0
+      },
+      "actions": []
+    },
+    {
+      "game": 25,
+      "stats": {
+        "platform_acts": 41,
+        "ecs_acts": 41,
+        "ecs_fallback": 0,
+        "new_release_acts": 41,
+        "ecs_callbacks": 41,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 32,
+        "probe_fallback": 0,
+        "mc_complete": 13,
+        "mc_applied": 0
+      },
+      "actions": []
+    },
+    {
+      "game": 26,
+      "stats": {
+        "platform_acts": 53,
+        "ecs_acts": 53,
+        "ecs_fallback": 0,
+        "new_release_acts": 53,
+        "ecs_callbacks": 53,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 39,
+        "probe_fallback": 0,
+        "mc_complete": 10,
+        "mc_applied": 0,
+        "probe_rejected": 3,
+        "probe_used": 0,
+        "probe_one_choice": 1
+      },
+      "actions": [
+        {
+          "seq": 54,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "DA"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "DK"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C6",
+                    "D6",
+                    "D6",
+                    "H6"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 15,
+                "outcomes": [
+                  {
+                    "head": 7,
+                    "sweep": 3,
+                    "swept": 3,
+                    "points": 15,
+                    "against": 17,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 9,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 9,
+                    "continuation": 4,
+                    "plain_chain": 4,
+                    "partner_control": 9,
+                    "partner_first": 2,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 9,
+                    "sweep": 6,
+                    "swept": 3,
+                    "points": 24,
+                    "against": 15,
+                    "bomb_cut": 0,
+                    "plain_cut": 16,
+                    "enemy_exit": 0,
+                    "control": 9,
+                    "head_gained": 4,
+                    "head_lost": 2,
+                    "points_better": 6,
+                    "points_worse": 3,
+                    "plain_retake": 9,
+                    "continuation": 5,
+                    "plain_chain": 5,
+                    "partner_control": 9,
+                    "partner_first": 2,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 7,
+                    "sweep": 5,
+                    "swept": 4,
+                    "points": 18,
+                    "against": 19,
+                    "bomb_cut": 0,
+                    "plain_cut": 16,
+                    "enemy_exit": 0,
+                    "control": 9,
+                    "head_gained": 2,
+                    "head_lost": 2,
+                    "points_better": 4,
+                    "points_worse": 4,
+                    "plain_retake": 9,
+                    "continuation": 5,
+                    "plain_chain": 5,
+                    "partner_control": 9,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 7,
+                    "sweep": 4,
+                    "swept": 6,
+                    "points": 17,
+                    "against": 21,
+                    "bomb_cut": 8,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 8,
+                    "head_gained": 3,
+                    "head_lost": 3,
+                    "points_better": 5,
+                    "points_worse": 6,
+                    "plain_retake": 0,
+                    "continuation": 3,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 4,
+                    "control_lost": 5
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 41.24
+          }
+        },
+        {
+          "seq": 58,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C6",
+                    "D6",
+                    "D6",
+                    "H6"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 15,
+                "outcomes": [
+                  {
+                    "head": 5,
+                    "sweep": 3,
+                    "swept": 3,
+                    "points": 12,
+                    "against": 17,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 0,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 0,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 0,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 8,
+                    "sweep": 3,
+                    "swept": 0,
+                    "points": 15,
+                    "against": 12,
+                    "bomb_cut": 10,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 6,
+                    "head_gained": 4,
+                    "head_lost": 1,
+                    "points_better": 8,
+                    "points_worse": 3,
+                    "plain_retake": 0,
+                    "continuation": 3,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 4,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 6,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 68.57
+          }
+        },
+        {
+          "seq": 64,
+          "seat": "W",
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "C9",
+              "C10",
+              "CJ",
+              "SQ"
+            ]
+          },
+          "experimental": {
+            "action": "play",
+            "cards": [
+              "D8",
+              "C9",
+              "C10",
+              "CJ",
+              "SQ"
+            ]
+          },
+          "used": false,
+          "probe": {
+            "mode": "post_bomb",
+            "status": "one_choice",
+            "applied_candidate": null,
+            "evidence": {},
+            "elapsed_ms": 0.05
+          }
+        },
+        {
+          "seq": 74,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C6",
+                    "D6",
+                    "D6",
+                    "H6"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 16,
+                "outcomes": [
+                  {
+                    "head": 5,
+                    "sweep": 1,
+                    "swept": 3,
+                    "points": 7,
+                    "against": 20,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 0,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 0,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 2,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 4,
+                    "sweep": 1,
+                    "swept": 7,
+                    "points": 8,
+                    "against": 28,
+                    "bomb_cut": 9,
+                    "plain_cut": 0,
+                    "enemy_exit": 1,
+                    "control": 7,
+                    "head_gained": 1,
+                    "head_lost": 2,
+                    "points_better": 4,
+                    "points_worse": 7,
+                    "plain_retake": 0,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 7,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 14.37
+          }
+        }
+      ]
+    },
+    {
+      "game": 27,
+      "stats": {
+        "platform_acts": 47,
+        "ecs_acts": 47,
+        "ecs_fallback": 0,
+        "new_release_acts": 47,
+        "ecs_callbacks": 47,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 31,
+        "probe_fallback": 0,
+        "mc_complete": 11,
+        "mc_applied": 0,
+        "probe_rejected": 1,
+        "probe_used": 0
+      },
+      "actions": [
+        {
+          "seq": 39,
+          "seat": "N",
+          "actual": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H3"
+            ]
+          },
+          "experimental": {
+            "action": "play",
+            "cards": [
+              "D3",
+              "H3"
+            ]
+          },
+          "used": false,
+          "probe": {
+            "mode": "post_bomb",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "play",
+                  "cards": [
+                    "D3",
+                    "H3"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "C10",
+                    "D10"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "H3",
+                    "D4",
+                    "C5",
+                    "C6",
+                    "D7"
+                  ]
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "SJ",
+                    "SJ"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 16,
+                "outcomes": [
+                  {
+                    "head": 3,
+                    "sweep": 2,
+                    "swept": 6,
+                    "points": 7,
+                    "against": 27,
+                    "bomb_cut": 0,
+                    "plain_cut": 16,
+                    "enemy_exit": 0,
+                    "control": 4,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 4,
+                    "continuation": 2,
+                    "plain_chain": 2,
+                    "partner_control": 4,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 4,
+                    "sweep": 2,
+                    "swept": 5,
+                    "points": 8,
+                    "against": 26,
+                    "bomb_cut": 0,
+                    "plain_cut": 14,
+                    "enemy_exit": 0,
+                    "control": 4,
+                    "head_gained": 1,
+                    "head_lost": 0,
+                    "points_better": 5,
+                    "points_worse": 6,
+                    "plain_retake": 2,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 2,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 2,
+                    "control_lost": 2
+                  },
+                  {
+                    "head": 7,
+                    "sweep": 2,
+                    "swept": 7,
+                    "points": 13,
+                    "against": 24,
+                    "bomb_cut": 0,
+                    "plain_cut": 13,
+                    "enemy_exit": 0,
+                    "control": 4,
+                    "head_gained": 4,
+                    "head_lost": 0,
+                    "points_better": 5,
+                    "points_worse": 5,
+                    "plain_retake": 1,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 1,
+                    "partner_first": 7,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 3,
+                    "control_lost": 3
+                  },
+                  {
+                    "head": 4,
+                    "sweep": 2,
+                    "swept": 6,
+                    "points": 8,
+                    "against": 29,
+                    "bomb_cut": 0,
+                    "plain_cut": 14,
+                    "enemy_exit": 0,
+                    "control": 4,
+                    "head_gained": 1,
+                    "head_lost": 0,
+                    "points_better": 5,
+                    "points_worse": 7,
+                    "plain_retake": 2,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 2,
+                    "partner_first": 4,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 2,
+                    "control_lost": 2
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 47.07
+          }
+        }
+      ]
+    },
+    {
+      "game": 28,
+      "stats": {
+        "platform_acts": 43,
+        "ecs_acts": 43,
+        "ecs_fallback": 0,
+        "new_release_acts": 43,
+        "ecs_callbacks": 43,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 29,
+        "probe_fallback": 0,
+        "mc_complete": 14,
+        "mc_applied": 0
+      },
+      "actions": []
+    },
+    {
+      "game": 29,
+      "stats": {
+        "platform_acts": 40,
+        "ecs_acts": 40,
+        "ecs_fallback": 0,
+        "new_release_acts": 40,
+        "ecs_callbacks": 40,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 27,
+        "probe_fallback": 0,
+        "mc_complete": 8,
+        "mc_applied": 1
+      },
+      "actions": []
+    },
+    {
+      "game": 30,
+      "stats": {
+        "platform_acts": 42,
+        "ecs_acts": 42,
+        "ecs_fallback": 0,
+        "new_release_acts": 42,
+        "ecs_callbacks": 42,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 31,
+        "probe_fallback": 0,
+        "mc_complete": 8,
+        "mc_applied": 0,
+        "probe_rejected": 1,
+        "probe_used": 0
+      },
+      "actions": [
+        {
+          "seq": 54,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "DJ",
+                    "DJ",
+                    "HJ",
+                    "SJ"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 14,
+                "outcomes": [
+                  {
+                    "head": 9,
+                    "sweep": 4,
+                    "swept": 3,
+                    "points": 20,
+                    "against": 14,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 0,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 0,
+                    "continuation": 0,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 4,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 10,
+                    "sweep": 6,
+                    "swept": 1,
+                    "points": 23,
+                    "against": 10,
+                    "bomb_cut": 8,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 8,
+                    "head_gained": 2,
+                    "head_lost": 1,
+                    "points_better": 6,
+                    "points_worse": 3,
+                    "plain_retake": 0,
+                    "continuation": 4,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 8,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 22.61
+          }
+        }
+      ]
+    },
+    {
+      "game": 31,
+      "stats": {
+        "platform_acts": 33,
+        "ecs_acts": 33,
+        "ecs_fallback": 0,
+        "new_release_acts": 33,
+        "ecs_callbacks": 33,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 20,
+        "probe_fallback": 0,
+        "mc_complete": 8,
+        "mc_applied": 0
+      },
+      "actions": []
+    },
+    {
+      "game": 32,
+      "stats": {
+        "platform_acts": 36,
+        "ecs_acts": 36,
+        "ecs_fallback": 0,
+        "new_release_acts": 36,
+        "ecs_callbacks": 36,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 14,
+        "probe_fallback": 0,
+        "probe_rejected": 1,
+        "probe_used": 0,
+        "mc_complete": 5,
+        "mc_applied": 0
+      },
+      "actions": [
+        {
+          "seq": 14,
+          "seat": "E",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "DJ",
+                    "HJ",
+                    "HJ",
+                    "SJ"
+                  ]
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 11,
+                "outcomes": [
+                  {
+                    "head": 5,
+                    "sweep": 2,
+                    "swept": 5,
+                    "points": 10,
+                    "against": 26,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 4,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 4,
+                    "continuation": 3,
+                    "plain_chain": 3,
+                    "partner_control": 4,
+                    "partner_first": 3,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 6,
+                    "sweep": 4,
+                    "swept": 4,
+                    "points": 15,
+                    "against": 20,
+                    "bomb_cut": 1,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 15,
+                    "head_gained": 3,
+                    "head_lost": 2,
+                    "points_better": 8,
+                    "points_worse": 4,
+                    "plain_retake": 0,
+                    "continuation": 11,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 2,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 11,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 91.51
+          }
+        }
+      ]
+    },
+    {
+      "game": 33,
+      "stats": {
+        "platform_acts": 48,
+        "ecs_acts": 48,
+        "ecs_fallback": 0,
+        "new_release_acts": 48,
+        "ecs_callbacks": 48,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 44,
+        "probe_fallback": 0,
+        "mc_complete": 10,
+        "mc_applied": 0,
+        "mc_one_choice": 2
+      },
+      "actions": []
+    },
+    {
+      "game": 34,
+      "stats": {
+        "platform_acts": 39,
+        "ecs_acts": 39,
+        "ecs_fallback": 0,
+        "new_release_acts": 39,
+        "ecs_callbacks": 39,
+        "ecs_callback_failed": 0,
+        "platform_fallback": 0,
+        "platform_violations": 0,
+        "candidate_replays": 25,
+        "probe_fallback": 0,
+        "mc_complete": 7,
+        "mc_applied": 0,
+        "probe_rejected": 1,
+        "probe_used": 0
+      },
+      "actions": [
+        {
+          "seq": 36,
+          "seat": "W",
+          "actual": {
+            "action": "pass"
+          },
+          "experimental": {
+            "action": "pass"
+          },
+          "used": false,
+          "probe": {
+            "mode": "short_rival_retakes",
+            "status": "rejected",
+            "applied_candidate": null,
+            "evidence": {
+              "actions": [
+                {
+                  "action": "pass"
+                },
+                {
+                  "action": "play",
+                  "cards": [
+                    "D7",
+                    "H7",
+                    "S7",
+                    "H2"
+                  ],
+                  "wildcard": {
+                    "H2": "C7"
+                  }
+                }
+              ],
+              "main": {
+                "samples": 16,
+                "unique_deals": 16,
+                "outcomes": [
+                  {
+                    "head": 8,
+                    "sweep": 2,
+                    "swept": 5,
+                    "points": 12,
+                    "against": 21,
+                    "bomb_cut": 0,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 1,
+                    "head_gained": 0,
+                    "head_lost": 0,
+                    "points_better": 0,
+                    "points_worse": 0,
+                    "plain_retake": 1,
+                    "continuation": 1,
+                    "plain_chain": 1,
+                    "partner_control": 1,
+                    "partner_first": 5,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 0,
+                    "control_lost": 0
+                  },
+                  {
+                    "head": 9,
+                    "sweep": 4,
+                    "swept": 3,
+                    "points": 19,
+                    "against": 15,
+                    "bomb_cut": 2,
+                    "plain_cut": 0,
+                    "enemy_exit": 0,
+                    "control": 14,
+                    "head_gained": 3,
+                    "head_lost": 2,
+                    "points_better": 9,
+                    "points_worse": 3,
+                    "plain_retake": 0,
+                    "continuation": 3,
+                    "plain_chain": 0,
+                    "partner_control": 0,
+                    "partner_first": 6,
+                    "early_win": 0,
+                    "single_exit": 0,
+                    "control_gained": 13,
+                    "control_lost": 0
+                  }
+                ]
+              }
+            },
+            "elapsed_ms": 27.49
+          }
+        }
+      ]
+    }
+  ]
+}

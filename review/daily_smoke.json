@@ -1,0 +1,1701 @@
+{
+  "summary": {
+    "deals": 4,
+    "games": 8,
+    "by_version": {
+      "A": {
+        "heads": 4,
+        "points": 7,
+        "doubles": 1,
+        "calls": {
+          "decisions": 330,
+          "over2s": 0,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 14,
+          "internal_limits": 0,
+          "guard": 3,
+          "guarded": 0,
+          "guard_changed": 0,
+          "secure_checked": 8,
+          "secure_third": 0,
+          "mc_changed": 7,
+          "mc_applied": 7,
+          "adaptive": 78,
+          "reduced": 0,
+          "confirmation": 8,
+          "confirmed": 7,
+          "strong_finish": 4,
+          "strong_applied": 3,
+          "net_loss": 23,
+          "over_budget": 0,
+          "five_card_models": 18,
+          "mc_complete": 77,
+          "completed_samples": 1804,
+          "requested_for_complete": 1804,
+          "endgame_unchanged": 8,
+          "mc_one_choice": 1
+        },
+        "p95_ms": 62.865,
+        "peak_ms": 119.2164,
+        "mean_ms": 15.547660606060607,
+        "p99_ms": 107.8603,
+        "illegal": 0,
+        "by_phase": {
+          "head_race": {
+            "guard": 3,
+            "guarded": 0,
+            "guard_changed": 0,
+            "secure_checked": 0,
+            "secure_third": 0,
+            "mc_changed": 2,
+            "mc_applied": 2,
+            "adaptive": 48,
+            "reduced": 0,
+            "confirmation": 3,
+            "confirmed": 2,
+            "strong_finish": 1,
+            "strong_applied": 0,
+            "net_loss": 3,
+            "over_budget": 0,
+            "five_card_models": 11,
+            "decisions": 231,
+            "over2s": 0,
+            "internal_limits": 0,
+            "mc_complete": 47,
+            "completed_samples": 940,
+            "requested_for_complete": 940,
+            "mc_one_choice": 1
+          },
+          "partner_first": {
+            "guard": 0,
+            "guarded": 0,
+            "guard_changed": 0,
+            "secure_checked": 3,
+            "secure_third": 0,
+            "mc_changed": 3,
+            "mc_applied": 3,
+            "adaptive": 11,
+            "reduced": 0,
+            "confirmation": 3,
+            "confirmed": 3,
+            "strong_finish": 2,
+            "strong_applied": 2,
+            "net_loss": 5,
+            "over_budget": 0,
+            "five_card_models": 3,
+            "decisions": 36,
+            "over2s": 0,
+            "internal_limits": 0,
+            "mc_complete": 11,
+            "completed_samples": 328,
+            "requested_for_complete": 328,
+            "endgame_unchanged": 3
+          },
+          "opponent_first": {
+            "guard": 0,
+            "guarded": 0,
+            "guard_changed": 0,
+            "secure_checked": 5,
+            "secure_third": 0,
+            "mc_changed": 2,
+            "mc_applied": 2,
+            "adaptive": 19,
+            "reduced": 0,
+            "confirmation": 2,
+            "confirmed": 2,
+            "strong_finish": 1,
+            "strong_applied": 1,
+            "net_loss": 15,
+            "over_budget": 0,
+            "five_card_models": 4,
+            "decisions": 63,
+            "over2s": 0,
+            "internal_limits": 0,
+            "mc_complete": 19,
+            "completed_samples": 536,
+            "requested_for_complete": 536,
+            "endgame_unchanged": 5
+          }
+        },
+        "first_difference_reasons": {}
+      },
+      "B": {
+        "heads": 4,
+        "points": 7,
+        "doubles": 1,
+        "calls": {
+          "decisions": 330,
+          "over2s": 0,
+          "fallbacks": 0,
+          "truncated": 0,
+          "tail_turns": 14,
+          "internal_limits": 0,
+          "guard": 3,
+          "guarded": 0,
+          "guard_changed": 0,
+          "secure_checked": 8,
+          "secure_third": 0,
+          "mc_changed": 7,
+          "mc_applied": 7,
+          "adaptive": 78,
+          "reduced": 0,
+          "confirmation": 8,
+          "confirmed": 7,
+          "strong_finish": 4,
+          "strong_applied": 3,
+          "net_loss": 23,
+          "over_budget": 0,
+          "five_card_models": 21,
+          "mc_complete": 77,
+          "completed_samples": 1804,
+          "requested_for_complete": 1804,
+          "endgame_unchanged": 8,
+          "mc_one_choice": 1
+        },
+        "p95_ms": 70.9098,
+        "peak_ms": 129.8774,
+        "mean_ms": 16.084896363636364,
+        "p99_ms": 103.9736,
+        "illegal": 0,
+        "by_phase": {
+          "head_race": {
+            "guard": 3,
+            "guarded": 0,
+            "guard_changed": 0,
+            "secure_checked": 0,
+            "secure_third": 0,
+            "mc_changed": 2,
+            "mc_applied": 2,
+            "adaptive": 48,
+            "reduced": 0,
+            "confirmation": 3,
+            "confirmed": 2,
+            "strong_finish": 1,
+            "strong_applied": 0,
+            "net_loss": 3,
+            "over_budget": 0,
+            "five_card_models": 14,
+            "decisions": 231,
+            "over2s": 0,
+            "internal_limits": 0,
+            "mc_complete": 47,
+            "completed_samples": 940,
+            "requested_for_complete": 940,
+            "mc_one_choice": 1
+          },
+          "partner_first": {
+            "guard": 0,
+            "guarded": 0,
+            "guard_changed": 0,
+            "secure_checked": 3,
+            "secure_third": 0,
+            "mc_changed": 3,
+            "mc_applied": 3,
+            "adaptive": 11,
+            "reduced": 0,
+            "confirmation": 3,
+            "confirmed": 3,
+            "strong_finish": 2,
+            "strong_applied": 2,
+            "net_loss": 5,
+            "over_budget": 0,
+            "five_card_models": 3,
+            "decisions": 36,
+            "over2s": 0,
+            "internal_limits": 0,
+            "mc_complete": 11,
+            "completed_samples": 328,
+            "requested_for_complete": 328,
+            "endgame_unchanged": 3
+          },
+          "opponent_first": {
+            "guard": 0,
+            "guarded": 0,
+            "guard_changed": 0,
+            "secure_checked": 5,
+            "secure_third": 0,
+            "mc_changed": 2,
+            "mc_applied": 2,
+            "adaptive": 19,
+            "reduced": 0,
+            "confirmation": 2,
+            "confirmed": 2,
+            "strong_finish": 1,
+            "strong_applied": 1,
+            "net_loss": 15,
+            "over_budget": 0,
+            "five_card_models": 4,
+            "decisions": 63,
+            "over2s": 0,
+            "internal_limits": 0,
+            "mc_complete": 19,
+            "completed_samples": 536,
+            "requested_for_complete": 536,
+            "endgame_unchanged": 5
+          }
+        },
+        "first_difference_reasons": {}
+      }
+    },
+    "points": {
+      "gained": 0,
+      "lost": 0,
+      "tie": 4,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.0,
+      "sign_test_p": 1.0
+    },
+    "head": {
+      "gained": 0,
+      "lost": 0,
+      "tie": 4,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.0,
+      "sign_test_p": 1.0
+    },
+    "doubles": {
+      "gained": 0,
+      "lost": 0,
+      "tie": 4,
+      "mean_B_minus_A": 0.0,
+      "paired_se": 0.0,
+      "sign_test_p": 1.0
+    },
+    "changed_deals": 0,
+    "changed_before_head": 0,
+    "tail_active_at_first_diff": 0,
+    "first_difference_with_limit": 0,
+    "first_difference_phase": {},
+    "candidate": {
+      "checks": 7,
+      "by_status": {
+        "rejected": 6,
+        "one_choice": 1
+      },
+      "by_mode": {
+        "short_rival_retakes": 5,
+        "post_bomb": 2
+      },
+      "proposed": {},
+      "evaluated": {
+        "short_rival_retakes": 5,
+        "post_bomb": 1
+      },
+      "verified": {},
+      "applied": {},
+      "elapsed_ms": {
+        "mean": 24.16142857142857,
+        "p95": 42.52,
+        "peak": 42.52
+      },
+      "first_difference": {}
+    }
+  },
+  "results": [
+    {
+      "seed": 9522900,
+      "games": [
+        {
+          "south": "A",
+          "steps": 79,
+          "first": "S",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 32,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 1,
+              "secure_third": 0,
+              "mc_changed": 1,
+              "mc_applied": 1,
+              "adaptive": 6,
+              "reduced": 0,
+              "confirmation": 1,
+              "confirmed": 1,
+              "strong_finish": 1,
+              "strong_applied": 1,
+              "net_loss": 1,
+              "over_budget": 0,
+              "five_card_models": 0,
+              "mc_complete": 6,
+              "completed_samples": 112,
+              "requested_for_complete": 112,
+              "endgame_unchanged": 1
+            },
+            "B": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 2,
+              "secure_third": 0,
+              "mc_changed": 0,
+              "mc_applied": 0,
+              "adaptive": 10,
+              "reduced": 0,
+              "confirmation": 0,
+              "confirmed": 0,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 8,
+              "over_budget": 0,
+              "five_card_models": 6,
+              "mc_complete": 10,
+              "completed_samples": 264,
+              "requested_for_complete": 264,
+              "endgame_unchanged": 2
+            }
+          },
+          "path_sha256": "2487100220dfc301082abcd66935447bd9dc03df59acca68e96efe26f77fb3d8",
+          "candidate_events": [
+            {
+              "step": 22,
+              "seat": "E",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "pass"
+              },
+              "detail": {
+                "mode": "short_rival_retakes",
+                "status": "rejected",
+                "applied_candidate": null,
+                "evidence": {
+                  "actions": [
+                    {
+                      "action": "pass"
+                    },
+                    {
+                      "action": "play",
+                      "cards": [
+                        "DA",
+                        "HA",
+                        "SA",
+                        "SA"
+                      ]
+                    }
+                  ],
+                  "main": {
+                    "samples": 16,
+                    "unique_deals": 16,
+                    "outcomes": [
+                      {
+                        "head": 9,
+                        "sweep": 4,
+                        "swept": 3,
+                        "points": 22,
+                        "against": 14,
+                        "bomb_cut": 0,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 9,
+                        "head_gained": 0,
+                        "head_lost": 0,
+                        "points_better": 0,
+                        "points_worse": 0,
+                        "plain_retake": 9,
+                        "continuation": 4,
+                        "plain_chain": 4,
+                        "partner_control": 3,
+                        "partner_first": 6,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 0
+                      },
+                      {
+                        "head": 4,
+                        "sweep": 2,
+                        "swept": 7,
+                        "points": 9,
+                        "against": 29,
+                        "bomb_cut": 1,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 15,
+                        "head_gained": 0,
+                        "head_lost": 5,
+                        "points_better": 2,
+                        "points_worse": 9,
+                        "plain_retake": 0,
+                        "continuation": 5,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 4,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 6,
+                        "control_lost": 0
+                      }
+                    ]
+                  }
+                },
+                "elapsed_ms": 37.96,
+                "adopted": false,
+                "base_mode": null
+              }
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "south": "B",
+          "steps": 79,
+          "first": "S",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 47,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 5,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 2,
+              "secure_third": 0,
+              "mc_changed": 0,
+              "mc_applied": 0,
+              "adaptive": 10,
+              "reduced": 0,
+              "confirmation": 0,
+              "confirmed": 0,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 8,
+              "over_budget": 0,
+              "five_card_models": 5,
+              "mc_complete": 10,
+              "completed_samples": 264,
+              "requested_for_complete": 264,
+              "endgame_unchanged": 2
+            },
+            "B": {
+              "decisions": 32,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 1,
+              "secure_third": 0,
+              "mc_changed": 1,
+              "mc_applied": 1,
+              "adaptive": 6,
+              "reduced": 0,
+              "confirmation": 1,
+              "confirmed": 1,
+              "strong_finish": 1,
+              "strong_applied": 1,
+              "net_loss": 1,
+              "over_budget": 0,
+              "five_card_models": 0,
+              "mc_complete": 6,
+              "completed_samples": 112,
+              "requested_for_complete": 112,
+              "endgame_unchanged": 1
+            }
+          },
+          "path_sha256": "2487100220dfc301082abcd66935447bd9dc03df59acca68e96efe26f77fb3d8",
+          "candidate_events": [],
+          "alerts": []
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9522901,
+      "games": [
+        {
+          "south": "B",
+          "steps": 75,
+          "first": "W",
+          "points": {
+            "A": 1,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 4,
+              "internal_limits": 0,
+              "guard": 1,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 2,
+              "secure_third": 0,
+              "mc_changed": 2,
+              "mc_applied": 2,
+              "adaptive": 9,
+              "reduced": 0,
+              "confirmation": 2,
+              "confirmed": 2,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 2,
+              "over_budget": 0,
+              "five_card_models": 5,
+              "mc_complete": 9,
+              "completed_samples": 224,
+              "requested_for_complete": 224,
+              "endgame_unchanged": 2
+            },
+            "B": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 3,
+              "secure_third": 0,
+              "mc_changed": 1,
+              "mc_applied": 1,
+              "adaptive": 12,
+              "reduced": 0,
+              "confirmation": 1,
+              "confirmed": 1,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 4,
+              "over_budget": 0,
+              "five_card_models": 5,
+              "mc_complete": 12,
+              "completed_samples": 264,
+              "requested_for_complete": 264,
+              "endgame_unchanged": 3
+            }
+          },
+          "path_sha256": "26afc20c3219beb8d76121b341def8ae2b1274a2f4cc7d03dfd58d53f1d28cc3",
+          "candidate_events": [
+            {
+              "step": 41,
+              "seat": "S",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "pass"
+              },
+              "detail": {
+                "mode": "short_rival_retakes",
+                "status": "rejected",
+                "applied_candidate": null,
+                "evidence": {
+                  "actions": [
+                    {
+                      "action": "pass"
+                    },
+                    {
+                      "action": "play",
+                      "cards": [
+                        "C5",
+                        "C5",
+                        "D5",
+                        "S5"
+                      ]
+                    }
+                  ],
+                  "main": {
+                    "samples": 16,
+                    "unique_deals": 16,
+                    "outcomes": [
+                      {
+                        "head": 13,
+                        "sweep": 5,
+                        "swept": 0,
+                        "points": 26,
+                        "against": 3,
+                        "bomb_cut": 0,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 0,
+                        "head_gained": 0,
+                        "head_lost": 0,
+                        "points_better": 0,
+                        "points_worse": 0,
+                        "plain_retake": 0,
+                        "continuation": 0,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 0,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 0
+                      },
+                      {
+                        "head": 12,
+                        "sweep": 4,
+                        "swept": 1,
+                        "points": 24,
+                        "against": 6,
+                        "bomb_cut": 3,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 13,
+                        "head_gained": 1,
+                        "head_lost": 2,
+                        "points_better": 2,
+                        "points_worse": 3,
+                        "plain_retake": 0,
+                        "continuation": 4,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 1,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 13,
+                        "control_lost": 0
+                      }
+                    ]
+                  }
+                },
+                "elapsed_ms": 23.09,
+                "adopted": false,
+                "base_mode": "endgame"
+              }
+            },
+            {
+              "step": 47,
+              "seat": "N",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "S4"
+                ]
+              },
+              "detail": {
+                "mode": "post_bomb",
+                "status": "rejected",
+                "applied_candidate": null,
+                "evidence": {
+                  "actions": [
+                    {
+                      "action": "play",
+                      "cards": [
+                        "S4"
+                      ]
+                    },
+                    {
+                      "action": "play",
+                      "cards": [
+                        "C10",
+                        "D10"
+                      ]
+                    }
+                  ],
+                  "main": {
+                    "samples": 16,
+                    "unique_deals": 16,
+                    "outcomes": [
+                      {
+                        "head": 12,
+                        "sweep": 7,
+                        "swept": 0,
+                        "points": 26,
+                        "against": 7,
+                        "bomb_cut": 0,
+                        "plain_cut": 16,
+                        "enemy_exit": 0,
+                        "control": 15,
+                        "head_gained": 0,
+                        "head_lost": 0,
+                        "points_better": 0,
+                        "points_worse": 0,
+                        "plain_retake": 14,
+                        "continuation": 8,
+                        "plain_chain": 7,
+                        "partner_control": 2,
+                        "partner_first": 2,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 0
+                      },
+                      {
+                        "head": 13,
+                        "sweep": 7,
+                        "swept": 0,
+                        "points": 28,
+                        "against": 5,
+                        "bomb_cut": 1,
+                        "plain_cut": 15,
+                        "enemy_exit": 0,
+                        "control": 6,
+                        "head_gained": 2,
+                        "head_lost": 1,
+                        "points_better": 5,
+                        "points_worse": 4,
+                        "plain_retake": 4,
+                        "continuation": 3,
+                        "plain_chain": 2,
+                        "partner_control": 6,
+                        "partner_first": 7,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 9
+                      }
+                    ]
+                  }
+                },
+                "elapsed_ms": 24.66,
+                "adopted": false,
+                "base_mode": "post_bomb"
+              }
+            },
+            {
+              "step": 49,
+              "seat": "S",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "pass"
+              },
+              "detail": {
+                "mode": "short_rival_retakes",
+                "status": "rejected",
+                "applied_candidate": null,
+                "evidence": {
+                  "actions": [
+                    {
+                      "action": "pass"
+                    },
+                    {
+                      "action": "play",
+                      "cards": [
+                        "C5",
+                        "C5",
+                        "D5",
+                        "S5"
+                      ]
+                    }
+                  ],
+                  "main": {
+                    "samples": 16,
+                    "unique_deals": 16,
+                    "outcomes": [
+                      {
+                        "head": 13,
+                        "sweep": 7,
+                        "swept": 0,
+                        "points": 28,
+                        "against": 5,
+                        "bomb_cut": 0,
+                        "plain_cut": 0,
+                        "enemy_exit": 1,
+                        "control": 1,
+                        "head_gained": 0,
+                        "head_lost": 0,
+                        "points_better": 0,
+                        "points_worse": 0,
+                        "plain_retake": 1,
+                        "continuation": 1,
+                        "plain_chain": 1,
+                        "partner_control": 1,
+                        "partner_first": 3,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 0
+                      },
+                      {
+                        "head": 10,
+                        "sweep": 7,
+                        "swept": 1,
+                        "points": 25,
+                        "against": 11,
+                        "bomb_cut": 7,
+                        "plain_cut": 0,
+                        "enemy_exit": 1,
+                        "control": 9,
+                        "head_gained": 0,
+                        "head_lost": 3,
+                        "points_better": 2,
+                        "points_worse": 5,
+                        "plain_retake": 0,
+                        "continuation": 2,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 1,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 8,
+                        "control_lost": 0
+                      }
+                    ]
+                  }
+                },
+                "elapsed_ms": 19.77,
+                "adopted": false,
+                "base_mode": "endgame"
+              }
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "south": "A",
+          "steps": 75,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 1
+          },
+          "calls": {
+            "A": {
+              "decisions": 40,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 3,
+              "secure_third": 0,
+              "mc_changed": 1,
+              "mc_applied": 1,
+              "adaptive": 12,
+              "reduced": 0,
+              "confirmation": 1,
+              "confirmed": 1,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 4,
+              "over_budget": 0,
+              "five_card_models": 4,
+              "mc_complete": 12,
+              "completed_samples": 264,
+              "requested_for_complete": 264,
+              "endgame_unchanged": 3
+            },
+            "B": {
+              "decisions": 35,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 4,
+              "internal_limits": 0,
+              "guard": 1,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 2,
+              "secure_third": 0,
+              "mc_changed": 2,
+              "mc_applied": 2,
+              "adaptive": 9,
+              "reduced": 0,
+              "confirmation": 2,
+              "confirmed": 2,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 2,
+              "over_budget": 0,
+              "five_card_models": 5,
+              "mc_complete": 9,
+              "completed_samples": 224,
+              "requested_for_complete": 224,
+              "endgame_unchanged": 2
+            }
+          },
+          "path_sha256": "26afc20c3219beb8d76121b341def8ae2b1274a2f4cc7d03dfd58d53f1d28cc3",
+          "candidate_events": [],
+          "alerts": []
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9522902,
+      "games": [
+        {
+          "south": "A",
+          "steps": 90,
+          "first": "W",
+          "points": {
+            "A": 0,
+            "B": 2
+          },
+          "calls": {
+            "A": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "guard": 1,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 2,
+              "mc_applied": 2,
+              "adaptive": 12,
+              "reduced": 0,
+              "confirmation": 3,
+              "confirmed": 2,
+              "strong_finish": 1,
+              "strong_applied": 1,
+              "net_loss": 3,
+              "over_budget": 0,
+              "five_card_models": 2,
+              "mc_complete": 12,
+              "completed_samples": 268,
+              "requested_for_complete": 268
+            },
+            "B": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 1,
+              "mc_applied": 1,
+              "adaptive": 10,
+              "reduced": 0,
+              "confirmation": 1,
+              "confirmed": 1,
+              "strong_finish": 1,
+              "strong_applied": 1,
+              "net_loss": 3,
+              "over_budget": 0,
+              "five_card_models": 0,
+              "mc_complete": 10,
+              "completed_samples": 216,
+              "requested_for_complete": 216
+            }
+          },
+          "path_sha256": "86b9870813c25ad8f606ecbd475e1675a035830eceb12a8b31be7b10b14670c5",
+          "candidate_events": [
+            {
+              "step": 60,
+              "seat": "W",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "play",
+                "cards": [
+                  "HJ"
+                ]
+              },
+              "detail": {
+                "mode": "post_bomb",
+                "status": "one_choice",
+                "applied_candidate": null,
+                "evidence": {},
+                "elapsed_ms": 0.05,
+                "adopted": false,
+                "base_mode": "post_bomb"
+              }
+            },
+            {
+              "step": 62,
+              "seat": "E",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "pass"
+              },
+              "detail": {
+                "mode": "short_rival_retakes",
+                "status": "rejected",
+                "applied_candidate": null,
+                "evidence": {
+                  "actions": [
+                    {
+                      "action": "pass"
+                    },
+                    {
+                      "action": "play",
+                      "cards": [
+                        "BJ"
+                      ]
+                    }
+                  ],
+                  "main": {
+                    "samples": 16,
+                    "unique_deals": 16,
+                    "outcomes": [
+                      {
+                        "head": 7,
+                        "sweep": 3,
+                        "swept": 5,
+                        "points": 15,
+                        "against": 20,
+                        "bomb_cut": 0,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 3,
+                        "head_gained": 0,
+                        "head_lost": 0,
+                        "points_better": 0,
+                        "points_worse": 0,
+                        "plain_retake": 3,
+                        "continuation": 1,
+                        "plain_chain": 1,
+                        "partner_control": 3,
+                        "partner_first": 7,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 0
+                      },
+                      {
+                        "head": 5,
+                        "sweep": 3,
+                        "swept": 4,
+                        "points": 12,
+                        "against": 23,
+                        "bomb_cut": 1,
+                        "plain_cut": 11,
+                        "enemy_exit": 0,
+                        "control": 4,
+                        "head_gained": 1,
+                        "head_lost": 3,
+                        "points_better": 6,
+                        "points_worse": 6,
+                        "plain_retake": 4,
+                        "continuation": 0,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 2,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 3,
+                        "control_lost": 2
+                      }
+                    ]
+                  }
+                },
+                "elapsed_ms": 21.08,
+                "adopted": false,
+                "base_mode": "endgame"
+              }
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "south": "B",
+          "steps": 90,
+          "first": "W",
+          "points": {
+            "A": 2,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 42,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 1,
+              "mc_applied": 1,
+              "adaptive": 10,
+              "reduced": 0,
+              "confirmation": 1,
+              "confirmed": 1,
+              "strong_finish": 1,
+              "strong_applied": 1,
+              "net_loss": 3,
+              "over_budget": 0,
+              "five_card_models": 0,
+              "mc_complete": 10,
+              "completed_samples": 216,
+              "requested_for_complete": 216
+            },
+            "B": {
+              "decisions": 48,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 2,
+              "internal_limits": 0,
+              "guard": 1,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 2,
+              "mc_applied": 2,
+              "adaptive": 12,
+              "reduced": 0,
+              "confirmation": 3,
+              "confirmed": 2,
+              "strong_finish": 1,
+              "strong_applied": 1,
+              "net_loss": 3,
+              "over_budget": 0,
+              "five_card_models": 2,
+              "mc_complete": 12,
+              "completed_samples": 268,
+              "requested_for_complete": 268
+            }
+          },
+          "path_sha256": "86b9870813c25ad8f606ecbd475e1675a035830eceb12a8b31be7b10b14670c5",
+          "candidate_events": [],
+          "alerts": []
+        }
+      ],
+      "first_difference": null
+    },
+    {
+      "seed": 9522903,
+      "games": [
+        {
+          "south": "B",
+          "steps": 86,
+          "first": "E",
+          "points": {
+            "A": 3,
+            "B": 0
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "guard": 1,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 0,
+              "mc_applied": 0,
+              "adaptive": 12,
+              "reduced": 0,
+              "confirmation": 0,
+              "confirmed": 0,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 2,
+              "over_budget": 0,
+              "five_card_models": 2,
+              "mc_complete": 11,
+              "completed_samples": 280,
+              "requested_for_complete": 280,
+              "mc_one_choice": 1
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 0,
+              "mc_applied": 0,
+              "adaptive": 7,
+              "reduced": 0,
+              "confirmation": 0,
+              "confirmed": 0,
+              "strong_finish": 1,
+              "strong_applied": 0,
+              "net_loss": 0,
+              "over_budget": 0,
+              "five_card_models": 0,
+              "mc_complete": 7,
+              "completed_samples": 176,
+              "requested_for_complete": 176
+            }
+          },
+          "path_sha256": "75339372b3dd7533921741ba965915f27d6877023a39535f9fb719bfd731d960",
+          "candidate_events": [],
+          "alerts": []
+        },
+        {
+          "south": "A",
+          "steps": 86,
+          "first": "E",
+          "points": {
+            "A": 0,
+            "B": 3
+          },
+          "calls": {
+            "A": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 0,
+              "internal_limits": 0,
+              "guard": 0,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 0,
+              "mc_applied": 0,
+              "adaptive": 7,
+              "reduced": 0,
+              "confirmation": 0,
+              "confirmed": 0,
+              "strong_finish": 1,
+              "strong_applied": 0,
+              "net_loss": 0,
+              "over_budget": 0,
+              "five_card_models": 0,
+              "mc_complete": 7,
+              "completed_samples": 176,
+              "requested_for_complete": 176
+            },
+            "B": {
+              "decisions": 43,
+              "over2s": 0,
+              "fallbacks": 0,
+              "truncated": 0,
+              "tail_turns": 1,
+              "internal_limits": 0,
+              "guard": 1,
+              "guarded": 0,
+              "guard_changed": 0,
+              "secure_checked": 0,
+              "secure_third": 0,
+              "mc_changed": 0,
+              "mc_applied": 0,
+              "adaptive": 12,
+              "reduced": 0,
+              "confirmation": 0,
+              "confirmed": 0,
+              "strong_finish": 0,
+              "strong_applied": 0,
+              "net_loss": 2,
+              "over_budget": 0,
+              "five_card_models": 3,
+              "mc_complete": 11,
+              "completed_samples": 280,
+              "requested_for_complete": 280,
+              "mc_one_choice": 1
+            }
+          },
+          "path_sha256": "75339372b3dd7533921741ba965915f27d6877023a39535f9fb719bfd731d960",
+          "candidate_events": [
+            {
+              "step": 46,
+              "seat": "E",
+              "version": "B",
+              "phase": "head_race",
+              "action": {
+                "action": "pass"
+              },
+              "detail": {
+                "mode": "short_rival_retakes",
+                "status": "rejected",
+                "applied_candidate": null,
+                "evidence": {
+                  "actions": [
+                    {
+                      "action": "pass"
+                    },
+                    {
+                      "action": "play",
+                      "cards": [
+                        "CJ",
+                        "DJ",
+                        "DJ",
+                        "HJ",
+                        "HJ"
+                      ]
+                    }
+                  ],
+                  "main": {
+                    "samples": 16,
+                    "unique_deals": 16,
+                    "outcomes": [
+                      {
+                        "head": 1,
+                        "sweep": 0,
+                        "swept": 4,
+                        "points": 1,
+                        "against": 30,
+                        "bomb_cut": 0,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 0,
+                        "head_gained": 0,
+                        "head_lost": 0,
+                        "points_better": 0,
+                        "points_worse": 0,
+                        "plain_retake": 0,
+                        "continuation": 0,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 1,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 0,
+                        "control_lost": 0
+                      },
+                      {
+                        "head": 3,
+                        "sweep": 0,
+                        "swept": 7,
+                        "points": 4,
+                        "against": 31,
+                        "bomb_cut": 0,
+                        "plain_cut": 0,
+                        "enemy_exit": 0,
+                        "control": 16,
+                        "head_gained": 3,
+                        "head_lost": 1,
+                        "points_better": 4,
+                        "points_worse": 7,
+                        "plain_retake": 0,
+                        "continuation": 3,
+                        "plain_chain": 0,
+                        "partner_control": 0,
+                        "partner_first": 3,
+                        "early_win": 0,
+                        "single_exit": 0,
+                        "control_gained": 16,
+                        "control_lost": 0
+                      }
+                    ]
+                  }
+                },
+                "elapsed_ms": 42.52,
+                "adopted": false,
+                "base_mode": "cover"
+              }
+            }
+          ],
+          "alerts": []
+        }
+      ],
+      "first_difference": null
+    }
+  ],
+  "groups": [
+    {
+      "A": [
+        {
+          "pid": 32940,
+          "candidate": false,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        },
+        {
+          "pid": 56920,
+          "candidate": false,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        }
+      ],
+      "B": [
+        {
+          "pid": 50220,
+          "candidate": true,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        },
+        {
+          "pid": 49356,
+          "candidate": true,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        }
+      ]
+    },
+    {
+      "A": [
+        {
+          "pid": 54084,
+          "candidate": false,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        },
+        {
+          "pid": 55880,
+          "candidate": false,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        }
+      ],
+      "B": [
+        {
+          "pid": 30432,
+          "candidate": true,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        },
+        {
+          "pid": 43320,
+          "candidate": true,
+          "torch": "2.12.0+cpu",
+          "flags": {
+            "optimize_head": true,
+            "optimize_points": true,
+            "optimize_bombs": true,
+            "optimize_plan": true,
+            "optimize_control": true,
+            "optimize_chain": true,
+            "optimize_pressure": true,
+            "optimize_mc": true,
+            "optimize_team": true,
+            "optimize_support": true,
+            "optimize_continuation": true,
+            "optimize_delivery": true,
+            "optimize_handoff": true,
+            "optimize_recovery": true,
+            "optimize_tail": true,
+            "optimize_phase2": true,
+            "optimize_reserve_plan": true
+          }
+        }
+      ]
+    }
+  ],
+  "hashes": {
+    "agent.py": "3b33fcf6beda6184b31c4208ce8e36379f768dbeaa7d2ae5be29b403721af7b3",
+    "analyze_game.py": "3ad6ea2a61bd6909d85fdb5810254e471ee59b056691073ea971e91c04eadaa1",
+    "bomb_belief.py": "2e5cf072b123b00138f37fd153c1b3bbd9ec317b7fdaed9d73d5bff0e5671b05",
+    "bomb_log.py": "a3a7b66758046f1e11e0beafe061e8e240235a2ad33e70c81ae2e60168c11394",
+    "bomb_timing.py": "b27c1e9cbfe379b1b345c6ec348316832a3358e6d7296de7ba6660394976889c",
+    "chain_risk.py": "bf8b307f6a06cd9cd21198475bd9d88ce22d866da27d866fba24a8f5c0cee233",
+    "continuation.py": "163ef953b5ac29b0177ef470069c34622c0a1031ea5011cef148927b9506779f",
+    "cooperation.py": "cc4aab1e94d85de16df5ac4346296148aecb87b16a8100e4cfcfee043f56a302",
+    "counter_model.py": "391f37a403438fed71deec290336ae663cb2f58aee95915c417da3196655d5f4",
+    "danlm_history.py": "3fb7fc8e5fe28dbbd844eec3077001ca9cf33b65db234c516cc54cc4712481ca",
+    "danlm_policy.py": "a2716b77eb6877cac355ad15c7c3adbf983cecda4a92fd85fee6cc088d0fbdb6",
+    "delivery.py": "e36e0e52e02acb9ad39a58c9824795c93c7275c04eba3d665cac8f77d5eca3df",
+    "endgame.py": "ce4d78de13fc6205078a3e1b0f01a791c3a2a00bfa6931b8c128eda7188565ce",
+    "handoff.py": "b7d7445a18d966941651120b710e795f0b81dabb20592d8db5e279e4feb37e72",
+    "hand_plan.py": "b5383687041702008ae603738621b4afb885c2ac679b3e78ceab5f76e42218d4",
+    "headrace.py": "b7aa274547691d980870548a8a55e028334446987494ffeea0ec11e2d526322c",
+    "head_rollout.py": "83ade6ecf309f345f2666da32d24316cf229eeae47575e4e21fa5b3dc2eb9c23",
+    "head_threat.py": "55e0c890a2fb42c3e79e7acf33ca7dd4decfa5b325f1f7a962f2d22c80c76e3a",
+    "hold_belief.py": "5916340d618b9ff0af01fe970abcdc006dd69b364c2bf79a62d632b2cc7c3dc0",
+    "initiative.py": "d0dc513f052ca241f1bbcc7e0884a638b45b54e68672037effffe5126bacff34",
+    "mc_rollout.py": "2c9f9e5872e2119a97868b8356c089c3cfe87353d1287f379a938bb5d1099d0d",
+    "mc_search.py": "9ae8aaf566be992f895dcff81219385a10974bb1f53a9013516ba0db2509381e",
+    "mc_team.py": "feabbb2c9c6180c849116aac059a94a9ed7e01a330a02abcc3cd4327e6295679",
+    "opponent_model.py": "36bc139066b281bdacba1e1d0a275fbc11ba3e9316b39b921599d20712aec61a",
+    "pressure.py": "244d81157252f373aff9adfd3c7c61993458aa32ff9e294da8d9c935bd4d9183",
+    "recovery.py": "d0e96055342dfde2fc3e6253c02fccfb339588425ffaed500b7961173f05d9bf",
+    "reserve_guard.py": "81f0ffa617592a38deb717d0fc5577140b201e696daa0f8fde23ef470e6b840a",
+    "reserve_model.py": "e509d1c4f8b908fbbf295ace1210c6ae5869382c6cb91b8d3f1dd9caa36460a8",
+    "reserve_plan.py": "fbe520fb8a1309f953a241818dcea42bbc2779083c967b73113ea5b91bfb3e81",
+    "rollout_opponent.py": "36f43616630491cadfe22d1257252a4186f606e7c4cad17c22278765d9adff87",
+    "rules.py": "550df1be78f2391872f2faaaa156b9b65f5c54ddd473ebf8b65fdc202c78ec5b",
+    "server.py": "cab6552ae620131ce72761d63baa2912ce2cce873da3bcbb4a5bc4f762f6ba36",
+    "simulate.py": "fa35247d1e59f9fd107a1e45b611c5a340d8640d3bd7b2d9c35da981727fa4fb",
+    "support_play.py": "b677a34682616fff8b61f25ac9cd686691325e0f8fe161904831be7799dfe377",
+    "tail_belief.py": "162ef02b098ebbc13c7737f4ca5d710173713c8a179699f973977be3c04527d6",
+    "vendor/danlm/encoder.py": "cb95473dd1476b54785a20f401d8b4ffb152f1fc2b27812f31b7781c74d16844",
+    "vendor/danlm/model.py": "ff02b6eca3a77afe11e09bd00778ccc7aa6bd504b17af5fb8c7cc7eccd78ac6c",
+    "vendor/danlm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/counter_choices.json": "4022a1f9296c01433abeea2e14dd4631217d9275417a6b6bd8bcef929a7584a4",
+    "models/debug_opponents.json": "a950ebdf81e693c1dbc7c00356f00256a5e4287b62fbd1e0df369419da8c6643",
+    "models/reserve.json": "e1ad4199f6468f4da78a42c8e5b4c9f3e1c5243bd9c12ef12a800f8eb5f34725",
+    "models/rollout_opponent.json": "78e6cabeced1670890aa9ddbfbeec2f18a0f4aa1db904dc887d3ce846104c2bb",
+    "models/DanLM_v1/dansformer_v1_best_eval.pt": "5341d7316bac1ead4098c796ea03f7e38fb47f001cc647a52be3ed0d15cd7244",
+    "review/versions_duel.py": "80e3a03dc0482963eaf85ea16e5153bd272bec0af38dec0f417b67541d6441b0",
+    "review/p0_compare.py": "d37a4d62ccddd64d81d661f58dfb63070e955992631ba740d434d59ad9a9806d",
+    "review/debug1_branches.py": "425cba8a0e41039f07713d139a90b88744e2276e9b6abdf2c100210c3af3babb",
+    "review/evaluate_head.py": "ed0eedfc1590dc9441468e39751d7144250a479329e1ab0b37fa8dcc9a2a2114",
+    "review/phase2_compare.py": "19dca1eaddcc66afd42bbfc08f0870e96e4e31909bbbeddb14eb111bbbe1bec5",
+    "review/daily_compare.py": "d1a25b2295c034a63e9a45d4917346e0e071afba81d0f62e44413113ea423804",
+    "review/reserve_acceptance.json": "0eaf2c825b02bb595ae248d5b7a293769cd52d94d61b8eb431fbd077122b6151",
+    "review/ecs-reserve-debug21-22.json": "ce013f6c416a05bc7d492edbbbb545ceb36259e648a2c0ece913e984956ef6de",
+    "review/daily_candidate.py": "dfccc828eca635bdc3c548b77dac420da60a00ebd7e5d31becc3b28b01170d50"
+  },
+  "stage": "R1",
+  "workers": 2,
+  "hash_seed": 0,
+  "start": 9522900,
+  "mirror": false,
+  "budget": 0.85,
+  "elapsed_s": 10.73,
+  "definitions": [
+    "A uses the local reserve acceptance baseline. B adds the daily wrapper unless mirror. All other settings are shared.",
+    "Each deal is played twice with South leading. B minus A paired deltas use deals as the independent units.",
+    "Guard and adaptive indicate trace presence. Guarded and mc_applied indicate adoption. First divergence is by response.",
+    "Limits are internal module cutoffs, counted once per decision in internal_limits. Invalid actions abort.",
+    "Only local Agent.act wall time is measured, excluding transport and startup. Opponents are local DanLM.",
+    "First-difference groups are descriptive. Later moves also influence scores.",
+    "Proposed means the wrapper returned an action. Applied means the final action has the same cards and wildcard declaration, independent of order."
+  ],
+  "baseline_release": ".release-reserve-9e8792329bf2"
+}
